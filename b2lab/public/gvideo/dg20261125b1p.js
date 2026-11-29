@@ -168,7 +168,7 @@ window.GVIDEO.dg20261125b1p = {
       hi: [{ t: 'can scan', cn: '現在就辦得到', k: 'now', c: 3 }], vis: { type: 'scene', art: 'dg20261125b1p_scanner' } },
     { ch: 3, sp: 'T', en: 'Two years ago nobody could read that row at all.', cn: '兩年前根本沒有人看得懂那一排。',
       hi: [{ t: 'could read', cn: '當時整段時間都這樣', k: 'past', c: 4 }], vis: { type: 'scene', art: 'dg20261125b1p_qmark' } },
-    { ch: 3, sp: 'A', en: 'Yesterday I was able to clear the whole aisle before the lorry came.', cn: '昨天我在卡車來之前就把整條通道清空了。',
+    { ch: 3, sp: 'A', en: 'Yesterday I was able to clear the whole aisle before the truck came.', cn: '昨天我在卡車來之前就把整條通道清空了。',
       hi: [{ t: 'was able to clear', cn: '昨天那一次有結果', k: 'once', c: 2 }], vis: { type: 'scene', art: 'dg20261125b1p_lorry' } },
     { ch: 3, sp: 'N', zh: '聽到了嗎？昨天那一次用 was able to，兩年前的狀況用 could。',
       hi: [{ t: '那一次', k: 'once', c: 2 }], vis: { type: 'scene', art: 'dg20261125b1p_pallet' } },

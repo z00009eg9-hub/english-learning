@@ -104,7 +104,7 @@ window.GVIDEO.dg20261125a2 = {
   },
   expr: {
     wh: { t: 'when + 現在式', cn: '時間那半句', ex: 'When the light turns green, we cross together.', exCn: '綠燈的時候我們一起過。', note: 'when 後面不放 will' },
-    mn: { t: '主句 + will', cn: '結果那半句', ex: 'I will pay at the second till.', exCn: '我會在第二台收銀機結帳。', note: '整句只有這一個 will' },
+    mn: { t: '主句 + will', cn: '結果那半句', ex: 'I will pay at the second register.', exCn: '我會在第二台收銀機結帳。', note: '整句只有這一個 will' },
     iff: { t: 'if + 現在式', cn: '不確定的事', ex: 'If the rain stops, we walk to the park.', exCn: '如果雨停了，我們就走去公園。', note: '留一個不發生的可能' }
   },
   chapters: [
@@ -133,7 +133,7 @@ window.GVIDEO.dg20261125a2 = {
       hi: [{ t: 'When the light turns', cn: '動詞沒有 will', k: 'wh', c: 3 }], vis: { type: 'cards', show: 1, lit: 0 } },
     { ch: 1, sp: 'N', zh: '第二張：結果那半句。未來的意思全靠這裡的 will 撐住。',
       hi: [{ t: '結果那半句', k: 'mn', c: 4 }], vis: { type: 'cards', show: 2, pop: true } },
-    { ch: 1, sp: 'A', en: 'I will pay at the second till.', cn: '我會在第二台收銀機結帳。',
+    { ch: 1, sp: 'A', en: 'I will pay at the second register.', cn: '我會在第二台收銀機結帳。',
       hi: [{ t: 'will pay', cn: '整句的唯一一個 will', k: 'mn', c: 4 }], vis: { type: 'cards', show: 2, lit: 1 } },
     { ch: 1, sp: 'N', zh: '第三張：如果你其實不確定那件事會發生，就把 when 換成 if。',
       hi: [{ t: '不確定', k: 'iff', c: 2 }], vis: { type: 'cards', show: 3, pop: true } },
@@ -164,7 +164,7 @@ window.GVIDEO.dg20261125a2 = {
     { ch: 3, sp: 'N', zh: '來聽 Mia 和 Ben 在便利商店排今天的事情。', vis: { type: 'scene', art: 'dg20261125a2_store' } },
     { ch: 3, sp: 'A', en: 'When the truck comes, I will check the boxes.', cn: '貨車來的時候，我會清點箱子。',
       hi: [{ t: 'When the truck comes', cn: '貨車一定會來', k: 'wh', c: 3 }], vis: { type: 'scene', art: 'dg20261125a2_boxes' } },
-    { ch: 3, sp: 'T', en: 'Good. I will stay at the till until ten.', cn: '好，我十點前都會在收銀機這邊。',
+    { ch: 3, sp: 'T', en: 'Good. I will stay at the register until ten.', cn: '好，我十點前都會在收銀機這邊。',
       hi: [{ t: 'will stay', cn: '主句的 will', k: 'mn', c: 4 }], vis: { type: 'scene', art: 'dg20261125a2_till' } },
     { ch: 3, sp: 'N', zh: '貨車一定會來，所以她用 when，而且動詞是 comes，不是 will come。',
       hi: [{ t: '一定會來', k: 'wh', c: 3 }], vis: { type: 'scene', art: 'dg20261125a2_qmark' } },

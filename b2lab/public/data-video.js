@@ -6756,10 +6756,10 @@ window.VIDEO.bk20260915 = {
       hi: [{ t: "take you to the testing room", cn: "帶您到測試室", k: "takeyou", c: 1 }] },
     { ch: 6, sp: "N", vis: { type: "quiz", q: "If it passes inspection, we pack it. If ___, we send it back for rework.", a: "not", n: 3 },
       en: "If it passes inspection, we pack it. If ___, we send it back for rework.", say: "If it passes inspection, we pack it. If, blank, we send it back for rework.",
-      cn: "如果通過檢驗就包裝。如果＿＿，就退回返工。", pause: 4000 },
+      cn: "如果通過檢驗就包裝。如果＿＿，就退回重工。", pause: 4000 },
     { ch: 6, sp: "N", vis: { type: "quiz", q: "If it passes inspection, we pack it. If ___, we send it back for rework.", a: "not", n: 3, show: true },
       en: "If it passes inspection, we pack it. If not, we send it back for rework.",
-      cn: "如果通過檢驗就包裝。如果沒有，就退回返工。（If not ＝ 如果條件不成立）",
+      cn: "如果通過檢驗就包裝。如果沒有，就退回重工。（If not ＝ 如果條件不成立）",
       hi: [{ t: "If not", cn: "如果沒有", k: "ifnot", c: 3 }] },
     { ch: 6, sp: "N", vis: { type: "end" },
       en: "Great job! Tap any line to hear it again, or turn on shadowing to practice speaking.",
@@ -53383,7 +53383,7 @@ window.VIDEO["bk20261027"] = {
   "difficulty": { "t": "have difficulty + V-ing", "cn": "做某事有困難", "tag": ["句型", "報告"], "note": "difficulty 後面直接接 V-ing，不接 to V。", "ex": "She had difficulty finding the meeting room.", "exCn": "她找會議室找得很辛苦。" },
   "rootCause": { "t": "The root cause appears to be ...", "cn": "根本原因似乎是……", "tag": ["句型", "8D"], "note": "appears to be 語氣比 is 保守；不說 incorrect drawing，說 the drawing was not up to date。", "ex": "The root cause appears to be a loose cable.", "exCn": "根本原因似乎是一條鬆掉的線。" },
   "defective": { "t": "defective units", "cn": "不良品", "tag": ["單字", "品保"], "note": "defect 是名詞；defective 是形容詞，後面一定接名詞。broken 只指壞掉，品管用 defective。", "ex": "Keep defective units in the red area.", "exCn": "不良品放在紅色區。" },
-  "rework": { "t": "reduce rework", "cn": "減少返工", "tag": ["片語", "品保"], "note": "rework 不可數＝第一次沒做好、要重做的工作；越早檢驗，返工越少。", "ex": "Clear instructions reduce rework.", "exCn": "清楚的指示可以減少返工。" }
+  "rework": { "t": "reduce rework", "cn": "減少重工", "tag": ["片語", "品保"], "note": "rework 不可數＝第一次沒做好、要重做的工作；越早檢驗，重工越少。", "ex": "Clear instructions reduce rework.", "exCn": "清楚的指示可以減少重工。" }
  },
  "lines": [
   { "ch": 0, "sp": "N", "vis": { "type": "title" },
@@ -53410,7 +53410,7 @@ window.VIDEO["bk20261027"] = {
     "cn": "那供應商送來的零件呢？" },
   { "ch": 1, "sp": "A", "vis": { "type": "scene", "art": "qp1Parts" },
     "en": "We inspect incoming parts. It helps us identify defects and reduce rework.",
-    "cn": "我們檢驗進料零件，這能幫我們找出缺陷、減少返工。",
+    "cn": "我們檢驗進料零件，這能幫我們找出缺陷、減少重工。",
     "hi": [{ "t": "inspect incoming parts", "cn": "檢驗進料零件", "k": "incoming", "c": 2 }] },
   { "ch": 1, "sp": "T", "vis": { "type": "scene", "art": "rustPart" },
     "en": "I noticed some rust inside a tube out there.",
@@ -53475,10 +53475,10 @@ window.VIDEO["bk20261027"] = {
     "cn": "耐腐蝕性是塗層抗鏽的能力。我們評估耐腐蝕性。",
     "hi": [{ "t": "evaluate corrosion resistance", "cn": "評估耐腐蝕性", "k": "corrosion", "c": 4 }] },
   { "ch": 2, "sp": "N",
-    "vis": { "type": "slide", "w": "rework", "ipa": "/ˈriː.wɝːk/", "pos": "n.", "art": "qp1Parts", "def": "Work you have to do again because it wasn't right the first time.", "cn": "返工。", "note": "rework 不可數；檢驗進料零件能減少返工。" },
+    "vis": { "type": "slide", "w": "rework", "ipa": "/ˈriː.wɝːk/", "pos": "n.", "art": "qp1Parts", "def": "Work you have to do again because it wasn't right the first time.", "cn": "重工。", "note": "rework 不可數；檢驗進料零件能減少重工。" },
     "en": "Rework is work you have to do again. Early inspection helps reduce rework.",
-    "cn": "rework 是要重做的工作。及早檢驗能減少返工。",
-    "hi": [{ "t": "reduce rework", "cn": "減少返工", "k": "rework", "c": 2 }] },
+    "cn": "rework 是要重做的工作。及早檢驗能減少重工。",
+    "hi": [{ "t": "reduce rework", "cn": "減少重工", "k": "rework", "c": 2 }] },
   { "ch": 3, "sp": "N",
     "vis": { "type": "family", "core": "prevent", "coreCn": "prevent 的搭配", "art": "sealedBox",
       "items": [{ "t": "~ damage", "cn": "防止損壞" }, { "t": "~ accidents", "cn": "防止意外" }, { "t": "~ recurrence", "cn": "防止再發生" }, { "t": "~ over-tightening", "cn": "防止鎖太緊" }] },
@@ -54484,7 +54484,7 @@ window.VIDEO["bk20261110"] = {
 };
 
 /* ===== bk20261112 Audit Preparation, Go Well vs Go Smoothly & Running into Problems ===== */
-/* 新增專屬插圖：auditCal（月曆上圈出稽核日＋沙漏：稽核快到了）、reworkSort（生鏽零件分三箱：接受綠勾／返工扳手／拒收紅叉） */
+/* 新增專屬插圖：auditCal（月曆上圈出稽核日＋沙漏：稽核快到了）、reworkSort（生鏽零件分三箱：接受綠勾／重工扳手／拒收紅叉） */
 window.VIDEO_ART = window.VIDEO_ART || {};
 window.VIDEO_ART.auditCal = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#fdf6ec" stroke="#2b2118" stroke-width="3"/><rect x="24" y="30" width="112" height="100" rx="8" fill="#fff" stroke="#2b2118" stroke-width="3.5"/><rect x="24" y="30" width="112" height="24" rx="8" fill="#e8813a" stroke="#2b2118" stroke-width="3.5"/><path d="M48 22 v16 M112 22 v16" stroke="#2b2118" stroke-width="4" stroke-linecap="round"/><rect x="34" y="64" width="14" height="11" rx="2" fill="#f7e3c9"/><rect x="54" y="64" width="14" height="11" rx="2" fill="#f7e3c9"/><rect x="74" y="64" width="14" height="11" rx="2" fill="#f7e3c9"/><rect x="94" y="64" width="14" height="11" rx="2" fill="#f7e3c9"/><rect x="114" y="64" width="14" height="11" rx="2" fill="#f7e3c9"/><rect x="34" y="82" width="14" height="11" rx="2" fill="#f7e3c9"/><rect x="54" y="82" width="14" height="11" rx="2" fill="#f7e3c9"/><rect x="74" y="82" width="14" height="11" rx="2" fill="#f7e3c9"/><rect x="94" y="82" width="14" height="11" rx="2" fill="#f7e3c9"/><rect x="114" y="82" width="14" height="11" rx="2" fill="#f7e3c9"/><rect x="34" y="100" width="14" height="11" rx="2" fill="#f7e3c9"/><rect x="54" y="100" width="14" height="11" rx="2" fill="#f7e3c9"/><rect x="74" y="100" width="14" height="11" rx="2" fill="#f7e3c9"/><rect x="94" y="100" width="14" height="11" rx="2" fill="#f7e3c9"/><rect x="114" y="100" width="14" height="11" rx="2" fill="#f7e3c9"/><circle cx="101" cy="105.5" r="12" fill="none" stroke="#d9534f" stroke-width="3.5"/><path d="M150 40 h30 M150 120 h30 M153 40 c0 22 24 22 24 40 c0 18 -24 18 -24 40 M177 40 c0 22 -24 22 -24 40 c0 18 24 18 24 40" fill="none" stroke="#2b2118" stroke-width="3" stroke-linejoin="round"/><path d="M158 112 h14 l-7 -8 z" fill="#e8813a"/></svg>';
 window.VIDEO_ART.reworkSort = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#fdf6ec" stroke="#2b2118" stroke-width="3"/><path d="M16 78 h46 l-6 50 h-34 z" fill="#e6f4ea" stroke="#2b2118" stroke-width="3.5" stroke-linejoin="round"/><path d="M77 78 h46 l-6 50 h-34 z" fill="#fde7d3" stroke="#2b2118" stroke-width="3.5" stroke-linejoin="round"/><path d="M138 78 h46 l-6 50 h-34 z" fill="#fbe0df" stroke="#2b2118" stroke-width="3.5" stroke-linejoin="round"/><path d="M27 103 l8 8 l14 -16" fill="none" stroke="#3f9e64" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M90 116 l16 -16 M103 96 a7 7 0 1 0 8 8" fill="none" stroke="#e8813a" stroke-width="5" stroke-linecap="round"/><path d="M151 96 l20 20 M171 96 l-20 20" stroke="#d9534f" stroke-width="5" stroke-linecap="round"/><rect x="72" y="22" width="56" height="34" rx="4" fill="#b8b0a4" stroke="#2b2118" stroke-width="3.5"/><circle cx="86" cy="34" r="4" fill="#c0622d"/><circle cx="110" cy="44" r="5" fill="#c0622d"/><circle cx="98" cy="30" r="2.5" fill="#c0622d"/><path d="M60 60 l-16 12 M100 60 v12 M140 60 l16 12" stroke="#2b2118" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 4"/></svg>';
@@ -54673,7 +54673,7 @@ window.VIDEO["bk20261112"] = {
   },
   "rework": {
    "t": "rework the minor cases",
-   "cn": "輕微的返工",
+   "cn": "輕微的重工",
    "tag": [
     "片語",
     "處置"
@@ -54904,11 +54904,11 @@ window.VIDEO["bk20261112"] = {
     "art": "reworkSort"
    },
    "en": "It depends. We'll rework the minor cases and reject the badly corroded frames.",
-   "cn": "要看情況。輕微的返工，嚴重腐蝕的框架就拒收。",
+   "cn": "要看情況。輕微的重工，嚴重腐蝕的框架就拒收。",
    "hi": [
     {
      "t": "rework the minor cases",
-     "cn": "輕微的返工",
+     "cn": "輕微的重工",
      "k": "rework",
      "c": 1
     }
@@ -55038,15 +55038,15 @@ window.VIDEO["bk20261112"] = {
     "pos": "n. / v.",
     "art": "reworkSort",
     "def": "Fixing a product so it meets the requirements.",
-    "cn": "返工、重新加工。",
-    "note": "accept 接受／rework 返工／reject 拒收，看嚴重程度。"
+    "cn": "重工、重新加工。",
+    "note": "accept 接受／rework 重工／reject 拒收，看嚴重程度。"
    },
    "en": "Rework means fixing a product. It depends on the severity. We'll rework the minor cases.",
-   "cn": "rework 是返工。要看嚴重程度，輕微的就返工。",
+   "cn": "rework 是重工。要看嚴重程度，輕微的就重工。",
    "hi": [
     {
      "t": "rework the minor cases",
-     "cn": "輕微的返工",
+     "cn": "輕微的重工",
      "k": "rework",
      "c": 1
     }
@@ -57526,14 +57526,14 @@ window.VIDEO["bk20261124"] = {
   },
   "reworkCosts": {
    "t": "rework costs",
-   "cn": "返工成本",
+   "cn": "重工成本",
    "tag": [
     "片語",
     "品質"
    ],
    "note": "工廠常說 rework costs，比 rework expenses 自然。",
    "ex": "How much are the rework costs this month?",
-   "exCn": "這個月的返工成本是多少？"
+   "exCn": "這個月的重工成本是多少？"
   },
   "passOn": {
    "t": "pass on knowledge",
@@ -57625,14 +57625,14 @@ window.VIDEO["bk20261124"] = {
   },
   "reimburse": {
    "t": "reimburse",
-   "cn": "報銷、償還費用",
+   "cn": "報帳、償還費用",
    "tag": [
     "單字",
     "費用"
    ],
    "note": "reimburse + 人 + for + 費用；名詞 reimbursement。",
    "ex": "Will they reimburse us for the parts?",
-   "exCn": "他們會報銷我們的零件費用嗎？"
+   "exCn": "他們會支付我們的零件費用嗎？"
   },
   "retireBefore": {
    "t": "before he retires",
@@ -57729,7 +57729,7 @@ window.VIDEO["bk20261124"] = {
     "art": "reworkSort"
    },
    "en": "Hmm. So, are we doing rework?",
-   "cn": "嗯。所以我們要返工嗎？"
+   "cn": "嗯。所以我們要重工嗎？"
   },
   {
    "ch": 1,
@@ -57739,11 +57739,11 @@ window.VIDEO["bk20261124"] = {
     "art": "reworkSort"
    },
    "en": "Probably. First, we need to evaluate the rework costs.",
-   "cn": "大概吧。我們得先評估返工成本。",
+   "cn": "大概吧。我們得先評估重工成本。",
    "hi": [
     {
      "t": "rework costs",
-     "cn": "返工成本",
+     "cn": "重工成本",
      "k": "reworkCosts",
      "c": 3
     }
@@ -57893,11 +57893,11 @@ window.VIDEO["bk20261124"] = {
     "art": "fillOutForm"
    },
    "en": "Just submit the receipt. The company will reimburse you.",
-   "cn": "把收據交出去就好。公司會報銷給妳。",
+   "cn": "把收據交出去就好。公司會把錢付還給妳。",
    "hi": [
     {
      "t": "reimburse you",
-     "cn": "報銷給妳",
+     "cn": "付還給妳",
      "k": "reimburse",
      "c": 3
     }
@@ -57985,7 +57985,7 @@ window.VIDEO["bk20261124"] = {
     "pos": "v.",
     "art": "bigBill",
     "def": "To pay back money that someone has spent.",
-    "cn": "報銷、償還費用。",
+    "cn": "報帳、償還費用。",
     "note": "reimburse + 人 + for + 費用；名詞是 reimbursement。"
    },
    "en": "Reimburse means the company pays you back for money you spent.",
@@ -57993,7 +57993,7 @@ window.VIDEO["bk20261124"] = {
    "hi": [
     {
      "t": "Reimburse",
-     "cn": "報銷",
+     "cn": "報帳",
      "k": "reimburse",
      "c": 3
     }
@@ -58282,7 +58282,7 @@ window.VIDEO["bk20261124"] = {
     "art": "bigBill",
     "rows": [
      {
-      "lab": "報銷某人的某筆費用",
+      "lab": "付還某人的某筆費用",
       "blocks": [
        {
         "t": "The company",
@@ -58311,11 +58311,11 @@ window.VIDEO["bk20261124"] = {
     "note": "名詞：submit the receipt for reimbursement。"
    },
    "en": "The company reimbursed me for the taxi.",
-   "cn": "公司報銷了我的計程車費。",
+   "cn": "公司幫我付了計程車費。",
    "hi": [
     {
      "t": "reimbursed me for",
-     "cn": "報銷了我的",
+     "cn": "幫我付了",
      "k": "reimburse",
      "c": 3
     }
@@ -58339,7 +58339,7 @@ window.VIDEO["bk20261124"] = {
     "whyCn": "complaint 後面接 about；特定的第一批要加 the。"
    },
    "en": "Recently, we received a customer complaint about the first batch, so we need to evaluate the rework costs.",
-   "cn": "最近我們收到客訴，是關於第一批產品的，所以我們需要評估返工成本。",
+   "cn": "最近我們收到客訴，是關於第一批產品的，所以我們需要評估重工成本。",
    "hi": [
     {
      "t": "complaint about the first batch",
@@ -58394,10 +58394,10 @@ window.VIDEO["bk20261124"] = {
      "will reimburse me"
     ],
     "why": "The idiom is out of my own pocket. To pay back costs, use reimburse.",
-    "whyCn": "慣用語是 out of my own pocket；「報銷」用 reimburse。"
+    "whyCn": "慣用語是 out of my own pocket；「報帳」用 reimburse。"
    },
    "en": "I paid for the dinner out of my own pocket, but the company will reimburse me later.",
-   "cn": "晚餐是我自掏腰包付的，但公司之後會報銷給我。",
+   "cn": "晚餐是我自掏腰包付的，但公司之後會把錢付還給我。",
    "hi": [
     {
      "t": "out of my own pocket",
@@ -58990,7 +58990,7 @@ window.VIDEO["bk20261126"] = {
     "art": "bigBill"
    },
    "en": "But first, I'll evaluate the rework costs.",
-   "cn": "不過我會先評估返工成本。"
+   "cn": "不過我會先評估重工成本。"
   },
   {
    "ch": 1,

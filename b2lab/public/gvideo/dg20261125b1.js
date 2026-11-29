@@ -106,7 +106,7 @@ window.GVIDEO.dg20261125b1 = {
   },
   expr: {
     sure: { t: 'when + 現在式', cn: '確定會到', ex: 'When the morning rush starts, both of us stay behind the bar.', exCn: '早上人潮一來，我們兩個都守在吧台。', note: '時間一定會到，只是還沒到' },
-    done: { t: "when I've done", cn: '做完才算', ex: 'When I have counted the till, I will lock the drawer.', exCn: '等我數完收銀機，我就把抽屜鎖起來。', note: 'have 加過去分詞' },
+    done: { t: "when I've done", cn: '做完才算', ex: 'When I have counted the register, I will lock the drawer.', exCn: '等我數完收銀機，我就把抽屜鎖起來。', note: 'have 加過去分詞' },
     may: { t: 'if + 現在式', cn: '不一定發生', ex: 'If the milk runs out, I will borrow some next door.', exCn: '如果牛奶用完了，我會去隔壁借一點。', note: '留一個不發生的可能' }
   },
   chapters: [
@@ -135,7 +135,7 @@ window.GVIDEO.dg20261125b1 = {
       hi: [{ t: 'When the morning rush starts', cn: '每天都會來', k: 'sure', c: 3 }], vis: { type: 'cards', show: 1, lit: 0 } },
     { ch: 1, sp: 'N', zh: '第二張：你要強調前面那件事必須先做完，就把現在式換成現在完成式。',
       hi: [{ t: '先做完', k: 'done', c: 4 }], vis: { type: 'cards', show: 2, pop: true } },
-    { ch: 1, sp: 'T', en: 'When I have counted the till, I will lock the drawer.', cn: '等我數完收銀機，我就把抽屜鎖起來。',
+    { ch: 1, sp: 'T', en: 'When I have counted the register, I will lock the drawer.', cn: '等我數完收銀機，我就把抽屜鎖起來。',
       hi: [{ t: 'When I have counted', cn: '數完才鎖', k: 'done', c: 4 }], vis: { type: 'cards', show: 2, lit: 1 } },
     { ch: 1, sp: 'N', zh: '第三張：你其實不知道那件事會不會發生，就換成 if。',
       hi: [{ t: '不知道', k: 'may', c: 2 }], vis: { type: 'cards', show: 3, pop: true } },
@@ -224,7 +224,7 @@ window.GVIDEO.dg20261125b1 = {
       hi: [{ t: 'When the new price list takes effect', cn: '生效日已定', k: 'sure', c: 3 }], vis: { type: 'flow', at: 1 } },
     { ch: 5, sp: 'N', zh: '第二句：要強調做完以後嗎？要就用現在完成式。',
       hi: [{ t: '做完以後', k: 'done', c: 4 }], vis: { type: 'flow', at: 2 } },
-    { ch: 5, sp: 'A', en: 'When we have trained the two new staff, the roster gets much easier.', cn: '等我們把兩位新人帶完，班表就好排多了。',
+    { ch: 5, sp: 'A', en: 'When we have trained the two new staff, the roster will get much easier.', cn: '等我們把兩位新人帶完，班表就會好排多了。',
       hi: [{ t: 'When we have trained', cn: '帶完才算', k: 'done', c: 4 }], vis: { type: 'flow', at: 2 } },
     { ch: 5, sp: 'N', zh: '第三句：其實不一定會發生？那就老實用 if。',
       hi: [{ t: '不一定', k: 'may', c: 2 }], vis: { type: 'flow', at: 3 } },

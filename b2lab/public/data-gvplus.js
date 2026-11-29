@@ -413,7 +413,7 @@ window.GVPLUS = {
         "tone": 2,
         "items": [
           {
-            "en": "At twenty he could run ten kilometres.",
+            "en": "At twenty he could run ten kilometers.",
             "cn": "二十歲的時候他可以跑十公里。",
             "nt": "一種長期的本事"
           },
@@ -481,18 +481,18 @@ window.GVPLUS = {
       "titleCn": "managed to 把力氣也說出來",
       "ask": "想讓人知道這件事不容易，可以換哪個字？",
       "en": "They managed to restart the line before midnight.",
-      "cn": "他們設法在午夜前把產線重新啟動。",
+      "cn": "他們好不容易在午夜前把產線重新啟動。",
       "why": "managed to 的意思跟 was able to 幾乎一樣，但多了「費了勁才做到」的味道。句子後面如果還要補一句代價，例如試了三次、加班到半夜，用 managed to 整段語氣才一致。純粹報告結果、不想渲染過程，就留 was able to。"
     },
     {
       "key": "senses",
       "icon": "person",
-      "title": "Six verbs keep could",
-      "titleCn": "六個字永遠配 could",
+      "title": "Seven verbs usually take could",
+      "titleCn": "七個字通常配 could",
       "ask": "哪些動詞就算講單次也用 could？",
       "en": "I could smell the solvent from the corridor.",
       "cn": "我在走廊上就聞得到溶劑味。",
-      "why": "see、hear、smell、taste、remember、understand 這一類感官與心理動詞，即使講的是某一次的經驗，習慣上也配 could，不換成 was able to。這是用法上的例外，不是規則上的漏洞。把這六個字背下來比背規則快，而且它們在聽力和閱讀裡出現得很頻繁。"
+      "why": "see、hear、smell、taste、feel、remember、understand 這一類感官與心理動詞，即使講的是某一次的經驗，習慣上也配 could，不換成 was able to。這是用法上的例外，不是規則上的漏洞。把這七個字背下來比背規則快，而且它們在聽力和閱讀裡出現得很頻繁。"
     }
   ],
   "steps": [
@@ -624,7 +624,7 @@ window.GVPLUS = {
         "h": "感官與心理動詞",
         "cells": [
           {
-            "en": "I could hear the alarm from the car park.",
+            "en": "I could hear the alarm from the parking lot.",
             "cn": "我在停車場就聽得到警報聲。",
             "hi": false
           },
@@ -739,11 +739,11 @@ window.GVPLUS = {
       "opts": [
         "We are unable to confirm the date before the audit closes.",
         "We could not confirm the date before the audit closes.",
-        "We are not able to confirm the date before the audit closes.",
+        "We are unable confirming the date before the audit closes.",
         "We cannot confirm the date before the audit closes, sorry."
       ],
       "ans": 0,
-      "expl": "unable to 是正式拒絕的標準寫法，而且用現在式才符合「現在還不能」的事實。第二個選項的 could not 把時間推回過去；第三個比較鬆散；第四個加了 sorry，語氣偏口語。"
+      "expl": "unable to 是正式拒絕的標準寫法，而且用現在式才符合「現在還不能」的事實。第二個選項的 could not 把時間推回過去；第三個 unable 後面接了 -ing，文法錯誤（要用 unable to＋原形動詞）；第四個加了 sorry，語氣偏口語。"
     },
     {
       "q": "The sampling plan was locked, so the team ___ change it mid-batch; even so, they ___ hold the schedule.",

@@ -902,9 +902,9 @@ r39:{ unit:"g14", title:"反身代名詞與 each other、on my own / my own",
 },
 
 r40:{ unit:"g12", title:"like 與 as、as if / as though",
-  formula:"like ＋名詞／代名詞／-ing ＝ 像…一樣（其實不是）　|　as ＋主詞＋動詞 ＝ 照…的方式　|　as ＋名詞 ＝ 以…的身分、當作…　‖　as if / as though ＋子句 ＝ 好像…（不是事實就把動詞往後退一個時態）",
+  formula:"like ＋名詞／代名詞／-ing ＝ 像…一樣（比喻時其實不是；也可指「跟…一樣」）　|　as ＋主詞＋動詞 ＝ 照…的方式　|　as ＋名詞 ＝ 以…的身分、當作…　‖　as if / as though ＋子句 ＝ 好像…（不是事實就把動詞往後退一個時態）",
   points:[
-    "like 是介系詞，後面只放名詞、代名詞或 -ing：He spoke like a sergeant.、It sounded like a traffic jam.、It's like waiting for a bus. 意思是「像…一樣」，而且通常暗示「其實不是那個」——他不是士官。",
+    "like 是介系詞，後面只放名詞、代名詞或 -ing：He spoke like a sergeant.、It sounded like a traffic jam.、It's like waiting for a bus. 意思是「像…一樣」，拿來比喻時通常暗示「其實不是那個」——他不是士官。但 like 也可以單純說「跟…一樣」，指真的相同：She had played the guitar at school, like most people in her year.（她真的跟同屆大部分人一樣學過吉他）",
     "as 當連接詞時後面要有主詞＋動詞：Do as I do.、As Mr. Hsu had said, nobody can hear the Wednesdays.、Leave it as it is. ⚠ 正式英文不說 ✗ Do like I do、✗ Like I said；口語很常這樣講，但寫作一律用 as。",
     "as ＋名詞是另一個意思：「以…的身分、當作…」，而且是真的。She joined as a guitarist.（她真的是吉他手）、He worked as a postman.、She did not take it as a compliment. 換成 like a guitarist 就變成「像吉他手一樣，其實不是」，意思整個不同。",
     "⚠ as if／as though ＋子句 ＝「好像…」。講不是事實或很不可能的事，動詞要往後退一個時態：They sounded as if they had played together for years.（其實只練了幾個月）、He played as though nobody else were in the room.（房間裡明明有人）。這裡的 were 是 was 的正式替換，兩個都可以。如果講的是看起來很可能是真的，就用一般時態：It looks as if the bus is late. 口語常拿 like 代替 as if（It sounds like he's angry.），寫作時用 as if／as though 比較安全。"
@@ -923,7 +923,7 @@ r40:{ unit:"g12", title:"like 與 as、as if / as though",
 r41:{ unit:"g03", title:"during / for / while",
   formula:"during ＋名詞 ＝ 在那段期間（什麼時候）　|　for ＋一段長度 ＝ 持續多久　|　while ＋主詞＋動詞 ＝ 在…的同時（整個子句）",
   points:[
-    "during 後面只放名詞或名詞片語，回答的是「什麼時候」：during the day、during the power cut、during the rainy season、during the first week of the rainy season。它不說長度，所以不能接「十天」這種數量。",
+    "during 後面只放名詞或名詞片語，回答的是「什麼時候」：during the day、during the power cut、during the rainy season、during the first week of the rainy season。它不說長度，所以不能接「十天」這種沒有限定的數量（✗ during ten days）；加了限定、指出是哪一段就可以：during the past two years、during those ten days。",
     "for 後面放一段長度，回答的是「多久」：for ten days、for twenty minutes、for two years。口語有時會把 for 省掉（He waited twenty minutes.），但意思一樣是長度。",
     "while 是連接詞，後面要接完整的子句（主詞＋動詞）：while the machines were running、while his clothes were still wet、while the dryers were still free。同一時間發生的兩件事，持續的那一件常用進行式。",
     "⚠ 換算的方法：後面是名詞就用 during，後面是長度就用 for，後面是句子就用 while。同一件事可以兩種寫法：during the film ＝ while the film was on；during his stay in Hanoi ＝ while he was staying in Hanoi。另外 during 和 while 都可以放句首，放句首時後面要加逗號。"

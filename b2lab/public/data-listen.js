@@ -19,7 +19,7 @@ notes:[
   "id": "dl20261125a2",
   "date": "2026-11-25",
   "level": "A2",
-  "minutes": 2,
+  "minutes": 1,
   "kind": "note",
   "title": "The Shop Opens at Seven",
   "titleCn": "麵包店七點開門",
@@ -35,13 +35,6 @@ notes:[
       "pos": "n.",
       "cn": "表格",
       "def": "A paper with spaces for your name and other facts."
-    },
-    {
-      "w": "manager",
-      "ipa": "/ˈmæn.ə.dʒɚ/",
-      "pos": "n.",
-      "cn": "店長；經理",
-      "def": "The person who runs a shop or an office."
     },
     {
       "w": "apron",
@@ -217,7 +210,7 @@ notes:[
   "id": "dl20261125b1",
   "date": "2026-11-25",
   "level": "B1",
-  "minutes": 3,
+  "minutes": 1,
   "kind": "note",
   "title": "Walk the Line First",
   "titleCn": "先去走一趟產線",
@@ -328,7 +321,7 @@ notes:[
     },
     {
       "sp": "Anita",
-      "en": "Good. And the night shift. How often does it come round?",
+      "en": "Good. And the night shift. How often does it come around?",
       "cn": "好。還有夜班，多久輪一次？"
     },
     {
@@ -390,7 +383,7 @@ notes:[
       "expl": "Then I will be at the gate at five forty.——六點是早班開始的時間，她刻意提早二十分鐘到。"
     },
     {
-      "q": "How often does the night shift come round?",
+      "q": "How often does the night shift come around?",
       "qCn": "夜班多久輪一次？",
       "opts": [
         "A. Every week",
@@ -443,7 +436,7 @@ notes:[
   "id": "dl20261125b1p",
   "date": "2026-11-25",
   "level": "B1+",
-  "minutes": 4,
+  "minutes": 2,
   "kind": "note",
   "title": "The Numbers Tom Read at Lunch",
   "titleCn": "Tom午餐時間讀到的那些數字",
@@ -451,7 +444,7 @@ notes:[
   "topic": "📊 午休時聊一份剛發布的 AI 招募報告",
   "focus": "被動語態（was released、are used）加關係子句（that／which），以及 be able to 講能力",
   "intro": "這一課就是當天B1+那篇新聞的口語版：Tom在午休讀到報告，跑去問Anita。請注意兩件事。第一是被動語態——報告是「被發布」的，材料是「被用在」硬體裡的，說話的人不在意是誰做的。第二是關係子句，Anita用 that 和 which 把一串數字掛在名詞後面，不用另外開一個句子。",
-  "tip": "第一次聽把數字抓下來就好：化工製造、倉儲、半導體、AI 工程師、資安工程師各成長多少。第二次聽找被動語態，每聽到一個 be 動詞加過去分詞就問自己「動作是誰做的、為什麼沒講」；最後再聽Tom那句 I am not able to，想一想他為什麼不能用 can。",
+  "tip": "第一次聽把數字抓下來就好：化工製造、倉儲、半導體、AI 工程師、資安工程師各成長多少。第二次聽找被動語態，每聽到一個 be 動詞加過去分詞就問自己「動作是誰做的、為什麼沒講」；最後再聽Tom那句 I am not able to，想一想換成 can't 有什麼差別。",
   "pre": [
     {
       "w": "report",
@@ -487,13 +480,6 @@ notes:[
       "pos": "n.",
       "cn": "工程師",
       "def": "Someone trained to design or fix machines and systems."
-    },
-    {
-      "w": "talent",
-      "ipa": "/ˈtælənt/",
-      "pos": "n.",
-      "cn": "人才",
-      "def": "People with a skill that employers want."
     }
   ],
   "script": [
@@ -679,14 +665,14 @@ notes:[
   "id": "dl20261125b2",
   "date": "2026-11-25",
   "level": "B2",
-  "minutes": 4,
+  "minutes": 2,
   "kind": "note",
   "title": "Three Chairs and a Marker",
   "titleCn": "三張椅子和一支白板筆",
   "series": "本站自製聽力 · 職場與面試主題",
   "topic": "☕ 面試隔天在茶水間覆盤那四十分鐘",
   "focus": "could 講的是當時具備的本事，was able to 講的是那一次真的交出結果",
-  "intro": "Anita面試完隔天跟Tom聊。這一課的語言焦點很集中：同一段對話裡 could 和 was able to 各出現幾次，位置完全不同。could 用在描述她當時的狀態與限制（答得出來、學得起來、答不出來），was able to 只出現在她真的做到的那一刻，而且後面馬上接了一個數字。聽的時候請留意這個落點。",
+  "intro": "Anita面試完隔天跟Tom聊。這一課的語言焦點很集中：同一段對話裡 could 和 was able to 各出現幾次，位置完全不同。could 用在描述她當時的狀態與能力（答得出來、學得起來），was able to 只出現在她真的做到的那一刻，而且後面馬上接了一個數字。聽的時候請留意這個落點。",
   "tip": "第一次聽抓五個事實：面試官幾位、面試多久、前面多久都在問常規題、她在白板上畫了多久、錄取通知哪一天到。第二次聽只做一件事：每聽到 could 或 was able to 就在心裡標記「這是在講本事，還是在講結果」，你會發現 was able to 只出現一次，而那一次就是整段的重點。",
   "pre": [
     {
@@ -716,13 +702,6 @@ notes:[
       "pos": "n.",
       "cn": "白板",
       "def": "A white panel on a wall that you write on with a marker."
-    },
-    {
-      "w": "capacity",
-      "ipa": "/kəˈpæsəti/",
-      "pos": "n.",
-      "cn": "能力；容量",
-      "def": "What a person or thing is able to do."
     },
     {
       "w": "gauge",

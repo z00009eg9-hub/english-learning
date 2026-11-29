@@ -11279,7 +11279,7 @@ window.BOOK = {
           ],
           exs: [
             { tag: 'If / If not', en: 'If the function is OK, we can move the unit to the next station. If not, we need to disassemble the unit.', cn: '如果功能正常，就移到下一站。如果不正常，就需要拆解產品。' },
-            { tag: 'If / If not', en: 'If it passes inspection, we pack it. If not, we send it back for rework.', cn: '如果通過檢驗就包裝。如果沒有，就退回返工。' }
+            { tag: 'If / If not', en: 'If it passes inspection, we pack it. If not, we send it back for rework.', cn: '如果通過檢驗就包裝。如果沒有，就退回重工。' }
           ]
         },
         {
@@ -31100,9 +31100,9 @@ window.BOOK = {
         "n": 3,
         "wrong": "It is important to inspect incoming part because it helps us find defects and reduce rework.",
         "fix": "It is important to inspect incoming parts because it helps us identify defects and reduce rework.",
-        "cn": "檢驗進料零件很重要，因為這能幫我們找出缺陷、減少返工。",
+        "cn": "檢驗進料零件很重要，因為這能幫我們找出缺陷、減少重工。",
         "pat": "It is important to + 原形動詞 + because + S + help + 人 + V1 and V2",
-        "note": "incoming parts（進料零件）是固定說法，parts 要用複數；指從供應商進來、還沒進生產線的零件。 find defects 也看得懂，但老師建議用 identify defects，比較專業。 It 是虛主詞，真主詞是 to inspect ...；help + 人 + 原形動詞。 rework 不可數＝第一次沒做好、要重做的工作；越早檢驗，返工越少。"
+        "note": "incoming parts（進料零件）是固定說法，parts 要用複數；指從供應商進來、還沒進生產線的零件。 find defects 也看得懂，但老師建議用 identify defects，比較專業。 It 是虛主詞，真主詞是 to inspect ...；help + 人 + 原形動詞。 rework 不可數＝第一次沒做好、要重做的工作；越早檢驗，重工越少。"
       },
       {
         "n": 4,
@@ -31129,7 +31129,7 @@ window.BOOK = {
       { "w": "humid", "ipa": "/ˈhjuːmɪd/", "pos": "adj.", "cn": "潮濕的", "ex": "It is hot and humid today.", "exCn": "今天又熱又潮濕。" },
       { "w": "incoming parts", "ipa": "/ˈɪn.kʌm.ɪŋ pɑːrts/", "pos": "n.", "cn": "進料零件", "ex": "We check all incoming parts in the morning.", "exCn": "我們早上檢查所有進料零件。" },
       { "w": "defect", "ipa": "/ˈdiː.fekt/", "pos": "n.", "cn": "缺陷", "ex": "The inspector found a defect on the frame.", "exCn": "檢驗員在框架上發現缺陷。" },
-      { "w": "rework", "star": true, "ipa": "/ˈriː.wɝːk/", "pos": "n.", "cn": "返工", "ex": "Too much rework wastes time.", "exCn": "太多返工浪費時間。" },
+      { "w": "rework", "star": true, "ipa": "/ˈriː.wɝːk/", "pos": "n.", "cn": "重工", "ex": "Too much rework wastes time.", "exCn": "太多重工浪費時間。" },
       { "w": "corrosion resistance", "star": true, "ipa": "/kəˈroʊ.ʒən rɪˈzɪs.təns/", "pos": "n.", "cn": "耐腐蝕性", "ex": "This coating has good corrosion resistance.", "exCn": "這個塗層耐腐蝕性很好。" },
       { "w": "evaluate", "star": true, "ipa": "/ɪˈvæl.ju.eɪt/", "pos": "v.", "cn": "評估", "ex": "We evaluate each new supplier.", "exCn": "我們評估每一家新供應商。" },
       { "w": "coating quality", "ipa": "/ˈkoʊ.t̬ɪŋ ˈkwɑː.lə.t̬i/", "pos": "n.", "cn": "塗層品質", "ex": "We check the coating quality after painting.", "exCn": "上漆後我們檢查塗層品質。" },
@@ -31152,7 +31152,7 @@ window.BOOK = {
       { "p": "prevent over-tightening or under-tightening", "cn": "防止鎖太緊或太鬆" },
       { "p": "because of / due to + 名詞", "cn": "因為……" },
       { "p": "inspect incoming parts", "cn": "檢驗進料零件" },
-      { "p": "identify defects / reduce rework", "cn": "找出缺陷／減少返工" },
+      { "p": "identify defects / reduce rework", "cn": "找出缺陷／減少重工" },
       { "p": "evaluate corrosion resistance", "cn": "評估耐腐蝕性" },
       { "p": "check coating quality", "cn": "檢查塗層品質" },
       { "p": "identify ... by lot number", "cn": "依批號辨識" },
@@ -31430,7 +31430,7 @@ window.BOOK = {
         "n": "10/27-3",
         "wrong": "It is important to inspect incoming part because it helps us find defects and reduce rework.",
         "fix": "It is important to inspect incoming parts because it helps us identify defects and reduce rework.",
-        "cn": "檢驗進料零件很重要，因為這能幫我們找出缺陷、減少返工。",
+        "cn": "檢驗進料零件很重要，因為這能幫我們找出缺陷、減少重工。",
         "pat": "It is important to + V + because + it helps us + V1 and V2",
         "note": "incoming parts 固定用複數；identify defects 比 find 專業。"
       },
@@ -31731,7 +31731,7 @@ window.BOOK = {
       { "k": "10/27", "en": "humid", "cn": "潮濕的（humid weather）" },
       { "k": "10/27", "en": "incoming parts", "cn": "進料零件（inspect incoming parts）" },
       { "k": "10/27", "en": "defect", "cn": "缺陷（identify defects）" },
-      { "k": "10/27", "en": "rework", "cn": "返工（reduce rework）" },
+      { "k": "10/27", "en": "rework", "cn": "重工（reduce rework）" },
       { "k": "10/27", "en": "corrosion resistance", "cn": "耐腐蝕性（test corrosion resistance）" },
       { "k": "10/27", "en": "coating quality", "cn": "塗層品質（check coating quality）" },
       { "k": "10/27", "en": "lot number", "cn": "批號（identify parts by lot number）" },
@@ -33900,9 +33900,9 @@ window.BOOK = {
         "w": "rework",
         "ipa": "/ˈriː.wɝːk/",
         "pos": "n.",
-        "cn": "返工",
+        "cn": "重工",
         "ex": "Rework adds cost and time.",
-        "exCn": "返工會增加成本和時間。"
+        "exCn": "重工會增加成本和時間。"
       },
       {
         "w": "reject",
@@ -34200,9 +34200,9 @@ window.BOOK = {
       },
       {
         "p": "accept / reject / rework",
-        "cn": "接受／拒收／返工",
+        "cn": "接受／拒收／重工",
         "ex": "The manager decides whether to accept, reject, or rework the batch.",
-        "exCn": "經理決定這批要接受、拒收還是返工。"
+        "exCn": "經理決定這批要接受、拒收還是重工。"
       },
       {
         "p": "approved procedure",
@@ -34378,7 +34378,7 @@ window.BOOK = {
       },
       {
         "k": "VI",
-        "title": "範例答案(接受／拒收／返工)",
+        "title": "範例答案(接受／拒收／重工)",
         "pat": "If + 現在式, we could + 原形；However, 主詞 should be + 過去分詞",
         "pts": [
           "if 子句用現在式，主句用 could arrange，語氣比 can 客氣、比較不武斷。",
@@ -34389,7 +34389,7 @@ window.BOOK = {
           {
             "tag": "✅ 更正",
             "en": "If the rust is minor and the products can be repaired according to the approved procedure, we could arrange rework. However, severely corroded frames should be rejected if they fail to meet quality or safety requirements.",
-            "cn": "如果鏽蝕程度輕微，而且產品可以按照核准的程序修復，我們可以安排返工。然而，如果嚴重腐蝕的框架不符合品質或安全要求，就應該予以拒收。"
+            "cn": "如果鏽蝕程度輕微，而且產品可以按照核准的程序修復，我們可以安排重工。然而，如果嚴重腐蝕的框架不符合品質或安全要求，就應該予以拒收。"
           }
         ]
       },
@@ -34802,7 +34802,7 @@ window.BOOK = {
           {
             "tag": "提示",
             "en": "metal frame / surface treatment / rework",
-            "cn": "金屬框架／表面處理／返工、重新加工"
+            "cn": "金屬框架／表面處理／重工、重新加工"
           },
           {
             "tag": "1. Q",
@@ -34837,12 +34837,12 @@ window.BOOK = {
           {
             "tag": "4. Q",
             "en": "Would you accept, reject, or rework the affected products?",
-            "cn": "你會接受、拒收還是返工受影響的產品？"
+            "cn": "你會接受、拒收還是重工受影響的產品？"
           },
           {
             "tag": "A",
             "en": "It depends on the severity. We would rework the minor cases and reject the severely corroded frames.",
-            "cn": "要看嚴重程度。輕微的我們會返工，嚴重腐蝕的框架就拒收。"
+            "cn": "要看嚴重程度。輕微的我們會重工，嚴重腐蝕的框架就拒收。"
           },
           {
             "tag": "5. Q",
@@ -36139,7 +36139,7 @@ window.BOOK = {
         "ex": "Some treatments are not covered, so patients pay out of pocket.",
         "exCn": "有些治療不在給付範圍內，所以病人要自費。",
         "ex2": "I paid for the taxi out of pocket and asked the company to reimburse me.",
-        "ex2Cn": "我先自己付了計程車費，再請公司報銷。"
+        "ex2Cn": "我先自己付了計程車費，再跟公司請款。"
       },
       {
         "p": "get sick",
@@ -36711,7 +36711,7 @@ window.BOOK = {
     "doc": "https://docs.google.com/document/d/18FP9UWYM2WEJ4ew4tMNZq-Go1LnzIsj7iKIpjmjXVtM/edit",
     "title": "Complaints, Retirement & In Case",
     "titleCn": "品質投訴、退休傳承與 in case",
-    "topics": "作業複習(送檢／complaint about／退休前訓練／in case／報銷)・單字(品質與工廠／人員與職涯／按鈕動作與報銷／緊急物資／補充單字)・片語與搭配詞・complain 與 complaint・退休、備援與請假・in case 與 in case of・緊急停止按鈕的動作・自掏腰包與報銷・名詞、搭配詞與 -ment 名詞・食物容器與罐頭・日常口說・閱讀・複習問答・改錯練習",
+    "topics": "作業複習(送檢／complaint about／退休前訓練／in case／報帳)・單字(品質與工廠／人員與職涯／按鈕動作與報帳／緊急物資／補充單字)・片語與搭配詞・complain 與 complaint・退休、備援與請假・in case 與 in case of・緊急停止按鈕的動作・自掏腰包與報帳・名詞、搭配詞與 -ment 名詞・食物容器與罐頭・日常口說・閱讀・複習問答・改錯練習",
     "hwTitle": "I. ★ 11/24 作業複習 Homework Review",
     "hw": [
       {
@@ -36726,9 +36726,9 @@ window.BOOK = {
         "n": 2,
         "wrong": "Recently, we received a customer complaint from first batch, so we need to evaluate rework expenses.",
         "fix": "Recently, we received a customer complaint about the first batch, so we need to evaluate the rework costs.",
-        "cn": "最近我們收到客訴，是關於第一批產品的，所以我們需要評估返工成本。",
+        "cn": "最近我們收到客訴，是關於第一批產品的，所以我們需要評估重工成本。",
         "pat": "complaint about + 名詞；so + 子句",
-        "note": "complaint(投訴)後面接 about + 事情，不是 from。 first batch 是「第一批」，特定的那一批，前面要加 the。 老師把 expenses 改成 costs：rework costs = 返工「成本」，工廠常用說法。"
+        "note": "complaint(投訴)後面接 about + 事情，不是 from。 first batch 是「第一批」，特定的那一批，前面要加 the。 老師把 expenses 改成 costs：rework costs = 重工「成本」，工廠常用說法。"
       },
       {
         "n": 3,
@@ -36749,9 +36749,9 @@ window.BOOK = {
         "n": 5,
         "wrong": "I paid for the dinner out of my pocket but the company can give me money later.",
         "fix": "I paid for the dinner out of my own pocket, but the company will reimburse me later.",
-        "cn": "晚餐是我自掏腰包付的，但公司之後會報銷給我。",
+        "cn": "晚餐是我自掏腰包付的，但公司之後會把錢付還給我。",
         "pat": "pay for + 東西 + out of my own pocket；will + 原形動詞",
-        "note": "out of my own pocket 是慣用語「自掏腰包」，中間要有 own。 can give me money 太口語、也不夠明確；「報銷、償還費用」用 reimburse，公司「會」報銷用 will reimburse me。 but 連接兩句相反的內容，前面加逗號。"
+        "note": "out of my own pocket 是慣用語「自掏腰包」，中間要有 own。 can give me money 太口語、也不夠明確；「報帳、償還費用」用 reimburse，公司「會」付還用 will reimburse me。 but 連接兩句相反的內容，前面加逗號。"
       }
     ],
     "vocabTitle": "II-A／II-B. 品質與工廠、人員與職涯 Quality & Factory, People & Career",
@@ -36826,9 +36826,9 @@ window.BOOK = {
         "star": true,
         "ipa": "/ˈriː.wɝːk/",
         "pos": "n. / v.",
-        "cn": "返工、重做",
+        "cn": "重工、重做",
         "ex": "Rework slows down the schedule.",
-        "exCn": "返工會拖慢進度。"
+        "exCn": "重工會拖慢進度。"
       },
       {
         "w": "retire",
@@ -36887,7 +36887,7 @@ window.BOOK = {
         "exCn": "我們有備案嗎？"
       }
     ],
-    "vocab2Title": "II-C／II-D／II-E. 按鈕動作與報銷、緊急物資、補充單字 Buttons, Reimbursement, Emergency Supplies & More Words",
+    "vocab2Title": "II-C／II-D／II-E. 按鈕動作與報帳、緊急物資、補充單字 Buttons, Reimbursement, Emergency Supplies & More Words",
     "vocab2": [
       {
         "w": "press",
@@ -36967,18 +36967,18 @@ window.BOOK = {
         "star": true,
         "ipa": "/ˌriː.ɪmˈbɝːs/",
         "pos": "v.",
-        "cn": "報銷、償還費用",
+        "cn": "報帳、償還費用",
         "ex": "The company will reimburse your travel costs.",
-        "exCn": "公司會報銷你的差旅費。"
+        "exCn": "公司會支付你的差旅費。"
       },
       {
         "w": "reimbursement",
         "star": true,
         "ipa": "/ˌriː.ɪmˈbɝːs.mənt/",
         "pos": "n.",
-        "cn": "費用報銷(名詞)",
+        "cn": "費用報帳(名詞)",
         "ex": "Send the receipts for reimbursement.",
-        "exCn": "把收據送來申請報銷。"
+        "exCn": "把收據送來申請報帳。"
       },
       {
         "w": "supplies",
@@ -37259,11 +37259,11 @@ window.BOOK = {
       },
       {
         "p": "rework costs",
-        "cn": "返工成本",
+        "cn": "重工成本",
         "ex": "Rework costs rise when we find defects late.",
-        "exCn": "太晚發現不良時，返工成本會增加。",
+        "exCn": "太晚發現不良時，重工成本會增加。",
         "ex2": "How much are the rework costs this month?",
-        "ex2Cn": "這個月的返工成本是多少？"
+        "ex2Cn": "這個月的重工成本是多少？"
       },
       {
         "p": "pass on knowledge / experience",
@@ -37387,11 +37387,11 @@ window.BOOK = {
       },
       {
         "p": "reimburse someone for something",
-        "cn": "報銷某人的某筆費用",
+        "cn": "付還某人的某筆費用",
         "ex": "The company reimbursed me for the taxi.",
-        "exCn": "公司報銷了我的計程車費。",
+        "exCn": "公司幫我付了計程車費。",
         "ex2": "Will they reimburse us for the parts?",
-        "ex2Cn": "他們會報銷我們的零件費用嗎？"
+        "ex2Cn": "他們會支付我們的零件費用嗎？"
       },
       {
         "p": "customer complaint report",
@@ -37458,7 +37458,7 @@ window.BOOK = {
         "pat": "complain about + 事情 ／ make a complaint about + 事情",
         "pts": [
           "Complain = 動詞，Complaint = 名詞：complain 當動詞用(complained about)；complaint 前面搭配 make / receive / have 當名詞用。",
-          "⚠️ 避免中式英文：complain 和 complaint 後面都接 about，不要寫 complain for、complaint from(錯)；「客戶投訴」兩種說法意思相同，選動詞或名詞其中一種就好，不要重複寫成 complained a complaint。",
+          "⚠️ 避免中式英文：complain 和 complaint 後面都接 about，不要寫 complain for；接事情用 about（a complaint about the delay），接人可用 from（a complaint from a customer）；「客戶投訴」兩種說法意思相同，選動詞或名詞其中一種就好，不要重複寫成 complained a complaint。",
           "make a complaint / receive a complaint(客戶 make，公司 receive)。",
           "customer complaint report = customer + complaint + report，三個名詞連在一起組成名詞片語，最後一個字 report 才是主角。",
           "complain about 用在對產品、服務、狀況或問題「不滿」的時候。",
@@ -37572,7 +37572,7 @@ window.BOOK = {
           {
             "tag": "句型",
             "en": "We need a backup engineer in case Tom is absent.",
-            "cn": "如果 Tom 不在，我們需要一位備援工程師。"
+            "cn": "我們需要一位備援工程師，以防 Tom 不在。"
           },
           {
             "tag": "句型",
@@ -37652,28 +37652,28 @@ window.BOOK = {
       },
       {
         "k": "IV-E",
-        "title": "自掏腰包與報銷",
+        "title": "自掏腰包與報帳",
         "pat": "reimburse + 人 + for + 費用",
         "pts": [
-          "out of my own pocket = 自掏腰包；reimburse = 報銷、償還費用；reimbursement = 費用報銷(名詞)。",
-          "reimburse + 人 + for + 費用：報銷某人的某筆費用；公司「之後會」做，用 will。",
-          "想表達「申請報銷」可以說 apply for reimbursement 或 ask for reimbursement。"
+          "out of my own pocket = 自掏腰包；reimburse = 報帳、償還費用；reimbursement = 費用報帳(名詞)。",
+          "reimburse + 人 + for + 費用：付還某人的某筆費用；公司「之後會」做，用 will。",
+          "想表達「申請報帳」可以說 apply for reimbursement 或 ask for reimbursement。"
         ],
         "exs": [
           {
             "tag": "句型",
             "en": "I paid for the taxi out of my own pocket, but the company will reimburse me for it.",
-            "cn": "計程車費是我自掏腰包付的，但公司會把這筆錢報銷給我。"
+            "cn": "計程車費是我自掏腰包付的，但公司會把這筆錢付還給我。"
           },
           {
             "tag": "reimbursement",
             "en": "I will submit the receipt for reimbursement.",
-            "cn": "我會把收據送出，申請報銷。"
+            "cn": "我會把收據送出，申請報帳。"
           },
           {
             "tag": "reimbursement",
             "en": "I paid out of my own pocket, but I will get reimbursement later.",
-            "cn": "我是自掏腰包付的，但之後會拿到報銷。"
+            "cn": "我是自掏腰包付的，但之後可以請款拿回來。"
           }
         ]
       },
@@ -37873,7 +37873,7 @@ window.BOOK = {
       {
         "n": 2,
         "wrong": "Today, we have a operator was absent because of sick, we had a lot of parts needed to be inspected, so I arranged backup inspector to complete.",
-        "fix": "Today, one of our operators was absent because of illness. We had a lot of parts that needed to be inspected, so I arranged a backup inspector to complete the inspections.",
+        "fix": "Today, one of our operators was absent because of illness. We had a lot of parts that needed to be inspected, so I arranged for a backup inspector to complete the inspections.",
         "cn": "今天我們有一位作業員因病缺勤。有很多零件需要檢驗，所以我安排了一位替補檢驗員來完成檢驗。",
         "pat": "one of our + 複數名詞 ／ because of + 名詞 ／ 名詞 + that + 子句",
         "note": "原句 we have a operator was absent 同時有 have 和 was 兩個動詞，改成 one of our operators was absent，主詞是 one，所以用單數 was。 because of 後面要接名詞 illness，不能接形容詞 sick；也可以說 absent due to illness 或 because he was sick。 更道地的說法是 arranged for a backup inspector to complete the inspection：arrange for + 人 + to + V 表示「安排某人去做某事」。"
@@ -37889,7 +37889,7 @@ window.BOOK = {
       {
         "n": 4,
         "ok": "We need to evaluate the rework costs before asking the supplier to reimburse us.",
-        "cn": "在要求供應商賠償之前，我們需要先評估返工成本。",
+        "cn": "在要求供應商賠償之前，我們需要先評估重工成本。",
         "pat": "before + V-ing ／ ask + 人 + to + V ／ reimburse + 人 (+ for + 費用)",
         "note": "這句文法正確。 before 是介系詞，後面接動名詞 asking；主詞和前句相同（we），所以可以這樣省略。 ask + 人 + to + V 表示「要求某人做某事」。"
       },
@@ -38100,7 +38100,7 @@ window.BOOK = {
         "pos": "v.",
         "cn": "償還、賠償",
         "ex": "The company will reimburse my taxi fare.",
-        "exCn": "公司會補貼我的計程車費。"
+        "exCn": "公司會支付我的計程車費（讓我報帳）。"
       },
       {
         "w": "investigate",
@@ -38262,9 +38262,9 @@ window.BOOK = {
         "star": true,
         "ipa": "/ˌriː.ɪmˈbɝːs.mənt/",
         "pos": "n.",
-        "cn": "賠償、報銷（名詞）",
+        "cn": "賠償、報帳（名詞）",
         "ex": "Send the receipts to Finance for reimbursement.",
-        "exCn": "把收據交給財務部報銷。"
+        "exCn": "把收據交給財務部報帳。"
       },
       {
         "w": "consultation",
@@ -38505,7 +38505,7 @@ window.BOOK = {
         "pts": [
           "optimist 是名詞「樂觀的人」，optimistic 是形容詞「樂觀的」；樂觀的名詞是 optimism。",
           "名詞（狀態）vs. 形容詞（形容人）：depression → depressed、disappointment → disappointed、pessimism → pessimistic、optimism → optimistic。",
-          "⚠️ 名詞前面用 have，形容詞前面用 be：不要說 She is depression 或 She has depressed。"
+          "⚠️ 這類「狀態名詞」常用 have，形容詞用 be：She has depression／She is depressed；不要說 She is depression 或 She has depressed。（be 也能接名詞，如 She is an optimist，指「她是樂觀的人」。）"
         ],
         "exs": [
           {
@@ -38572,7 +38572,7 @@ window.BOOK = {
           },
           {
             "tag": "例句",
-            "en": "I can only take leave under serious conditions.",
+            "en": "I can only take leave in serious cases.",
             "cn": "只有在嚴重的情況下，我才能請假。"
           }
         ]
@@ -39005,7 +39005,7 @@ window.BOOK = {
     bk20260922:[[['eye','gear','plug','dumbbell','cart'],'組裝線五個工站：檢查車架外觀 → 安裝控制器與皮帶輪 → 佈線並用束線帶固定 → 功能測試 → 包裝出貨（發現瑕疵先停線隔離）。']],
     my02:[[['mask','knife','wave','thermo','camera'],'遮噴看起來沒成功、明天換方法 → 治具要改、會刮傷噴漆件 → 陽極前先噴砂、增加附著力 → 用火烤燒掉鋁件毛邊 → 用色差計對顏色。']],
     my03:[[['drumstick','cake','sad','moon','scooter'],'稱讚對方筷子用得好 → 問要不要甜點、椰奶冰淇淋 → 手機沒電、要行動電源 → 車燈刺眼、大家都開遠光燈 → 沒路燈、圓環多、小心機車。']],
-    my04:[[['plateL','typhoon','teacupL','magnifyL','wrench'],'零件要鍍鉻 → 噴漆前先噴砂 → 熱處理提高材料硬度 → 熱處理後檢查表面硬度 → 機械加工後去毛刺。']],
+    my04:[[['plateL','typhoon','teacupL','magnifyL','wrench'],'零件要鍍鉻・噴漆前先噴砂・熱處理提高材料硬度・熱處理後檢查表面硬度・機械加工後去毛刺。']],
     my01:[[['sun','pot','wind','tornadoL','car'],'馬達上蓋剛來顏色不對 → 鐵板全都有壓傷 → 扶手管裡面生鏽 → 管材整支歪掉會撞機 → 通知廠商、再發生就拒收。']],
     qp04:[[['book','scissors','ticket','orgchart','broomL'],'馬達支架孔距超差：孔距 85.35–85.40、圖面 Rev C 要 85.0 ± 0.2 → 加工課用印出來的舊版 Rev B → 30 個試裝馬達、運轉四小時正常 → 不重工、向客戶申請特採、每箱貼黃標只限 2610 批 → 收回舊圖、只用受控圖面、首件對最新版。']],
     qp03:[[['spray','faucet','mirror','cloudRain','umbrella'],'重訓架立柱掉漆：客戶百格 2B、規格要 4B → 我們只測平的測試片、沒測實際零件 → 脫脂槽三週沒換、油殘留 → 300 支保留、空運 40 支 → 脫脂槽每週換、每班測實際零件附照片。']],

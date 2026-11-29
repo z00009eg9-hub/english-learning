@@ -20,7 +20,7 @@ articles:[
   "focus": "when 和 if 後面的動詞用現在簡單式，不用 will；真正的未來式放在另外半句（When I get there, I will…）",
   "upFrom": "A2",
   "upTo": "B1",
-  "intro": "Tom去麵包店應徵打工。這一篇請盯住兩個連接詞：when（一定會發生，只是還沒到）和 if（不一定會發生）。重點是它們後面那個動詞——英文一律用現在式 rings、arrives、gets，不可以寫 will ring；「會怎樣」留給另外半句的 will。中文說「電話響的時候我會馬上接」，兩邊都沒有時態的記號，所以這個形狀要靠眼睛記。",
+  "intro": "Tom去麵包店應徵打工。這一篇請盯住兩個連接詞：when（一定會發生，只是還沒到）和 if（不一定會發生）。重點是它們後面那個動詞——表示時間或條件時，英文用現在式 rings、arrives、gets，不可以寫 will ring；「會怎樣」留給另外半句的 will。中文說「電話響的時候我會馬上接」，兩邊都沒有時態的記號，所以這個形狀要靠眼睛記。",
   "spoken": [
     {
       "en": "When the phone rings, he will answer it fast.",
@@ -191,22 +191,22 @@ articles:[
   "date": "2026-11-25",
   "level": "B1",
   "topic": "職場與面試",
-  "words": 140,
+  "words": 144,
   "kind": "orig",
   "title": "Before Anita Says Yes",
   "titleCn": "在Anita說好之前",
   "focus": "when 與 if 的分工，以及 when 後面可以用現在完成式（when I have seen…）表示「做完那件事之後」",
   "upFrom": "B1",
   "upTo": "B1+",
-  "intro": "同一個找工作的情境，這次換成Anita，而且她手上已經有一份錄取通知。請注意三個地方：when 後面用現在式 seen 這類形狀而不是 will；if 用在她還不確定的條件上；以及 when she has seen the lab 用現在完成式，強調「看完以後」才回答。中文的「等我看過」沒有這些記號，所以要靠連接詞後面那個動詞的形狀來判斷。",
+  "intro": "同一個找工作的情境，這次換成Anita，而且她手上已經有一份錄取通知。請注意三個地方：when 後面用現在式或現在完成式（has seen），而不是 will；if 用在她還不確定的條件上；以及 when she has seen the lab 用現在完成式，強調「看完以後」才回答。中文的「等我看過」沒有這些記號，所以要靠連接詞後面那個動詞的形狀來判斷。",
   "spoken": [
     {
-      "en": "When she has seen the lab, she will give the company an answer.",
-      "cn": "等她看過實驗室，她才會給公司答覆。"
+      "en": "She said, \"When I have seen the lab, I will give you an answer.\"",
+      "cn": "她說：「等我看過實驗室，我才會給你們答覆。」"
     },
     {
-      "en": "If the lab has no proper gauges, Anita will not take the job.",
-      "cn": "如果實驗室沒有合格的量具，Anita就不會接這份工作。"
+      "en": "She told him, \"If the lab has no proper gauges, I will not take the job.\"",
+      "cn": "她跟他說：「如果實驗室沒有合格的量具，我就不會接這份工作。」"
     },
     {
       "en": "She did not say yes on the phone.",
@@ -223,12 +223,12 @@ articles:[
       "cn": "上個星期一，Anita收到邊和一間工廠的錄取通知。薪水比她現在的好，但她沒有在電話裡答應。"
     },
     {
-      "en": "She asked to walk the production line first. When she has seen the lab, she will give the company an answer. Her friends think she is too careful, and maybe they are right.",
-      "cn": "她先要求去走一趟產線。等她看過實驗室，她才會給公司答覆。她的朋友覺得她太小心了，也許他們說得對。"
+      "en": "She asked to walk the production line first. She said, \"When I have seen the lab, I will give you an answer.\" Her friends thought she was too careful, and maybe they were right.",
+      "cn": "她先要求去走一趟產線。她說：「等我看過實驗室，我才會給你們答覆。」她的朋友覺得她太小心了，也許他們說得對。"
     },
     {
-      "en": "Mr. Phuc from the HR office agreed at once, because an honest question is better than a quick yes. If the lab has no proper gauges, Anita will not take the job. She has worked in two factories, so she knows the signs.",
-      "cn": "人資部的Phuc先生馬上同意了，因為一個誠實的問題比一句很快的「好」更有價值。如果實驗室沒有合格的量具，Anita就不會接這份工作。她在兩間工廠待過，所以她看得出徵兆。"
+      "en": "Mr. Phuc from the HR office agreed at once, because an honest question is better than a quick yes. She told him, \"If the lab has no proper gauges, I will not take the job.\" She had worked in two factories, so she knew the signs.",
+      "cn": "人資部的Phuc先生馬上同意了，因為一個誠實的問題比一句很快的「好」更有價值。她跟他說：「如果實驗室沒有合格的量具，我就不會接這份工作。」她在兩間工廠待過，所以她看得出徵兆。"
     },
     {
       "en": "She visited the plant on Friday and liked the team there. She read the shift plan twice before she signed. When she starts in January, she will already know every machine on that line.",
@@ -278,7 +278,7 @@ articles:[
       "pos": "n.",
       "cn": "量具；量規",
       "def": "A tool that measures size or pressure.",
-      "ex": "The old gauge was off by half a millimetre.",
+      "ex": "The old gauge was off by half a millimeter.",
       "exCn": "那個舊量具差了半公釐。"
     },
     {
@@ -308,7 +308,7 @@ articles:[
         "D. 她不喜歡Phuc先生"
       ],
       "ans": 1,
-      "expl": "She asked to walk the production line first. When she has seen the lab, she will give the company an answer.——第二段寫得很清楚。薪水其實比現在好，所以 A 不對。"
+      "expl": "She asked to walk the production line first. She said, \"When I have seen the lab, I will give you an answer.\"——第二段寫得很清楚。薪水其實比現在好，所以 A 不對。"
     },
     {
       "q": "What would make Anita turn the job down?",
@@ -326,7 +326,7 @@ articles:[
         "D. 一個她不認識的團隊"
       ],
       "ans": 2,
-      "expl": "If the lab has no proper gauges, Anita will not take the job.——第三段的 if 句就是她的條件。這句用 if 而不是 when，因為她還不知道量具到底行不行。"
+      "expl": "She told him, \"If the lab has no proper gauges, I will not take the job.\"——第三段引號裡的 if 句就是她的條件。這句用 if 而不是 when，因為她還不知道量具到底行不行。"
     },
     {
       "q": "Anita says, \"When I ___ the lab, I will give you an answer.\"",
@@ -369,7 +369,7 @@ articles:[
   "date": "2026-11-25",
   "level": "B1+",
   "topic": "新聞·職場與面試",
-  "words": 218,
+  "words": 209,
   "kind": "news",
   "source": "改寫自 Focus Taiwan 報導（2026/11/23）— 事實取自原文，英文由本站重寫",
   "sourceUrl": "https://focustaiwan.tw/sci-tech/202611230013",
@@ -411,8 +411,8 @@ articles:[
       "cn": "科技業本身反而漲得比較慢。電腦及消費性電子的職缺成長百分之二十三點二六，電子零組件百分之十八點六一，半導體百分之十三點六三。若按職務來看就更明顯：AI 相關工程師最搶手，成長百分之六十六點一二，接著是演算法開發工程師百分之五十四點四一，以及資安工程師百分之三十五點四七。"
     },
     {
-      "en": "Lin Yu-fan, a deputy executive director at the institute, said workers now need four qualities, which she called the four I's: imagination, integration, impact and investment. She also advised companies to start with one small AI project, so that thin data and weak processes can be found early rather than after a whole system has been bought.",
-      "cn": "資策會副執行長林玉凡說，現在的工作者需要四項特質，她稱之為四個 I：想像力、整合力、影響力與投入。她也建議企業先從一個小型 AI 專案做起，這樣資料不足、流程不夠成熟這些問題才會提早被發現，而不是等整套系統買回來之後才發現。"
+      "en": "Lin Yu-fan, a deputy executive director at the institute, said workers now need four qualities, which she called the four I's: imagination, integration, impact and investment. She also advised companies to start with one small AI project, so that thin data and weak processes can be found early.",
+      "cn": "資策會副執行長林玉凡說，現在的工作者需要四項特質，她稱之為四個 I：想像力、整合力、影響力與投入。她也建議企業先從一個小型 AI 專案做起，這樣資料不足、流程不夠成熟這些問題才會提早被發現。"
     }
   ],
   "target": [
@@ -453,13 +453,13 @@ articles:[
       "exCn": "這裡的建築工人還是偏好用本地石材當材料。"
     },
     {
-      "w": "warehouse",
-      "ipa": "/ˈwerhaʊs/",
+      "w": "warehousing",
+      "ipa": "/ˈwer.haʊ.zɪŋ/",
       "pos": "n.",
-      "cn": "倉庫",
-      "def": "A large building where goods are kept before they are sold.",
-      "ex": "A fire closed the warehouse for a month.",
-      "exCn": "一場火災讓那間倉庫關了一個月。"
+      "cn": "倉儲",
+      "def": "The business of storing goods in large buildings before they are sold.",
+      "ex": "Her cousin found a night job in warehousing near the port.",
+      "exCn": "她表哥在港口附近的倉儲業找到一份夜班工作。"
     },
     {
       "w": "engineer",
@@ -468,7 +468,7 @@ articles:[
       "cn": "工程師",
       "def": "Someone trained to design or fix machines and systems.",
       "ex": "Two engineers flew in to look at the broken pump.",
-      "exCn": "兩位工程師飛過來看那台壞掉的泵。"
+      "exCn": "兩位工程師飛過來看那台壞掉的幫浦。"
     },
     {
       "w": "design",
@@ -585,7 +585,7 @@ articles:[
   "date": "2026-11-25",
   "level": "B2",
   "topic": "職場與面試",
-  "words": 267,
+  "words": 268,
   "kind": "original",
   "title": "Forty Minutes and One Whiteboard",
   "titleCn": "四十分鐘和一塊白板",
@@ -597,8 +597,8 @@ articles:[
       "cn": "她從進廠第二年起就辦得到這件事。"
     },
     {
-      "en": "She could answer the questions about control charts without thinking.",
-      "cn": "管制圖那些問題她不用想就答得出來。"
+      "en": "She answered the questions about control charts without thinking.",
+      "cn": "管制圖那些問題她不用想就答出來了。"
     },
     {
       "en": "She could not bluff, so she said so plainly.",
@@ -615,8 +615,8 @@ articles:[
       "cn": "Anita一個下午就能讀完圖面、跑完一次量具分析。她從進廠第二年起就辦得到這件事，團隊裡沒有人懷疑。但面試室不是廠房。星期二早上，她坐在三個陌生人面前，他們手上有四十分鐘和一張題目清單，而他們沒有一個人看得到她實際上做得到什麼。"
     },
     {
-      "en": "The first twenty minutes went well enough. She could answer the questions about control charts without thinking, and she could explain why her last supplier audit had changed the sampling plan. Then the panel asked about a German standard she had never used. She could not bluff, so she said so plainly: she had not worked with that document, but she could learn it in a week.",
-      "cn": "前二十分鐘還算順。管制圖那些問題她不用想就答得出來，也說得清楚為什麼上一次的供應商稽核改掉了抽樣計畫。接著面試小組問起一份她從來沒用過的德國標準。她沒辦法硬掰，所以她就直說了：她沒碰過那份文件，但她一個星期內可以學會。"
+      "en": "The first twenty minutes went well enough. She answered the questions about control charts without thinking, and she was able to explain why her last supplier audit had changed the sampling plan. Then the panel asked about a German standard she had never used. She could not bluff, so she said so plainly: she had not worked with that document, but she could learn it in a week.",
+      "cn": "前二十分鐘還算順。管制圖那些問題她不用想就答出來了，也把原因說清楚：為什麼上一次的供應商稽核改掉了抽樣計畫。接著面試小組問起一份她從來沒用過的德國標準。她沒辦法硬掰，所以她就直說了：她沒碰過那份文件，但她一個星期內可以學會。"
     },
     {
       "en": "That answer might have ended the interview. Instead Anita asked for the whiteboard. She was able to redraw, from memory, the measurement flow behind a real customer complaint she had closed in May: every station, every gauge, and the two places where the operators were guessing. It took her eleven minutes. By the end the panel was asking about her plant, not about the standard.",
@@ -8579,7 +8579,7 @@ articles:[
       "w": "rework",
       "ipa": "/ˈriː.wɝːk/",
       "pos": "n.",
-      "cn": "重工；返工",
+      "cn": "重工",
       "def": "Work done again to fix something made wrong the first time.",
       "ex": "Rework on that order ate the whole margin.",
       "exCn": "那張訂單的重工把利潤全吃掉了。"
@@ -17060,7 +17060,7 @@ grammar:[
   "title": "When I Get There, I Will…",
   "titleCn": "when 後面用現在式，will 放另外半句",
   "srcDays": [],
-  "summary": "when 講的是「一定會到、只是還沒到」的時間點。它後面的動詞一律用現在簡單式，不可以放 will；真正的未來式留給句子的另外半句。",
+  "summary": "when 講的是「一定會到、只是還沒到」的時間點。表示時間的 when 子句通常用現在簡單式，不放 will；真正的未來式留給句子的另外半句。（when 當「什麼時候」的間接問句是例外：I don't know when he will come.）",
   "sections": [
     {
       "h": "when 那半句不准放 will",
@@ -17203,7 +17203,7 @@ grammar:[
     {
       "bad": "When I will arrive, I will call you.",
       "good": "When I arrive, I will call you.",
-      "why": "一個句子只需要一個 will，而它永遠不在 when 後面。中文的「我到的時候會打給你」裡面，「會」其實只有一個，是你把它在英文裡寫了兩次。寫完請數一下 will 的數量，超過一個就先看 when 那半句。"
+      "why": "一個句子通常只需要一個 will，而它不會放在表示時間的 when 後面（間接問句 I don't know when he will come 是例外）。中文的「我到的時候會打給你」裡面，「會」其實只有一個，是你把它在英文裡寫了兩次。寫完請數一下 will 的數量，超過一個就先看 when 那半句。"
     },
     {
       "bad": "When she comes back, we eat together.",
@@ -17218,7 +17218,7 @@ grammar:[
     {
       "bad": "I will call you when I will be home.",
       "good": "I will call you when I get home.",
-      "why": "把 when 挪到後面以後，很多人又把 will 放回去了。位置換了，規則沒換：when 那半句一律現在式。另外中文的「到家」在英文裡用 get home 最自然，不用 be home。"
+      "why": "把 when 挪到後面以後，很多人又把 will 放回去了。位置換了，規則沒換：表示時間的 when 那半句用現在式。另外中文的「到家」在英文裡用 get home 最自然，不用 be home。"
     }
   ],
   "quiz": [
@@ -17592,7 +17592,7 @@ grammar:[
           [
             "過去一段時間的能力",
             "could",
-            "At twenty he could run ten kilometres."
+            "At twenty he could run ten kilometers."
           ],
           [
             "過去某一次真的辦到",
@@ -17615,17 +17615,17 @@ grammar:[
       "examples": [
         {
           "en": "On Friday he was able to fix the pump alone.",
-          "cn": "星期五他一個人就把泵修好了。",
+          "cn": "星期五他一個人就把幫浦修好了。",
           "note": "單次、有結果，用 was able to"
         },
         {
-          "en": "At twenty he could run ten kilometres without stopping.",
+          "en": "At twenty he could run ten kilometers without stopping.",
           "cn": "二十歲的時候他可以不停地跑十公里。",
           "note": "一段時間的能力，用 could"
         },
         {
           "en": "She managed to get a seat on the last bus.",
-          "cn": "她設法在最後一班公車上找到位子。",
+          "cn": "她好不容易在最後一班公車上搶到位子。",
           "note": "managed to 帶一點勉強才成功的味道"
         }
       ]
@@ -17658,7 +17658,7 @@ grammar:[
           [
             "感官與心理動詞",
             "過去單次也用 could",
-            "I could hear the alarm from the car park."
+            "I could hear the alarm from the parking lot."
           ]
         ]
       },
@@ -17674,7 +17674,7 @@ grammar:[
           "note": "這裡的 could 是「有可能」"
         },
         {
-          "en": "I could hear the alarm from the car park.",
+          "en": "I could hear the alarm from the parking lot.",
           "cn": "我在停車場就聽得到警報聲。",
           "note": "感官動詞，單次也用 could"
         }
@@ -17700,7 +17700,7 @@ grammar:[
     {
       "bad": "I was able to see the hairline crack from the doorway.",
       "good": "I could see the hairline crack from the doorway.",
-      "why": "see、hear、smell、taste、feel、remember、understand 這一類字，即使講的是過去某一次，習慣上也配 could。這是用法上的例外，不是規則上的錯。背這六個字比背規則快。"
+      "why": "see、hear、smell、taste、feel、remember、understand 這一類字，即使講的是過去某一次，習慣上也配 could。這是用法上的例外，不是規則上的錯。背這七個字比背規則快。"
     }
   ],
   "quiz": [
@@ -17968,30 +17968,30 @@ grammar:[
       "qCn": "那顆閥被埋在機架底下，所以沒有人碰得到它。",
       "opts": [
         "A. could",
-        "B. was able to",
+        "B. is able to",
         "C. can",
         "D. will be able to"
       ],
       "ans": 0,
-      "expl": "否定句裡 could 和 was able to 幾乎通用，但這一句在描述當時的處境與限制，用 could 最順，也跟前半句的過去敘事一致。can 是現在；will be able to 是未來。"
+      "expl": "前半句是過去式 was buried，講的是當時的處境與限制，用 could 最順（否定句裡 was able to 其實也通，所以本題不放它當選項）。is able to 和 can 是現在；will be able to 是未來。"
     },
     {
       "q": "Which is the best way to refuse politely in a formal email?",
       "qCn": "在正式信件裡要客氣地拒絕，哪一種寫法最好？",
       "opts": [
-        "A. We are not able to ship before Friday.",
+        "A. We are unable ship before Friday.",
         "B. We are unable to ship before Friday.",
         "C. We cannot ship before Friday, sorry.",
         "D. We could not ship before Friday."
       ],
       "optsCn": [
-        "A. 我們沒辦法在星期五之前出貨。",
+        "A. （少了 to，文法錯誤）",
         "B. 我們無法在星期五之前出貨。",
         "C. 我們星期五之前不能出貨，抱歉。",
         "D. 我們當時無法在星期五之前出貨。"
       ],
       "ans": 1,
-      "expl": "unable to 是正式書寫裡拒絕的標準說法，比 not able to 緊、比 cannot 柔和。D 的 could not 把時間拉回過去，跟「還沒出貨」的現況不符。"
+      "expl": "unable to 是正式書寫裡拒絕的標準說法，比 cannot 柔和。A 少了 to，unable 後面一定要接 to＋原形動詞；C 加了 sorry，語氣偏口語；D 的 could not 把時間拉回過去，跟「還沒出貨」的現況不符。"
     },
     {
       "q": "We ___ hold the schedule, but only by running Saturday overtime.",
