@@ -1,7 +1,7 @@
 const host=document.createElement('div');host.id='b2-assistant';document.body.append(host);
 const root=host.attachShadow({mode:'open'});
 root.innerHTML=`<style>
-:host{--size:56px;position:fixed;right:18px;bottom:22px;z-index:90;font-family:system-ui,sans-serif;color:#302c27;font-size:14px;line-height:1.6}
+:host{--size:56px;position:fixed;right:max(18px, env(safe-area-inset-right, 0px));bottom:max(22px, calc(16px + env(safe-area-inset-bottom, 0px)));z-index:90;font-family:system-ui,sans-serif;color:#302c27;font-size:14px;line-height:1.6}
 *{box-sizing:border-box}button,input{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,input:focus-visible{outline:3px solid #bc6b2b;outline-offset:3px}[hidden]{display:none!important}
 .launch{display:block;width:var(--size);height:var(--size);margin-left:auto;border:0;border-radius:50%;background:radial-gradient(circle at 30% 20%,#fff,#dddcd3);box-shadow:0 3px 14px #36261130;padding:0;position:relative}
 .head{position:absolute;inset:7%;border-radius:50%;background:#2b393c;border:3px solid #eee9de;border-top-color:#ee893e}.head:before{content:'••';position:absolute;color:#b0e9d6;font-size:calc(var(--size)*.52);letter-spacing:calc(var(--size)*.1);left:14%;top:-19%}.head:after{content:'⌣';position:absolute;left:33%;top:24%;color:#b0e9d6;font-size:calc(var(--size)*.4)}
@@ -143,7 +143,7 @@ q('.restore').onclick=()=>{launch.hidden=false;q('.restore').hidden=true;store('
 mini=stored('mini')==='1';size();if(stored('hidden')==='1'){launch.hidden=true;q('.restore').hidden=false;}
 root.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
 ['pointerdown','keydown','input'].forEach(type=>root.addEventListener(type,wake,{capture:true}));
-document.addEventListener('visibilitychange',()=>{coachActivity=Date.now();clearCoach();if(document.hidden)stop();else{idle();checkNews();ensureHead();}animate();});
+document.addEventListener('visibilitychange',()=>{coachActivity=Date.now();clearCoach();if(document.hidden)stop();else{idle();checkNews();if(opened||head)ensureHead();}animate();});
 reducedMotion.addEventListener('change',animate);
 // 只讀教材的選取文字，避開其他面板與輸入框。
 document.addEventListener('selectionchange',()=>{
@@ -277,7 +277,8 @@ root.querySelectorAll('[data-action]').forEach(b=>b.onclick=()=>{
 });
 idleTimer=setTimeout(idle,IDLE_MS);setInterval(checkNews,15000);setInterval(tickCoach,1000);checkNews();
 // 將引擎延到首屏之後載入，收合時也有立體轉頭；隱藏時不下載。
-if('requestIdleCallback' in window)requestIdleCallback(()=>ensureHead(),{timeout:1200});else setTimeout(ensureHead,600);
+/* Three.js loads when the assistant is opened (ensureHead on open / pointerdown / restore). */
 fetch('./article-releases.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('release index');return r.json();}).then(data=>{if(data.version===1&&data.articles&&typeof data.articles==='object')releases=data.articles;}).catch(()=>{}).finally(()=>{newsReady=true;checkNews(true);});
 window.addEventListener('pagehide',()=>{stop();headEpoch++;head?.destroy();head=null;launch.classList.remove('rendered');});
-window.addEventListener('pageshow',()=>{idle();checkNews();ensureHead();});
+window.addEventListener('pageshow',()=>{idle();checkNews();if(opened||head)ensureHead();});
+if(window.__b2AsstWantOpen){try{open();}catch(e){}}

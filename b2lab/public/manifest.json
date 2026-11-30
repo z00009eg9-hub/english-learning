@@ -2,11 +2,12 @@
   "name": "B2 Read — 閱讀 · 單字 · 文法",
   "short_name": "B2 Read",
   "description": "閱讀、單字間隔複習與文法教材，從 B1 推進到 B2。每天自動更新一篇文章與一個文法單元。",
+  "id": "./",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#faf7f3",
+  "background_color": "#f8f4ee",
   "theme_color": "#e8813a",
   "lang": "zh-Hant",
   "icons": [

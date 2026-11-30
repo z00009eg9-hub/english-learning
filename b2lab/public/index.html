@@ -2,15 +2,17 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5">
-<meta name="theme-color" content="#e8813a">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover">
+<meta name="theme-color" content="#f8f4ee">
+<link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://firestore.googleapis.com" crossorigin>
 <title>B2 Read — 閱讀 · 單字 · 文法</title>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
 <link rel="apple-touch-icon" sizes="167x167" href="icons/apple-touch-icon-167.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="B2 Read">
 <meta name="description" content="閱讀、單字間隔複習與文法教材，從 B1 推進到 B2。每週三自動更新文章、文法與聽力。">
 <style>
@@ -41,7 +43,13 @@
   --fw-body:400; --fw-emph:600; --fw-title:700;
   --read-w:720px;  /* 長篇文字最大欄寬：一行超過 ~80 字元會明顯增加閱讀疲勞 */
   --sb-w:0px;
+  --sat:env(safe-area-inset-top, 0px);
+  --sal:env(safe-area-inset-left, 0px);
+  --sar:env(safe-area-inset-right, 0px);
+  --sab:env(safe-area-inset-bottom, 0px);
 }
+html{scroll-padding-top:var(--hdh,52px);scroll-padding-bottom:calc(3.5rem + var(--sab))}
+
 /* 護眼模式：把亮度與對比整體壓低一階，長時間閱讀不刺眼。
    所有卡片底色都走 var(--card)，所以這裡換變數就整站生效。 */
 html.eye{
@@ -51,10 +59,12 @@ html.eye{
 html.eye body{background:var(--bg)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0}
+@media(min-width:641px){ #v-home:not(.js-ready){display:none} }
+@media(max-width:640px){ body[data-tab="home"] #v-home[hidden]{display:block!important} }
 body{
   font-family:var(--font-stack);
   background:var(--bg); color:var(--ink); line-height:var(--lh-body); font-size:var(--font-body);
-  padding-bottom:calc(96px + env(safe-area-inset-bottom));
+  padding-bottom:calc(96px + var(--sab));
 }
 /* ---------- 安裝成 App ---------- */
 .install{
@@ -82,7 +92,7 @@ a{color:var(--accent2)}
 /* ---------- header（刻意不套用 --fs，保持精簡，把空間留給內容） ---------- */
 header{
   background:linear-gradient(135deg,#f0964f,#d9691f); color:#fff;
-  padding:8px 12px; position:sticky; top:0; z-index:50;
+  padding:calc(8px + var(--sat)) max(12px, var(--sar)) 8px max(12px, var(--sal)); position:sticky; top:0; z-index:50;
   box-shadow:0 2px 10px rgba(160,90,30,.22);
   display:flex; align-items:center; gap:8px; flex-wrap:wrap;
 }
@@ -133,7 +143,7 @@ header button.lv:active{transform:scale(.93)}
 /* ---------- tabs（同樣固定尺寸） ---------- */
 nav{
   position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);
-  display:flex;z-index:60;padding-bottom:env(safe-area-inset-bottom);
+  display:flex;z-index:60;padding-bottom:var(--sab);padding-left:var(--sal);padding-right:var(--sar);
   box-shadow:0 -1px 4px rgba(60,45,30,.06)
 }
 nav button{
@@ -165,7 +175,7 @@ nav button.on::after{content:'';position:absolute;bottom:1px;left:50%;transform:
 /* Main 只吃「側邊欄以外的剩餘寬度」：不寫死寬度、不設 1100px 上限，
    側邊欄展開/收合時由 margin-left 自動讓位，右側不再留大片空白。
    左右內距隨螢幕縮放：手機 14px → 平板 15~18px → 桌機 24px。 */
-main{width:auto;max-width:none;min-width:0;margin:0;padding:16px clamp(14px,1.2vw + 6px,24px) calc(120px + env(safe-area-inset-bottom))}
+main{width:auto;max-width:none;min-width:0;margin:0;padding:16px max(clamp(14px,1.2vw + 6px,24px), var(--sar)) calc(120px + var(--sab)) max(clamp(14px,1.2vw + 6px,24px), var(--sal))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 1px 4px rgba(60,45,30,.05);padding:14px;margin-bottom:12px}
 h2.sec{font-size:var(--font-subhead);line-height:var(--lh-title);font-weight:var(--fw-emph);margin:0 0 8px;display:flex;align-items:center;gap:6px}
 /* 頁內小節標題（職場：稽核英文、品保新聞…）＝卡片標題級 18，比頁首標題 20 小一級；沒設的話會吃瀏覽器 h3 預設而比頁首還大 */
@@ -2562,6 +2572,7 @@ nav button{font-size:11px}
   .toast{bottom:calc(24px + env(safe-area-inset-bottom))}
   /* header：導覽頁整條隱藏（導覽頁自己有問候列）；分區內只剩一行返回列 */
   body[data-tab="home"] header{display:none}
+  body[data-tab="home"] main{padding-top:calc(16px + var(--sat))}
   header{flex-wrap:nowrap}
   header > *{display:none !important}
   header > .hd-mback,header > .hd-mtitle{display:inline-flex !important;align-items:center}
@@ -2588,7 +2599,7 @@ nav button{font-size:11px}
   /* 返回列：往下捲收起、往上捲出現；收起時黏頂元素（影片等）的 top 也歸零，不留空隙 */
   header{transition:transform .22s ease}
   body.hd-hide header{transform:translateY(-110%)}
-  body.hd-hide{--hdh:0px}
+  body.hd-hide{--hdh:var(--sat)}
 
   /* 課文標題卡：獨立的「返回課本」改由返回列的「← 課本」負責；
      影片版／日期／Topics／⋯ 併成同一行，拿掉粗黑框與立體陰影 */
@@ -2914,6 +2925,21 @@ body[data-tab="read"] .sw-update,body[data-tab="vocab"] .sw-update,body.m-detail
 @media(max-width:640px){#v-read :is(.spk,.wbb),#v-vocab :is(.spk,.wbb){min-height:44px;min-width:44px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
+/* Offscreen list cards: defer rendering (modern-web-guidance: defer-rendering-heavy-content) */
+.bkc, .bkday-card, .pgrow, .hm-grid .hm-card,
+#v-read .card, #v-gram .card, #v-listen .card, #v-real .card, #v-work .card {
+  content-visibility:auto;
+  contain-intrinsic-size:auto 120px;
+}
+#b2-asst-stub{
+  position:fixed;right:max(18px, var(--sar));bottom:max(22px, calc(16px + var(--sab)));
+  z-index:90;width:56px;height:56px;border:0;border-radius:50%;padding:0;
+  background:radial-gradient(circle at 30% 20%,#fff,#dddcd3);
+  box-shadow:0 3px 14px #36261130;cursor:pointer;
+}
+#b2-asst-stub .head{position:absolute;inset:7%;border-radius:50%;background:#2b393c;border:3px solid #eee9de;border-top-color:#ee893e}
+#b2-asst-stub .head:before{content:'\2022\2022';position:absolute;color:#b0e9d6;font-size:29px;letter-spacing:6px;left:14%;top:-19%}
+#b2-asst-stub .head:after{content:'\2323';position:absolute;left:33%;top:24%;color:#b0e9d6;font-size:22px}
 </style>
 </head>
 <body data-tab="home">
@@ -2962,8 +2988,56 @@ body[data-tab="read"] .sw-update,body[data-tab="vocab"] .sw-update,body.m-detail
 </aside>
 
 <main>
-  <section id="v-home" hidden></section>
-  <section id="v-daily"></section>
+  <section id="v-home">
+  <div class="hm-top"><div><div class="hm-hi">Hi, Anita 👋</div><div class="hm-date" id="hm-date-sk"></div></div>
+    <span class="hm-streak" id="hm-streak-sk">🔥 1 天連續造訪</span></div>
+  <button class="hm-card hm-today" onclick="homeGo('daily')"><i><svg viewBox="-6.7 -6.7 77.4 77.4" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="32" cy="32" r="33" fill="#fff" stroke="#f7e3c9" stroke-width="2.5"/><circle cx="32" cy="32" r="10" fill="#f0b04e" stroke="#2b2118" stroke-width="3"/><g stroke="#2b2118" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 12 v5 M32 47 v5 M12 32 h5 M47 32 h5 M18 18 l3.5 3.5 M42.5 42.5 l3.5 3.5 M46 18 l-3.5 3.5 M21.5 42.5 l-3.5 3.5"/></g></svg></i><b>今日計畫</b><span>讀一篇・練文法・複習 10 字</span></button>
+  <div id="hm-last-slot"></div>
+  <div class="hm-grid"><button class="hm-card" onclick="homeGo('book')"><i><svg viewBox="-6.7 -6.7 77.4 77.4" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="32" cy="32" r="33" fill="#fff" stroke="#f7e3c9" stroke-width="2.5"/><path d="M32 18 c-6 -4 -14 -4.5 -18 -2.5 v30 c4 -2 12 -1.5 18 2.5 c6 -4 14 -4.5 18 -2.5 v-30 c-4 -2 -12 -1.5 -18 2.5z" fill="#fff" stroke="#2b2118" stroke-width="3" stroke-linejoin="round"/><line x1="32" y1="18" x2="32" y2="48" stroke="#2b2118" stroke-width="3"/><line x1="20" y1="26" x2="28" y2="24" stroke="#3b82c4" stroke-width="2.5" stroke-linecap="round"/><line x1="36" y1="24" x2="44" y2="26" stroke="#3b82c4" stroke-width="2.5" stroke-linecap="round"/></svg></i><b>課本</b><span>課堂筆記＋影片版</span></button><button class="hm-card" onclick="homeGo('read')"><i><svg viewBox="-6.7 -6.7 77.4 77.4" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="32" cy="32" r="33" fill="#fff" stroke="#f7e3c9" stroke-width="2.5"/><rect x="16" y="8" width="34" height="48" rx="3" fill="#3b82c4" stroke="#2b2118" stroke-width="3"/><rect x="24" y="17" width="20" height="10" rx="1" fill="#fff" stroke="#2b2118" stroke-width="2"/><path d="M12 15 h8 M12 25 h8 M12 35 h8 M12 45 h8" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/></svg></i><b>閱讀</b><span>分級文章</span></button><button class="hm-card" onclick="homeGo('gram')"><i><svg viewBox="-6.7 -6.7 77.4 77.4" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="32" cy="32" r="33" fill="#fff" stroke="#f7e3c9" stroke-width="2.5"/><path d="M20 44 l-6 12 M44 44 l6 12" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/><rect x="8" y="10" width="48" height="34" rx="2" fill="#3f6b55" stroke="#2b2118" stroke-width="3"/><path d="M15 21 h14 M15 29 h22" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><path d="M42 19 l6 6 M48 19 l-6 6" stroke="#ffd98a" stroke-width="2.5" stroke-linecap="round"/><rect x="34" y="39" width="10" height="3" fill="#fff"/></svg></i><b>文法</b><span>句型圖解</span></button><button class="hm-card" onclick="homeGo('listen')"><i><svg viewBox="-6.7 -6.7 77.4 77.4" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="32" cy="32" r="33" fill="#fff" stroke="#f7e3c9" stroke-width="2.5"/><path d="M14 40 v-8 a18 18 0 0 1 36 0 v8" fill="none" stroke="#2b2118" stroke-width="3"/><rect x="10" y="36" width="10" height="16" rx="4" fill="#3b82c4" stroke="#2b2118" stroke-width="3"/><rect x="44" y="36" width="10" height="16" rx="4" fill="#3b82c4" stroke="#2b2118" stroke-width="3"/></svg></i><b>聽力</b><span>影片＋逐字稿跟讀</span></button><button class="hm-card" onclick="homeGo('real')"><i><svg viewBox="-6.7 -6.7 77.4 77.4" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="32" cy="32" r="33" fill="#fff" stroke="#f7e3c9" stroke-width="2.5"/><rect x="10" y="22" width="44" height="28" rx="5" fill="#fff" stroke="#2b2118" stroke-width="3"/><path d="M24 22 l3 -6 h10 l3 6" fill="#fff" stroke="#2b2118" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="36" r="8" fill="#3b82c4" stroke="#2b2118" stroke-width="3"/><circle cx="46" cy="28" r="1.8" fill="#2b2118"/></svg></i><b>實景</b><span>真實語速影片</span></button><button class="hm-card" onclick="homeGo('vocab')"><i><svg viewBox="-6.7 -6.7 77.4 77.4" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="32" cy="32" r="33" fill="#fff" stroke="#f7e3c9" stroke-width="2.5"/><path d="M32 12 a14 14 0 0 1 8 25 v6 h-16 v-6 a14 14 0 0 1 8 -25z" fill="#f0b04e" stroke="#2b2118" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M25 47 h14 M27 52 h10" stroke="#2b2118" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M28 30 l4 5 l4 -5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></i><b>單字卡</b><span>間隔複習與收藏字</span></button><button class="hm-card" onclick="homeGo('work')"><i><svg viewBox="-6.7 -6.7 77.4 77.4" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="32" cy="32" r="33" fill="#fff" stroke="#f7e3c9" stroke-width="2.5"/><path d="M10 52 V30 l12 -7 v7 l12 -7 v7 l12 -7 V52z" fill="#fff" stroke="#2b2118" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="44" y="12" width="7" height="18" fill="#9aa5b1" stroke="#2b2118" stroke-width="3"/><path d="M16 40 h6 M28 40 h6 M40 40 h6" stroke="#9aa5b1" stroke-width="4"/></svg></i><b>職場</b><span>稽核・品保新聞・品保實務・設備 3D</span></button><button class="hm-card" onclick="homeGo('prog')"><i><svg viewBox="-6.7 -6.7 77.4 77.4" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="32" cy="32" r="33" fill="#fff" stroke="#f7e3c9" stroke-width="2.5"/><path d="M16 15 V48 H49" fill="none" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/><path d="M21 42 l8 -9 6 5 12 -15" fill="none" stroke="#3f9e64" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M47 20 h-7 M47 20 v7" stroke="#3f9e64" stroke-width="3.5" stroke-linecap="round" fill="none"/></svg></i><b>進度</b><span>打卡、統計與設定</span></button></div>
+  <div class="hm-set">
+    <div class="hm-row"><span class="hm-lb">學習者</span>
+      <button class="hm-chip on" type="button" disabled>🍎 Anita</button>
+      <button class="hm-chip" type="button" disabled>🐻 Tom</button></div>
+  </div>
+</section>
+<script>
+(function(){
+  try{
+    var p=localStorage.getItem("b2lab_profile")||"anita";
+    if(!/^(anita|tom)$/.test(p)) p="anita";
+    var nm={anita:"Anita",tom:"Tom"}[p]||"Anita";
+    var hi=document.querySelector("#v-home .hm-hi");
+    if(hi) hi.textContent="Hi, "+nm+" 👋";
+    var d=new Date(), wd="日一二三四五兦".charAt(d.getDay());
+    var de=document.getElementById("hm-date-sk");
+    if(de) de.textContent=(d.getMonth()+1)+" 月 "+d.getDate()+" 日・週"+wd;
+    var raw=localStorage.getItem("b2lab.v1."+p);
+    if(raw){
+      var st=JSON.parse(raw)||{};
+      var s=document.getElementById("hm-streak-sk");
+      if(s&&st.streak) s.textContent="🔥 "+st.streak+" 天連續造訪";
+      var lim=Date.now()-14*864e5, best=null;
+      var last=st.last||{};
+      Object.keys(last).forEach(function(k){
+        var e=last[k];
+        if(e&&e.t>=lim&&e.pos>0&&e.title){ if(!best||e.t>best.t) best={title:e.title,t:e.t,tab:e.tab||k}; }
+      });
+      var slot=document.getElementById("hm-last-slot");
+      if(slot&&best){
+        var t=String(best.title).replace(/[&<>]/g,function(ch){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[ch];});
+        slot.innerHTML='<div class="lastcard" aria-hidden="true"><span class="lc-k">▶ 繼續上次</span><span class="lc-x"><span class="lc-t">'+t+'</span><span class="lc-s"> </span></span><span class="lc-go">繼續 →</span></div>';
+      }
+    }
+    var chips=document.querySelectorAll("#v-home .hm-set .hm-chip");
+    if(chips[0]&&chips[1]){
+      chips[0].classList.toggle("on", p==="anita");
+      chips[1].classList.toggle("on", p==="tom");
+    }
+  }catch(e){}
+})();
+</script>
+
+  <section id="v-daily" hidden></section>
   <section id="v-read" hidden></section>
   <section id="v-book" hidden></section>
   <section id="v-work" hidden></section>
@@ -3007,30 +3081,103 @@ body[data-tab="read"] .sw-update,body[data-tab="vocab"] .sw-update,body.m-detail
   </div>
 </div>
 
-<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
-<script src="data-notes.js"></script>
-<script src="data-reading.js"></script>
-<script src="data-grammar.js"></script>
-<script src="data-focus.js"></script>
-<script src="data-a2.js"></script>
-<script src="data-art.js"></script>
-<script src="data-thumbfam.js"></script>
-<script src="data-gramviz.js"></script>
-<script src="data-gramvis.js"></script>
-<script src="data-gvplus.js"></script>
-<script src="data-listen.js"></script>
-<script src="data-daily.js"></script>
-<script src="emoji-art.js"></script>
-<script src="data-book.js"></script>
-<script src="data-rel.js"></script>
-<script src="gvideo/index.js"></script>
-<script src="tts-key.js"></script>
+<!-- data, firebase, assistant, and tts-key are loaded on demand (see ensureData / loadAssistant) -->
 <script>
 /* ============================================================
    0. 基礎工具
    ============================================================ */
 const $ = id => document.getElementById(id);
+
+/* ---------- lazy data + yield (performance / break-up-long-tasks / optimize-script-priority) ---------- */
+async function yieldToMain(){
+  if('scheduler' in window && 'yield' in scheduler) return scheduler.yield();
+  return new Promise(r=>setTimeout(r,0));
+}
+const _loadedScripts=new Map();
+function loadScript(src){
+  if(_loadedScripts.has(src)) return _loadedScripts.get(src);
+  const p=new Promise((resolve,reject)=>{
+    const s=document.createElement('script');
+    s.src=src;
+    s.onload=()=>resolve(src);
+    s.onerror=()=>reject(new Error('load failed: '+src));
+    document.head.appendChild(s);
+  });
+  _loadedScripts.set(src,p);
+  return p;
+}
+async function loadScripts(list){
+  for(const src of list){
+    await loadScript(src);
+    await yieldToMain();
+  }
+}
+const DATA_FOR={
+  home:[],
+  daily:['data-daily.js','data-focus.js','data-listen.js','data-reading.js','data-a2.js','data-art.js','data-thumbfam.js','emoji-art.js','data-grammar.js'],
+  read:['data-reading.js','data-a2.js','data-art.js','data-thumbfam.js','data-notes.js','data-daily.js','emoji-art.js'],
+  book:['data-book.js','data-rel.js','data-vtpl.js','emoji-art.js'],
+  work:['data-book.js','emoji-art.js'],
+  listen:['data-listen.js','data-book.js','emoji-art.js'],
+  real:['data-book.js','emoji-art.js'],
+  vocab:['data-notes.js'],
+  gram:['data-grammar.js','data-focus.js','data-gvplus.js','data-gramviz.js','data-gramvis.js','data-a2.js','data-daily.js','gvideo/index.js'],
+  prog:['data-notes.js','data-reading.js','data-a2.js','data-daily.js','data-grammar.js','data-gramvis.js','data-art.js','data-thumbfam.js']
+};
+let _derivedSig='';
+async function ensureData(tab){
+  const files=DATA_FOR[tab]||[];
+  if(!files.length){ return true; }
+  const v=$('v-'+tab);
+  const need=files.some(f=>!_loadedScripts.has(f));
+  if(need && v && tab!=='home' && !v.innerHTML){
+    v.innerHTML='<div class="card muted">'+'載入教材中…'+'</div>';
+  }
+  await loadScripts(files);
+  await refreshDerivedData();
+  return true;
+}
+function setThemeColor(tab){
+  const c=(!tab||tab==='home')?'#f8f4ee':'#e8813a';
+  let m=document.querySelector('meta[name="theme-color"]');
+  if(!m){ m=document.createElement('meta'); m.name='theme-color'; document.head.appendChild(m); }
+  m.setAttribute('content',c);
+}
+async function loadFirebase(){
+  if(window.__fbLoading||window.firebase) return window.__fbLoading;
+  window.__fbLoading=loadScripts([
+    'https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js',
+    'https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js'
+  ]).then(()=>{
+    try{ if(window.firebase&&firebase.initializeApp){ firebase.initializeApp(FB_CONFIG); db=firebase.firestore(); } }catch(e){ db=null; }
+  });
+  return window.__fbLoading;
+}
+async function loadTtsKey(){
+  try{ await loadScript('tts-key.js'); }catch(e){}
+}
+window.loadAssistant=async function(openAfter){
+  const stub=$('b2-asst-stub');
+  if(window.__asstLoaded){
+    if(openAfter){
+      const launch=document.getElementById('b2-assistant')&&document.getElementById('b2-assistant').shadowRoot&&document.getElementById('b2-assistant').shadowRoot.querySelector('.launch');
+      if(launch) launch.click();
+    }
+    return;
+  }
+  window.__asstLoaded=true;
+  window.__b2AsstWantOpen=!!openAfter;
+  if(stub) stub.disabled=true;
+  try{
+    await import('./assistant3d/index.js');
+    if(stub) stub.remove();
+  }catch(e){
+    window.__asstLoaded=false;
+    if(stub){ stub.disabled=false; }
+    console.error(e);
+  }
+};
+
 const esc = s => String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const bkTitle = t => {
   t=String(t==null?'':t);
@@ -3335,7 +3482,7 @@ function pickVoice(){
   VOICE2=ranked.length>1?ranked[1]:null;
 }
 pickVoice();
-if('speechSynthesis' in window) speechSynthesis.onvoiceschanged=function(){ pickVoice(); if(typeof auApplyVoices==='function'&&auLines.length){ auApplyVoices(); auFillVoices(); } };
+if('speechSynthesis' in window) speechSynthesis.onvoiceschanged=function(){ pickVoice(); if(typeof auApplyVoices==='function'&&typeof auLines!=='undefined'&&auLines.length){ auApplyVoices(); auFillVoices(); } };
 /* Chrome 的語音清單更新後，舊的 voice 物件會「無聲失敗」（不報錯、直接沒聲音）。
    朗讀前先確認選到的語音還在清單裡；不在就重挑，再不行就交給瀏覽器預設語音。 */
 function voiceAlive(v){
@@ -3686,6 +3833,9 @@ function addGloss(k,obj){
   if(!key) return;
   if(!GLOSS[key]) GLOSS[key]=obj;
 }
+function _seedGlossFromLoadedData(){
+  const NOTES=window.NOTES||{};
+  const READING=window.READING||[];
 (NOTES.vocab||[]).forEach(v=>addGloss(v.w,{w:v.w,ipa:v.ipa,pos:v.pos,cn:v.cn,def:v.def,exEn:v.exEn,exCn:v.exCn,src:(NOTES.sources||{})[v.w]||''}));
 (NOTES.kw||[]).forEach(k=>{
   const e=(k.exs||[])[0]||{};
@@ -3694,6 +3844,7 @@ function addGloss(k,obj){
 (READING||[]).forEach(a=>(a.target||[]).forEach(t=>addGloss(t.w,{w:t.w,ipa:t.ipa,pos:t.pos,cn:t.cn,def:t.def,exEn:t.ex,exCn:t.exCn||'',src:'閱讀：'+a.title})));
 
 // 簡易還原詞形，讓 studies / studied / studying 都查得到
+}
 function lookup(raw){
   // 空格要保留，weather bureau 這類片語才查得到（片語在字庫裡就是含空格的 key）
   const w=String(raw).toLowerCase().replace(/[^a-z'\- ]/g,'').replace(/\s+/g,' ').trim();
@@ -3765,7 +3916,10 @@ const NAVMAP={vocab:'prac'};
 const isMobileNav=()=>window.matchMedia('(max-width:640px)').matches;
 const TAB_NAME={home:'B2 Read',daily:'今日',book:'課本',read:'閱讀',gram:'文法',listen:'聽力',real:'實景',vocab:'單字卡',work:'職場',prog:'進度'};
 let NAV_POP=false;
-function go(t,visualTab){
+let _goSeq=0;
+async function go(t,visualTab){
+  const _seq=++_goSeq;
+
   const prev=TAB;
   TAB=t;
   document.body.dataset.tab=t;
@@ -3790,6 +3944,10 @@ function go(t,visualTab){
   if(t!=='listen'&&typeof recFinish==='function') recFinish();   // 換分頁就停止錄音、釋放麥克風
   hideGloss();
   window.scrollTo(0,0);
+  setThemeColor(t);
+  try{ await ensureData(t); }catch(e){ console.error(e); if($('v-'+t)) $('v-'+t).innerHTML='<div class="card">教材載入失敗，請檢查網路後再試一次。</div>'; return; }
+  if(_seq!==_goSeq) return;
+  const hv=$('v-home'); if(hv) hv.classList.add('js-ready');
   RENDER[t] && RENDER[t]();
   /* header 在手機上會換行、換分頁時高度也會變，這裡重量一次，
      黏頂影片的 top 才不會停在舊高度、卡在半空中 */
@@ -3803,9 +3961,10 @@ window.moreTog=moreTog; window.moreGo=moreGo;
 
 /* ---------- 手機總導覽頁 ---------- */
 /* 首頁／更多選單圖示：沿用課本封面的彩色線稿圖示庫（BOOK_ICONS），圓形白底＋米色框 */
+window.HOME_IC_FALLBACK={"book":"<path d=\"M32 18 c-6 -4 -14 -4.5 -18 -2.5 v30 c4 -2 12 -1.5 18 2.5 c6 -4 14 -4.5 18 -2.5 v-30 c-4 -2 -12 -1.5 -18 2.5z\" fill=\"#fff\" stroke=\"#2b2118\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"32\" y1=\"18\" x2=\"32\" y2=\"48\" stroke=\"#2b2118\" stroke-width=\"3\"/><line x1=\"20\" y1=\"26\" x2=\"28\" y2=\"24\" stroke=\"#3b82c4\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"24\" x2=\"44\" y2=\"26\" stroke=\"#3b82c4\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>","notebook":"<rect x=\"16\" y=\"8\" width=\"34\" height=\"48\" rx=\"3\" fill=\"#3b82c4\" stroke=\"#2b2118\" stroke-width=\"3\"/><rect x=\"24\" y=\"17\" width=\"20\" height=\"10\" rx=\"1\" fill=\"#fff\" stroke=\"#2b2118\" stroke-width=\"2\"/><path d=\"M12 15 h8 M12 25 h8 M12 35 h8 M12 45 h8\" stroke=\"#2b2118\" stroke-width=\"3\" stroke-linecap=\"round\"/>","board":"<path d=\"M20 44 l-6 12 M44 44 l6 12\" stroke=\"#2b2118\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"8\" y=\"10\" width=\"48\" height=\"34\" rx=\"2\" fill=\"#3f6b55\" stroke=\"#2b2118\" stroke-width=\"3\"/><path d=\"M15 21 h14 M15 29 h22\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M42 19 l6 6 M48 19 l-6 6\" stroke=\"#ffd98a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"34\" y=\"39\" width=\"10\" height=\"3\" fill=\"#fff\"/>","headphones":"<path d=\"M14 40 v-8 a18 18 0 0 1 36 0 v8\" fill=\"none\" stroke=\"#2b2118\" stroke-width=\"3\"/><rect x=\"10\" y=\"36\" width=\"10\" height=\"16\" rx=\"4\" fill=\"#3b82c4\" stroke=\"#2b2118\" stroke-width=\"3\"/><rect x=\"44\" y=\"36\" width=\"10\" height=\"16\" rx=\"4\" fill=\"#3b82c4\" stroke=\"#2b2118\" stroke-width=\"3\"/>","camera":"<rect x=\"10\" y=\"22\" width=\"44\" height=\"28\" rx=\"5\" fill=\"#fff\" stroke=\"#2b2118\" stroke-width=\"3\"/><path d=\"M24 22 l3 -6 h10 l3 6\" fill=\"#fff\" stroke=\"#2b2118\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"32\" cy=\"36\" r=\"8\" fill=\"#3b82c4\" stroke=\"#2b2118\" stroke-width=\"3\"/><circle cx=\"46\" cy=\"28\" r=\"1.8\" fill=\"#2b2118\"/>","bulb":"<path d=\"M32 12 a14 14 0 0 1 8 25 v6 h-16 v-6 a14 14 0 0 1 8 -25z\" fill=\"#f0b04e\" stroke=\"#2b2118\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M25 47 h14 M27 52 h10\" stroke=\"#2b2118\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M28 30 l4 5 l4 -5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>","factory":"<path d=\"M10 52 V30 l12 -7 v7 l12 -7 v7 l12 -7 V52z\" fill=\"#fff\" stroke=\"#2b2118\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"44\" y=\"12\" width=\"7\" height=\"18\" fill=\"#9aa5b1\" stroke=\"#2b2118\" stroke-width=\"3\"/><path d=\"M16 40 h6 M28 40 h6 M40 40 h6\" stroke=\"#9aa5b1\" stroke-width=\"4\"/>","chartUp":"<path d=\"M16 15 V48 H49\" fill=\"none\" stroke=\"#2b2118\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M21 42 l8 -9 6 5 12 -15\" fill=\"none\" stroke=\"#3f9e64\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M47 20 h-7 M47 20 v7\" stroke=\"#3f9e64\" stroke-width=\"3.5\" stroke-linecap=\"round\" fill=\"none\"/>","sun":"<circle cx=\"32\" cy=\"32\" r=\"10\" fill=\"#f0b04e\" stroke=\"#2b2118\" stroke-width=\"3\"/><g stroke=\"#2b2118\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M32 12 v5 M32 47 v5 M12 32 h5 M47 32 h5 M18 18 l3.5 3.5 M42.5 42.5 l3.5 3.5 M46 18 l-3.5 3.5 M21.5 42.5 l-3.5 3.5\"/></g>"};
 const HOME_IC_KEY={book:'book',read:'notebook',gram:'board',listen:'headphones',real:'camera',vocab:'bulb',work:'factory',prog:'chartUp',daily:'sun'};
 function homeIc(k){
-  const I=window.BOOK_ICONS||{}, inner=I[HOME_IC_KEY[k]]||'';
+  const I=window.BOOK_ICONS||window.HOME_IC_FALLBACK||{}, inner=I[HOME_IC_KEY[k]]||'';
   return '<svg viewBox="-6.7 -6.7 77.4 77.4" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="32" cy="32" r="33" fill="#fff" stroke="#f7e3c9" stroke-width="2.5"/>'+inner+'</svg>';
 }
 const HOME_IC=new Proxy({},{get:(_,k)=>homeIc(k)});
@@ -4035,7 +4194,7 @@ window.togGlobalCn=togGlobalCn;
    3. 閱讀分頁
    ============================================================ */
 // 課堂筆記文章 → 統一格式
-const NOTE_ARTS=(NOTES.articles||[]).map((a,i)=>{
+const _buildNoteArts=()=>((window.NOTES||{}).articles||[]).map((a,i)=>{
   // 從 source（例「Based on 20260806 lesson notes」）取出上課日期，格式化成 YYYY-MM-DD
   const dates=((a.source||'').match(/\d{8}/g)||[]).map(d=>d.slice(0,4)+'-'+d.slice(4,6)+'-'+d.slice(6,8));
   return {
@@ -4047,33 +4206,34 @@ const NOTE_ARTS=(NOTES.articles||[]).map((a,i)=>{
     hi:(a.highlightWords||[]), kind:'note'
   };
 });
-const A2_ARTS=(((window.A2||{}).articles)||[]).map(a=>Object.assign({},a,{kind:'orig',hi:(a.target||[]).map(t=>t.w)}));
-const A2_GRAM=(((window.A2||{}).grammar)||[]);
-const ORIG_ARTS=A2_ARTS.concat((READING||[]).map(a=>Object.assign({},a,{kind:'orig',hi:(a.target||[]).map(t=>t.w)})));
+let NOTE_ARTS=[];
+let A2_ARTS=[];
+let A2_GRAM=[];
+let ORIG_ARTS=[];
 // A2 的重點字也要進字庫
-A2_ARTS.forEach(a=>(a.target||[]).forEach(t=>addGloss(t.w,{w:t.w,ipa:t.ipa,pos:t.pos,cn:t.cn,def:t.def,exEn:t.ex,exCn:t.exCn||'',src:'A2 閱讀：'+a.title})));
 // 每日自動產生的文章：只顯示日期已到的（未來日期先藏起來）
-const DAILY_ALL=((window.DAILY||{}).articles||[]).map(a=>Object.assign({},a,{kind:'daily',hi:(a.target||[]).map(t=>t.w)}));
-const DAILY_ARTS=DAILY_ALL.filter(a=>!a.date||a.date<=today()).sort((x,y)=>(y.date||'').localeCompare(x.date||''));
-const DAILY_GRAM=(((window.DAILY||{}).grammar)||[]).filter(g=>!g.date||g.date<=today()).sort((x,y)=>(y.date||'').localeCompare(x.date||''));
+let DAILY_ALL=[];
+let DAILY_ARTS=[];
+let DAILY_GRAM=[];
 /* 視覺化文法（data-gramvis.js）排在最前面，vis:true 會走 gvHTML 新版面 */
-const GRAM_VIS=(window.GRAMVIS||[]);
-const ALL_GRAM=GRAM_VIS.concat(DAILY_GRAM,A2_GRAM,GRAMMAR);
+let GRAM_VIS=[];
+let ALL_GRAM=[];
 /* 視覺化教材疊加層（data-gvplus.js）：以單元 id 為鍵，把 vis / oneLine / map /
    visual / scenarios / steps / comparison 併進原本的單元物件。
    為什麼分檔：data-daily.js 由 DAILY_TASK.md 自動產生、data-grammar.js 是課程骨幹，
    視覺化欄位集中一處才好維護——與 data-gramviz.js（圖卡）同一個慣例。
    單元自己已經寫了的欄位優先，疊加層不覆蓋。 */
-(function(){
+function _mergeGvplus(){
   const P=window.GVPLUS||{};
   ALL_GRAM.forEach(g=>{ const p=P[g.id]; if(!p) return;
+    if(g._gvplusMerged) return;
+    g._gvplusMerged=true;
     Object.keys(p).forEach(k=>{ if(k!=='quizMore'&&g[k]==null) g[k]=p[k]; });
     /* quizMore：舊單元的 quiz 只有 3 題，補到 6 題才夠練。原題保留在前面 */
     if((p.quizMore||[]).length) g.quiz=(g.quiz||[]).concat(p.quizMore); });
-})();
-const ALL_ARTS=DAILY_ARTS.concat(ORIG_ARTS,NOTE_ARTS);
+}
+let ALL_ARTS=[];
 // 每日文章的重點字也要進字庫
-DAILY_ARTS.forEach(a=>(a.target||[]).forEach(t=>addGloss(t.w,{w:t.w,ipa:t.ipa,pos:t.pos,cn:t.cn,def:t.def,exEn:t.ex,exCn:t.exCn||'',src:'每日文章：'+a.title})));
 
 let rdFilter={kind:'all',level:'all',gram:'all',status:'all'}, rdOpen=null;   // 預設「全部」：每日文章依日期排在最上方
 /* 記憶上次的篩選狀態（換人或程度區間變動時，不合法的等級會自動退回「全部」） */
@@ -4771,15 +4931,16 @@ window.pick=pick;
 const CATS={daily:'日常生活',workplace:'職場',health:'健康身體',learning:'學習',food:'食物'};
 /* 同一個字在不同課的筆記裡可能重複出現，單字卡要去重，
    否則同一輪複習會一直跳出同一個字（保留欄位最完整的那一筆）。 */
-const VOCAB=(function(){
+let VOCAB=[];
+function _buildVocab(){
   const score=v=>['ipa','pos','cn','def','exEn','exCn','src'].reduce((n,k)=>n+(v[k]?1:0),0);
   const best={};
-  (NOTES.vocab||[]).filter(v=>v&&v.w).forEach(v=>{
+  ((window.NOTES||{}).vocab||[]).filter(v=>v&&v.w).forEach(v=>{
     const k=String(v.w).toLowerCase().trim();
     if(!best[k] || score(v)>score(best[k])) best[k]=v;
   });
   return Object.values(best);
-})();
+}
 function srs(w){ return ST.srs[w] || null; }
 function isDue(w){ const s=srs(w); return s && s.due<=today(); }
 function isNew(w){ return !srs(w); }
@@ -5974,7 +6135,7 @@ document.addEventListener('visibilitychange',()=>{ if(!document.hidden) refreshD
 window.addEventListener('focus',refreshDayIfChanged);
 setInterval(refreshDayIfChanged,60000);
 /* 量測 sticky header 高度，讓黏頂的影片剛好貼在 header 下方 */
-function updateHd(){ const hd=document.querySelector('header'); if(hd) document.documentElement.style.setProperty('--hdh',hd.offsetHeight+'px'); }
+function updateHd(){ const hd=document.querySelector('header'); if(!hd) return; const hide=document.body.classList.contains('hd-hide')||(document.body.dataset.tab==='home'&&window.matchMedia('(max-width:640px)').matches); document.documentElement.style.setProperty('--hdh', hide ? 'var(--sat)' : (hd.offsetHeight+'px')); }
 window.addEventListener('resize',updateHd);
 window.addEventListener('load',updateHd);
 /* header 內容重排（換人、換分頁、手機上換行）不會觸發 resize，值會留在舊高度，
@@ -6061,9 +6222,8 @@ document.addEventListener('click',e=>{
 /* ============================================================
    7.4 課本（完整照課堂筆記 Google Doc 的版面）
    ============================================================ */
-const BOOK_LESSONS=((window.BOOK||{}).lessons||[]).slice().sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+let BOOK_LESSONS=[];
 // 課本單字也進字庫，全站點字都查得到
-BOOK_LESSONS.forEach(b=>(b.vocab||[]).concat(b.vocab2||[]).forEach(t=>addGloss(t.w,{w:t.w,ipa:t.ipa,pos:t.pos,cn:t.cn,def:'',exEn:t.ex,exCn:t.exCn,src:'課本：'+b.titleCn})));
 /* 職場分頁收的課（稽核英文 au01…、品保新聞 qa01…、品保實務 qp01…、我的職場週記 my01…）：課本目錄、搜尋、「上次讀到」都不列；課文內頁仍用課本的 */
 const isWorkLesson=b=>/^(au|qa|qp|my)\d/.test(b.id||'');
 let bkOpen=null, bkQuery='', bkRevYM=null, mrChIdx=0, mrChShow=false;
@@ -6647,17 +6807,19 @@ window.mrChReveal=mrChReveal; window.mrChNext=mrChNext; window.mrChPick=mrChPick
    頁面只讀索引、不掃課本。三個入口共用同一份：課本每課「本課串聯複習」、單字卡「關聯」頁、每月挑戰的關聯題。
    展開後固定結構：快速差異 → 句型 → 1–2 個例句 → 查看來源（收合）。不重複音標／詞性／收藏／完整定義。
    一次只展開一組。看過的關聯記在 ST.relSeen[key]（只用來排序，不是熟練度）；不影響課本完成狀態。 */
-const REL_ITEMS=((window.REL||{}).items||[]).slice();
-const REL_BY={}; REL_ITEMS.forEach(o=>REL_BY[o.id]=o);
+let REL_ITEMS=[];
+let REL_BY={};
 const REL_TYPE={syn:'易混淆',rel:'相關概念',fam:'詞族',chain:'狀態演變',pat:'搭配詞',ant:'反義',flow:'情境'};
 const REL_TYPES=['syn','rel','fam','chain','pat','ant','flow'];
 const REL_SEP={syn:'↔',rel:'/',fam:'/',ant:'↔',chain:'→',flow:'→',pat:'→'};
 const REL_POS={'v.':'動詞','n.':'名詞','adj.':'形容詞','adv.':'副詞','phr.':'片語','v. phr.':'動詞片語','n. phr.':'名詞片語','phr. v.':'片語動詞'};
-(function(){
-  const R=window.REL; if(!R){ console.warn('[關聯] data-rel.js 未載入'); return; }
+function _logRelIndex(){
+  const R=window.REL; if(!R) return;
+  if(_logRelIndex._done) return;
+  _logRelIndex._done=true;
   const missing=BOOK_LESSONS.filter(b=>(R.lessons||[]).indexOf(b.id)<0).map(b=>b.id);
   console.info('[關聯] '+REL_ITEMS.length+' 組 · 建於 '+R.built+(missing.length?' · 尚未索引的課：'+missing.join(', ')+'（請跑 node tools/build-rel.js）':' · 全部課次已索引'));
-})();
+}
 function relForLesson(id){ return ((((window.REL||{}).byLesson||{})[id])||[]).map(k=>REL_BY[k]).filter(Boolean); }
 /* 例句裡「句子（❌）」：標記前面那句整句紅色刪除線 */
 function relExEn(en){ return esc(en).replace(/([^（）]+?)(（[❌✗✘×]）)/g,'<span class="wrong wl">$1</span>$2'); }
@@ -7968,11 +8130,50 @@ function bookHTML(b){
 /* ============================================================
    7.5 影片聽力（YouTube）
    ============================================================ */
-const LESSONS=((window.LISTEN||{}).notes||[])
-  .concat((window.LISTEN||{}).scenes||[])
-  .concat((window.LISTEN||{}).lessons||[]);
+let LESSONS=[];
+
+async function refreshDerivedData(){
+  const sig=[
+    ((window.NOTES||{}).articles||[]).length,
+    ((window.A2||{}).articles||[]).length,
+    ((window.READING)||[]).length,
+    ((window.DAILY||{}).articles||[]).length,
+    ((window.DAILY||{}).grammar||[]).length,
+    ((window.GRAMVIS)||[]).length,
+    ((window.GRAMMAR)||[]).length,
+    ((window.BOOK||{}).lessons||[]).length,
+    ((window.REL||{}).items||[]).length,
+    ((window.LISTEN||{}).lessons||[]).length,
+    ((window.LISTEN||{}).notes||[]).length
+  ].join(',');
+  if(sig===_derivedSig) return;
+  _derivedSig=sig;
+  NOTE_ARTS=_buildNoteArts();
+  A2_ARTS=(((window.A2||{}).articles)||[]).map(a=>Object.assign({},a,{kind:'orig',hi:(a.target||[]).map(t=>t.w)}));
+  A2_GRAM=(((window.A2||{}).grammar)||[]);
+  ORIG_ARTS=A2_ARTS.concat((window.READING||[]).map(a=>Object.assign({},a,{kind:'orig',hi:(a.target||[]).map(t=>t.w)})));
+  DAILY_ALL=((window.DAILY||{}).articles||[]).map(a=>Object.assign({},a,{kind:'daily',hi:(a.target||[]).map(t=>t.w)}));
+  DAILY_ARTS=DAILY_ALL.filter(a=>!a.date||a.date<=today()).sort((x,y)=>(y.date||'').localeCompare(x.date||''));
+  DAILY_GRAM=(((window.DAILY||{}).grammar)||[]).filter(g=>!g.date||g.date<=today()).sort((x,y)=>(y.date||'').localeCompare(x.date||''));
+  GRAM_VIS=(window.GRAMVIS||[]);
+  ALL_GRAM=GRAM_VIS.concat(DAILY_GRAM,A2_GRAM,(window.GRAMMAR||[]));
+  ALL_ARTS=DAILY_ARTS.concat(ORIG_ARTS,NOTE_ARTS);
+  VOCAB=_buildVocab();
+  BOOK_LESSONS=((window.BOOK||{}).lessons||[]).slice().sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+  REL_ITEMS=((window.REL||{}).items||[]).slice();
+  REL_BY={}; REL_ITEMS.forEach(o=>REL_BY[o.id]=o);
+  _logRelIndex();
+  LESSONS=((window.LISTEN||{}).notes||[]).concat((window.LISTEN||{}).scenes||[]).concat((window.LISTEN||{}).lessons||[]);
+  A2_ARTS.forEach(a=>(a.target||[]).forEach(t=>{ addGloss(t.w,{w:t.w,ipa:t.ipa,pos:t.pos,cn:t.cn,def:t.def,exEn:t.ex,exCn:t.exCn||'',src:'A2 閱讀：'+a.title}); }));
+  DAILY_ARTS.forEach(a=>(a.target||[]).forEach(t=>{ addGloss(t.w,{w:t.w,ipa:t.ipa,pos:t.pos,cn:t.cn,def:t.def,exEn:t.ex,exCn:t.exCn||'',src:'每日文章：'+a.title}); }));
+  BOOK_LESSONS.forEach(b=>(b.vocab||[]).concat(b.vocab2||[]).forEach(t=>{ addGloss(t.w,{w:t.w,ipa:t.ipa,pos:t.pos,cn:t.cn,def:'',exEn:t.ex,exCn:t.exCn,src:'課本：'+(b.titleCn||b.title)}); }));
+  LESSONS.forEach(l=>(l.pre||[]).forEach(t=>{ if(t&&t.w) addGloss(t.w,{w:t.w,ipa:t.ipa,pos:'',cn:t.cn,def:t.def,exEn:'',exCn:'',src:'聽力：'+l.title}); }));
+  _mergeGvplus();
+  _seedGlossFromLoadedData();
+  await yieldToMain();
+}
+
 // 聽力課的重點字也進字庫
-LESSONS.forEach(l=>(l.pre||[]).forEach(t=>addGloss(t.w,{w:t.w,ipa:t.ipa,pos:'',cn:t.cn,def:t.def,exEn:'',exCn:'',src:'聽力：'+l.title})));
 
 let lsOpen=null, ytPlayer=null, ytQ=[], loopA=null, loopB=null, loopTimer=null, curRate=1;
 
@@ -9219,13 +9420,16 @@ const resumeScroll=()=>{ if(RESUME && !RESUME.done && TAB==='book' && bkOpen){ R
 if(isMobileNav()){
   /* 手機：進站一律先到總導覽頁；30 分鐘內切 app 回來才還原原本的分區（導覽頁墊在 history 底下） */
   try{ history.replaceState({b2:'home'},''); }catch(e){}
-  go('home');
-  if(RESUME && RESUME.tab!=='home'){ go(RESUME.tab); requestAnimationFrame(resumeScroll); }
+  go('home').then(()=>{ if(RESUME && RESUME.tab!=='home'){ return go(RESUME.tab).then(()=>requestAnimationFrame(resumeScroll)); } });
 } else {
   document.body.dataset.tab=TAB;
-  if(RESUME && RESUME.tab!=='home'){ go(RESUME.tab); requestAnimationFrame(resumeScroll); } else RENDER.daily();
+  if(RESUME && RESUME.tab!=='home'){ go(RESUME.tab).then(()=>requestAnimationFrame(resumeScroll)); }
+  else go('daily');
 }
-cloudPull(()=>{ touchStreak(); updateStreak(); RENDER[TAB] && RENDER[TAB](); resumeScroll(); cloudSubscribe(); vidSubscribe(); rwShare(); });
+setThemeColor(isMobileNav()?'home':(RESUME&&RESUME.tab)||'daily');
+const _afterCloud=()=>{ touchStreak(); updateStreak(); RENDER[TAB] && RENDER[TAB](); resumeScroll(); cloudSubscribe(); vidSubscribe(); rwShare(); };
+const _bootFb=()=>loadFirebase().then(()=>{ if(typeof cloudPull==='function') cloudPull(_afterCloud); }).then(()=>loadTtsKey());
+if('requestIdleCallback' in window) requestIdleCallback(()=>_bootFb(),{timeout:2500}); else setTimeout(_bootFb,800);
 
 /* ============================================================
    課堂影片版（2026-09-27）
@@ -9868,7 +10072,7 @@ try{
   if(lineWord||lineLesson){
     setTimeout(()=>{
       try{
-        if(lineLesson && BOOK_LESSONS.some(x=>x.id===lineLesson)){ go('book'); bkGo(lineLesson); }
+        if(lineLesson){ ensureData('book').then(()=>{ if(BOOK_LESSONS.some(x=>x.id===lineLesson)){ go('book'); bkGo(lineLesson); } }); }
         if(lineWord) showGloss(lineWord);
       }catch(e){}
     },300);
@@ -10008,6 +10212,6 @@ window.b2Assistant={
   stop(){ttsStop();},busy(){return ttsBusy()&&!ttsPaused();}
 };
 </script>
-<script type="module" src="./assistant3d/index.js"></script>
+<button type="button" id="b2-asst-stub" aria-label="開啟 Mini果 英文助理" onclick="loadAssistant(true)"><span class="head" aria-hidden="true"></span></button>
 </body>
 </html>
