@@ -7877,10 +7877,14 @@ function bkFillBlanks(en,cn){
 function exWrong(s){
   return esc(s).replace(/([✗✘×]|\bX(?=\s))\s*((?:&#39;|&amp;|&quot;|[^（）()；])*)/g,'<span class="wrong wl">$1 $2</span>');
 }
+/* 例句英文裡「❌ 錯句 ✅ 正句」：❌ 到 ✅ 之前（或句尾）整段紅字＋紅刪除線 */
+function exEnWrong(h){
+  return h.replace(/❌\s*([\s\S]*?)(?=\s*✅|$)/g,'<span class="wrong wl">❌ $1</span>');
+}
 function bookHTML(b){
   const exRow=e=>'<div class="bkex"><div class="een">'
     +(e.tag?'<span class="bktag'+(e.tag==='非正式'?' inf':'')+'">'+exWrong(e.tag)+'</span> ':'')
-    +'<span class="sent" data-t="'+esc(e.en)+'" onclick="saySent(this)">'+bkHi(e.en,e.hi)+'</span> '+spk(e.en)+'</div>'
+    +'<span class="sent" data-t="'+esc(e.en)+'" onclick="saySent(this)">'+exEnWrong(bkHi(e.en,e.hi))+'</span> '+spk(e.en)+'</div>'
     +(e.cn?'<div class="ecn cnx">'+exWrong(e.cn)+'</div>':'')+'</div>';
   /* 中譯切換時重新 render：中文節點與第五欄真正加入／移除，而非保留空白欄。 */
   const vtable=list=>{
