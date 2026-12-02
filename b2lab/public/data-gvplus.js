@@ -32,6 +32,665 @@
    ⚠ 文字欄位一律寫純文字，不要寫 HTML 標籤（渲染時會被轉義顯示出來）。
    ============================================================ */
 window.GVPLUS = {
+/* ---------- 2026-12-02 每日文法（can, could and (be) able to／could (do) and could have (done)） ---------- */
+"dg20261202a2": {
+  "vis": true,
+  "oneLine": "can 自己從不變形，變形的工作全部交給後面那個原形動詞——而它連第三人稱的 s 都不用加。",
+  "map": {
+    "when": "講現在做得到或做不到的事，或是要客氣地請人幫個忙",
+    "why": "英文的能力不靠動詞變化，而是在動詞前面放一個助動詞，所以後面那個動詞反而最乾淨",
+    "form": "主詞 + can + 原形動詞　|　否定 can't　|　問句 Can + 主詞"
+  },
+  "visual": {
+    "type": "chain",
+    "cap": "四塊從左到右拼起來就是一個句子：主詞 → can → 原形動詞 → 其他字。藍色是主詞，紫色的 can 是唯一不變形的那一塊，橘色是動詞、綠色是補充的字。語法重點：第三人稱的 s 和 to 都不會出現在 can 後面，否定與問句只動 can 這一塊。",
+    "links": [
+      {
+        "t": "主詞",
+        "c": "I / She / They",
+        "role": "subj"
+      },
+      {
+        "t": "can",
+        "c": "永遠不變形",
+        "role": "glue"
+      },
+      {
+        "t": "原形動詞",
+        "c": "cook / pay / move",
+        "role": "verb"
+      },
+      {
+        "t": "其他字",
+        "c": "rice / the rent",
+        "role": "obj"
+      }
+    ],
+    "eg": {
+      "en": "She can pay the rent on Friday.",
+      "cn": "她星期五可以付房租。"
+    },
+    "variants": [
+      {
+        "k": "否定",
+        "en": "She can't pay the rent this week.",
+        "cn": "她這個星期付不出房租。"
+      },
+      {
+        "k": "問句",
+        "en": "Can she pay the rent on Friday?",
+        "cn": "她星期五可以付房租嗎？"
+      },
+      {
+        "k": "客氣的請求",
+        "en": "Could you pay the rent before Friday?",
+        "cn": "可以請你星期五以前付房租嗎？"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "home",
+      "icon": "house",
+      "title": "What the room allows",
+      "titleCn": "這個房間准你做什麼",
+      "ask": "為什麼 can 後面的動詞不加 s？",
+      "en": "My room can hold one bed and one small desk.",
+      "cn": "我的房間放得下一張床和一張小桌子。",
+      "why": "因為第三人稱的 s 在一個句子裡只能出現一次，而且只能長在第一個動詞上。這裡的第一個動詞是 can，s 的位置已經被它佔住了，所以後面的 hold 保持原形。看到自己寫出 can holds，就知道是把中文的語感直接搬過來了。"
+    },
+    {
+      "key": "ask",
+      "icon": "bubble",
+      "title": "Could you softens it",
+      "titleCn": "Could you 把語氣放軟",
+      "ask": "Could you 是在講過去嗎？",
+      "en": "Could you look at the water heater tomorrow?",
+      "cn": "你明天可以看一下熱水器嗎？",
+      "why": "不是。這裡的 could 跟過去完全無關，它唯一的工作是把語氣放軟，講的事情是明天。判斷方法很簡單：句子裡有 tomorrow、this weekend 這種未來的時間，就不可能是在回憶過去。對房東、店員這種不太熟的人，用 Could you 比 Can you 安全。"
+    },
+    {
+      "key": "no",
+      "icon": "cross",
+      "title": "Cannot is not unwilling",
+      "titleCn": "做不到不等於不想做",
+      "ask": "為什麼不能用 can't 表示不想做？",
+      "en": "I can't hang the clothes in here.",
+      "cn": "我沒辦法在這裡晾衣服。",
+      "why": "因為 can't 只負責「能力或條件不允許」。中文的「我不能」兩種意思都可以，英文聽到 can't 會直接理解成你辦不到，於是對方會開始幫你想辦法。真正想表達不願意，要用 I don't want to，或更客氣的 I'd rather not。"
+    },
+    {
+      "key": "key",
+      "icon": "key",
+      "title": "One can per sentence",
+      "titleCn": "一句話只需要一個 can",
+      "ask": "問句為什麼不用 do？",
+      "en": "Can your landlord give us a second key?",
+      "cn": "你的房東可以再給我們一支鑰匙嗎？",
+      "why": "因為 can 本身就是助動詞，問句只要把它搬到主詞前面就成立了。do 是給沒有助動詞的句子用的幫手，句子裡已經有 can，再叫 do 來就變成兩個助動詞並排。同樣的道理，否定寫 can't，不會寫成 don't can。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "你剛搬進一個小房間，要跟房東講清楚哪些事做得到、哪些做不到。"
+    },
+    {
+      "label": "先決定肯定還是否定",
+      "text": "做得到用 can，做不到用 can't；想不想做是另一件事，要用 don't want to。"
+    },
+    {
+      "label": "把動詞改回原形",
+      "text": "can 後面不加 s、不加 to、不加 ing，cook、pay、move 原形放上去就好。"
+    },
+    {
+      "label": "要問人就把 can 搬到前面",
+      "text": "Can you…？不用 do；想客氣一點就把 Can 換成 Could。"
+    },
+    {
+      "label": "最後數一次助動詞",
+      "text": "一句話只留一個 can。看到 do you can、am can、can to，直接刪掉多的那個字。"
+    }
+  ],
+  "comparison": {
+    "title": "Can you…?（一般）　vs　Could you…?（客氣）",
+    "left": {
+      "tag": "CAN YOU",
+      "tagCn": "朋友、同事",
+      "icon": "person",
+      "head": "a normal request",
+      "headCn": "一般的請求",
+      "en": "Can you help me move the desk?",
+      "cn": "你可以幫我搬一下桌子嗎？",
+      "pts": [
+        "語氣中性",
+        "熟人之間最自然",
+        "後面接原形動詞"
+      ]
+    },
+    "right": {
+      "tag": "COULD YOU",
+      "tagCn": "房東、店員、長輩",
+      "icon": "check",
+      "head": "a polite request",
+      "headCn": "客氣的請求",
+      "en": "Could you help me with the deposit form?",
+      "cn": "可以請你幫我看一下押金的表格嗎？",
+      "pts": [
+        "語氣最軟",
+        "跟過去無關",
+        "形狀跟 can 一模一樣"
+      ]
+    },
+    "note": "判斷口訣：對方跟你有多熟？越不熟就把 Can 換成 Could，動詞一個字都不用改。"
+  },
+  "quizMore": [
+    {
+      "q": "They ___ park the scooter inside. The gate is too narrow.",
+      "opts": [
+        "can't",
+        "don't can",
+        "can not to",
+        "aren't can"
+      ],
+      "ans": 0,
+      "expl": "門太窄是條件不允許，用 can't 加原形 park。第二個和第四個多叫了助動詞，第三個又多了一個 to。"
+    },
+    {
+      "q": "___ I leave the boxes by the stairs tonight?",
+      "opts": [
+        "Can",
+        "Do I can",
+        "Am I can",
+        "Can to"
+      ],
+      "ans": 0,
+      "expl": "問可不可以，直接把 Can 放到主詞前面。句子裡已經有助動詞 can，不需要 do 或 be 動詞，後面也不加 to。"
+    }
+  ]
+},
+"dg20261202b1": {
+  "vis": true,
+  "oneLine": "過去的能力有兩種寫法，差別不在時間，在有沒有交代結果——證照寫 could，收據寫 was able to。",
+  "map": {
+    "when": "要講過去做得到或做不到的事，特別是要讓對方知道「那一次到底成功了沒有」",
+    "why": "英文把「具備能力」和「真的辦到」當成兩件事，中文的「可以」把它們合在一起了",
+    "form": "一段時間 could　|　某一次成功 was / were able to　|　費了勁 managed to"
+  },
+  "visual": {
+    "type": "shift",
+    "cap": "左邊是現在的說法，右邊是把同一句推回過去以後的樣子。前兩列是單純換形狀，第三列是這一課的重點：同一個現在式句子，推回過去會分岔成兩條路，要看你想不想交代結果。語法重點：could 和 was able to 的差別只出現在肯定句，否定句兩個都可以。",
+    "rows": [
+      {
+        "a": "I can read a lease.",
+        "b": "I could read a lease.",
+        "nt": "一段時間的本事，形狀直接換"
+      },
+      {
+        "a": "I can't reach the agent.",
+        "b": "I couldn't reach the agent.",
+        "nt": "否定句不用分，wasn't able to 也通"
+      },
+      {
+        "a": "I can get the price down today.",
+        "b": "I was able to get the price down.",
+        "nt": "講那一次的結果，就不能用 could"
+      },
+      {
+        "a": "I can hear the pipes at night.",
+        "b": "I could hear the pipes at night.",
+        "nt": "感官動詞是例外，單次也留 could"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "licence",
+      "icon": "star",
+      "title": "Could is a licence",
+      "titleCn": "could 是一張證照",
+      "ask": "為什麼 could 不能用來報告結果？",
+      "en": "In her first year she could handle the whole night shift.",
+      "cn": "第一年她就有辦法顧完整個夜班。",
+      "why": "因為 could 描述的是一段時間裡持續存在的能力，它本來就不包含「某一次發生了什麼」。句子說完，對方知道她有這個本事，但不知道她哪一天真的做了、做得怎麼樣。要讓結果出現，就得換成鎖定一次事件的 was able to。"
+    },
+    {
+      "key": "receipt",
+      "icon": "check",
+      "title": "Was able to is a receipt",
+      "titleCn": "was able to 是一張收據",
+      "ask": "什麼樣的句子一定要用 was able to？",
+      "en": "On the second visit we were able to sign the papers.",
+      "cn": "第二次去的時候我們就把約簽了。",
+      "why": "句子裡有 on the second visit、last Friday、after two tries 這種鎖定單次的字眼，而且你要報告成功，就一定用 was able to。這種句子在工作上最常出現：客戶要的不是你有沒有能力，而是那一天到底結了沒有。"
+    },
+    {
+      "key": "effort",
+      "icon": "balance",
+      "title": "Managed to adds the effort",
+      "titleCn": "managed to 把力氣也說出來",
+      "ask": "想讓人知道這件事很勉強，可以換哪個字？",
+      "en": "She managed to borrow the money from two relatives.",
+      "cn": "她好不容易跟兩個親戚借到了錢。",
+      "why": "managed to 的意思跟 was able to 幾乎一樣，但多了一層「費了勁才做到」。如果後面還要補一句代價，例如跑了兩趟、問了三個人，用 managed to 整段語氣才一致。單純報告結果、不想渲染過程，就留 was able to。"
+    },
+    {
+      "key": "future",
+      "icon": "money",
+      "title": "Can has empty slots",
+      "titleCn": "can 有空著的格子",
+      "ask": "為什麼未來不能寫 will can？",
+      "en": "After this bonus we will be able to clear the loan.",
+      "cn": "這筆獎金進來以後我們就可以把貸款清掉。",
+      "why": "因為 can 是助動詞，它沒有不定詞也沒有過去分詞，不能跟 will、have、to 連用。英文只好找一個一般動詞的形狀來頂，那就是 be able to。看到 can 前面需要另一個助動詞，直接換字，不要硬寫 will can 或 have could。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "你要在信裡交代上個月找房子的進度。"
+    },
+    {
+      "label": "先看是肯定還是否定",
+      "text": "否定句不用分，couldn't 和 wasn't able to 都可以，直接寫。"
+    },
+    {
+      "label": "肯定句再看一次還是一段",
+      "text": "一段時間的本事用 could；句子裡有 last Friday、after two tries 這種單次字眼就用 was able to。"
+    },
+    {
+      "label": "想不想講代價",
+      "text": "過程很辛苦、你想讓對方感覺到，就把 was able to 換成 managed to。"
+    },
+    {
+      "label": "最後檢查時態格子",
+      "text": "句子需要未來、完成式或不定詞嗎？需要的話 can 和 could 都進不去，只能用 be able to。"
+    }
+  ],
+  "comparison": {
+    "title": "could（一段時間的本事）　vs　was able to（那一次的結果）",
+    "left": {
+      "tag": "COULD",
+      "tagCn": "證照",
+      "icon": "book",
+      "head": "a standing ability",
+      "headCn": "那段時間具備的能力",
+      "en": "Back then he could fix any old air conditioner.",
+      "cn": "那時候他什麼舊冷氣都修得好。",
+      "pts": [
+        "描述一整段時間",
+        "沒有交代結果",
+        "感官動詞也用這個"
+      ]
+    },
+    "right": {
+      "tag": "WAS ABLE TO",
+      "tagCn": "收據",
+      "icon": "pin",
+      "head": "one occasion, one result",
+      "headCn": "某一次，而且成功了",
+      "en": "Last Thursday he was able to cool the whole flat again.",
+      "cn": "上星期四他終於又讓整間屋子涼下來了。",
+      "pts": [
+        "鎖定一次事件",
+        "結果真的出來了",
+        "最好附一個時間或數量"
+      ]
+    },
+    "note": "判斷口訣：你在講「他有這個本事」，還是「那一次他真的做到」？講結果就換 was able to。"
+  },
+  "quizMore": [
+    {
+      "q": "I want ___ pay the deposit myself next time.",
+      "opts": [
+        "to be able to",
+        "to can",
+        "can",
+        "being able"
+      ],
+      "ans": 0,
+      "expl": "want 後面要接不定詞，而 can 沒有不定詞形，所以只能用 to be able to。to can 這個形狀不存在；can 接不上 want；being able 少了 to。"
+    },
+    {
+      "q": "After three visits, they ___ persuade the owner to repaint the walls.",
+      "opts": [
+        "were able to",
+        "could",
+        "can",
+        "will be able to"
+      ],
+      "ans": 0,
+      "expl": "After three visits 鎖定一次事件，而且結果出來了，肯定句用 were able to。could 只講本事；can 是現在；will be able to 是未來。"
+    }
+  ]
+},
+"dg20261202b1p": {
+  "vis": true,
+  "oneLine": "決定時間的不是 could，是它後面那一塊——接原形動詞就往前看，接 have 加過去分詞就往回看。",
+  "map": {
+    "when": "要講一件可能做的事，或回頭說一件本來辦得到卻沒發生的事",
+    "why": "英文把「還能做」和「當時沒做」用同一個助動詞表達，靠後面的形狀分時間",
+    "form": "could + 原形＝現在／未來　|　could have + 過去分詞＝沒發生的過去"
+  },
+  "visual": {
+    "type": "timeline",
+    "nowAt": 50,
+    "cap": "橘色虛線是「現在」。第一列的方塊落在現在的右邊，所以 could ask 看的是還沒做的事；第二列落在左邊，could have asked 回頭指一件沒發生的過去；第三列是一個被劃掉的時間點，couldn't have moved 說的是當時根本不可能。語法重點：同一個 could，時間完全由後面那一塊決定。",
+    "rows": [
+      {
+        "kind": "range",
+        "from": 52,
+        "to": 94,
+        "label": "could + 原形",
+        "tone": "accent",
+        "sub": "We could ask the owner for a discount next week.",
+        "subCn": "我們下星期可以去跟屋主問問折扣。（還沒問）"
+      },
+      {
+        "kind": "range",
+        "from": 8,
+        "to": 44,
+        "label": "could have + 過去分詞",
+        "tone": "ink",
+        "sub": "We could have asked for a discount last month.",
+        "subCn": "上個月我們本來可以問折扣的。（結果沒問）"
+      },
+      {
+        "kind": "point",
+        "at": 22,
+        "label": "couldn't have + 過去分詞",
+        "tone": "ink",
+        "sub": "They couldn't have moved in before the paint dried.",
+        "subCn": "油漆乾之前他們不可能搬進去。（當時不可能）"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "ahead",
+      "icon": "arrow",
+      "title": "No have, look forward",
+      "titleCn": "沒有 have 就往前看",
+      "ask": "為什麼 could call 不是過去？",
+      "en": "You could call the management office before five.",
+      "cn": "你可以在五點以前打給管理室。",
+      "why": "因為 could 後面直接接原形動詞的時候，它表達的是一種還開著的選項，時間自然落在現在或未來。這一句是建議，對方還沒打。真正把 could 拉回過去的是 have 加過去分詞；只要句子裡看不到 have，就不要往回想。"
+    },
+    {
+      "key": "missed",
+      "icon": "cross",
+      "title": "Have means it never happened",
+      "titleCn": "有 have 就表示沒發生",
+      "ask": "為什麼 could have 一定暗示沒做到？",
+      "en": "They could have split the deposit over two months.",
+      "cn": "他們本來可以把押金分兩個月付。",
+      "why": "因為這個形狀的工作就是把一個沒有被選走的選項拿出來給人看。英文使用者聽到 could have split，不必再問結果，直接理解成「實際上沒有分期」。要說真的做到了，就得改成 was able to split 或 split 的過去式。"
+    },
+    {
+      "key": "impossible",
+      "icon": "cycle",
+      "title": "Couldn't have rules it out",
+      "titleCn": "couldn't have 把可能性關掉",
+      "ask": "couldn't have 跟 couldn't 差在哪？",
+      "en": "She couldn't have signed the lease that morning.",
+      "cn": "那天早上她不可能簽那份租約。",
+      "why": "couldn't 只是說過去做不到，語氣平；couldn't have 加過去分詞是在推理，等於「依照我們知道的條件，這件事不可能發生」。前面通常有一個理由，例如她還在飛機上、文件還沒印好。它是推論的結論，不是單純的能力描述。"
+    },
+    {
+      "key": "guess",
+      "icon": "calendar",
+      "title": "It can also be a guess",
+      "titleCn": "它也可以是在猜",
+      "ask": "could have 什麼時候不是「本來可以」？",
+      "en": "The agent could have mailed the contract already.",
+      "cn": "仲介說不定已經把合約寄出去了。",
+      "why": "在推測句裡，could have 加過去分詞表示「說不定真的發生了」，結果反而是可能肯定的。分辨方法看語境：句子是在猜一件已經發生的事，而且常常配 already、maybe、Where 這類字，就是推測；句子是在比較兩個選項、後面接 but，就是「本來可以」。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "你在跟同事檢討上個月找房子的過程，也在排下星期要做的事。"
+    },
+    {
+      "label": "先找 have",
+      "text": "句子裡有 have 加過去分詞嗎？有就是回頭看過去，沒有就是現在或未來。"
+    },
+    {
+      "label": "確認時間詞對不對",
+      "text": "tomorrow、next week 只能配 could 加原形；last month、that day 配 could have 加過去分詞。"
+    },
+    {
+      "label": "再決定語氣",
+      "text": "要提醒機會錯過了用 could have；要給建議就用 could 加原形，它比 should 軟得多。"
+    },
+    {
+      "label": "最後看是不是在推測",
+      "text": "如果你其實是在猜一件已經發生的事，could have 的結果就不一定是否定的，讀者要靠 already、Where 這些線索。"
+    }
+  ],
+  "comparison": {
+    "title": "could + 原形（還能做）　vs　could have + 過去分詞（沒做）",
+    "left": {
+      "tag": "COULD DO",
+      "tagCn": "選項還開著",
+      "icon": "link",
+      "head": "an option still open",
+      "headCn": "現在或未來的可能",
+      "en": "We could move the furniture on Saturday instead.",
+      "cn": "我們可以改成星期六搬家具。",
+      "pts": [
+        "時間在現在或未來",
+        "常常是建議",
+        "後面接原形動詞"
+      ]
+    },
+    "right": {
+      "tag": "COULD HAVE DONE",
+      "tagCn": "選項已經關了",
+      "icon": "eye",
+      "head": "an option already closed",
+      "headCn": "本來辦得到，沒發生",
+      "en": "We could have moved the furniture before the rain started.",
+      "cn": "下雨之前我們本來可以把家具搬完。",
+      "pts": [
+        "時間在過去",
+        "結果通常是否定的",
+        "常常接 but 補原因"
+      ]
+    },
+    "note": "判斷口訣：先找 have。有 have 就是回頭看一件沒發生的事，沒有 have 就是往前看一個還開著的選項。"
+  },
+  "quizMore": [
+    {
+      "q": "The lift was broken all day, so the movers ___ the sofa to the sixth floor.",
+      "opts": [
+        "couldn't have carried",
+        "could carry",
+        "could have carried",
+        "couldn't carry it have"
+      ],
+      "ans": 0,
+      "expl": "電梯整天壞著是理由，結論是當時不可能，用 couldn't have carried。could carry 和 could have carried 都說成辦得到；最後一個形狀不存在。"
+    },
+    {
+      "q": "There are two free slots on Thursday, so you ___ the inspection then.",
+      "opts": [
+        "could schedule",
+        "could have scheduled",
+        "couldn't have scheduled",
+        "could have schedule"
+      ],
+      "ans": 0,
+      "expl": "There are two free slots 是現在的狀況，事情還沒安排，用 could 加原形 schedule。第二個和第三個都把時間推回過去；第四個的 have 後面要用過去分詞。"
+    }
+  ]
+},
+"dg20261202b2": {
+  "vis": true,
+  "oneLine": "could have done 的形狀固定，語氣卻可以從「說不定」一路調到「你本來就該」——調的是主詞和旁邊那幾個字。",
+  "map": {
+    "when": "要回頭評論一件沒發生的事，而你還想控制語氣的強弱",
+    "why": "英文把批評的強度放在助動詞的選擇上，中文則靠語助詞和稱呼，所以直譯容易衝太高",
+    "form": "might have（最弱）｜could have（中等）｜should have（最強）"
+  },
+  "visual": {
+    "type": "scale",
+    "lo": "只是推測",
+    "hi": "明確究責",
+    "cap": "同一件事可以用四種強度說出來，左邊幾乎沒有評價，右邊已經在追責任。中間那一格是這一課的工作區：could have 既講出了被錯過的選項，又還沒把責任放到某個人頭上。語法重點：形狀只有 modal + have + 過去分詞，調語氣靠換 modal 和換主詞。",
+    "stops": [
+      {
+        "at": 12,
+        "label": "might have",
+        "labelCn": "可能，沒有評價",
+        "en": "The office might have lost the application.",
+        "cn": "那個單位可能把申請件弄丟了。"
+      },
+      {
+        "at": 40,
+        "label": "could have + 制度當主詞",
+        "labelCn": "指出機會，不指人",
+        "en": "The system could have flagged the missing page.",
+        "cn": "系統本來可以標出少掉的那一頁。"
+      },
+      {
+        "at": 66,
+        "label": "could have + 人當主詞",
+        "labelCn": "委婉批評",
+        "en": "You could have mentioned the extra fee on the phone.",
+        "cn": "電話上你本來可以提一下那筆額外費用。"
+      },
+      {
+        "at": 92,
+        "label": "should have",
+        "labelCn": "明確究責",
+        "en": "You should have disclosed the fee before we signed.",
+        "cn": "我們簽約之前你就該把那筆費用說清楚。"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "regret",
+      "icon": "eye",
+      "title": "Regret when the subject is I",
+      "titleCn": "主詞是我就變成惋惜",
+      "ask": "為什麼同一個形狀換主詞語氣就不一樣？",
+      "en": "I could have put that money into the repair fund.",
+      "cn": "那筆錢我本來可以放進修繕基金。",
+      "why": "因為 could have 只負責指出「這個選項存在過、而沒有被選」，至於這是遺憾還是指責，由主詞決定。主詞是我，被評論的人就是自己，讀起來自然是惋惜；主詞是對方或某個單位，同樣的句子就變成在指出別人錯過了什麼。寫信時刻意把主詞換成 we，可以把責任分攤掉。"
+    },
+    {
+      "key": "soft",
+      "icon": "flag",
+      "title": "Blame the form, not the clerk",
+      "titleCn": "罵表格，不要罵承辦人",
+      "ask": "怎麼批評一個流程而不傷到人？",
+      "en": "The checklist could have asked for the meter reading.",
+      "cn": "那張檢查表本來可以要求填電表度數。",
+      "why": "把主詞從人換成文件、系統、流程，批評的對象就從某個同事變成設計本身。英文的正式寫作很常這樣處理，因為它讓對方可以同意你而不必認錯。注意動詞還是照原本的邏輯選：表格不會自己問，但英文接受這種擬人化的主詞。"
+    },
+    {
+      "key": "guess",
+      "icon": "book",
+      "title": "By now turns it into a guess",
+      "titleCn": "by now 把它變成推測",
+      "ask": "怎麼看出 could have 是在猜？",
+      "en": "The valuer could have sent the report by now.",
+      "cn": "估價師說不定已經把報告寄來了。",
+      "why": "看旁邊的字。by now、already、maybe 或問句形式都把句子推向推測，這時候結果反而可能是肯定的。如果句子後面接 but 加一個障礙，或者前面有一個對照的選項，那就是「本來可以、卻沒有」。同一個形狀，靠語境分流。"
+    },
+    {
+      "key": "limit",
+      "icon": "link",
+      "title": "Do not stack the forms",
+      "titleCn": "不要把形狀疊起來",
+      "ask": "為什麼不寫 could have been able to？",
+      "en": "She could have renegotiated the whole contract.",
+      "cn": "她本來可以把整份合約重談一次。",
+      "why": "因為 could have 本身就含有「辦得到」的意思，再加 been able to 是把同一層意思說兩次，句子變長卻沒有多出資訊。只有在要強調「本來有機會取得某種資格」的罕見情況下才會疊，一般寫作直接用 could have 加過去分詞最乾淨。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "你要在信裡指出合約裡的一個條款沒有被提前告知。"
+    },
+    {
+      "label": "先決定強度",
+      "text": "只想點出來用 could have；真的要追責任才用 should have；完全不想評價就用 might have。"
+    },
+    {
+      "label": "再決定主詞",
+      "text": "主詞寫成條款、表格、系統，批評就落在設計上；寫成 you，對方會覺得被指名。"
+    },
+    {
+      "label": "補上障礙",
+      "text": "後面接 but 把當時的限制講出來，語氣從抱怨變成分析，對方比較容易接受。"
+    },
+    {
+      "label": "最後檢查時間與形狀",
+      "text": "句子裡有未來的時間詞就不能用 have 加過去分詞；have 後面也不要誤寫成原形動詞。"
+    }
+  ],
+  "comparison": {
+    "title": "could have done（指出選項）　vs　should have done（追究義務）",
+    "left": {
+      "tag": "COULD HAVE",
+      "tagCn": "機會存在過",
+      "icon": "balance",
+      "head": "an option that existed",
+      "headCn": "本來辦得到，沒發生",
+      "en": "The agent could have warned us about the management fee.",
+      "cn": "仲介本來可以先告訴我們管理費這件事。",
+      "pts": [
+        "責任落在情況上",
+        "對方還能笑著回應",
+        "適合維持合作關係"
+      ]
+    },
+    "right": {
+      "tag": "SHOULD HAVE",
+      "tagCn": "義務沒履行",
+      "icon": "pin",
+      "head": "a duty that was not met",
+      "headCn": "本來就該做，卻沒做",
+      "en": "The agent should have disclosed the management fee in writing.",
+      "cn": "仲介本來就該用書面把管理費揭露清楚。",
+      "pts": [
+        "責任落在人身上",
+        "語氣是正式的指責",
+        "通常用在要留紀錄的時候"
+      ]
+    },
+    "note": "判斷口訣：你只是想說「其實可以」，還是要說「本來就該」？前者用 could have，後者才升級成 should have。"
+  },
+  "quizMore": [
+    {
+      "q": "The deadline passed on Monday, so we ___ anything after that.",
+      "opts": [
+        "couldn't have changed",
+        "could change",
+        "could have change",
+        "should change"
+      ],
+      "ans": 0,
+      "expl": "期限已經過了，結論是當時不可能再改，用 couldn't have changed。could change 看向現在；第三個的 have 後面要接過去分詞；should change 變成在講義務。"
+    },
+    {
+      "q": "Which sentence puts the least blame on an individual?",
+      "opts": [
+        "The notice could have listed the fee.",
+        "You could have listed the fee.",
+        "You should have listed the fee.",
+        "You were required to list the fee."
+      ],
+      "ans": 0,
+      "expl": "主詞是 the notice，批評落在文件的設計上，不針對任何人。第二句主詞換成 you 就開始指名；第三句和第四句都把義務寫進句子，語氣最重。"
+    }
+  ]
+},
 /* ---------- 2026-11-25 每日文法（時間與條件子句／can, could and (be) able to） ---------- */
 "dg20261125a2": {
   "vis": true,

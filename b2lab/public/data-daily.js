@@ -7,6 +7,808 @@
 window.DAILY = {
 
 articles:[
+/* ---------- 2026-12-02 每日文章（金錢與居住：能力三件組與 could have done） ---------- */
+{
+  "id": "d20261202a2",
+  "date": "2026-12-02",
+  "level": "A2",
+  "topic": "居家",
+  "words": 86,
+  "kind": "orig",
+  "title": "The Small Room by the Market",
+  "titleCn": "市場旁邊的小房間",
+  "focus": "can 和 can't 講現在做得到、做不到的事；要客氣地請別人幫忙時，開頭用 Could you（後面一律接原形動詞）",
+  "upFrom": "A2",
+  "upTo": "B1",
+  "intro": "Tom搬到一個比較便宜的小房間。這一篇請盯住 can、can't 和 Could you 三個形狀。三個後面接的動詞都是原形：can cook、can't put、Could you change，不會變成 cooks、to put、changing。另外注意 can't 是「現在做不到」，跟「不想做」沒有關係。",
+  "spoken": [
+    {
+      "en": "There is a tiny kitchen, so he can cook rice at home.",
+      "cn": "有一個很小的廚房，所以他可以在家煮飯。"
+    },
+    {
+      "en": "He can't put his bike inside.",
+      "cn": "他沒辦法把腳踏車放進去。"
+    },
+    {
+      "en": "Could you change the lamp?",
+      "cn": "你可以換一下燈嗎？"
+    },
+    {
+      "en": "Now Tom can read at his desk at night.",
+      "cn": "現在Tom晚上可以在書桌前看書了。"
+    }
+  ],
+  "paras": [
+    {
+      "en": "Tom needs a cheaper room. He finds one near the morning market. The rent is six thousand dollars a month.",
+      "cn": "Tom需要一間比較便宜的房間。他在早市附近找到一間。房租是一個月六千元。"
+    },
+    {
+      "en": "The room is small. There is a tiny kitchen, so he can cook rice at home. He can't put his bike inside.",
+      "cn": "房間很小。有一個很小的廚房，所以他可以在家煮飯。他沒辦法把腳踏車放進去。"
+    },
+    {
+      "en": "One lamp does not work. Tom calls the landlord, Mr. Kuo. He asks him, \"Could you change the lamp?\"",
+      "cn": "有一盞燈不會亮。Tom打電話給房東郭先生。他問他：「你可以換一下燈嗎？」"
+    },
+    {
+      "en": "Mr. Kuo comes on Sunday with a new lamp. Now Tom can read at his desk at night. He can also save money every month.",
+      "cn": "郭先生星期天帶了一盞新燈過來。現在Tom晚上可以在書桌前看書了。他每個月也可以存下一點錢。"
+    }
+  ],
+  "target": [
+    {
+      "w": "rent",
+      "ipa": "/rent/",
+      "pos": "n.",
+      "cn": "房租",
+      "def": "The money you pay every month to live in a place.",
+      "ex": "My sister pays the rent on the first day of the month.",
+      "exCn": "我姐姐每個月一號繳房租。"
+    },
+    {
+      "w": "landlord",
+      "ipa": "/ˈlændˌlɔːrd/",
+      "pos": "n.",
+      "cn": "房東",
+      "def": "The person who owns the place you live in.",
+      "ex": "Our landlord lives on the top floor of the building.",
+      "exCn": "我們的房東住在這棟樓的頂樓。"
+    },
+    {
+      "w": "kitchen",
+      "ipa": "/ˈkɪtʃɪn/",
+      "pos": "n.",
+      "cn": "廚房",
+      "def": "The room where you cook food.",
+      "ex": "She washes the cups in the kitchen after dinner.",
+      "exCn": "她晚餐後在廚房洗杯子。"
+    },
+    {
+      "w": "lamp",
+      "ipa": "/læmp/",
+      "pos": "n.",
+      "cn": "燈",
+      "def": "A thing that makes light in a room.",
+      "ex": "The lamp above the stairs is very bright.",
+      "exCn": "樓梯上面那盞燈很亮。"
+    },
+    {
+      "w": "save",
+      "ipa": "/seɪv/",
+      "pos": "v.",
+      "cn": "存（錢）",
+      "def": "To keep money and not spend it.",
+      "ex": "I want to save two thousand dollars before April.",
+      "exCn": "我想在四月以前存下兩千元。"
+    },
+    {
+      "w": "market",
+      "ipa": "/ˈmɑːrkɪt/",
+      "pos": "n.",
+      "cn": "市場",
+      "def": "A place with many small shops that sell food.",
+      "ex": "We buy fish and green onions at the market.",
+      "exCn": "我們在市場買魚和青蔥。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "How much is the rent?",
+      "qCn": "房租是多少？",
+      "opts": [
+        "A. Six hundred dollars a month",
+        "B. Six thousand dollars a month",
+        "C. Six thousand dollars a week",
+        "D. Sixteen thousand dollars a month"
+      ],
+      "optsCn": [
+        "A. 一個月六百元",
+        "B. 一個月六千元",
+        "C. 一個星期六千元",
+        "D. 一個月一萬六千元"
+      ],
+      "ans": 1,
+      "expl": "The rent is six thousand dollars a month.——第一段最後一句就寫了金額和期間。注意是「一個月」，不是一個星期。"
+    },
+    {
+      "q": "What does Mr. Kuo bring on Sunday?",
+      "qCn": "郭先生星期天帶了什麼來？",
+      "opts": [
+        "A. A new lamp",
+        "B. A new bike",
+        "C. A bag of rice",
+        "D. A small table"
+      ],
+      "optsCn": [
+        "A. 一盞新燈",
+        "B. 一台新腳踏車",
+        "C. 一袋米",
+        "D. 一張小桌子"
+      ],
+      "ans": 0,
+      "expl": "Mr. Kuo comes on Sunday with a new lamp.——第四段第一句。腳踏車是Tom自己的，而且放不進房間。"
+    },
+    {
+      "q": "Tom asks his landlord, \"___ you change the lamp?\"",
+      "qCn": "Tom問房東：「你可以換一下燈嗎？」",
+      "opts": [
+        "A. Could",
+        "B. Can to",
+        "C. Could to",
+        "D. Are able"
+      ],
+      "ans": 0,
+      "expl": "客氣地請人幫忙，開頭用 Could you 加原形動詞 change，中間不加 to。B 和 C 都多了一個 to；D 的 Are able 少了 to，而且不會放在句首這樣用。"
+    }
+  ],
+  "upgrade": [
+    {
+      "b1": "I can cook here. The kitchen is small.",
+      "b2": "I can cook here because the kitchen has a gas ring.",
+      "note": "A2 常寫成兩個短句，讀者得自己猜兩句的關係。用 because 把原因掛上去，一句話就同時交代了「做得到」和「為什麼做得到」。can 的位置和形狀完全不用改，只是句子長大了。",
+      "b1Cn": "我可以在這裡煮飯。廚房很小。",
+      "b2Cn": "我可以在這裡煮飯，因為廚房有一個瓦斯爐。"
+    },
+    {
+      "b1": "Please change the lamp.",
+      "b2": "Could you change the lamp when you have time?",
+      "note": "Please 加原形動詞是命令句，對房東講會太直接。Could you 把命令變成問句，再加一個 when you have time，對方就有空間說「這週末再去」。語氣的禮貌度是 A2 升 B1 最先要學的東西。",
+      "b1Cn": "請換一下燈。",
+      "b2Cn": "你有空的時候可以換一下燈嗎？"
+    }
+  ]
+},
+{
+  "id": "d20261202b1",
+  "date": "2026-12-02",
+  "level": "B1",
+  "topic": "金錢與居住",
+  "words": 134,
+  "kind": "orig",
+  "title": "The Rent Anita Talked Down",
+  "titleCn": "Anita 談下來的房租",
+  "focus": "could 和 couldn't 講過去「一段時間都做得到／做不到」；某一次真的辦到了，肯定句要用 was able to",
+  "upFrom": "B1",
+  "upTo": "B1+",
+  "intro": "Anita在越南租屋，為了通勤費找了半年。這一篇請分開看兩種過去：could not find 是「那整段時間都找不到」，was able to get 是「那一次真的談成了」。中文兩個都翻成「可以」或「沒辦法」，所以要靠英文的字形記住差別：講結果就用 was able to。另外注意 smaller、noisier 這些比較級是怎麼把兩個房子放在同一句裡比的。",
+  "spoken": [
+    {
+      "en": "Last year she could not find anything cheaper near work.",
+      "cn": "去年她在公司附近找不到更便宜的。"
+    },
+    {
+      "en": "She could see the problem clearly.",
+      "cn": "她看得很清楚問題在哪裡。"
+    },
+    {
+      "en": "Anita was able to get the rent down on the first morning.",
+      "cn": "Anita第一個早上就把房租談下來了。"
+    },
+    {
+      "en": "She has saved money every month since then.",
+      "cn": "從那之後她每個月都存下一點錢。"
+    }
+  ],
+  "paras": [
+    {
+      "en": "Anita has lived in the same flat for two years. It is quiet, but it sits far from the plant, so her taxi bills keep growing. Last year she could not find anything cheaper near work.",
+      "cn": "Anita在同一間公寓住了兩年。那裡很安靜，但離廠區很遠，所以她的計程車費一直增加。去年她在公司附近找不到更便宜的。"
+    },
+    {
+      "en": "In October she looked at five places. Three of them were smaller and noisier than her old flat. She could see the problem clearly: the cheap rooms all stood on busy roads.",
+      "cn": "十月她看了五個地方。其中三間比她原來的公寓更小、更吵。她看得很清楚問題在哪裡：便宜的房間都在大馬路上。"
+    },
+    {
+      "en": "Then her colleague Mai mentioned a building two streets from the plant. Anita met the owner early on a Saturday and was able to get the rent down on the first morning. She signed the papers before lunch.",
+      "cn": "後來她的同事Mai提到一棟離廠區兩條街的樓。Anita星期六一早去見了屋主，第一個早上就把房租談下來了。她在午餐前就簽了約。"
+    },
+    {
+      "en": "She has saved money every month since then. She still cannot afford a flat of her own, but she walks to work now and sleeps thirty minutes longer.",
+      "cn": "從那之後她每個月都存下一點錢。她還是買不起自己的房子，但她現在走路上班，也多睡三十分鐘。"
+    }
+  ],
+  "target": [
+    {
+      "w": "flat",
+      "ipa": "/flæt/",
+      "pos": "n.",
+      "cn": "公寓",
+      "def": "A home on one floor inside a bigger building.",
+      "ex": "Their flat has one bedroom and a long balcony.",
+      "exCn": "他們的公寓有一間臥室和一個長陽台。"
+    },
+    {
+      "w": "bill",
+      "ipa": "/bɪl/",
+      "pos": "n.",
+      "cn": "帳單；費用",
+      "def": "A paper that tells you how much you must pay.",
+      "ex": "The water bill arrived three days late this month.",
+      "exCn": "這個月的水費單晚了三天才到。"
+    },
+    {
+      "w": "noisy",
+      "ipa": "/ˈnɔɪ.zi/",
+      "pos": "adj.",
+      "cn": "吵的",
+      "def": "Full of loud sound.",
+      "ex": "The night market gets noisy after eight o'clock.",
+      "exCn": "夜市八點以後就變得很吵。"
+    },
+    {
+      "w": "colleague",
+      "ipa": "/ˈkɑː.liːɡ/",
+      "pos": "n.",
+      "cn": "同事",
+      "def": "A person you work with.",
+      "ex": "A colleague from the lab lent me her umbrella.",
+      "exCn": "實驗室的一個同事把傘借給我。"
+    },
+    {
+      "w": "owner",
+      "ipa": "/ˈoʊnɚ/",
+      "pos": "n.",
+      "cn": "屋主；所有人",
+      "def": "The person a thing belongs to.",
+      "ex": "The owner of the coffee shop remembers every order.",
+      "exCn": "那家咖啡店的老闆記得每一筆訂單。"
+    },
+    {
+      "w": "afford",
+      "ipa": "/əˈfɔːrd/",
+      "pos": "v.",
+      "cn": "買得起；付得起",
+      "def": "To have enough money for something.",
+      "ex": "We cannot afford a second motorbike this year.",
+      "exCn": "我們今年買不起第二台機車。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why did Anita's taxi bills keep growing?",
+      "qCn": "為什麼Anita的計程車費一直增加？",
+      "opts": [
+        "A. Her flat was too small",
+        "B. Her flat was far from the plant",
+        "C. The drivers raised their prices",
+        "D. She went to the night market often"
+      ],
+      "optsCn": [
+        "A. 她的公寓太小",
+        "B. 她的公寓離廠區很遠",
+        "C. 司機漲價了",
+        "D. 她常常去夜市"
+      ],
+      "ans": 1,
+      "expl": "It is quiet, but it sits far from the plant, so her taxi bills keep growing.——第一段第二句用 so 把原因和結果連起來。房間小是十月看的那三間，不是她原來住的地方。"
+    },
+    {
+      "q": "What happened on the Saturday morning?",
+      "qCn": "那個星期六早上發生了什麼事？",
+      "opts": [
+        "A. Anita moved all her boxes",
+        "B. Mai met the owner for her",
+        "C. Anita got the rent lowered",
+        "D. Anita bought a flat of her own"
+      ],
+      "optsCn": [
+        "A. Anita把所有箱子搬過去了",
+        "B. Mai替她去見屋主",
+        "C. Anita把房租談低了",
+        "D. Anita買下了自己的房子"
+      ],
+      "ans": 2,
+      "expl": "Anita met the owner early on a Saturday and was able to get the rent down on the first morning.——第三段第二句。Mai 只是提到那棟樓；最後一段說她還是買不起自己的房子。"
+    },
+    {
+      "q": "Pick the sentence that tells you the result really happened.",
+      "qCn": "挑出真的告訴你結果發生了的那一句。",
+      "opts": [
+        "A. She could talk to the owner about the rent.",
+        "B. She was able to get the rent down that morning.",
+        "C. She can talk to the owner about the rent.",
+        "D. She could not find anything cheaper."
+      ],
+      "optsCn": [
+        "A. 她當時可以跟屋主談房租。",
+        "B. 她那個早上真的把房租談低了。",
+        "C. 她現在可以跟屋主談房租。",
+        "D. 她找不到更便宜的。"
+      ],
+      "ans": 1,
+      "expl": "只有 was able to 同時說了「過去某一次」和「成功了」。A 的 could 只說她有機會談，沒說談成；C 講的是現在；D 是否定句，根本沒有成功。"
+    }
+  ],
+  "upgrade": [
+    {
+      "b1": "She looked at five places. Three places were small. Three places were noisy.",
+      "b2": "Three of the five places were smaller and noisier than her old flat.",
+      "note": "三個短句講同一組房子，讀起來像在念清單。比較級 smaller、noisier 加上 than 可以把「跟誰比」寫進同一句，而 Three of the five 又交代了比例。這樣一句話就同時給出數量、比較對象和結論。",
+      "b1Cn": "她看了五個地方。三個地方很小。三個地方很吵。",
+      "b2Cn": "那五個地方裡有三個比她原來的公寓更小、更吵。"
+    },
+    {
+      "b1": "She talked to the owner. The rent went down.",
+      "b2": "She was able to get the rent down on the first morning.",
+      "note": "兩個短句只說「談了」和「降了」，中間的因果要讀者自己補。was able to 把「她做到了」直接講明白，後面再加一個時間 on the first morning，對方立刻知道這件事多快、多順。工作上報告結果最需要這種句子。",
+      "b1Cn": "她跟屋主談了。房租降了。",
+      "b2Cn": "她第一個早上就把房租談下來了。"
+    }
+  ]
+},
+{
+  "id": "d20261202b1p",
+  "date": "2026-12-02",
+  "level": "B1+",
+  "topic": "新聞·金錢與居住",
+  "words": 191,
+  "kind": "news",
+  "source": "改寫自 Focus Taiwan 報導（2026/11/16）— 事實取自原文，英文由本站重寫",
+  "sourceUrl": "https://focustaiwan.tw/society/202611160016",
+  "title": "The Baby Who Now Counts",
+  "titleCn": "現在算得上一個人的寶寶",
+  "focus": "could have + 過去分詞講「本來可以、卻沒有」；could 單獨出現時講的是現在或未來的可能性。兩者都搭配被動語態（were issued、is counted）與 who／which 關係子句",
+  "upFrom": "B1+",
+  "upTo": "B2",
+  "intro": "這是新聞改寫，語言焦點跟B1篇明顯不同：B1練 could 和 was able to 的「過去能力」，這裡要練 could have + 過去分詞——事情本來辦得到，但實際上沒有發生。請找出 could have applied 那一句，問自己「所以他們到底申請了沒有」。另外注意 were issued、is counted 這些被動語態，新聞為什麼不寫出動作的人。",
+  "spoken": [
+    {
+      "en": "New rules for social housing were issued by Taiwan's Ministry of the Interior on November 11.",
+      "cn": "台灣內政部在十一月十一日發布了社會住宅的新規定。"
+    },
+    {
+      "en": "An unborn baby is now counted together with the other children in the family.",
+      "cn": "還沒出生的寶寶現在跟家裡其他孩子一起算。"
+    },
+    {
+      "en": "Some of them could have applied months earlier, but the old wording did not allow it.",
+      "cn": "其中有些人本來可以早幾個月就申請，但舊的條文不允許。"
+    },
+    {
+      "en": "A pregnancy can now be shown with a maternal health handbook.",
+      "cn": "懷孕現在可以用媽媽手冊來證明。"
+    }
+  ],
+  "paras": [
+    {
+      "en": "New rules for social housing were issued by Taiwan's Ministry of the Interior on November 11. Under the rules, an unborn baby is now counted together with the other children in the family when a household applies for a subsidized rental home.",
+      "cn": "台灣內政部在十一月十一日發布了社會住宅的新規定。依照這些規定，一個家戶申請補貼型的出租住宅時，還沒出生的寶寶現在要跟家裡其他孩子一起算。"
+    },
+    {
+      "en": "The Housing Act was amended earlier this year. At least twenty percent of social housing units must be kept for couples who have been married for less than two years, or who are raising children under eighteen. A family with more children is placed higher on the list.",
+      "cn": "住宅法在今年初已經修過。社會住宅至少有兩成的戶數必須保留給結婚未滿兩年的夫妻，或是正在養育十八歲以下孩子的家庭。孩子比較多的家庭會被排在名單上比較前面。"
+    },
+    {
+      "en": "Before the change, parents who were expecting their first child could not count that child at all. Some of them could have applied months earlier, but the old wording did not allow it. A pregnancy can now be shown with a maternal health handbook, which is usually issued between the eighth and the twelfth week, or with a medical certificate from a hospital.",
+      "cn": "在改之前，正在等第一個孩子出生的父母完全不能把那個孩子算進去。其中有些人本來可以早幾個月就申請，但舊的條文不允許。懷孕現在可以用媽媽手冊來證明——手冊通常在第八到第十二週之間發給孕婦——或是用醫院開的診斷證明。"
+    },
+    {
+      "en": "The ministry said the new rules support its wider effort to encourage people to have children. At least forty percent of the units are still reserved for disadvantaged applicants, so the two shares are counted side by side.",
+      "cn": "內政部表示，新規定是為了配合政府鼓勵生育的整體方向。社會住宅仍然至少有四成的戶數保留給弱勢申請戶，所以這兩個比例是並行計算的。"
+    }
+  ],
+  "target": [
+    {
+      "w": "unborn",
+      "ipa": "/ʌnˈbɔːrn/",
+      "pos": "adj.",
+      "cn": "未出生的",
+      "def": "Not yet born; still inside the mother.",
+      "ex": "The clinic keeps a separate file for every unborn twin.",
+      "exCn": "那家診所為每一對還沒出生的雙胞胎各留一份紀錄。"
+    },
+    {
+      "w": "household",
+      "ipa": "/ˈhaʊshoʊld/",
+      "pos": "n.",
+      "cn": "家戶",
+      "def": "All the people who live together in one home.",
+      "ex": "Each household on the street pays its own water fee.",
+      "exCn": "這條街上每一戶都自己付水費。"
+    },
+    {
+      "w": "amend",
+      "ipa": "/əˈmend/",
+      "pos": "v.",
+      "cn": "修（法）",
+      "def": "To change part of a law or a document.",
+      "ex": "Lawmakers voted to amend the parking fine last spring.",
+      "exCn": "立委去年春天表決修改了停車罰款。"
+    },
+    {
+      "w": "unit",
+      "ipa": "/ˈjuː.nɪt/",
+      "pos": "n.",
+      "cn": "（住宅）戶；單位",
+      "def": "One home inside a building with many homes.",
+      "ex": "The tower on the corner holds ninety small units.",
+      "exCn": "轉角那棟大樓有九十個小單位。"
+    },
+    {
+      "w": "percent",
+      "ipa": "/pɚˈsent/",
+      "pos": "n.",
+      "cn": "百分之…",
+      "def": "A part of one hundred.",
+      "ex": "Only four percent of the seats were still empty.",
+      "exCn": "只有百分之四的座位還空著。"
+    },
+    {
+      "w": "handbook",
+      "ipa": "/ˈhænd.bʊk/",
+      "pos": "n.",
+      "cn": "手冊",
+      "def": "A small book of rules or advice.",
+      "ex": "The safety handbook sits in the drawer by the door.",
+      "exCn": "安全手冊放在門邊的抽屜裡。"
+    },
+    {
+      "w": "certificate",
+      "ipa": "/sɚˈtɪfɪkət/",
+      "pos": "n.",
+      "cn": "證明書",
+      "def": "An official paper that proves a fact.",
+      "ex": "He mailed the vaccination certificate to the school office.",
+      "exCn": "他把疫苗接種證明寄到學校辦公室。"
+    },
+    {
+      "w": "reserve",
+      "ipa": "/rɪˈzɝːv/",
+      "pos": "v.",
+      "cn": "保留",
+      "def": "To keep something for one group only.",
+      "ex": "The library reserves two rooms for evening classes.",
+      "exCn": "圖書館保留兩間教室給晚間課程。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "What changed on November 11?",
+      "qCn": "十一月十一日改變了什麼？",
+      "opts": [
+        "A. Social housing rents were lowered",
+        "B. An unborn baby now counts as one of the children",
+        "C. The Housing Act was written for the first time",
+        "D. Forty percent of units were given to young couples"
+      ],
+      "optsCn": [
+        "A. 社會住宅的房租降低了",
+        "B. 還沒出生的寶寶現在算一個孩子",
+        "C. 住宅法第一次被寫出來",
+        "D. 四成的戶數給了年輕夫妻"
+      ],
+      "ans": 1,
+      "expl": "An unborn baby is now counted together with the other children in the family.——第一段第二句。住宅法是今年初修的，不是第一次寫；四成那個比例是給弱勢申請戶的。"
+    },
+    {
+      "q": "Which share of social housing is kept for newly married couples and families with children?",
+      "qCn": "社會住宅有多少比例保留給新婚夫妻和有孩子的家庭？",
+      "opts": [
+        "A. At least ten percent",
+        "B. At least twenty percent",
+        "C. At least forty percent",
+        "D. At least sixty percent"
+      ],
+      "optsCn": [
+        "A. 至少一成",
+        "B. 至少兩成",
+        "C. 至少四成",
+        "D. 至少六成"
+      ],
+      "ans": 1,
+      "expl": "At least twenty percent of social housing units must be kept for couples who have been married for less than two years.——第二段第二句。四成是弱勢申請戶那一條，出現在最後一段。"
+    },
+    {
+      "q": "\"Some of them could have applied months earlier.\" Did those parents apply months earlier?",
+      "qCn": "「其中有些人本來可以早幾個月就申請。」這些父母到底有沒有早幾個月申請？",
+      "opts": [
+        "A. Yes, and they moved in early",
+        "B. Yes, but their forms were rejected",
+        "C. No, the old rules gave them no way to do it",
+        "D. The article says they are still waiting for a handbook"
+      ],
+      "optsCn": [
+        "A. 有，而且他們提早入住了",
+        "B. 有，但他們的表格被退了",
+        "C. 沒有，舊規定不給他們這條路",
+        "D. 文章說他們還在等手冊"
+      ],
+      "ans": 2,
+      "expl": "could have applied 的意思就是「本來辦得到，實際上沒有」，而且後半句 but the old wording did not allow it 把理由講了。只要看到 could have + 過去分詞，就知道那件事沒有真的發生。"
+    },
+    {
+      "q": "When is a maternal health handbook usually issued?",
+      "qCn": "媽媽手冊通常在什麼時候發？",
+      "opts": [
+        "A. Before the pregnancy starts",
+        "B. Between the eighth and the twelfth week",
+        "C. In the last month before the birth",
+        "D. Only after the baby is born"
+      ],
+      "optsCn": [
+        "A. 懷孕之前",
+        "B. 第八到第十二週之間",
+        "C. 生產前最後一個月",
+        "D. 寶寶出生以後才發"
+      ],
+      "ans": 1,
+      "expl": "a maternal health handbook, which is usually issued between the eighth and the twelfth week——第三段第三句的 which 關係子句就掛在 handbook 後面。出生以後要用的是出生登記，不是這本手冊。"
+    }
+  ],
+  "upgrade": [
+    {
+      "b1": "They wanted to apply earlier. The rules did not let them.",
+      "b2": "They could have applied months earlier, but the rules did not let them.",
+      "note": "兩個短句把「想做」和「不能做」分開講，讀者還要自己拼。could have applied 一個形狀就同時說了三件事：這件事辦得到、本來應該更早、而且實際上沒有發生。新聞和工作信件很愛用它，因為它能批評一個制度而不必指名道姓。",
+      "sp": "They should have been able to apply earlier.",
+      "spNote": "口語常改用 should have been able to，語氣更像抱怨，不像報導。",
+      "b1Cn": "他們想早一點申請。規定不讓他們申請。",
+      "b2Cn": "他們本來可以早幾個月申請，但規定不讓。",
+      "spCn": "他們早就該可以申請了。"
+    },
+    {
+      "b1": "A pregnancy can be shown with a handbook. The handbook comes in the eighth to twelfth week.",
+      "b2": "A pregnancy can be shown with a handbook, which is usually issued between the eighth and the twelfth week.",
+      "note": "第二句重複了 handbook，讀起來卡。which 開頭的關係子句把補充說明掛在名詞後面，重複的字就不見了；而 is issued 用被動，是因為誰發的（衛生所）在這裡不重要。這兩個工具通常一起出現。",
+      "sp": "You show a handbook, and they give you that around week eight to twelve.",
+      "spNote": "口語用 they 當模糊主詞代替被動，很自然，但報導不會這樣寫。",
+      "b1Cn": "懷孕可以用手冊證明。手冊在第八到十二週發。",
+      "b2Cn": "懷孕可以用手冊證明，而手冊通常在第八到第十二週之間發出。",
+      "spCn": "你拿手冊給他們看，那個大概第八到十二週會給你。"
+    }
+  ]
+},
+{
+  "id": "d20261202b2",
+  "date": "2026-12-02",
+  "level": "B2",
+  "topic": "新聞·金錢與居住",
+  "words": 294,
+  "kind": "news",
+  "source": "改寫自 Focus Taiwan 報導（2026/11/16）— 事實取自原文，英文由本站重寫",
+  "sourceUrl": "https://focustaiwan.tw/society/202611160016",
+  "title": "Moving the Queue, Not the Supply",
+  "titleCn": "動的是排序，不是供給",
+  "focus": "could have + 過去分詞的三種語氣：惋惜（could have filed earlier）、委婉評論（a reviewer could have asked）、推測（the number could stay flat）；再跟 might have、should have 比一比語氣強弱",
+  "intro": "同一則新聞，這一篇把政策的設計讀出來。語言焦點是 could 的兩種時間感：could + 原形動詞看向現在或未來的可能，could have + 過去分詞看回一件沒有發生的事。請注意 could have filed 和 could stay 這兩處的差別，還有最後一段怎麼用 could 把推測說得既保留又明確。寫作時這組工具可以讓你評論一個制度，而不必指控任何人。",
+  "spoken": [
+    {
+      "en": "The change is small on paper: an unborn child now counts as one of a family's minor children.",
+      "cn": "寫在紙上的改動很小：還沒出生的孩子現在算家裡未成年子女的一個。"
+    },
+    {
+      "en": "Those parents could have filed a stronger application much earlier.",
+      "cn": "那些父母本來可以早很多就送出一份條件更好的申請。"
+    },
+    {
+      "en": "Nothing in the regulations creates extra units.",
+      "cn": "這些規定沒有任何一條會生出多的戶數。"
+    },
+    {
+      "en": "That number could stay flat for years.",
+      "cn": "那個數字有可能好幾年都不動。"
+    }
+  ],
+  "paras": [
+    {
+      "en": "Taiwan's Ministry of the Interior issued new social housing regulations on November 11, and the change is small on paper: an unborn child now counts as one of a family's minor children when a household is ranked for a subsidized rental unit. A pregnancy is proved with a maternal health handbook, which is normally handed over between the eighth and the twelfth week, with a medical certificate, or with other documents a reviewer accepts.",
+      "cn": "台灣內政部在十一月十一日發布了社會住宅的新規定。寫在紙上的改動很小：家戶在排序申請補貼型出租住宅時，還沒出生的孩子現在算家裡未成年子女的一個。懷孕的證明可以是媽媽手冊——通常在第八到第十二週之間交給孕婦——也可以是診斷證明，或其他審查人員採認的文件。"
+    },
+    {
+      "en": "The regulations sit on top of an amendment to the Housing Act passed earlier this year. At least twenty percent of social housing must be held for couples married for under two years or raising children below eighteen, and at least forty percent must go to economically or socially disadvantaged applicants. Inside that first share, households with more children rank higher.",
+      "cn": "這些規定是架在今年初通過的住宅法修正條文上面的。社會住宅至少兩成的戶數必須留給結婚未滿兩年、或正在養育十八歲以下孩子的夫妻，另外至少四成必須給經濟或社會弱勢的申請人。在前面那個比例裡面，孩子越多的家戶排得越前面。"
+    },
+    {
+      "en": "For a couple expecting their first baby, the difference used to be measured in months. Before November 11 the baby was invisible to the ranking system, so the household had to wait until the birth was registered. Those parents could have filed a stronger application much earlier; the earlier wording simply gave them no way to do it. A reviewer could have asked for a doctor's letter back then, but there was no box on the form for it.",
+      "cn": "對一對正在等第一個孩子的夫妻來說，這個差別過去是以月為單位的。十一月十一日之前，那個寶寶對排序系統來說是不存在的，所以家戶得等到出生登記完成。那些父母本來可以早很多就送出一份條件更好的申請，只是當時的條文根本沒給他們這條路。審查人員當時本來也可以要一張醫師證明，但表格上沒有那一欄。"
+    },
+    {
+      "en": "The ministry presented the measure as part of a wider push to encourage childbirth and to ease the pressure on young families, who face the highest rents and the thinnest savings. Nothing in the regulations creates extra units, though; they only change the order of the queue, and that number could stay flat for years. For now the change says something simpler to applicants: the household you are about to have counts as much as the household you already have.",
+      "cn": "內政部把這個措施說成鼓勵生育、減輕年輕家庭壓力的整體政策的一部分——年輕家庭面對最高的房租和最薄的存款。不過，這些規定沒有任何一條會生出多的戶數；它們只動排序，而戶數本身有可能好幾年都不動。目前這個改動對申請人說的其實是更簡單的一件事：你即將擁有的家，跟你現在已經擁有的家一樣算。"
+    }
+  ],
+  "target": [
+    {
+      "w": "regulation",
+      "ipa": "/ˌreɡjəˈleɪʃən/",
+      "pos": "n.",
+      "cn": "法規；規定",
+      "def": "An official rule made by a government office.",
+      "ex": "A new regulation on scooter noise takes effect in March.",
+      "exCn": "一條關於機車噪音的新法規三月生效。"
+    },
+    {
+      "w": "minor",
+      "ipa": "/ˈmaɪnɚ/",
+      "pos": "adj.",
+      "cn": "未成年的",
+      "def": "Younger than the legal adult age.",
+      "ex": "Tickets are free for any minor travelling with a parent.",
+      "exCn": "任何與父母同行的未成年人都免票。"
+    },
+    {
+      "w": "rank",
+      "ipa": "/ræŋk/",
+      "pos": "v.",
+      "cn": "排序；排名",
+      "def": "To put people or things in order of importance.",
+      "ex": "The office ranks repair requests by how urgent they are.",
+      "exCn": "辦公室依照急迫程度把維修單排序。"
+    },
+    {
+      "w": "amendment",
+      "ipa": "/əˈmend.mənt/",
+      "pos": "n.",
+      "cn": "修正條文",
+      "def": "A change made to a law.",
+      "ex": "The amendment on overtime pay took two years to pass.",
+      "exCn": "關於加班費的修正條文花了兩年才通過。"
+    },
+    {
+      "w": "disadvantaged",
+      "ipa": "/ˌdɪs.ədˈvæn.tɪdʒd/",
+      "pos": "adj.",
+      "cn": "弱勢的",
+      "def": "Having less money or support than most people.",
+      "ex": "The clinic opens two evenings a week for disadvantaged patients.",
+      "exCn": "那家診所每週有兩個晚上為弱勢病人開診。"
+    },
+    {
+      "w": "invisible",
+      "ipa": "/ɪnˈvɪzəbəl/",
+      "pos": "adj.",
+      "cn": "看不見的；不被看見的",
+      "def": "Impossible to see or notice.",
+      "ex": "A hairline crack in the weld stays invisible without a lamp.",
+      "exCn": "焊道上的細微裂紋沒有燈就看不出來。"
+    },
+    {
+      "w": "measure",
+      "ipa": "/ˈmeʒɚ/",
+      "pos": "n.",
+      "cn": "措施",
+      "def": "An action taken by a government to deal with a problem.",
+      "ex": "The city announced three measures against street flooding.",
+      "exCn": "市政府公布了三項對付街道積水的措施。"
+    },
+    {
+      "w": "savings",
+      "ipa": "/ˈseɪ.vɪŋz/",
+      "pos": "n.",
+      "cn": "存款",
+      "def": "Money you have kept and not spent.",
+      "ex": "He put half of his savings into a repair fund.",
+      "exCn": "他把一半的存款放進修繕基金裡。"
+    },
+    {
+      "w": "queue",
+      "ipa": "/kjuː/",
+      "pos": "n.",
+      "cn": "排隊；等候順序",
+      "def": "A line of people or cases waiting for a turn.",
+      "ex": "Her name sat near the bottom of the queue all spring.",
+      "exCn": "整個春天她的名字都排在很後面。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "What exactly do the new regulations change?",
+      "qCn": "新規定到底改了什麼？",
+      "opts": [
+        "A. The number of social housing units built each year",
+        "B. How a household is ranked when it applies",
+        "C. The rent charged for each unit",
+        "D. The share reserved for disadvantaged applicants"
+      ],
+      "optsCn": [
+        "A. 每年興建的社會住宅戶數",
+        "B. 家戶申請時怎麼排序",
+        "C. 每一戶收多少房租",
+        "D. 保留給弱勢申請人的比例"
+      ],
+      "ans": 1,
+      "expl": "they only change the order of the queue——第四段第二句。同一句還說 Nothing in the regulations creates extra units，所以戶數沒有變；四成那個比例是修法時就定的，不是這次改的。"
+    },
+    {
+      "q": "Why did couples expecting a first baby have to wait before November 11?",
+      "qCn": "為什麼在十一月十一日之前，等第一個孩子的夫妻必須等？",
+      "opts": [
+        "A. The form asked for a maternal health handbook they did not have",
+        "B. The baby was not counted until the birth was registered",
+        "C. Reviewers refused to read doctors' letters",
+        "D. The twenty percent share had already been filled"
+      ],
+      "optsCn": [
+        "A. 表格要求他們拿不到的媽媽手冊",
+        "B. 寶寶要等到出生登記完才算",
+        "C. 審查人員拒絕看醫師證明",
+        "D. 兩成的額度已經用完了"
+      ],
+      "ans": 1,
+      "expl": "the baby was invisible to the ranking system, so the household had to wait until the birth was registered——第三段第二句。手冊是新規定之後才能用的證明方式之一；文章並沒有說審查人員拒絕什麼，只說表格上沒有那一欄。"
+    },
+    {
+      "q": "\"A reviewer could have asked for a doctor's letter back then.\" What does this sentence tell you?",
+      "qCn": "「審查人員當時本來也可以要一張醫師證明。」這一句告訴你什麼？",
+      "opts": [
+        "A. Reviewers often asked for doctors' letters",
+        "B. Reviewers must ask for a doctor's letter now",
+        "C. It was possible in theory, but it did not happen",
+        "D. Reviewers were punished for asking"
+      ],
+      "optsCn": [
+        "A. 審查人員常常要醫師證明",
+        "B. 審查人員現在必須要醫師證明",
+        "C. 理論上辦得到，但實際上沒有發生",
+        "D. 審查人員因為要證明而被處分"
+      ],
+      "ans": 2,
+      "expl": "could have + 過去分詞永遠指向一件沒有發生的事，而且常常帶一點「其實早就該這樣」的評論味道。後半句 but there was no box on the form for it 就是在解釋為什麼沒有發生。"
+    },
+    {
+      "q": "In the last paragraph, \"that number could stay flat for years\" means the writer is ___.",
+      "qCn": "最後一段的 that number could stay flat for years 表示作者是在___。",
+      "opts": [
+        "A. reporting a fact the ministry announced",
+        "B. making a careful guess about the future",
+        "C. describing something that already happened",
+        "D. quoting a housing group"
+      ],
+      "optsCn": [
+        "A. 報導內政部宣布的事實",
+        "B. 對未來做一個保留的推測",
+        "C. 描述已經發生過的事",
+        "D. 引用某個住宅團體的話"
+      ],
+      "ans": 1,
+      "expl": "could 加原形動詞看向現在或未來，而且語氣保留，是「有可能」而不是「一定會」。如果作者要講一件沒發生的過去，會寫 could have stayed；如果要報導事實，就不會用 could。"
+    }
+  ],
+  "upgrade": [
+    {
+      "b1": "They did not apply early. The rules were the problem.",
+      "b2": "Those parents could have filed much earlier; the wording gave them no way to do it.",
+      "note": "could have + 過去分詞是中文母語者最少用、但新聞最常用的一個工具。它一口氣交代了「辦得到」「沒發生」和「所以有點可惜」三層意思，而且把責任指向制度而不是人。如果換成 should have filed，語氣就變成責怪父母了，那是另一件事。",
+      "sp": "They totally could have applied sooner, you know.",
+      "spNote": "口語加 totally、you know 會讓語氣變抱怨，寫進報導就不合適。",
+      "b1Cn": "他們沒有早點申請。問題在規定。",
+      "b2Cn": "那些父母本來可以早很多就送件，只是條文沒給他們這條路。",
+      "spCn": "他們其實早就可以申請了啊。"
+    },
+    {
+      "b2": "The number of units could stay flat for years.",
+      "b1": "Maybe the number of units will not grow. Nobody knows.",
+      "note": "Maybe 加 will 再補一句 Nobody knows，三句話才把保留的語氣講完。could 一個字就把「有可能、但我不保證」收進動詞裡，後面接原形動詞 stay。注意同樣的 could 若改成 could have stayed，時間就整個掉回過去，意思完全不同。",
+      "sp": "The number might not move much, honestly.",
+      "spNote": "口語用 might not 加 honestly，保留的味道一樣，但 could 在書面上更中性。",
+      "b1Cn": "也許戶數不會成長。沒有人知道。",
+      "b2Cn": "戶數有可能好幾年都不動。",
+      "spCn": "老實說，那個數字應該不會動太多。"
+    }
+  ]
+},
 /* ---------- 2026-11-25 每日文章（職場與面試：時間與條件子句、能力三件組） ---------- */
 {
   "id": "d20261125a2",
@@ -17051,6 +17853,905 @@ articles:[
 ],
 
 grammar:[
+/* ---------- 2026-12-02 每日文法（can/could/be able to ＋ could have done） ---------- */
+{
+  "id": "dg20261202a2",
+  "date": "2026-12-02",
+  "unitNo": 26,
+  "level": "A2",
+  "title": "can and can't",
+  "titleCn": "can 和 can't：現在做得到、做不到",
+  "srcDays": [],
+  "summary": "can 後面永遠接原形動詞，而且不管主詞是 I、he 還是 they，can 自己都不變形。否定寫 can't，講的是「現在做不到」，不是「不想做」。",
+  "sections": [
+    {
+      "h": "can 只有一個形狀",
+      "body": "can 是助動詞，最方便的地方就是它不變形。中文母語者在這裡最常多加東西：he can cooks、I can to cook、she cans cook，三個都不對。can 後面一定是原形動詞；主詞是第三人稱也不加 s，因為該加 s 的那個位置已經被 can 佔走了。問句不用 do，直接把 can 搬到句首。否定在 can 後面加 not，平常寫成 can't。",
+      "table": {
+        "head": [
+          "主詞",
+          "肯定",
+          "否定",
+          "問句"
+        ],
+        "rows": [
+          [
+            "I",
+            "I can pay today.",
+            "I can't pay today.",
+            "Can I pay today?"
+          ],
+          [
+            "He / She",
+            "She can cook rice.",
+            "She can't cook rice.",
+            "Can she cook rice?"
+          ],
+          [
+            "They",
+            "They can move in.",
+            "They can't move in.",
+            "Can they move in?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "My brother can carry both boxes alone.",
+          "cn": "我弟弟一個人就搬得動兩個箱子。",
+          "note": "carry 是原形，不加 s"
+        },
+        {
+          "en": "Can you open the window for me?",
+          "cn": "你可以幫我開窗戶嗎？",
+          "note": "問句把 can 放到最前面，不用 do"
+        },
+        {
+          "en": "I can't find the key to the back door.",
+          "cn": "我找不到後門的鑰匙。",
+          "note": "can't 是現在做不到"
+        }
+      ]
+    },
+    {
+      "h": "can't 是「做不到」，不是「不想」",
+      "body": "中文的「我不能去」可能是沒辦法，也可能是不想去。英文把這兩件事分開：can't 只講能力或條件不允許，想不想要用 don't want to。所以房東問你要不要加裝熱水器，你說 I can't 會被聽成「我付不出來」或「我家裝不了」，而不是「我不需要」。另外 can't 也可以表示「規定不准」，例如大樓的公告上寫 You can't park here，那是禁止，不是你技術上做不到。",
+      "bullets": [
+        "can't ＝ 能力不夠、條件不允許、或規定禁止",
+        "不想做要說 I don't want to，不要用 can't",
+        "can't 永遠是現在；過去做不到要用 couldn't",
+        "口語幾乎都說 can't，cannot 寫起來比較正式"
+      ],
+      "examples": [
+        {
+          "en": "We can't dry the clothes inside this small room.",
+          "cn": "我們沒辦法在這個小房間裡晾衣服。",
+          "note": "條件不允許"
+        },
+        {
+          "en": "You can't keep a dog in this building.",
+          "cn": "這棟樓不能養狗。",
+          "note": "這是規定禁止"
+        },
+        {
+          "en": "I don't want to move again this year.",
+          "cn": "我今年不想再搬一次家。",
+          "note": "不想做不是 can't"
+        }
+      ]
+    },
+    {
+      "h": "Could you 是客氣一點的 Can you",
+      "body": "請別人幫忙的時候，Can you 已經比命令句客氣了，Could you 又更客氣一步。兩個後面的形狀完全一樣：都接原形動詞，中間都不加 to。注意這裡的 could 跟過去完全無關，它只是把語氣放軟，所以回答也用現在的說法 Sure 或 Of course。對房東、老師、店員這種不太熟的人，Could you 最安全。",
+      "table": {
+        "head": [
+          "說法",
+          "客氣程度",
+          "例句"
+        ],
+        "rows": [
+          [
+            "命令句",
+            "最直接",
+            "Fix the light."
+          ],
+          [
+            "Can you…?",
+            "一般",
+            "Can you fix the light?"
+          ],
+          [
+            "Could you…?",
+            "最客氣",
+            "Could you fix the light?"
+          ],
+          [
+            "Could you… please?",
+            "再加一層",
+            "Could you fix the light, please?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Could you come on Sunday morning?",
+          "cn": "你可以星期天早上來嗎？",
+          "note": "Could 只是語氣，講的是這個週末"
+        },
+        {
+          "en": "Could you write the price on the paper, please?",
+          "cn": "可以請你把價錢寫在紙上嗎？",
+          "note": "please 放句尾，前面加逗號"
+        },
+        {
+          "en": "Can you hold this bag for a minute?",
+          "cn": "你可以幫我拿一下這個袋子嗎？",
+          "note": "朋友之間用 Can you 就夠了"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "bad": "He can cooks dinner.",
+      "good": "He can cook dinner.",
+      "why": "can 後面永遠是原形動詞。第三人稱的 s 本來就只能出現在句子的第一個動詞上，而這裡的第一個動詞是 can，s 的位置已經沒有了。中文沒有這個規則，所以寫 he cooks 寫習慣以後很容易順手加上去，寫完請回頭看 can 後面那個字有沒有多一個 s。"
+    },
+    {
+      "bad": "I can to pay the rent.",
+      "good": "I can pay the rent.",
+      "why": "can 不是 want、need 這類一般動詞，它後面不接不定詞。會多寫一個 to，通常是因為腦袋裡裝的是 be able to pay 這個形狀。記一個簡單的對照：can pay 沒有 to，be able to pay 才有 to。"
+    },
+    {
+      "bad": "Do you can help me?",
+      "good": "Can you help me?",
+      "why": "一個句子只需要一個助動詞。can 自己就能當助動詞，所以問句直接把它搬到主詞前面，不要再叫 do 來幫忙。同樣的道理，否定也是 can't，不是 don't can。"
+    },
+    {
+      "bad": "I can't want to move again.",
+      "good": "I don't want to move again.",
+      "why": "can't 講的是做不到，want 講的是想不想，兩個不能疊在一起。中文「我不能想再搬一次」根本說不通，英文也一樣。想不想的否定一律用 don't want to。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "She ___ cook rice in that tiny kitchen.",
+      "qCn": "她可以在那個很小的廚房煮飯。",
+      "opts": [
+        "A. can",
+        "B. cans",
+        "C. can to",
+        "D. is can"
+      ],
+      "ans": 0,
+      "expl": "can 不變形，後面直接接原形 cook。B 把 can 當成一般動詞加了 s；C 多了一個 to；D 多了一個 be 動詞。"
+    },
+    {
+      "q": "___ you change the lamp this weekend?",
+      "qCn": "這個週末你可以換一下燈嗎？",
+      "opts": [
+        "A. Could",
+        "B. Could to",
+        "C. Do you could",
+        "D. Are you can"
+      ],
+      "ans": 0,
+      "expl": "客氣的請求用 Could you 加原形動詞 change，中間不加 to，前面也不用 do 或 be 動詞。這裡的 Could 跟過去沒有關係，只是語氣比較軟。"
+    },
+    {
+      "q": "I ___ find my keys. They are not in my bag.",
+      "qCn": "我找不到我的鑰匙，它們不在我的包包裡。",
+      "opts": [
+        "A. can't",
+        "B. don't can",
+        "C. am not can",
+        "D. can not to"
+      ],
+      "ans": 0,
+      "expl": "否定是 can 加 not，縮寫成 can't，後面接原形 find。B 和 C 都多叫了一個助動詞；D 又多了一個 to。"
+    },
+    {
+      "q": "Which sentence means the person has no money for it?",
+      "qCn": "哪一句的意思是那個人沒有錢做這件事？",
+      "opts": [
+        "A. I don't want to buy a new bed.",
+        "B. I can't buy a new bed.",
+        "C. I don't buy a new bed.",
+        "D. Can I buy a new bed?"
+      ],
+      "optsCn": [
+        "A. 我不想買新床。",
+        "B. 我買不起新床。",
+        "C. 我不買新床。",
+        "D. 我可以買新床嗎？"
+      ],
+      "ans": 1,
+      "expl": "can't 講的是做不到，包括付不出錢。A 是不想要；C 只是陳述習慣，意思很怪；D 是在問可不可以。中文的「我不能買」兩種都通，英文要分開。"
+    }
+  ]
+},
+{
+  "id": "dg20261202b1",
+  "date": "2026-12-02",
+  "unitNo": 26,
+  "level": "B1",
+  "title": "could, couldn't and was able to",
+  "titleCn": "過去的能力：could 和 was able to 怎麼分",
+  "srcDays": [],
+  "summary": "could 講的是過去那段時間具備的能力，沒有說結果；某一次真的辦到了，肯定句要用 was able to。否定句沒有這個分別，couldn't 和 wasn't able to 都通。",
+  "sections": [
+    {
+      "h": "一段時間的本事，還是那一次的結果",
+      "body": "這是整個單元的核心。could 像一張證照，說你那段時間具備某種本事，至於有沒有用上、用了有沒有成功，句子完全沒交代。was able to 像一張收據，說那一次你真的把事情辦成了。所以 At eighteen she could drive a van 是說她會開廂型車，On Monday she was able to park it in that narrow lane 是說星期一那次她真的停進去了。報告工作成果、講搬家那天發生什麼事，用的都是後面那一種。",
+      "table": {
+        "head": [
+          "你想說的",
+          "用哪一個",
+          "例句"
+        ],
+        "rows": [
+          [
+            "過去一段時間的本事",
+            "could",
+            "At eighteen she could drive a van."
+          ],
+          [
+            "過去某一次真的辦到",
+            "was / were able to",
+            "On Monday she was able to park in that lane."
+          ],
+          [
+            "那一次辦到，而且不容易",
+            "managed to",
+            "He managed to carry the fridge up alone."
+          ],
+          [
+            "過去做不到",
+            "couldn't ／ wasn't able to",
+            "We couldn't find a cheaper place."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "At eighteen she could drive a van.",
+          "cn": "十八歲的時候她就會開廂型車。",
+          "note": "一段時間的本事，沒講結果"
+        },
+        {
+          "en": "On Monday she was able to park in that lane.",
+          "cn": "星期一她把車停進那條巷子了。",
+          "note": "單次、有結果"
+        },
+        {
+          "en": "He managed to carry the fridge up alone.",
+          "cn": "他一個人就把冰箱搬上去了。",
+          "note": "managed to 多了一點「不容易」"
+        }
+      ]
+    },
+    {
+      "h": "否定句不用分",
+      "body": "好消息是否定句可以放鬆：講過去做不到，couldn't 和 wasn't able to 幾乎可以互換，意思都是沒成功。差別只剩語感——couldn't 更口語、更常見，wasn't able to 聽起來比較正式一點，寫信或報告的時候比較多。所以你如果一時判斷不出來是「一次」還是「一段」，先確認句子是不是否定的；是否定的就不用傷腦筋了。",
+      "bullets": [
+        "肯定句才要分 could 和 was able to",
+        "否定句 couldn't ＝ wasn't able to，意思一樣",
+        "couldn't 比較口語，wasn't able to 比較正式",
+        "問句也不太分：Could you…? 和 Were you able to…? 都通"
+      ],
+      "examples": [
+        {
+          "en": "We couldn't find a cheaper place near the station.",
+          "cn": "我們在車站附近找不到更便宜的地方。",
+          "note": "口語說法"
+        },
+        {
+          "en": "We weren't able to reach the agent all afternoon.",
+          "cn": "整個下午我們都聯絡不上那個仲介。",
+          "note": "正式一點，意思一樣"
+        },
+        {
+          "en": "Were you able to read the contract before you signed?",
+          "cn": "你簽之前有來得及看那份合約嗎？",
+          "note": "問句兩種都可以"
+        }
+      ]
+    },
+    {
+      "h": "can 進不去的格子，交給 be able to",
+      "body": "can 和 could 只有現在式和過去式兩個形狀，其他時態一概沒有。所以未來不能寫 will can，完成式不能寫 have could，接在 want、need 後面也不能寫 to can。缺的位置全部由 be able to 頂上，因為它是一般動詞的形狀，想怎麼變都可以。不過現在式的能力還是以 can 為主，寫 I am able to swim 文法沒錯，但聽起來像在填表格。",
+      "table": {
+        "head": [
+          "時態",
+          "能用的形狀",
+          "例句"
+        ],
+        "rows": [
+          [
+            "現在",
+            "can（首選）",
+            "I can read a lease now."
+          ],
+          [
+            "過去",
+            "could ／ was able to",
+            "Last year I could read only half of it."
+          ],
+          [
+            "未來",
+            "只有 will be able to",
+            "Next month I will be able to sign on my own."
+          ],
+          [
+            "完成式",
+            "只有 have been able to",
+            "We have been able to save every month."
+          ],
+          [
+            "接在另一個動詞後",
+            "只有 to be able to",
+            "I want to be able to pay in cash."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Next month I will be able to sign on my own.",
+          "cn": "下個月我就可以自己簽了。",
+          "note": "未來沒有 will can"
+        },
+        {
+          "en": "We have been able to save every month since July.",
+          "cn": "從七月開始我們每個月都存得下錢。",
+          "note": "完成式只能靠 been able to"
+        },
+        {
+          "en": "I want to be able to pay in cash next time.",
+          "cn": "下次我希望能夠付現金。",
+          "note": "want 後面要不定詞，can 進不去"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "bad": "On Saturday she could get the rent down.",
+      "good": "On Saturday she was able to get the rent down.",
+      "why": "On Saturday 把時間鎖在某一次，而且後面講的是談成的結果，肯定句要用 was able to。寫 could 的話，母語者聽到的是「她那時候有本事談」，至於到底談成沒有，句子沒說。談房租、修機器、趕出貨這種結果導向的事，差別很明顯。"
+    },
+    {
+      "bad": "Next week I will can move the boxes.",
+      "good": "Next week I will be able to move the boxes.",
+      "why": "兩個助動詞不能並排，will can 這個形狀英文根本寫不出來。未來的能力只有 will be able to 一條路。同樣地，have could、to can 也都不存在，只要 can 前面需要另一個助動詞或 to，就換成 be able to。"
+    },
+    {
+      "bad": "I am able to cook rice.",
+      "good": "I can cook rice.",
+      "why": "形狀沒錯，但不自然。現在式的能力幾乎都用 can，因為它短。am able to 放在這裡聽起來像在填申請表，或是刻意講官腔。be able to 的任務是補 can 進不去的時態，不是當 can 的高級版。"
+    },
+    {
+      "bad": "I was able to hear the rain on the roof all night.",
+      "good": "I could hear the rain on the roof all night.",
+      "why": "see、hear、smell、taste、feel、remember、understand 這一類感官與心理動詞，就算講的是過去某一次的經驗，習慣上也配 could，不換成 was able to。這是用法上的例外，不是規則上的錯。七個字背下來比背規則快。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "After two phone calls, the agent ___ get us a viewing on the same day.",
+      "qCn": "打了兩通電話之後，仲介幫我們安排到當天就能看房。",
+      "opts": [
+        "A. was able to",
+        "B. could",
+        "C. can",
+        "D. will be able to"
+      ],
+      "ans": 0,
+      "expl": "After two phone calls 告訴你這是某一次、而且花了點力氣的成功，肯定句要用 was able to。could 只會說他有這個本事，沒講結果；can 是現在；will be able to 把事情推到未來。"
+    },
+    {
+      "q": "When he was ten, he ___ swim across the whole pool.",
+      "qCn": "他十歲的時候就可以游完整個泳池。",
+      "opts": [
+        "A. could",
+        "B. was able",
+        "C. can",
+        "D. will be able to"
+      ],
+      "ans": 0,
+      "expl": "When he was ten 指的是過去一段時間的本事，用 could 最自然。B 少了 to；C 是現在式；D 是未來。這裡沒有在講某一次的結果，所以不必用 was able to。"
+    },
+    {
+      "q": "By next spring we ___ pay the deposit without borrowing.",
+      "qCn": "到明年春天，我們就可以不用借錢也付得出押金。",
+      "opts": [
+        "A. will be able to",
+        "B. will can",
+        "C. could",
+        "D. are able"
+      ],
+      "ans": 0,
+      "expl": "By next spring 是未來，而未來的能力只有 will be able to。will can 兩個助動詞連用不成立；could 把時間拉回過去；are able 少了 to。"
+    },
+    {
+      "q": "Which sentence tells you the job really got done?",
+      "qCn": "哪一句真的告訴你事情完成了？",
+      "opts": [
+        "A. He could repair the water heater.",
+        "B. He was able to repair the water heater.",
+        "C. He can repair the water heater.",
+        "D. He will be able to repair the water heater."
+      ],
+      "optsCn": [
+        "A. 他當時有本事修那台熱水器。",
+        "B. 他那一次真的把熱水器修好了。",
+        "C. 他有辦法修那台熱水器。",
+        "D. 他將會有辦法修那台熱水器。"
+      ],
+      "ans": 1,
+      "expl": "只有 was able to 同時交代了「過去某一次」和「成功了」。A 的 could 只講本事；C 講現在的能力；D 把事情推到未來，結果還沒發生。"
+    }
+  ]
+},
+{
+  "id": "dg20261202b1p",
+  "date": "2026-12-02",
+  "unitNo": 27,
+  "level": "B1+",
+  "title": "could (do) and could have (done)",
+  "titleCn": "could 做得到 vs could have 本來可以",
+  "srcDays": [],
+  "summary": "could 加原形動詞看向現在或未來，是「有可能、可以這樣做」；could have 加過去分詞看回過去，是「本來辦得到，但沒有發生」。同一個 could，差別全在後面那塊。",
+  "sections": [
+    {
+      "h": "同一個 could，兩種時間",
+      "body": "很多人以為 could 就是 can 的過去式，所以看到 could 就往過去想，這會讀錯一半的句子。真正決定時間的是後面那一塊：接原形動詞時，could 講的是現在或未來的可能，We could ask the owner 的意思是「我們可以去問屋主」，還沒問；接過去分詞時，could have asked 才是回頭看一件沒發生的事。練習的時候先用眼睛找 have，有 have 就是過去，沒有就是現在或未來。",
+      "table": {
+        "head": [
+          "形狀",
+          "時間",
+          "意思",
+          "例句"
+        ],
+        "rows": [
+          [
+            "could + 原形",
+            "現在／未來",
+            "有可能、可以這樣做",
+            "We could ask the owner for a discount."
+          ],
+          [
+            "could have + 過去分詞",
+            "過去",
+            "本來辦得到，但沒發生",
+            "We could have asked for a discount."
+          ],
+          [
+            "couldn't have + 過去分詞",
+            "過去",
+            "當時根本不可能",
+            "They couldn't have moved in so fast."
+          ],
+          [
+            "could + 原形（過去的本事）",
+            "過去",
+            "那段時間具備的能力",
+            "At twenty he could lift a whole door."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "We could ask the owner for a discount next week.",
+          "cn": "我們下星期可以去跟屋主問問折扣。",
+          "note": "沒有 have，所以是還沒做的事"
+        },
+        {
+          "en": "We could have asked for a discount last month.",
+          "cn": "上個月我們本來可以問折扣的。",
+          "note": "有 have，是沒做的過去"
+        },
+        {
+          "en": "They couldn't have moved in before the paint dried.",
+          "cn": "油漆乾之前他們不可能搬進去。",
+          "note": "否定是「當時不可能」"
+        }
+      ]
+    },
+    {
+      "h": "could have done：辦得到，但沒有發生",
+      "body": "這個形狀最常被中文母語者放過，因為中文要講同一件事得繞一圈：「其實當時可以…可是沒有」。英文一個 could have + 過去分詞就收完了，而且它永遠暗示結果是否定的——說出 I could have taken the earlier bus，對方立刻知道你沒搭到那班。寫信、寫報告的時候它特別好用，因為它能指出一個機會被錯過，卻不必說是誰的錯。",
+      "bullets": [
+        "could have + 過去分詞＝辦得到，但實際上沒有",
+        "聽的人會自動補上「可是沒有」，不用再寫一句",
+        "常常跟 but 連用，把原因補在後面",
+        "責任指向情況或制度，不像 should have 那樣指向人"
+      ],
+      "examples": [
+        {
+          "en": "I could have taken the earlier bus, but the alarm never rang.",
+          "cn": "我本來可以搭早一班公車，但鬧鐘根本沒響。",
+          "note": "but 後面補原因"
+        },
+        {
+          "en": "She could have rented a bigger place on the same budget.",
+          "cn": "同樣的預算她本來可以租到更大的地方。",
+          "note": "暗示她沒有這麼做"
+        },
+        {
+          "en": "The office could have sent the notice by post.",
+          "cn": "那個單位本來可以用郵寄寄出通知。",
+          "note": "批評制度，不指名誰"
+        }
+      ]
+    },
+    {
+      "h": "另外兩張臉：建議與推測",
+      "body": "could 加原形動詞除了講可能，還常常用來給建議，語氣比 should 軟很多：You could call the agent first 是「你可以先打給仲介」，對方要不要照做都沒有壓力。而 could have 加過去分詞除了「本來可以」，在問句或推測句裡還能表示「說不定真的是」：Where could he have left the spare key? 是在猜那支備份鑰匙跑到哪裡去了，這時候結果不一定是否定的。判斷靠語境：句子在猜一件已經發生的事，就是推測。",
+      "table": {
+        "head": [
+          "用法",
+          "形狀",
+          "例句",
+          "語氣"
+        ],
+        "rows": [
+          [
+            "可能",
+            "could + 原形",
+            "The pipe could leak again this winter.",
+            "有可能，不保證"
+          ],
+          [
+            "建議",
+            "could + 原形",
+            "You could call the agent first.",
+            "比 should 軟"
+          ],
+          [
+            "本來可以",
+            "could have + 過去分詞",
+            "You could have called the agent first.",
+            "機會錯過了"
+          ],
+          [
+            "推測過去",
+            "could have + 過去分詞",
+            "Where could she have put the keys?",
+            "說不定真的發生了"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The pipe could leak again this winter.",
+          "cn": "那條管子今年冬天有可能又漏。",
+          "note": "單純的可能性"
+        },
+        {
+          "en": "You could call the agent first and save a trip.",
+          "cn": "你可以先打給仲介，省一趟路。",
+          "note": "軟性建議"
+        },
+        {
+          "en": "Where could she have put the keys?",
+          "cn": "她會把鑰匙放到哪裡去了？",
+          "note": "在推測已經發生的事"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "bad": "Last month we could get a discount, but we forgot to ask.",
+      "good": "Last month we could have got a discount, but we forgot to ask.",
+      "why": "後半句說你們忘了問，所以折扣根本沒拿到。要表達「本來辦得到卻沒發生」，一定要把 have 加進去。只寫 could get，母語者會理解成「上個月我們是有辦法拿到折扣的」，聽起來像在陳述一種長期存在的可能，跟 but we forgot 接不起來。"
+    },
+    {
+      "bad": "We could have asked the owner tomorrow.",
+      "good": "We could ask the owner tomorrow.",
+      "why": "tomorrow 把事情放在未來，而 could have + 過去分詞只能看回過去，兩個在同一句裡打架。看到句子裡有 tomorrow、next week、this weekend，就把 have 和過去分詞拿掉，直接用 could 加原形動詞。"
+    },
+    {
+      "bad": "He could have can fix it himself.",
+      "good": "He could have fixed it himself.",
+      "why": "could 已經是助動詞，後面不會再出現第二個助動詞。have 後面要接過去分詞 fixed，整組形狀是 could + have + 過去分詞，中間沒有位置放 can。如果你想說的是「他本來有能力自己修」，這個形狀本身就已經包含能力的意思了。"
+    },
+    {
+      "bad": "The paint was still wet, so they could move in that day.",
+      "good": "The paint was still wet, so they couldn't have moved in that day.",
+      "why": "前半句說油漆還是濕的，結論應該是不可能搬。要表達「當時根本不可能」，用 couldn't have + 過去分詞。寫成 could move in 反而變成「他們當天是可以搬的」，意思整個反過來。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "The notice arrived too late, so we ___ the deadline even if we had tried.",
+      "qCn": "通知來得太晚，就算我們試了也趕不上那個期限。",
+      "opts": [
+        "A. couldn't have met",
+        "B. couldn't meet",
+        "C. could meet",
+        "D. could have met"
+      ],
+      "ans": 0,
+      "expl": "句子在說「當時根本不可能」，用 couldn't have + 過去分詞。B 的 couldn't meet 比較像單純陳述做不到，接不上 even if we had tried 這種回頭假設；C 和 D 的意思都變成辦得到。"
+    },
+    {
+      "q": "There is still space on Friday, so we ___ the viewing then.",
+      "qCn": "星期五還有空檔，所以我們可以把看房安排在那天。",
+      "opts": [
+        "A. could book",
+        "B. could have booked",
+        "C. couldn't book",
+        "D. could have book"
+      ],
+      "ans": 0,
+      "expl": "There is still space 講的是現在的狀況，事情還沒做，所以用 could 加原形 book。B 把時間推回過去，而且暗示沒做到；D 的形狀不存在，have 後面要用過去分詞。"
+    },
+    {
+      "q": "I ___ the second room, but I wanted to save the money.",
+      "qCn": "我本來可以租下第二個房間，但我想把錢省下來。",
+      "opts": [
+        "A. could have taken",
+        "B. could take",
+        "C. can take",
+        "D. couldn't have taken"
+      ],
+      "ans": 0,
+      "expl": "but I wanted to save the money 說明你最後沒有租，這就是典型的「本來可以、卻沒有」，用 could have taken。B 和 C 都把事情說成還能做；D 變成當時不可能，跟後半句的理由不合。"
+    },
+    {
+      "q": "Which sentence tells you the speaker is guessing about something that already happened?",
+      "qCn": "哪一句表示說話的人在推測一件已經發生的事？",
+      "opts": [
+        "A. He could fix the lock himself.",
+        "B. He could have left the key at the office.",
+        "C. He could call the owner tonight.",
+        "D. He couldn't open the gate."
+      ],
+      "optsCn": [
+        "A. 他可以自己修那個鎖。",
+        "B. 他說不定把鑰匙留在辦公室了。",
+        "C. 他今天晚上可以打給屋主。",
+        "D. 他打不開那個門。"
+      ],
+      "ans": 1,
+      "expl": "could have + 過去分詞在推測句裡表示「說不定真的是這樣」，鑰匙已經不見了，說話的人在猜它去了哪裡。A 和 C 都是 could 加原形，看向現在或未來；D 只是陳述過去做不到。"
+    }
+  ]
+},
+{
+  "id": "dg20261202b2",
+  "date": "2026-12-02",
+  "unitNo": 27,
+  "level": "B2",
+  "title": "could have (done): regret, criticism and guesswork",
+  "titleCn": "could have done 的語氣層次：惋惜、委婉批評、推測",
+  "srcDays": [],
+  "summary": "could have + 過去分詞的形狀只有一個，但語氣有三層：對自己是惋惜，對別人是委婉批評，對不確定的事是推測。換成 should have 就變成責怪，換成 might have 就只剩推測。",
+  "sections": [
+    {
+      "h": "一個形狀，三種用途",
+      "body": "到了 B2，could have + 過去分詞的形狀你已經會寫了，剩下的功課是語氣。主詞是我的時候，它通常是惋惜：我本來可以，而我沒有。主詞是別人或某個單位的時候，同一個形狀就變成批評，而且是很有禮貌的批評——你指出一個被錯過的選項，卻沒有說任何人失職。第三種是推測：在問句或配 already、maybe 的句子裡，它表示「說不定真的發生了」。寫作時先問自己想要哪一層，再決定主詞和上下文怎麼配。",
+      "table": {
+        "head": [
+          "語氣",
+          "主詞",
+          "例句",
+          "聽起來像"
+        ],
+        "rows": [
+          [
+            "惋惜",
+            "I / we",
+            "I could have locked in that rate in March.",
+            "我自己錯過了"
+          ],
+          [
+            "委婉批評",
+            "you / 單位",
+            "The agency could have flagged the clause earlier.",
+            "你們錯過了，但我沒指責"
+          ],
+          [
+            "推測",
+            "任何人",
+            "The surveyor could have finished by now.",
+            "說不定已經好了"
+          ],
+          [
+            "純粹的可能",
+            "could + 原形",
+            "The valuation could change after the audit.",
+            "有可能，還沒發生"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "I could have locked in that rate in March.",
+          "cn": "三月我本來可以把那個利率鎖住。",
+          "note": "主詞是我，語氣是惋惜"
+        },
+        {
+          "en": "The agency could have flagged the clause earlier.",
+          "cn": "那家仲介本來可以早一點提醒這個條款。",
+          "note": "主詞是單位，語氣變成批評"
+        },
+        {
+          "en": "The surveyor could have finished by now.",
+          "cn": "測量師說不定已經做完了。",
+          "note": "by now 把它推向推測"
+        }
+      ]
+    },
+    {
+      "h": "could have、should have、might have 的距離",
+      "body": "三個形狀長得很像，語氣差很遠。could have 說的是「這個選項存在過」，責任落在情況上；should have 說的是「你本來就有義務這樣做」，責任落在人身上；might have 退得更遠，只剩「說不定」，連評價都沒有。所以在工作信件裡，寫 You could have copied me on that email 對方還能笑著回「下次一定」，寫 You should have copied me 就是正式的指責了。中文母語者最常犯的錯是把兩個當同義詞用，結果語氣一下子衝太高。",
+      "table": {
+        "head": [
+          "形狀",
+          "責任落在哪",
+          "強度",
+          "例句"
+        ],
+        "rows": [
+          [
+            "might have + 過去分詞",
+            "沒有評價",
+            "最弱",
+            "She might have missed the notice."
+          ],
+          [
+            "could have + 過去分詞",
+            "情況或制度",
+            "中等",
+            "She could have seen the notice on the door."
+          ],
+          [
+            "should have + 過去分詞",
+            "那個人",
+            "最強",
+            "She should have read the notice before signing."
+          ],
+          [
+            "would have + 過去分詞",
+            "假設的結果",
+            "另一種用途",
+            "She would have signed if the rent had been lower."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "She might have missed the notice altogether.",
+          "cn": "她說不定根本沒看到那張公告。",
+          "note": "只有推測，沒有評價"
+        },
+        {
+          "en": "She could have seen the notice on the door.",
+          "cn": "她本來看得到門上那張公告。",
+          "note": "指出機會存在，語氣還算客氣"
+        },
+        {
+          "en": "She should have read it before signing.",
+          "cn": "她簽之前就應該讀過才對。",
+          "note": "這是指責了"
+        }
+      ]
+    },
+    {
+      "h": "寫作時的三個選擇",
+      "body": "第一，要不要把責任寫進句子。把主詞換成單位、制度、系統，批評就變得不針對個人：The form could have included a box for this 比 You could have written it in 安全得多。第二，要不要補上原因。could have 後面接 but 可以一次給出機會和障礙，讀者就不會覺得你只是在抱怨。第三，要不要留餘地。加上 arguably、in theory 之類的字，語氣再軟一格，適合給不熟的對象。這三個選擇組合起來，就是正式英文裡批評一件事而不傷人的標準做法。",
+      "bullets": [
+        "主詞換成制度或文件，批評就不針對人",
+        "後面接 but 補障礙，語氣從抱怨變成分析",
+        "加 in theory、arguably 可以再退一步",
+        "真的要究責才用 should have，而且要想清楚"
+      ],
+      "examples": [
+        {
+          "en": "The form could have included a box for the due date.",
+          "cn": "那張表格本來可以留一欄填到期日。",
+          "note": "主詞是表格，不是人"
+        },
+        {
+          "en": "We could have appealed, but the window was only ten days.",
+          "cn": "我們本來可以申訴，只是期限只有十天。",
+          "note": "but 把障礙講清楚"
+        },
+        {
+          "en": "In theory the office could have answered within a week.",
+          "cn": "理論上那個單位一週內就能回覆。",
+          "note": "In theory 再軟一格"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "bad": "You should have told me the heater was old.",
+      "good": "You could have told me the heater was old.",
+      "why": "如果你只是想指出「這件事你本來可以做」，用 could have 就夠了。should have 的意思是「你有義務這樣做而你沒做」，在中文裡聽起來只是「你應該告訴我」，但在英文裡那是正式的究責，收信的人通常會開始防衛。想維持合作關係，先用 could have，真的要追責任再升級。"
+    },
+    {
+      "bad": "The landlord could have fix the leak last week.",
+      "good": "The landlord could have fixed the leak last week.",
+      "why": "have 後面永遠接過去分詞，不是原形。這個錯在口說裡幾乎聽不出來，因為 fixed 的 -ed 很輕，但寫下來就很明顯。整組形狀是 could + have + 過去分詞，寫完請把三塊分開念一次確認。"
+    },
+    {
+      "bad": "Next quarter the committee could have reviewed the policy.",
+      "good": "Next quarter the committee could review the policy.",
+      "why": "could have + 過去分詞只能看回過去，跟 next quarter 這種未來的時間詞在同一句裡會矛盾。要講未來的可能，就用 could 加原形動詞。這個錯常出現在寫提案的時候，因為作者想讓語氣客氣一點，結果把時間寫反了。"
+    },
+    {
+      "bad": "She could have been able to finish it on Friday.",
+      "good": "She could have finished it on Friday.",
+      "why": "could have 這個形狀本身已經包含「辦得到」的意思，再塞一個 been able to 就重複了，而且句子變得很笨重。只有在要強調「本來有機會取得某種資格或條件」的時候才會疊，日常寫作幾乎用不到。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "The clause was printed on the back, so the tenant ___ it if she had turned the page.",
+      "qCn": "那個條款印在背面，所以如果房客翻一下頁，她本來是看得到的。",
+      "opts": [
+        "A. could have seen",
+        "B. could see",
+        "C. should see",
+        "D. might see"
+      ],
+      "ans": 0,
+      "expl": "if she had turned the page 把整句拉回過去，而且事情沒有發生，所以要用 could have seen。B 和 D 都是現在或未來；C 的 should see 既是現在式又帶責備，語氣和時間都不對。"
+    },
+    {
+      "q": "Which version is the least likely to offend a colleague?",
+      "qCn": "哪一個版本最不容易讓同事不舒服？",
+      "opts": [
+        "A. You should have copied me on that email.",
+        "B. You could have copied me on that email.",
+        "C. You had to copy me on that email.",
+        "D. You were supposed to copy me on that email."
+      ],
+      "optsCn": [
+        "A. 那封信你本來就該抄送我。",
+        "B. 那封信你本來可以抄送我一份。",
+        "C. 那封信你非抄送我不可。",
+        "D. 那封信你應該要抄送我的。"
+      ],
+      "ans": 1,
+      "expl": "could have 只是指出一個被錯過的選項，責任感最低。A、C、D 都把「你有義務」寫進句子，屬於究責的說法，其中 C 最強硬。要維持合作關係就選 B。"
+    },
+    {
+      "q": "The inspection started at eight, so the team ___ by lunchtime.",
+      "qCn": "檢查八點就開始了，所以那個小組說不定午餐前就做完了。",
+      "opts": [
+        "A. could have finished",
+        "B. could finish",
+        "C. couldn't have finished",
+        "D. should finish"
+      ],
+      "ans": 0,
+      "expl": "這裡是在推測一件可能已經完成的事，用 could have finished，而且結果可能是肯定的。B 看向現在或未來；C 把可能性關掉，跟八點就開始的前提不合；D 變成在講義務。"
+    },
+    {
+      "q": "In \"The form could have included a box for the due date,\" the writer is mainly ___.",
+      "qCn": "在「那張表格本來可以留一欄填到期日」這句裡，作者主要是在___。",
+      "opts": [
+        "A. blaming the person who filled in the form",
+        "B. criticising the design without blaming a person",
+        "C. guessing what happened to the form",
+        "D. promising to change the form next time"
+      ],
+      "optsCn": [
+        "A. 責怪填表的人",
+        "B. 批評設計，但不指責任何人",
+        "C. 猜那張表格後來怎麼了",
+        "D. 承諾下次會改那張表格"
+      ],
+      "ans": 1,
+      "expl": "主詞是 the form，不是人，所以責任落在設計上。這是正式英文裡批評制度的標準做法：形狀照用 could have，但把主詞換成文件、系統或流程，讀者就不會覺得被針對。"
+    }
+  ]
+},
 /* ---------- 2026-11-25 每日文法（when I do and when I have done; if and when／can, could and (be) able to） ---------- */
 {
   "id": "dg20261125a2",

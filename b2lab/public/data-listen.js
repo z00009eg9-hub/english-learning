@@ -14,6 +14,877 @@ window.LISTEN = {
 
 /* ========== 依課堂筆記自製（每週三更新） ========== */
 notes:[
+/* ---------- 2026-12-02 每日聽力（金錢與居住：can/could 與 could have done） ---------- */
+{
+  "id": "dl20261202a2",
+  "date": "2026-12-02",
+  "level": "A2",
+  "minutes": 2,
+  "kind": "note",
+  "title": "Three Floors Up, by the Market",
+  "titleCn": "市場旁邊、三樓的那一間",
+  "series": "本站自製聽力 · 金錢與居住主題",
+  "topic": "🔑 房東帶Tom看市場旁邊的小房間",
+  "focus": "can 和 can't 後面接原形動詞；要請房東幫忙時把 Can you 換成 Could you",
+  "intro": "郭先生帶Tom看一間在三樓的小房間。這段對話很短，但數字很多：樓層、房租、押金、垃圾車的時間。請注意Tom和郭先生一共用了幾次 can 和 can't，每一次後面那個動詞都是原形，沒有加 s、也沒有 to。最後Tom要請房東裝一盞燈，他沒有用命令句，而是用 Could you。",
+  "tip": "第一次聽只抓四個數字：房間在幾樓、房租多少、押金幾個月、垃圾車幾點來。第二次聽專心數 can、can't 和 Could you——聽到以後馬上在心裡補下一個字，確認它是原形動詞（cook、pay、keep、put），不是 cooks 或 to cook。",
+  "pre": [
+    {
+      "w": "deposit",
+      "ipa": "/dɪˈpɑːzɪt/",
+      "pos": "n.",
+      "cn": "押金",
+      "def": "Money you leave with the owner and get back later."
+    },
+    {
+      "w": "floor",
+      "ipa": "/flɔːr/",
+      "pos": "n.",
+      "cn": "樓層",
+      "def": "One level of a building."
+    },
+    {
+      "w": "lamp",
+      "ipa": "/læmp/",
+      "pos": "n.",
+      "cn": "燈",
+      "def": "A thing that makes light in a room."
+    },
+    {
+      "w": "pet",
+      "ipa": "/pet/",
+      "pos": "n.",
+      "cn": "寵物",
+      "def": "An animal you keep at home."
+    },
+    {
+      "w": "rubbish",
+      "ipa": "/ˈrʌb.ɪʃ/",
+      "pos": "n.",
+      "cn": "垃圾",
+      "def": "Things you throw away."
+    },
+    {
+      "w": "clean",
+      "ipa": "/kliːn/",
+      "pos": "adj.",
+      "cn": "乾淨的",
+      "def": "Not dirty."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Mr. Kuo",
+      "en": "Here is the room, Tom. It is on the third floor.",
+      "cn": "房間就是這間，Tom。在三樓。"
+    },
+    {
+      "sp": "Tom",
+      "en": "It is small, but it is clean. Can I see the kitchen?",
+      "cn": "很小，但很乾淨。我可以看一下廚房嗎？"
+    },
+    {
+      "sp": "Mr. Kuo",
+      "en": "Of course. It is behind that blue door.",
+      "cn": "當然可以。就在那扇藍色的門後面。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Good. I can cook rice here every night.",
+      "cn": "太好了。我每天晚上都可以在這裡煮飯。"
+    },
+    {
+      "sp": "Mr. Kuo",
+      "en": "The rent is six thousand a month. The deposit is two months.",
+      "cn": "房租一個月六千。押金兩個月。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Twelve thousand? That is a lot for me right now.",
+      "cn": "一萬二？對我現在來說有點多。"
+    },
+    {
+      "sp": "Mr. Kuo",
+      "en": "You can pay the deposit in two parts, if you want.",
+      "cn": "你要的話，押金可以分兩次付。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Thank you. That really helps.",
+      "cn": "謝謝你，這樣幫了我很大的忙。"
+    },
+    {
+      "sp": "Mr. Kuo",
+      "en": "One more thing. You can't keep a pet in this building.",
+      "cn": "還有一件事。這棟樓不能養寵物。"
+    },
+    {
+      "sp": "Tom",
+      "en": "No problem. I don't have a cat or a dog.",
+      "cn": "沒問題。我沒有養貓也沒有養狗。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Could you put a lamp above the desk?",
+      "cn": "你可以在書桌上面裝一盞燈嗎？"
+    },
+    {
+      "sp": "Mr. Kuo",
+      "en": "Sure. I can bring one on Sunday afternoon.",
+      "cn": "好啊。我星期天下午可以帶一盞過來。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Great. And when does the rubbish truck come?",
+      "cn": "太好了。那垃圾車什麼時候來？"
+    },
+    {
+      "sp": "Mr. Kuo",
+      "en": "At seven, on Tuesday and Friday. Don't be late.",
+      "cn": "七點，星期二和星期五。不要遲到。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which floor is the room on?",
+      "qCn": "房間在幾樓？",
+      "opts": [
+        "A. The first floor",
+        "B. The second floor",
+        "C. The third floor",
+        "D. The seventh floor"
+      ],
+      "optsCn": [
+        "A. 一樓",
+        "B. 二樓",
+        "C. 三樓",
+        "D. 七樓"
+      ],
+      "ans": 2,
+      "expl": "Here is the room, Tom. It is on the third floor.——郭先生第一句就講了。七點是垃圾車的時間，不是樓層。"
+    },
+    {
+      "q": "How much is the deposit?",
+      "qCn": "押金是多少？",
+      "opts": [
+        "A. Six thousand",
+        "B. Twelve thousand",
+        "C. Two thousand",
+        "D. Seven thousand"
+      ],
+      "optsCn": [
+        "A. 六千",
+        "B. 一萬二",
+        "C. 兩千",
+        "D. 七千"
+      ],
+      "ans": 1,
+      "expl": "The deposit is two months.——房租一個月六千，所以兩個月就是Tom自己算出來的 Twelve thousand。六千是一個月的房租。"
+    },
+    {
+      "q": "What can't Tom do in this building?",
+      "qCn": "Tom在這棟樓裡不能做什麼？",
+      "opts": [
+        "A. Cook rice",
+        "B. Keep a pet",
+        "C. Put up a lamp",
+        "D. Pay in two parts"
+      ],
+      "optsCn": [
+        "A. 煮飯",
+        "B. 養寵物",
+        "C. 裝一盞燈",
+        "D. 分兩次付款"
+      ],
+      "ans": 1,
+      "expl": "You can't keep a pet in this building.——郭先生說的規定。煮飯、裝燈、分期付款在對話裡都是可以的。"
+    },
+    {
+      "q": "Tom wants a lamp. He says, \"___ you put a lamp above the desk?\"",
+      "qCn": "Tom想要一盞燈。他說：「你可以在書桌上面裝一盞燈嗎？」",
+      "opts": [
+        "A. Could",
+        "B. Could to",
+        "C. Do you could",
+        "D. Are you can"
+      ],
+      "ans": 0,
+      "expl": "請房東幫忙要客氣，所以Tom用 Could you 加原形動詞 put，中間不加 to，前面也不用 do 或 be 動詞。這裡的 Could 跟過去沒有關係，講的是這個星期天。"
+    }
+  ]
+},
+{
+  "id": "dl20261202b1",
+  "date": "2026-12-02",
+  "level": "B1",
+  "minutes": 3,
+  "kind": "note",
+  "title": "Eight in the Morning",
+  "titleCn": "早上八點那一趟",
+  "series": "本站自製聽力 · 金錢與居住主題",
+  "topic": "💰 Anita 跟同事說她怎麼把房租談下來",
+  "focus": "could 和 couldn't 講過去一段時間的能力；那一次真的談成了，就要用 was able to",
+  "intro": "Anita剛簽了新的租約，同事Mai很想知道她是怎麼談的。請分開聽兩種過去：I could never do that 和 I could not find anything 講的是一段時間的狀態，而 I was able to talk the owner down 講的是星期六那一次真的成功了。Mai 最後還用 Were you able to…? 問了一個結果，注意這種問句的形狀。",
+  "tip": "第一次聽抓四個數字：房租降了多少、她幾點去、她現在走幾分鐘、她找了幾個月。第二次聽只注意 could 和 was able to 出現在哪幾句——凡是後面接著一個具體結果（降價、簽約、保住押金）的，用的都是 was able to。",
+  "pre": [
+    {
+      "w": "agent",
+      "ipa": "/ˈeɪ.dʒənt/",
+      "pos": "n.",
+      "cn": "仲介",
+      "def": "A person whose job is to help you rent or buy a home."
+    },
+    {
+      "w": "owner",
+      "ipa": "/ˈoʊnɚ/",
+      "pos": "n.",
+      "cn": "屋主",
+      "def": "The person a thing belongs to."
+    },
+    {
+      "w": "viewing",
+      "ipa": "/ˈvjuː.ɪŋ/",
+      "pos": "n.",
+      "cn": "看房",
+      "def": "A visit to look at a home you may rent."
+    },
+    {
+      "w": "commute",
+      "ipa": "/kəˈmjuːt/",
+      "pos": "n.",
+      "cn": "通勤",
+      "def": "The trip you make to work and back."
+    },
+    {
+      "w": "afford",
+      "ipa": "/əˈfɔːrd/",
+      "pos": "v.",
+      "cn": "付得起",
+      "def": "To have enough money for something."
+    },
+    {
+      "w": "borrow",
+      "ipa": "/ˈbɑːroʊ/",
+      "pos": "v.",
+      "cn": "借（入）",
+      "def": "To take money and promise to give it back."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Mai",
+      "en": "You look happy this morning, Anita.",
+      "cn": "你今天早上看起來很開心，Anita。"
+    },
+    {
+      "sp": "Anita",
+      "en": "I signed a new lease on Saturday, and the rent is lower.",
+      "cn": "我星期六簽了新的租約，房租比較低。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Really? How much lower?",
+      "cn": "真的嗎？低多少？"
+    },
+    {
+      "sp": "Anita",
+      "en": "Eight hundred thousand dong a month. I was able to talk the owner down.",
+      "cn": "一個月八十萬盾。我把屋主的價錢談下來了。"
+    },
+    {
+      "sp": "Mai",
+      "en": "I could never do that. I get too nervous.",
+      "cn": "我絕對做不到這種事，我會太緊張。"
+    },
+    {
+      "sp": "Anita",
+      "en": "I was nervous too. But I went at eight in the morning, before the other viewings.",
+      "cn": "我也很緊張。但我早上八點就去了，在其他人看房之前。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Clever. So the owner had time for you.",
+      "cn": "聰明。所以屋主有時間跟你談。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Yes. We sat in the kitchen for forty minutes.",
+      "cn": "對。我們在廚房坐了四十分鐘。"
+    },
+    {
+      "sp": "Mai",
+      "en": "And where is the building?",
+      "cn": "那棟樓在哪裡？"
+    },
+    {
+      "sp": "Anita",
+      "en": "Two streets from the plant. My commute is twelve minutes on foot.",
+      "cn": "離廠區兩條街。我走路通勤十二分鐘。"
+    },
+    {
+      "sp": "Mai",
+      "en": "So no more taxis.",
+      "cn": "所以不用再搭計程車了。"
+    },
+    {
+      "sp": "Anita",
+      "en": "None at all. Last year I could not find anything this close.",
+      "cn": "完全不用了。去年我根本找不到這麼近的。"
+    },
+    {
+      "sp": "Mai",
+      "en": "You looked for a long time, didn't you?",
+      "cn": "你找了很久吧？"
+    },
+    {
+      "sp": "Anita",
+      "en": "Six months. I saw more than twenty rooms.",
+      "cn": "六個月。我看了二十幾間。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Were you able to keep the same deposit?",
+      "cn": "押金你有保住跟原來一樣嗎？"
+    },
+    {
+      "sp": "Anita",
+      "en": "One month only. I did not have to borrow anything.",
+      "cn": "只有一個月。我完全不用去借錢。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "How much lower is Anita's new rent?",
+      "qCn": "Anita的新房租低了多少？",
+      "opts": [
+        "A. Eight thousand dong a month",
+        "B. Eighty thousand dong a month",
+        "C. Eight hundred thousand dong a month",
+        "D. Eight million dong a month"
+      ],
+      "optsCn": [
+        "A. 一個月八千盾",
+        "B. 一個月八萬盾",
+        "C. 一個月八十萬盾",
+        "D. 一個月八百萬盾"
+      ],
+      "ans": 2,
+      "expl": "Eight hundred thousand dong a month. I was able to talk the owner down.——Anita第二次講話就給了金額。"
+    },
+    {
+      "q": "Why did Anita go at eight in the morning?",
+      "qCn": "Anita為什麼早上八點就去？",
+      "opts": [
+        "A. The owner only works in the morning",
+        "B. She wanted to arrive before the other viewings",
+        "C. Her shift started at nine",
+        "D. The agent told her to"
+      ],
+      "optsCn": [
+        "A. 屋主只有早上有空",
+        "B. 她想在別人看房之前先到",
+        "C. 她九點要上班",
+        "D. 仲介叫她這樣做"
+      ],
+      "ans": 1,
+      "expl": "But I went at eight in the morning, before the other viewings.——她自己講了原因，Mai 接著說 So the owner had time for you，確認了效果。"
+    },
+    {
+      "q": "How long is Anita's commute now?",
+      "qCn": "Anita現在通勤要多久？",
+      "opts": [
+        "A. Forty minutes",
+        "B. Twenty minutes",
+        "C. Twelve minutes on foot",
+        "D. Six minutes by taxi"
+      ],
+      "optsCn": [
+        "A. 四十分鐘",
+        "B. 二十分鐘",
+        "C. 走路十二分鐘",
+        "D. 搭計程車六分鐘"
+      ],
+      "ans": 2,
+      "expl": "My commute is twelve minutes on foot.——四十分鐘是她跟屋主在廚房坐的時間，二十幾是她看過的房間數量。"
+    },
+    {
+      "q": "\"I was able to talk the owner down.\" What does this tell you?",
+      "qCn": "「我把屋主的價錢談下來了。」這一句告訴你什麼？",
+      "opts": [
+        "A. She had the skill but did not try",
+        "B. She really succeeded that morning",
+        "C. She will try next month",
+        "D. She asked Mai to do it for her"
+      ],
+      "optsCn": [
+        "A. 她有這個本事但沒有去試",
+        "B. 她那個早上真的談成了",
+        "C. 她下個月會試",
+        "D. 她請Mai替她去談"
+      ],
+      "ans": 1,
+      "expl": "was able to 鎖定過去某一次而且交代了結果。如果她只說 I could talk the owner down，就只表示她有這個本事，談成沒談成沒有講。"
+    }
+  ]
+},
+{
+  "id": "dl20261202b1p",
+  "date": "2026-12-02",
+  "level": "B1+",
+  "minutes": 4,
+  "kind": "note",
+  "title": "One Line in a Regulation",
+  "titleCn": "法規裡的一行字",
+  "series": "本站自製聽力 · 金錢與居住主題",
+  "topic": "📄 Tom 打電話跟 Anita 說台北社宅的新規定",
+  "focus": "could have + 過去分詞講「本來辦得到、卻沒發生」；新聞用語大量使用被動（were issued、is counted、was registered）",
+  "intro": "Tom的姊姊懷孕十週，正在等社會住宅。他打電話把台北的新規定講給Anita聽。這一課請抓兩件事：第一，被動語態——were issued、is counted、was told、is reserved，動作的人都被藏起來了；第二，She could have applied 這一句，它的意思是「申請是辦得到的，可是對她沒有幫助」。最後Anita用 could have been waiting 做了一個假設，語氣很值得學。",
+  "tip": "第一次聽抓四個事實：新規定哪一天發布、Tom的姊姊懷孕幾週、媽媽手冊在第幾週到第幾週發、保留給低收入申請人的比例是多少。第二次聽只數被動語態，每聽到一個 be 加過去分詞就問自己「這件事是誰做的，為什麼說話的人不講」。",
+  "pre": [
+    {
+      "w": "pregnant",
+      "ipa": "/ˈpreɡ.nənt/",
+      "pos": "adj.",
+      "cn": "懷孕的",
+      "def": "Going to have a baby."
+    },
+    {
+      "w": "handbook",
+      "ipa": "/ˈhænd.bʊk/",
+      "pos": "n.",
+      "cn": "手冊",
+      "def": "A small book of rules or advice."
+    },
+    {
+      "w": "priority",
+      "ipa": "/praɪˈɔːrəti/",
+      "pos": "n.",
+      "cn": "優先順序",
+      "def": "The right to be dealt with before others."
+    },
+    {
+      "w": "unit",
+      "ipa": "/ˈjuː.nɪt/",
+      "pos": "n.",
+      "cn": "（住宅）戶",
+      "def": "One home inside a building with many homes."
+    },
+    {
+      "w": "apply",
+      "ipa": "/əˈplaɪ/",
+      "pos": "v.",
+      "cn": "申請",
+      "def": "To ask an office for something in writing."
+    },
+    {
+      "w": "notice",
+      "ipa": "/ˈnoʊtɪs/",
+      "pos": "n.",
+      "cn": "通知",
+      "def": "An official message that tells you something."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Tom",
+      "en": "Anita, did you see the housing news from Taipei?",
+      "cn": "Anita，你有看到台北那則住宅的新聞嗎？"
+    },
+    {
+      "sp": "Anita",
+      "en": "The social housing rules? My sister sent me the link.",
+      "cn": "社會住宅的規定嗎？我妹把連結傳給我了。"
+    },
+    {
+      "sp": "Tom",
+      "en": "New rules were issued on the eleventh of November.",
+      "cn": "新規定在十一月十一日發布。"
+    },
+    {
+      "sp": "Tom",
+      "en": "An unborn baby is now counted with the other children in the family.",
+      "cn": "還沒出生的寶寶現在會跟家裡其他孩子一起算。"
+    },
+    {
+      "sp": "Anita",
+      "en": "So a pregnant couple moves up the priority list?",
+      "cn": "所以懷孕的夫妻在優先名單上會往前？"
+    },
+    {
+      "sp": "Tom",
+      "en": "Exactly. My sister is in week ten, so she can apply now.",
+      "cn": "沒錯。我姊姊懷孕十週，所以她現在就可以申請。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Could she not apply before?",
+      "cn": "她以前不能申請嗎？"
+    },
+    {
+      "sp": "Tom",
+      "en": "She could have applied, but the baby was not counted at all.",
+      "cn": "申請是辦得到的，但那個寶寶根本不算。"
+    },
+    {
+      "sp": "Anita",
+      "en": "So the application would have been weaker.",
+      "cn": "所以那份申請的條件會比較弱。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Much weaker. She was told to wait until the birth was registered.",
+      "cn": "弱很多。她被告知要等到出生登記完成。"
+    },
+    {
+      "sp": "Anita",
+      "en": "And now? What does she have to show?",
+      "cn": "那現在呢？她要出示什麼？"
+    },
+    {
+      "sp": "Tom",
+      "en": "The maternal health handbook, which is issued between the eighth and the twelfth week.",
+      "cn": "媽媽手冊，那本手冊在第八到第十二週之間發出。"
+    },
+    {
+      "sp": "Anita",
+      "en": "She has it already, then.",
+      "cn": "那她已經拿到了。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Yes, and a letter from the hospital as a backup.",
+      "cn": "對，而且還有一封醫院的證明當備案。"
+    },
+    {
+      "sp": "Anita",
+      "en": "How many units are kept for families like hers?",
+      "cn": "有多少戶是保留給像她這樣的家庭的？"
+    },
+    {
+      "sp": "Tom",
+      "en": "At least twenty percent. Another forty percent is reserved for low-income applicants.",
+      "cn": "至少兩成。另外還有四成保留給低收入的申請人。"
+    },
+    {
+      "sp": "Anita",
+      "en": "She could have been waiting another year without this change.",
+      "cn": "要是沒有這次修改，她可能還要再等一年。"
+    },
+    {
+      "sp": "Tom",
+      "en": "That is what my mother said. One line in a regulation, eight months of her life.",
+      "cn": "我媽就是這樣說的。法規裡的一行字，等於她人生的八個月。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "When were the new rules issued?",
+      "qCn": "新規定是什麼時候發布的？",
+      "opts": [
+        "A. On the eighth of November",
+        "B. On the eleventh of November",
+        "C. On the twelfth of November",
+        "D. On the twentieth of November"
+      ],
+      "optsCn": [
+        "A. 十一月八日",
+        "B. 十一月十一日",
+        "C. 十一月十二日",
+        "D. 十一月二十日"
+      ],
+      "ans": 1,
+      "expl": "New rules were issued on the eleventh of November.——Tom第二次講話就說了日期。第八和第十二是媽媽手冊發放的週數，不是日期。"
+    },
+    {
+      "q": "What does Tom's sister show to prove the pregnancy?",
+      "qCn": "Tom的姊姊要用什麼證明懷孕？",
+      "opts": [
+        "A. A birth certificate",
+        "B. The maternal health handbook and a hospital letter",
+        "C. A tax form from last year",
+        "D. A notice from the housing office"
+      ],
+      "optsCn": [
+        "A. 出生證明",
+        "B. 媽媽手冊和一封醫院證明",
+        "C. 去年的稅單",
+        "D. 住宅單位發的通知"
+      ],
+      "ans": 1,
+      "expl": "The maternal health handbook, which is issued between the eighth and the twelfth week.——後面Tom又補了 and a letter from the hospital as a backup。出生登記是舊規定之下才要等的東西。"
+    },
+    {
+      "q": "What share of the units is reserved for low-income applicants?",
+      "qCn": "有多少比例的戶數保留給低收入的申請人？",
+      "opts": [
+        "A. At least ten percent",
+        "B. At least twenty percent",
+        "C. At least forty percent",
+        "D. At least sixty percent"
+      ],
+      "optsCn": [
+        "A. 至少一成",
+        "B. 至少兩成",
+        "C. 至少四成",
+        "D. 至少六成"
+      ],
+      "ans": 2,
+      "expl": "Another forty percent is reserved for low-income applicants.——兩成是給像他姊姊這樣的育兒家庭，四成才是低收入申請人那一條。"
+    },
+    {
+      "q": "\"She could have applied, but the baby was not counted at all.\" What does this mean?",
+      "qCn": "「申請是辦得到的，但那個寶寶根本不算。」這句話是什麼意思？",
+      "opts": [
+        "A. She was not allowed to send in any application",
+        "B. Applying was possible, but it would not have helped her position",
+        "C. She applied and was accepted immediately",
+        "D. She applied and the baby was counted"
+      ],
+      "optsCn": [
+        "A. 她根本不被允許送件",
+        "B. 送件是辦得到的，但對她的排序沒有幫助",
+        "C. 她送件之後馬上就被核准了",
+        "D. 她送了件，而寶寶也被算進去了"
+      ],
+      "ans": 1,
+      "expl": "could have applied 表示這件事當時辦得到；but the baby was not counted at all 說明做了也沒用。下一句Anita接 So the application would have been weaker，正好把這個意思說清楚。"
+    }
+  ]
+},
+{
+  "id": "dl20261202b2",
+  "date": "2026-12-02",
+  "level": "B2",
+  "minutes": 4,
+  "kind": "note",
+  "title": "Could Have, Should Have, Might Have",
+  "titleCn": "本來可以、本來就該、說不定",
+  "series": "本站自製聽力 · 金錢與居住主題",
+  "topic": "🏢 Anita 跟同事爭論排序往前到底有沒有用",
+  "focus": "could have、should have、might have 三種語氣的距離：指出選項、追究義務、單純推測",
+  "intro": "Anita和同事Khanh在午休時間爭論台北的新規定。這一課的重點不是事實，而是語氣：同一件事用 could have 說是在指出一個被錯過的選項，用 should have 說就變成追究責任，用 might have 說則只剩推測。請注意Khanh在第十一句換了字，Anita馬上把兩種說法的差別講出來。",
+  "tip": "第一次聽抓三個事實：新規定從哪一天開始、保留給育兒家庭的比例、Anita的姑姑在峴港等了多久。第二次聽只追三個助動詞——每次聽到 could have、should have 或 might have，就先判斷說話的人是在評論制度、追究個人，還是在猜。",
+  "pre": [
+    {
+      "w": "quota",
+      "ipa": "/ˈkwoʊ.t̬ə/",
+      "pos": "n.",
+      "cn": "配額；保留比例",
+      "def": "A fixed share that must go to one group."
+    },
+    {
+      "w": "supply",
+      "ipa": "/səˈplaɪ/",
+      "pos": "n.",
+      "cn": "供給量",
+      "def": "The amount of something that is available."
+    },
+    {
+      "w": "queue",
+      "ipa": "/kjuː/",
+      "pos": "n.",
+      "cn": "排隊；等候順序",
+      "def": "A line of people or cases waiting for a turn."
+    },
+    {
+      "w": "proof",
+      "ipa": "/pruːf/",
+      "pos": "n.",
+      "cn": "證明",
+      "def": "Something that shows a fact is true."
+    },
+    {
+      "w": "measure",
+      "ipa": "/ˈmeʒɚ/",
+      "pos": "n.",
+      "cn": "措施",
+      "def": "An action taken by a government to deal with a problem."
+    },
+    {
+      "w": "disadvantaged",
+      "ipa": "/ˌdɪs.ədˈvæn.tɪdʒd/",
+      "pos": "adj.",
+      "cn": "弱勢的",
+      "def": "Having less money or support than most people."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Khanh",
+      "en": "You have been reading about Taipei's housing rules all week.",
+      "cn": "你整個星期都在看台北住宅規定的事。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Because the same argument is coming here. Who gets to the front of the queue?",
+      "cn": "因為一樣的爭論遲早會來這裡。誰可以排到最前面？"
+    },
+    {
+      "sp": "Khanh",
+      "en": "And the new rule? An unborn child counts as a child now.",
+      "cn": "那新規定呢？還沒出生的孩子現在也算一個孩子。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Since the eleventh of November. On paper it is one sentence.",
+      "cn": "從十一月十一日開始。寫在紙上就是一句話。"
+    },
+    {
+      "sp": "Khanh",
+      "en": "One sentence that moves thousands of households up a list.",
+      "cn": "那一句話讓好幾千個家戶在名單上往前。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Or sideways. The measure does not build a single extra unit.",
+      "cn": "或者只是平移。這個措施沒有多蓋一戶出來。"
+    },
+    {
+      "sp": "Khanh",
+      "en": "True. The ministry could have raised the twenty percent quota instead.",
+      "cn": "確實。那個部門本來可以改成把兩成的配額提高。"
+    },
+    {
+      "sp": "Anita",
+      "en": "It could have, yes. But that share sits in the law, so it takes a vote.",
+      "cn": "本來是可以。但那個比例寫在法律裡，要表決才能動。"
+    },
+    {
+      "sp": "Khanh",
+      "en": "Fair. So they changed what they could change.",
+      "cn": "有道理。所以他們改了他們改得動的東西。"
+    },
+    {
+      "sp": "Anita",
+      "en": "My aunt waited fourteen months for a unit in Da Nang. Nobody counted anything.",
+      "cn": "我姑姑在峴港等了十四個月才等到一戶。那時候什麼都沒人算。"
+    },
+    {
+      "sp": "Khanh",
+      "en": "She should have been told how long the wait really was.",
+      "cn": "他們本來就該告訴她實際要等多久。"
+    },
+    {
+      "sp": "Anita",
+      "en": "She should have, and she was not. That is a different kind of failure.",
+      "cn": "確實就該告訴她，而他們沒有。那是另一種失職。"
+    },
+    {
+      "sp": "Khanh",
+      "en": "Different word, too. Should have is a complaint.",
+      "cn": "用的字也不一樣。should have 是在抱怨。"
+    },
+    {
+      "sp": "Anita",
+      "en": "And could have is just a map of what was possible.",
+      "cn": "而 could have 只是把當時可能的選項畫出來。"
+    },
+    {
+      "sp": "Khanh",
+      "en": "So you use it when you want the other side to keep talking to you.",
+      "cn": "所以你會在希望對方繼續跟你談的時候用它。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Every time. In an email it buys me another reply.",
+      "cn": "每次都用。在信裡它幫我換到下一封回信。"
+    },
+    {
+      "sp": "Khanh",
+      "en": "And might have?",
+      "cn": "那 might have 呢？"
+    },
+    {
+      "sp": "Anita",
+      "en": "Might have is for guessing. The file might have sat in a drawer for a month.",
+      "cn": "might have 是用來猜的。那份檔案說不定在抽屜裡躺了一個月。"
+    },
+    {
+      "sp": "Khanh",
+      "en": "I will use could have in my next message to the landlord, then.",
+      "cn": "那我下次寫給房東的訊息就用 could have。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Use it, and then ask for a date.",
+      "cn": "用吧，然後再跟他要一個日期。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "What does Anita say the measure does not do?",
+      "qCn": "Anita說這個措施沒有做到什麼？",
+      "opts": [
+        "A. It does not change the priority list",
+        "B. It does not build any extra units",
+        "C. It does not apply to pregnant couples",
+        "D. It does not need a vote"
+      ],
+      "optsCn": [
+        "A. 它沒有改變優先名單",
+        "B. 它沒有多蓋出任何一戶",
+        "C. 它不適用於懷孕的夫妻",
+        "D. 它不需要表決"
+      ],
+      "ans": 1,
+      "expl": "Or sideways. The measure does not build a single extra unit.——Anita第三次講話。她並沒有說名單沒變，反而承認好幾千個家戶會往前；需要表決的是兩成配額那條法律。"
+    },
+    {
+      "q": "How long did Anita's aunt wait for a unit?",
+      "qCn": "Anita的姑姑等了多久才等到一戶？",
+      "opts": [
+        "A. Eleven months",
+        "B. Twelve months",
+        "C. Fourteen months",
+        "D. Twenty months"
+      ],
+      "optsCn": [
+        "A. 十一個月",
+        "B. 十二個月",
+        "C. 十四個月",
+        "D. 二十個月"
+      ],
+      "ans": 2,
+      "expl": "My aunt waited fourteen months for a unit in Da Nang.——第十句。十一是新規定上路的日期，二十是配額的百分比。"
+    },
+    {
+      "q": "According to Anita, why does she prefer could have in an email?",
+      "qCn": "照Anita的說法，她為什麼在信裡偏好用 could have？",
+      "opts": [
+        "A. It is shorter than should have",
+        "B. It keeps the other side willing to reply",
+        "C. It sounds more formal to a landlord",
+        "D. It avoids naming any date"
+      ],
+      "optsCn": [
+        "A. 它比 should have 短",
+        "B. 它讓對方願意繼續回信",
+        "C. 對房東來說比較正式",
+        "D. 它可以避免提到任何日期"
+      ],
+      "ans": 1,
+      "expl": "So you use it when you want the other side to keep talking to you.——Khanh 先講出來，Anita 回 Every time. In an email it buys me another reply。她最後反而叫Khanh要一個日期，所以不是為了避開日期。"
+    },
+    {
+      "q": "What does Anita say might have is used for?",
+      "qCn": "Anita說 might have 是用來做什麼的？",
+      "opts": [
+        "A. Guessing about something that may have happened",
+        "B. Blaming the person who made the mistake",
+        "C. Describing a duty that was not met",
+        "D. Asking for a deadline"
+      ],
+      "optsCn": [
+        "A. 推測一件說不定發生過的事",
+        "B. 責怪犯錯的那個人",
+        "C. 描述沒有被履行的義務",
+        "D. 要一個期限"
+      ],
+      "ans": 0,
+      "expl": "Might have is for guessing.——她接著舉例 The file might have sat in a drawer for a month，就是在猜一件可能發生過的事。追究義務是 should have 的工作。"
+    }
+  ]
+},
 /* ---------- 2026-11-25 職場與面試主題（四個程度） ---------- */
 {
   "id": "dl20261125a2",
