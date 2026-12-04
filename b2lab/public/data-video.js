@@ -59649,3 +59649,1099 @@ window.VIDEO["bk20261126"] = {
   }
  ]
 };
+
+/* ---- bk20261202 新插圖：noisyNeighbor（樓上鄰居半夜放音樂（兩層公寓、樓上亮窗冒出音符、樓下床、月亮））、knockDoor（敲門（門、握拳的手、紅色敲擊線））、birthdayParty（生日派對（蛋糕、蠟燭、氣球））、picturesqueVillage（風景如畫的山村（山、太陽、河流、紅屋頂小屋）） ---- */
+window.VIDEO_ART.noisyNeighbor = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#fdf6ec" stroke="#2b2118" stroke-width="3"/><path d="M34 24a13 13 0 1 0 12 20a11 11 0 1 1 -12 -20z" fill="#fff" stroke="#2b2118" stroke-width="3" stroke-linejoin="round"/><rect x="58" y="28" width="84" height="108" fill="#f7e3c9" stroke="#2b2118" stroke-width="3.5"/><path d="M58 82h84" stroke="#2b2118" stroke-width="3"/><rect x="74" y="40" width="52" height="30" rx="3" fill="#e8813a" stroke="#2b2118" stroke-width="3"/><rect x="74" y="94" width="52" height="30" rx="3" fill="#3b82c4" stroke="#2b2118" stroke-width="3"/><path d="M80 116h40M82 116v-8h12v8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M154 34v20M154 34l16-4v20" fill="none" stroke="#2b2118" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="150" cy="55" r="5" fill="#d9534f" stroke="#2b2118" stroke-width="2.5"/><circle cx="166" cy="51" r="5" fill="#d9534f" stroke="#2b2118" stroke-width="2.5"/><path d="M168 72v14" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/><path d="M168 72q6 2 6 8" fill="none" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/><circle cx="164" cy="87" r="4.5" fill="#d9534f" stroke="#2b2118" stroke-width="2.5"/></svg>';
+window.VIDEO_ART.knockDoor = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#fdf6ec" stroke="#2b2118" stroke-width="3"/><rect x="84" y="22" width="64" height="114" rx="3" fill="#e8813a" stroke="#2b2118" stroke-width="3.5"/><rect x="94" y="34" width="44" height="36" rx="2" fill="none" stroke="#2b2118" stroke-width="2.5"/><rect x="94" y="80" width="44" height="40" rx="2" fill="none" stroke="#2b2118" stroke-width="2.5"/><circle cx="140" cy="76" r="4.5" fill="#2b2118"/><path d="M14 74h22" stroke="#2b2118" stroke-width="10" stroke-linecap="round"/><path d="M14 74h22" stroke="#f7e3c9" stroke-width="4" stroke-linecap="round"/><rect x="36" y="60" width="28" height="28" rx="9" fill="#f7e3c9" stroke="#2b2118" stroke-width="3.5"/><path d="M50 62v10M58 63v9" stroke="#2b2118" stroke-width="2.5" stroke-linecap="round"/><path d="M70 56l8-6M72 74h10M70 92l8 6" stroke="#d9534f" stroke-width="3.5" stroke-linecap="round"/></svg>';
+window.VIDEO_ART.birthdayParty = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#fdf6ec" stroke="#2b2118" stroke-width="3"/><path d="M24 122h152" stroke="#2b2118" stroke-width="3.5" stroke-linecap="round"/><rect x="70" y="84" width="60" height="38" rx="4" fill="#f7e3c9" stroke="#2b2118" stroke-width="3.5"/><path d="M70 96q7.5 8 15 0t15 0t15 0t15 0" fill="none" stroke="#d9534f" stroke-width="3" stroke-linecap="round"/><path d="M86 84v-14M100 84v-14M114 84v-14" stroke="#3b82c4" stroke-width="4" stroke-linecap="round"/><path d="M86 66q-5-6 0-12q5 6 0 12zM100 66q-5-6 0-12q5 6 0 12zM114 66q-5-6 0-12q5 6 0 12z" fill="#e8813a" stroke="#2b2118" stroke-width="2" stroke-linejoin="round"/><ellipse cx="38" cy="46" rx="13" ry="16" fill="#d9534f" stroke="#2b2118" stroke-width="3"/><path d="M38 62q-5 14 2 30" fill="none" stroke="#2b2118" stroke-width="2"/><ellipse cx="162" cy="42" rx="13" ry="16" fill="#3b82c4" stroke="#2b2118" stroke-width="3"/><path d="M162 58q5 14-2 30" fill="none" stroke="#2b2118" stroke-width="2"/></svg>';
+window.VIDEO_ART.picturesqueVillage = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#fdf6ec" stroke="#2b2118" stroke-width="3"/><circle cx="160" cy="34" r="12" fill="#e8813a" stroke="#2b2118" stroke-width="3"/><path d="M10 104L54 46L84 82L116 38L190 104Z" fill="#f7e3c9" stroke="#2b2118" stroke-width="3.5" stroke-linejoin="round"/><path d="M104 54l12-16l12 16" fill="none" stroke="#2b2118" stroke-width="3" stroke-linejoin="round"/><path d="M60 140q18-22 56-26t60-16" fill="none" stroke="#3b82c4" stroke-width="7" stroke-linecap="round"/><path d="M24 108l13-12l13 12z" fill="#d9534f" stroke="#2b2118" stroke-width="3" stroke-linejoin="round"/><rect x="27" y="108" width="20" height="18" fill="#fff" stroke="#2b2118" stroke-width="3"/><path d="M138 120l11-10l11 10z" fill="#d9534f" stroke="#2b2118" stroke-width="3" stroke-linejoin="round"/><rect x="141" y="120" width="16" height="14" fill="#fff" stroke="#2b2118" stroke-width="3"/></svg>';
+window.VIDEO["bk20261202"] = {
+ "title": "Board Members, Picturesque & Noisy Neighbour",
+ "titleCn": "企業訪廠、風景描寫與鄰居噪音",
+ "date": "2026-12-02",
+ "level": "B1",
+ "scene": "A Noisy Night and a Big Visit",
+ "sceneCn": "吵鬧的夜晚與重要的來訪",
+ "sceneArt": "noisyNeighbor",
+ "titleArt": [
+  "noisyNeighbor",
+  "auHqToPlant",
+  "picturesqueVillage"
+ ],
+ "cast": {
+  "N": {
+   "name": "Narrator",
+   "cn": "旁白",
+   "voice": "n"
+  },
+  "A": {
+   "name": "Anita",
+   "cn": "Anita・品保工程師",
+   "voice": "f"
+  },
+  "T": {
+   "name": "Tom",
+   "cn": "Tom・資深工程師",
+   "voice": "m"
+  }
+ },
+ "chapters": [
+  {
+   "en": "Intro",
+   "cn": "開場"
+  },
+  {
+   "en": "A Noisy Night and a Big Visit",
+   "cn": "情境：吵鬧的夜晚與重要的來訪"
+  },
+  {
+   "en": "Key Expressions",
+   "cn": "重點表達"
+  },
+  {
+   "en": "Phrases & Collocations",
+   "cn": "片語搭配"
+  },
+  {
+   "en": "Grammar",
+   "cn": "文法"
+  },
+  {
+   "en": "Homework Fixes",
+   "cn": "作業訂正"
+  },
+  {
+   "en": "Quick Quiz",
+   "cn": "小測驗"
+  }
+ ],
+ "expr": {
+  "liveAbove": {
+   "t": "live above",
+   "cn": "住在…樓上",
+   "tag": [
+    "介系詞",
+    "住家"
+   ],
+   "note": "above 在上方、不接觸；on 是接觸表面。",
+   "ex": "My aunt lives above a bakery.",
+   "exCn": "我阿姨住在一家麵包店樓上。"
+  },
+  "annoyed": {
+   "t": "annoyed",
+   "cn": "惱怒的、心煩的",
+   "tag": [
+    "形容詞",
+    "情緒"
+   ],
+   "note": "人覺得煩用 annoyed；讓人煩的事用 annoying。",
+   "ex": "He gets annoyed when people are late.",
+   "exCn": "有人遲到時他會很煩。"
+  },
+  "knockOn": {
+   "t": "knock on the door",
+   "cn": "敲門",
+   "tag": [
+    "片語",
+    "日常"
+   ],
+   "note": "敲門要加 on：knock on the door，不說 knock the door。",
+   "ex": "Knock on the door twice and wait.",
+   "exCn": "敲兩下門再等一下。"
+  },
+  "politeNote": {
+   "t": "leave a polite note",
+   "cn": "留一張有禮貌的字條",
+   "tag": [
+    "片語",
+    "鄰居"
+   ],
+   "note": "a polite way to + V ＝ 有禮貌的方式去做某事。",
+   "ex": "I left a polite note for the driver who blocked my car.",
+   "exCn": "我留了一張客氣的字條給擋住我車的駕駛。"
+  },
+  "inPerson": {
+   "t": "speak to someone in person",
+   "cn": "當面跟某人說",
+   "tag": [
+    "片語",
+    "溝通"
+   ],
+   "note": "in person ＝ 親自、當面；和 by email、by phone 相對。",
+   "ex": "I'd rather explain it in person than by email.",
+   "exCn": "我寧可當面說明，不要用 email。"
+  },
+  "turnDown": {
+   "t": "turn the music down",
+   "cn": "把音樂關小聲",
+   "tag": [
+    "片語動詞",
+    "日常"
+   ],
+   "note": "代名詞放中間：turn it down；turn up ＝ 調高。",
+   "ex": "Can you turn the TV down a bit?",
+   "exCn": "可以把電視關小聲一點嗎？"
+  },
+  "usedTo": {
+   "t": "used to + V",
+   "cn": "過去曾經（現在不是了）",
+   "tag": [
+    "句型",
+    "過去習慣"
+   ],
+   "note": "used to 後面接原形動詞：used to live，不是 used to living。",
+   "ex": "My dad used to smoke, but he quit.",
+   "exCn": "我爸以前抽菸，但他戒了。"
+  },
+  "board": {
+   "t": "board members",
+   "cn": "董事會成員",
+   "tag": [
+    "名詞片語",
+    "公司"
+   ],
+   "note": "boss 是老闆；董事會成員是 board members。",
+   "ex": "Two board members joined the online meeting.",
+   "exCn": "有兩位董事會成員參加了線上會議。"
+  },
+  "prep": {
+   "t": "make extensive preparations",
+   "cn": "做大量準備",
+   "tag": [
+    "搭配詞",
+    "準備"
+   ],
+   "note": "這個意思的 preparation 用複數；make preparations for + 名詞。",
+   "ex": "The hotel made extensive preparations for the wedding.",
+   "exCn": "飯店為婚禮做了大量準備。"
+  },
+  "proper": {
+   "t": "in their proper locations",
+   "cn": "在適當的位置",
+   "tag": [
+    "片語",
+    "工廠"
+   ],
+   "note": "「放置」用 put：put + 物 + in its／their proper place。",
+   "ex": "Put the files back in their proper place.",
+   "exCn": "把檔案放回原本該放的地方。"
+  },
+  "holdParty": {
+   "t": "hold a party",
+   "cn": "舉辦派對",
+   "tag": [
+    "搭配詞",
+    "活動"
+   ],
+   "note": "辦派對用 hold／organize／throw a party，不用 place。",
+   "ex": "We're throwing a party for Mia's graduation.",
+   "exCn": "我們要為 Mia 的畢業辦一場派對。"
+  },
+  "picturesque": {
+   "t": "picturesque",
+   "cn": "風景如畫的",
+   "tag": [
+    "形容詞",
+    "風景"
+   ],
+   "note": "形容地方或景色，不形容人；重音在 resk。",
+   "ex": "We found a picturesque little café by the river.",
+   "exCn": "我們在河邊找到一家風景如畫的小咖啡館。"
+  },
+  "optimistic": {
+   "t": "be optimistic about",
+   "cn": "對…感到樂觀",
+   "tag": [
+    "片語",
+    "態度"
+   ],
+   "note": "about 是介系詞，後面接名詞或 V-ing：optimistic about solving。",
+   "ex": "The coach is optimistic about the next game.",
+   "exCn": "教練對下一場比賽很樂觀。"
+  },
+  "corrective": {
+   "t": "implement corrective actions",
+   "cn": "執行矯正措施",
+   "tag": [
+    "搭配詞",
+    "品質"
+   ],
+   "note": "implement 比 use 精確：執行措施、計畫。",
+   "ex": "The plant implemented corrective actions within a week.",
+   "exCn": "工廠在一週內執行了矯正措施。"
+  },
+  "quietQuite": {
+   "t": "quiet vs quite",
+   "cn": "安靜的 vs 相當",
+   "tag": [
+    "易混淆",
+    "發音"
+   ],
+   "note": "quiet 兩音節＝安靜；quite 一音節＝相當、完全。",
+   "ex": "It's quite quiet here on Sundays.",
+   "exCn": "這裡星期天相當安靜。"
+  },
+  "beforeIng": {
+   "t": "Before + V-ing",
+   "cn": "在做…之前",
+   "tag": [
+    "句型",
+    "介系詞"
+   ],
+   "note": "before 當介系詞時後面接 V-ing：before signing、before implementing。",
+   "ex": "Wash your hands before cooking.",
+   "exCn": "煮飯前先洗手。"
+  }
+ },
+ "lines": [
+  {
+   "ch": 0,
+   "sp": "N",
+   "vis": {
+    "type": "title"
+   },
+   "en": "Welcome back. Today, Anita had a noisy night, and her factory had some very important visitors.",
+   "cn": "歡迎回來。今天 Anita 度過了一個吵鬧的夜晚，她的工廠也來了很重要的訪客。"
+  },
+  {
+   "ch": 0,
+   "sp": "N",
+   "vis": {
+    "type": "title"
+   },
+   "en": "Listen for lives above me, board members, extensive preparations, and picturesque.",
+   "cn": "注意聽 lives above me、board members、extensive preparations 和 picturesque。"
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "lightSleeper"
+   },
+   "en": "Hey Anita, you look tired. Long night?",
+   "cn": "嘿 Anita，你看起來好累。昨晚沒睡好？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "noisyNeighbor"
+   },
+   "en": "Yeah. The guy who lives above me played loud music until midnight.",
+   "cn": "對啊。住我樓上的那個人放大聲音樂放到半夜。",
+   "hi": [
+    {
+     "t": "lives above me",
+     "cn": "住在我樓上",
+     "k": "liveAbove",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "worriedFace"
+   },
+   "en": "Ugh. You must have been so annoyed.",
+   "cn": "唉，你一定很煩。",
+   "hi": [
+    {
+     "t": "annoyed",
+     "cn": "心煩的",
+     "k": "annoyed",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "knockDoor"
+   },
+   "en": "I was. I knocked on his door, but nobody answered.",
+   "cn": "真的。我去敲他的門，但沒人應門。",
+   "hi": [
+    {
+     "t": "knocked on his door",
+     "cn": "敲他的門",
+     "k": "knockOn",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "feedbackNote"
+   },
+   "en": "Maybe leave a polite note?",
+   "cn": "要不要留一張客氣的字條？",
+   "hi": [
+    {
+     "t": "leave a polite note",
+     "cn": "留一張有禮貌的字條",
+     "k": "politeNote",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "interviewDesk"
+   },
+   "en": "Hmm, I think I should speak to him in person — during the day.",
+   "cn": "嗯，我覺得應該當面跟他說——白天的時候。",
+   "hi": [
+    {
+     "t": "speak to him in person",
+     "cn": "當面跟他說",
+     "k": "inPerson",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "cheerUp"
+   },
+   "en": "Good call. Stay calm, and he'll probably turn the music down.",
+   "cn": "好主意。保持冷靜，他大概就會把音樂關小聲。",
+   "hi": [
+    {
+     "t": "turn the music down",
+     "cn": "把音樂關小聲",
+     "k": "turnDown",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "sharedApartment"
+   },
+   "en": "Hope so. I used to live in the countryside, so I need it quiet.",
+   "cn": "希望如此。我以前住鄉下，所以需要安靜。",
+   "hi": [
+    {
+     "t": "used to live",
+     "cn": "以前住",
+     "k": "usedTo",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "auHqToPlant"
+   },
+   "en": "Anyway, how was the visit? I heard the board members came.",
+   "cn": "對了，參訪還順利嗎？聽說董事會成員來了。",
+   "hi": [
+    {
+     "t": "board members",
+     "cn": "董事會成員",
+     "k": "board",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "tidyRoom"
+   },
+   "en": "It went well. We made extensive preparations before they came.",
+   "cn": "很順利。他們來之前我們做了很多準備。",
+   "hi": [
+    {
+     "t": "made extensive preparations",
+     "cn": "做了大量準備",
+     "k": "prep",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "machineAdjust"
+   },
+   "en": "Like what?",
+   "cn": "像是什麼？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "machineAdjust"
+   },
+   "en": "Cleaning the production areas and putting the machines in their proper locations.",
+   "cn": "清潔生產區域，還有把機器放到適當的位置。",
+   "hi": [
+    {
+     "t": "in their proper locations",
+     "cn": "在適當的位置",
+     "k": "proper",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "birthdayParty"
+   },
+   "en": "Nice. I heard there was a party, too.",
+   "cn": "不錯。聽說還有派對？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "birthdayParty"
+   },
+   "en": "Some of them had birthdays this month, so we held a birthday party.",
+   "cn": "有幾位這個月生日，所以我們辦了一場生日派對。",
+   "hi": [
+    {
+     "t": "held a birthday party",
+     "cn": "辦了一場生日派對",
+     "k": "holdParty",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "picturesqueVillage"
+   },
+   "en": "Fun. Are they going anywhere after this?",
+   "cn": "好玩。他們之後還要去哪裡嗎？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "picturesqueVillage"
+   },
+   "en": "Yeah, Sapa. It's a picturesque town up north.",
+   "cn": "要，去 Sapa。那是北部一個風景如畫的小鎮。",
+   "hi": [
+    {
+     "t": "picturesque town",
+     "cn": "風景如畫的小鎮",
+     "k": "picturesque",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "functionalTestPass"
+   },
+   "en": "Lucky them. So, are you optimistic about the motor vibration issue?",
+   "cn": "真好。那你對馬達震動的問題有信心嗎？",
+   "hi": [
+    {
+     "t": "optimistic about",
+     "cn": "對…感到樂觀",
+     "k": "optimistic",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "functionalTestPass"
+   },
+   "en": "Pretty much. We'll implement the corrective actions next week.",
+   "cn": "差不多。我們下週會執行矯正措施。",
+   "hi": [
+    {
+     "t": "implement the corrective actions",
+     "cn": "執行矯正措施",
+     "k": "corrective",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "slide",
+    "w": "picturesque",
+    "ipa": "/ˌpɪk.tʃəˈresk/",
+    "pos": "adj.",
+    "art": "picturesqueVillage",
+    "def": "Pretty and pleasant to look at, like a painting.",
+    "cn": "風景如畫的。",
+    "note": "形容地方或景色，不形容人；重音在 resk。"
+   },
+   "en": "Picturesque describes a place that looks as pretty as a painting.",
+   "cn": "picturesque 形容一個地方漂亮得像一幅畫。",
+   "hi": [
+    {
+     "t": "Picturesque",
+     "cn": "風景如畫的",
+     "k": "picturesque",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "vs",
+    "a": {
+     "w": "quiet",
+     "ipa": "/ˈkwaɪət/",
+     "cn": "安靜的",
+     "def": "Making very little noise.",
+     "art": "lightSleeper"
+    },
+    "b": {
+     "w": "quite",
+     "ipa": "/kwaɪt/",
+     "cn": "相當、完全",
+     "def": "Very, or completely.",
+     "art": "worriedFace"
+    }
+   },
+   "en": "Quiet has two syllables and means silent. Quite has one syllable and means very.",
+   "cn": "quiet 兩個音節，是「安靜」；quite 一個音節，是「相當」。",
+   "hi": [
+    {
+     "t": "Quiet",
+     "cn": "安靜的",
+     "k": "quietQuite",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "vs",
+    "a": {
+     "w": "on",
+     "ipa": "/ɑːn/",
+     "cn": "在…上面（接觸）",
+     "def": "Touching the surface of something.",
+     "art": "feedbackNote"
+    },
+    "b": {
+     "w": "above",
+     "ipa": "/əˈbʌv/",
+     "cn": "在…上方（不接觸）",
+     "def": "Higher than something, not touching it.",
+     "art": "noisyNeighbor"
+    }
+   },
+   "en": "On means touching a surface. Above means higher, not touching. So you live above someone.",
+   "cn": "on 是接觸表面；above 是在上方、不接觸。所以住樓上說 live above。",
+   "hi": [
+    {
+     "t": "live above",
+     "cn": "住在…樓上",
+     "k": "liveAbove",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "slide",
+    "w": "board member",
+    "ipa": "/bɔːrd ˈmem.bɚ/",
+    "pos": "n.",
+    "art": "auHqToPlant",
+    "def": "A person who sits on a company's board of directors.",
+    "cn": "董事會成員。",
+    "note": "boss 是老闆；董事會成員是 board members。"
+   },
+   "en": "A board member sits on the company's board. Don't say boss members.",
+   "cn": "董事會成員是公司董事會的一員。不要說 boss members。",
+   "hi": [
+    {
+     "t": "board member",
+     "cn": "董事會成員",
+     "k": "board",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "picturesque",
+    "coreCn": "風景如畫的……",
+    "art": "picturesqueVillage",
+    "items": [
+     {
+      "t": "~ village",
+      "cn": "如畫的村莊"
+     },
+     {
+      "t": "~ town",
+      "cn": "風景優美的小鎮"
+     },
+     {
+      "t": "~ landscape",
+      "cn": "如詩如畫的風景"
+     },
+     {
+      "t": "~ view",
+      "cn": "如畫般的景色"
+     }
+    ]
+   },
+   "en": "A picturesque village, a picturesque town, a picturesque landscape, a picturesque view.",
+   "cn": "風景如畫的村莊、風景優美的小鎮、如詩如畫的風景、如畫般的景色。",
+   "hi": [
+    {
+     "t": "picturesque view",
+     "cn": "如畫般的景色",
+     "k": "picturesque",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "a party",
+    "coreCn": "舉辦派對",
+    "art": "birthdayParty",
+    "items": [
+     {
+      "t": "hold ~",
+      "cn": "舉辦派對"
+     },
+     {
+      "t": "organize ~",
+      "cn": "籌辦派對"
+     },
+     {
+      "t": "throw ~",
+      "cn": "辦派對（口語）"
+     }
+    ]
+   },
+   "en": "Hold a party, organize a party, throw a party.",
+   "cn": "舉辦派對、籌辦派對、辦派對。",
+   "hi": [
+    {
+     "t": "throw a party",
+     "cn": "辦派對",
+     "k": "holdParty",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "turn down",
+    "coreCn": "調低……",
+    "art": "airCon",
+    "items": [
+     {
+      "t": "~ the heat",
+      "cn": "把暖氣調低"
+     },
+     {
+      "t": "turn the music ~",
+      "cn": "把音樂關小聲"
+     },
+     {
+      "t": "turn it ~",
+      "cn": "把它調小"
+     }
+    ]
+   },
+   "en": "Turn down the heat, turn the music down, turn it down.",
+   "cn": "把暖氣調低、把音樂關小聲、把它調小。",
+   "hi": [
+    {
+     "t": "turn it down",
+     "cn": "把它調小",
+     "k": "turnDown",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "Before + V-ing",
+    "art": "functionalTestPass",
+    "rows": [
+     {
+      "lab": "before 是介系詞 → V-ing",
+      "blocks": [
+       {
+        "t": "Before",
+        "k": "n"
+       },
+       {
+        "t": "use",
+        "k": "v",
+        "x": true
+       },
+       {
+        "t": "implementing",
+        "k": "v",
+        "add": true
+       },
+       {
+        "t": "the corrective actions",
+        "k": "o"
+       }
+      ]
+     }
+    ],
+    "note": "about 後面也接 V-ing：optimistic about solving。"
+   },
+   "en": "Before implementing the corrective actions, the supplier should consult the quality manager.",
+   "cn": "在執行矯正措施之前，供應商應該先諮詢品質經理。",
+   "hi": [
+    {
+     "t": "Before implementing",
+     "cn": "在執行…之前",
+     "k": "beforeIng",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "If + 現在式, will + V",
+    "art": "noisyNeighbor",
+    "rows": [
+     {
+      "lab": "if 子句不用 will",
+      "blocks": [
+       {
+        "t": "If",
+        "k": "n"
+       },
+       {
+        "t": "he",
+        "k": "s"
+       },
+       {
+        "t": "understands",
+        "k": "v"
+       },
+       {
+        "t": "the problem,",
+        "k": "o"
+       },
+       {
+        "t": "he",
+        "k": "s"
+       },
+       {
+        "t": "will turn",
+        "k": "v"
+       },
+       {
+        "t": "the music down",
+        "k": "o"
+       }
+      ]
+     }
+    ],
+    "note": "談未來可能的結果：If + 現在簡單式, 主詞 + will + V。"
+   },
+   "en": "If he understands the problem, he will probably turn the music down.",
+   "cn": "如果他理解問題，他大概會把音樂關小聲。",
+   "hi": [
+    {
+     "t": "turn the music down",
+     "cn": "把音樂關小聲",
+     "k": "turnDown",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "used to + 原形動詞",
+    "art": "sharedApartment",
+    "rows": [
+     {
+      "lab": "後面接原形動詞",
+      "blocks": [
+       {
+        "t": "I",
+        "k": "s"
+       },
+       {
+        "t": "used to",
+        "k": "n"
+       },
+       {
+        "t": "living",
+        "k": "v",
+        "x": true
+       },
+       {
+        "t": "live",
+        "k": "v",
+        "add": true
+       },
+       {
+        "t": "in Taipei",
+        "k": "o"
+       }
+      ]
+     }
+    ],
+    "note": "used to ＝ 過去曾經，現在已經不是了。"
+   },
+   "en": "I used to live in Taipei.",
+   "cn": "我以前住在台北。",
+   "hi": [
+    {
+     "t": "used to live",
+     "cn": "以前住",
+     "k": "usedTo",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 5,
+   "sp": "N",
+   "vis": {
+    "type": "fix",
+    "n": 4,
+    "wrong": "Yesterday, about ten boss members visited our factory in Vietnam.",
+    "bad": [
+     "boss members"
+    ],
+    "fix": "Yesterday, about ten board members visited our factory in Vietnam.",
+    "good": [
+     "board members"
+    ],
+    "why": "A boss is the person in charge. Board members sit on the company board.",
+    "whyCn": "boss 是老闆；董事會成員是 board members。"
+   },
+   "en": "Yesterday, about ten board members visited our factory in Vietnam.",
+   "cn": "昨天大約有十位董事會成員來參觀我們在越南的工廠。",
+   "hi": [
+    {
+     "t": "board members",
+     "cn": "董事會成員",
+     "k": "board",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 5,
+   "sp": "N",
+   "vis": {
+    "type": "fix",
+    "n": 6,
+    "wrong": "Several boss members also had birthdays around this month, so the company placed a birthday party.",
+    "bad": [
+     "boss members",
+     "around this month",
+     "placed"
+    ],
+    "fix": "Several board members also had birthdays this month, so the company held a birthday party.",
+    "good": [
+     "board members",
+     "this month",
+     "held"
+    ],
+    "why": "We hold, organize, or throw a party. We never place one.",
+    "whyCn": "辦派對用 hold／organize／throw a party，不用 place；「這個月」不加 around。"
+   },
+   "en": "Several board members also had birthdays this month, so the company held a birthday party.",
+   "cn": "有幾位董事會成員這個月也過生日，所以公司辦了一場生日派對。",
+   "hi": [
+    {
+     "t": "held a birthday party",
+     "cn": "辦了一場生日派對",
+     "k": "holdParty",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "She knocked ___ the door, but nobody answered.",
+    "a": "on",
+    "n": 1
+   },
+   "en": "She knocked ___ the door, but nobody answered.",
+   "cn": "填空：她敲了門，但沒有人應門。",
+   "say": "She knocked, blank, the door, but nobody answered.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "She knocked ___ the door, but nobody answered.",
+    "a": "on",
+    "n": 1,
+    "show": true
+   },
+   "en": "She knocked on the door, but nobody answered.",
+   "cn": "她敲了門，但沒有人應門。",
+   "hi": [
+    {
+     "t": "knocked on the door",
+     "cn": "敲門",
+     "k": "knockOn",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "The library is very ___ at night.",
+    "a": "quiet",
+    "n": 2
+   },
+   "en": "The library is very ___ at night.",
+   "cn": "填空：圖書館晚上很安靜。",
+   "say": "The library is very, blank, at night.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "The library is very ___ at night.",
+    "a": "quiet",
+    "n": 2,
+    "show": true
+   },
+   "en": "The library is very quiet at night.",
+   "cn": "圖書館晚上很安靜。",
+   "hi": [
+    {
+     "t": "quiet",
+     "cn": "安靜的",
+     "k": "quietQuite",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "I'm optimistic about ___ the motor vibration issue.",
+    "a": "solving",
+    "n": 3
+   },
+   "en": "I'm optimistic about ___ the motor vibration issue.",
+   "cn": "填空：我對解決馬達震動的問題很樂觀。",
+   "say": "I'm optimistic about, blank, the motor vibration issue.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "I'm optimistic about ___ the motor vibration issue.",
+    "a": "solving",
+    "n": 3,
+    "show": true
+   },
+   "en": "I'm optimistic about solving the motor vibration issue.",
+   "cn": "我對解決馬達震動的問題很樂觀。",
+   "hi": [
+    {
+     "t": "optimistic about solving",
+     "cn": "對解決…很樂觀",
+     "k": "optimistic",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "end"
+   },
+   "en": "Great job! Tap any line to hear it again, or turn on shadowing to practice speaking.",
+   "cn": "做得好！點任何一句可以再聽一次，或打開跟讀模式練習開口說。"
+  }
+ ]
+};

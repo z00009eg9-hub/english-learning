@@ -38704,6 +38704,866 @@ window.BOOK = {
         ]
       }
     ]
+  },
+  /* ---- bk20261202 Board Members, Picturesque & Noisy Neighbour ---- */
+  {
+    "id": "bk20261202",
+    "video": true,
+    "icon": "🏘️",
+    "date": "2026-12-02",
+    "doc": "https://docs.google.com/document/d/1lvu7QHnAk0zIGddeLsspenyfDh5jmkq7x55RCuVTzzI/edit",
+    "title": "Board Members, Picturesque & Noisy Neighbour",
+    "titleCn": "企業訪廠、風景描寫與鄰居噪音",
+    "topics": "作業複習(Before + V-ing／optimistic about／board members／make extensive preparations／hold a party)・單字(職場與工廠／描寫風景／鄰居與生活／課堂補充)・片語與搭配詞・picturesque・turn down／up・quiet vs quite・close to／near／next to・on vs above・a polite way・should・If + 現在式, will・used to・現在完成式・過去進行式・閱讀：Should I tell my neighbour?・課堂口說問答・改錯練習",
+    "hwTitle": "I. ★ 12/02 作業複習 Homework Review",
+    "hw": [
+      {
+        "n": 1,
+        "wrong": "Before use the corrective actions, the supplier should consult the quality manager.",
+        "fix": "Before implementing the corrective actions, the supplier should consult the quality manager.",
+        "cn": "在執行矯正措施之前，供應商應該先諮詢品質經理。",
+        "pat": "Before + V-ing ／ implement ／ consult + 人",
+        "note": "before 是介系詞，後面接 V-ing，所以 use 改成 implementing；implement 是「執行(措施、計畫)」，比 use 精確。consult 後面直接接人(the quality manager)，不加 with、不加 to。"
+      },
+      {
+        "n": 2,
+        "wrong": "After reviewing the test results, I am optimistic about solve the motor vibration issue.",
+        "fix": "After reviewing the test results, I am optimistic about solving the motor vibration issue.",
+        "cn": "看過測試結果之後，我對解決馬達震動的問題很樂觀。",
+        "pat": "After + V-ing ／ be optimistic about + 名詞／V-ing",
+        "note": "about 是介系詞，後面接 V-ing：optimistic about solving(不是 about solve)。After reviewing 是 after + V-ing，前後主詞都是 I，所以省略前面的主詞。"
+      },
+      {
+        "n": 3,
+        "ok": "Before arranging a replacement inspector, the supervisor should confirm their qualifications.",
+        "cn": "在安排替補檢驗員之前，主管應該先確認對方的資格。",
+        "pat": "Before + V-ing ／ should + V ／ confirm + 名詞",
+        "note": "這句文法正確。their 是單數 they 的所有格，指「那位替補檢驗員」，不確定性別時很常用。qualification 表示「資格」時常用複數 qualifications。"
+      },
+      {
+        "n": 4,
+        "wrong": "Yesterday, about ten boss members visited our factory in Vietnam.",
+        "fix": "Yesterday, about ten board members visited our factory in Vietnam.",
+        "cn": "昨天大約有十位董事會成員來參觀我們在越南的工廠。",
+        "pat": "board members ／ visit + 地點",
+        "note": "boss 是老闆；「董事會成員」是 board members。visit 是及物動詞，後面直接接地點，不加 to。"
+      },
+      {
+        "n": 5,
+        "wrong": "Before their visit, our factory prepared a lot, cleaning the production areas and made machine right locations.",
+        "fix": "Before their visit, our factory made extensive preparations, including cleaning the production areas and putting the machines in their proper locations.",
+        "cn": "他們來訪之前，我們工廠做了許多準備，包括清潔生產區域，以及把機器放在適當的位置。",
+        "pat": "make preparations ／ including + V-ing ／ put + 物 + in + 地點",
+        "note": "prepare a lot 改成 make extensive preparations；這個意思的 preparation 用複數。並列的動作詞性要一致：including cleaning ... and putting ...(都用 V-ing)。「放置」用 put，不是 make：put the machines in their proper locations。"
+      },
+      {
+        "n": 6,
+        "wrong": "Several boss members also had birthdays around this month, so the company placed a birthday party.",
+        "fix": "Several board members also had birthdays this month, so the company held a birthday party.",
+        "cn": "有幾位董事會成員這個月也過生日，所以公司辦了一場生日派對。",
+        "pat": "this month ／ hold／organize a party",
+        "note": "「這個月」直接說 this month，不加 around。辦派對用 hold／organize／throw a party，不用 place。老師的版本：Some of the board members' birthdays are this month, so the company organized a birthday party for all of them.(這個月還沒結束，用現在式 are)"
+      },
+      {
+        "n": 7,
+        "ok": "Everyone had a chance to relax and celebrate together.",
+        "cn": "大家都有機會放鬆，一起慶祝。",
+        "pat": "have a chance to + V",
+        "note": "這句文法正確。have a chance to + 原形動詞；relax and celebrate 共用同一個 to。"
+      },
+      {
+        "n": 8,
+        "ok": "Although everyone was very busy preparing for the visit, I think it was a wonderful experience.",
+        "cn": "雖然大家都忙著為這次來訪做準備，我覺得這是一次很棒的經驗。",
+        "pat": "Although + 子句, 子句 ／ be busy + V-ing",
+        "note": "這句文法正確。although 引導的句子後面不能再加 but。be busy + V-ing(忙著做某事)；prepare for + 名詞。"
+      }
+    ],
+    "vocabTitle": "II-A. 職場與工廠 Work & Factory",
+    "vocab": [
+      {
+        "w": "optimistic",
+        "ipa": "/ˌɑːp.təˈmɪs.tɪk/",
+        "pos": "adj.",
+        "cn": "樂觀的",
+        "ex": "She is optimistic about the new project.",
+        "exCn": "她對新專案很樂觀。"
+      },
+      {
+        "w": "implement",
+        "ipa": "/ˈɪmplɪment/",
+        "pos": "v.",
+        "cn": "實施、執行",
+        "ex": "The factory will implement a new safety rule.",
+        "exCn": "工廠將實施一項新的安全規定。"
+      },
+      {
+        "w": "corrective",
+        "ipa": "/kəˈrektɪv/",
+        "pos": "adj.",
+        "cn": "矯正的、改正的",
+        "ex": "We took corrective steps to fix the problem.",
+        "exCn": "我們採取了矯正措施來解決問題。"
+      },
+      {
+        "w": "replacement",
+        "ipa": "/rɪˈpleɪs.mənt/",
+        "pos": "n.",
+        "cn": "替代品、接替的人",
+        "ex": "We need a replacement for this broken part.",
+        "exCn": "我們需要一個替換品來換掉這個壞掉的零件。"
+      },
+      {
+        "w": "qualification",
+        "ipa": "/ˌkwɑːlɪfɪˈkeɪʃn/",
+        "pos": "n.",
+        "cn": "資格、資歷",
+        "ex": "She has the right qualifications for this job.",
+        "exCn": "她具備這份工作所需的資格。"
+      },
+      {
+        "w": "extensive",
+        "ipa": "/ɪkˈsten.sɪv/",
+        "pos": "adj.",
+        "cn": "大量的、廣泛的",
+        "ex": "The team did extensive research before the trip.",
+        "exCn": "團隊在旅行前做了大量的研究。"
+      },
+      {
+        "w": "preparation",
+        "ipa": "/ˌprepəˈreɪʃn/",
+        "pos": "n.",
+        "cn": "準備",
+        "ex": "Preparation for the exam takes time.",
+        "exCn": "準備考試需要時間。"
+      },
+      {
+        "w": "proper",
+        "ipa": "/ˈprɑːpɚ/",
+        "pos": "adj.",
+        "cn": "適當的、正確的",
+        "ex": "Please use the proper tool for this job.",
+        "exCn": "這項工作請用適合的工具。"
+      },
+      {
+        "w": "organize",
+        "ipa": "/ˈɔːr.ɡə.naɪz/",
+        "pos": "v.",
+        "cn": "籌辦、組織、整理",
+        "ex": "We organized a team dinner last Friday.",
+        "exCn": "我們上週五辦了一場團隊聚餐。"
+      },
+      {
+        "w": "celebrate",
+        "ipa": "/ˈsel.ɪ.breɪt/",
+        "pos": "v.",
+        "cn": "慶祝",
+        "ex": "They celebrated their anniversary at a nice restaurant.",
+        "exCn": "他們在一家不錯的餐廳慶祝週年紀念。"
+      },
+      {
+        "w": "relax",
+        "ipa": "/rɪˈlæks/",
+        "pos": "v.",
+        "cn": "放鬆",
+        "ex": "I like to relax by listening to music.",
+        "exCn": "我喜歡聽音樂來放鬆。"
+      }
+    ],
+    "vocab2Title": "II-B／II-C／II-D. 描寫風景、鄰居與生活、課堂補充 Describing Places, Neighbours & Daily Life, More from Class",
+    "vocab2": [
+      {
+        "w": "picturesque",
+        "ipa": "/ˌpɪk.tʃəˈresk/",
+        "pos": "adj.",
+        "cn": "風景如畫的",
+        "ex": "We stayed in a picturesque fishing village.",
+        "exCn": "我們住在一個風景如畫的漁村。"
+      },
+      {
+        "w": "landscape",
+        "ipa": "/ˈlænd.skeɪp/",
+        "pos": "n.",
+        "cn": "風景、景觀",
+        "ex": "The landscape changes a lot in autumn.",
+        "exCn": "秋天的風景變化很大。"
+      },
+      {
+        "w": "countryside",
+        "ipa": "/ˈkʌntrisaɪd/",
+        "pos": "n.",
+        "cn": "鄉村、鄉間",
+        "ex": "My grandparents live in the countryside.",
+        "exCn": "我的祖父母住在鄉下。"
+      },
+      {
+        "w": "village",
+        "ipa": "/ˈvɪl.ɪdʒ/",
+        "pos": "n.",
+        "cn": "村莊",
+        "ex": "The village has only one small shop.",
+        "exCn": "這個村莊只有一家小商店。"
+      },
+      {
+        "w": "neighbourhood",
+        "ipa": "/ˈneɪ.bɚ.hʊd/",
+        "pos": "n.",
+        "cn": "社區、街坊(美式拼法 neighborhood)",
+        "ex": "It is a safe and quiet neighbourhood.",
+        "exCn": "這是個安全又安靜的社區。"
+      },
+      {
+        "w": "annoyed",
+        "ipa": "/əˈnɔɪd/",
+        "pos": "adj.",
+        "cn": "惱怒的、心煩的",
+        "ex": "I was annoyed because the bus was late.",
+        "exCn": "我很煩，因為公車晚到了。"
+      },
+      {
+        "w": "disturb",
+        "ipa": "/dɪˈstɝːb/",
+        "pos": "v.",
+        "cn": "打擾、干擾",
+        "ex": "Please don't disturb him while he is working.",
+        "exCn": "他在工作時請不要打擾他。"
+      },
+      {
+        "w": "complain",
+        "ipa": "/kəmˈpleɪn/",
+        "pos": "v.",
+        "cn": "抱怨",
+        "ex": "Customers complained about the long wait.",
+        "exCn": "顧客抱怨等太久。"
+      },
+      {
+        "w": "argue",
+        "ipa": "/ˈɑːr.ɡjuː/",
+        "pos": "v.",
+        "cn": "爭論、吵架",
+        "ex": "They argued about where to eat.",
+        "exCn": "他們為了去哪裡吃飯而爭論。"
+      },
+      {
+        "w": "polite",
+        "ipa": "/pəˈlaɪt/",
+        "pos": "adj.",
+        "cn": "有禮貌的",
+        "ex": "It is polite to say thank you.",
+        "exCn": "說謝謝是有禮貌的。"
+      },
+      {
+        "w": "reasonable",
+        "ipa": "/ˈriː.zən.ə.bəl/",
+        "pos": "adj.",
+        "cn": "講理的、合理的",
+        "ex": "He is a reasonable person, so we can talk to him.",
+        "exCn": "他是個講理的人，所以我們可以跟他談。"
+      },
+      {
+        "w": "calmly",
+        "ipa": "/ˈkɑːmli/",
+        "pos": "adv.",
+        "cn": "冷靜地",
+        "ex": "She answered the question calmly.",
+        "exCn": "她冷靜地回答了這個問題。"
+      },
+      {
+        "w": "midnight",
+        "ipa": "/ˈmɪd.naɪt/",
+        "pos": "n.",
+        "cn": "午夜、半夜十二點",
+        "ex": "The party ended at midnight.",
+        "exCn": "派對在午夜結束。"
+      },
+      {
+        "w": "pessimistic",
+        "ipa": "/ˌpes.əˈmɪs.tɪk/",
+        "pos": "adj.",
+        "cn": "悲觀的(optimistic 的反義詞)",
+        "ex": "He is pessimistic about the weather forecast.",
+        "exCn": "他對天氣預報很悲觀。"
+      },
+      {
+        "w": "qualified",
+        "ipa": "/ˈkwɑː.lə.faɪd/",
+        "pos": "adj.",
+        "cn": "有資格的、合格的",
+        "ex": "Only qualified staff can operate this machine.",
+        "exCn": "只有合格的員工可以操作這台機器。"
+      },
+      {
+        "w": "knock",
+        "ipa": "/nɑːk/",
+        "pos": "v.",
+        "cn": "敲(常說 knock on)",
+        "ex": "Someone knocked on the window.",
+        "exCn": "有人敲了窗戶。"
+      },
+      {
+        "w": "above",
+        "ipa": "/əˈbʌv/",
+        "pos": "prep.",
+        "cn": "在……上方(不接觸)",
+        "ex": "The lamp is above the table.",
+        "exCn": "燈在桌子的上方。"
+      },
+      {
+        "w": "near",
+        "ipa": "/nɪr/",
+        "pos": "prep.",
+        "cn": "靠近、在……附近",
+        "ex": "The station is near my house.",
+        "exCn": "車站在我家附近。"
+      },
+      {
+        "w": "quiet",
+        "ipa": "/ˈkwaɪət/",
+        "pos": "adj.",
+        "cn": "安靜的",
+        "ex": "The library is very quiet.",
+        "exCn": "圖書館很安靜。"
+      },
+      {
+        "w": "quite",
+        "ipa": "/kwaɪt/",
+        "pos": "adv.",
+        "cn": "相當、十分、完全",
+        "ex": "The test was quite difficult.",
+        "exCn": "這次測驗相當難。"
+      },
+      {
+        "w": "apartment",
+        "ipa": "/əˈpɑːrtmənt/",
+        "pos": "n.",
+        "cn": "公寓(美式)",
+        "ex": "They rent a small apartment downtown.",
+        "exCn": "他們在市中心租了一間小公寓。"
+      },
+      {
+        "w": "flat",
+        "ipa": "/flæt/",
+        "pos": "n.",
+        "cn": "公寓(英式)",
+        "ex": "She shares a flat with two friends.",
+        "exCn": "她和兩個朋友合租一間公寓。"
+      },
+      {
+        "w": "neighbor",
+        "ipa": "/ˈneɪbɚ/",
+        "pos": "n.",
+        "cn": "鄰居(人；英式拼法 neighbour)",
+        "ex": "My neighbor feeds my cat.",
+        "exCn": "我的鄰居會餵我的貓。"
+      }
+    ],
+    "phrasesTitle": "III. 片語與搭配詞 Phrases & Collocations",
+    "phrasesCard": true,
+    "phrases": [
+      {
+        "p": "a picturesque village／mountain village",
+        "cn": "風景如畫的村莊／山村",
+        "ex": "We took photos in a picturesque village near the lake.",
+        "exCn": "我們在湖邊一個風景如畫的村莊拍了照。",
+        "ex2": "The tour goes to a picturesque mountain village in Nepal.",
+        "ex2Cn": "這個行程會去尼泊爾一個風景如畫的山村。"
+      },
+      {
+        "p": "a picturesque town",
+        "cn": "風景優美的小鎮",
+        "ex": "Sapa is a picturesque town in northern Vietnam.",
+        "exCn": "Sapa 是越南北部一個風景優美的小鎮。",
+        "ex2": "We had lunch in a picturesque town by the sea.",
+        "ex2Cn": "我們在海邊一個風景優美的小鎮吃午餐。"
+      },
+      {
+        "p": "a picturesque landscape",
+        "cn": "如詩如畫的風景",
+        "ex": "The painting shows a picturesque landscape with hills and a river.",
+        "exCn": "這幅畫描繪了有山丘和河流的如詩風景。",
+        "ex2": "Fog covered the picturesque landscape early in the morning.",
+        "ex2Cn": "清晨的霧籠罩著如詩如畫的風景。"
+      },
+      {
+        "p": "a picturesque countryside",
+        "cn": "風景優美的鄉村",
+        "ex": "They moved to the picturesque countryside to live a slower life.",
+        "exCn": "他們搬到風景優美的鄉村，過慢一點的生活。",
+        "ex2": "We drove through the picturesque countryside on Sunday.",
+        "ex2Cn": "我們星期天開車穿過風景優美的鄉間。"
+      },
+      {
+        "p": "a picturesque view",
+        "cn": "如畫般的景色",
+        "ex": "From the hotel room, you get a picturesque view of the bay.",
+        "exCn": "從飯店房間可以看到海灣如畫般的景色。",
+        "ex2": "The café has a picturesque view of the old bridge.",
+        "ex2Cn": "這家咖啡廳看得到古橋的如畫景色。"
+      },
+      {
+        "p": "turn down the heat",
+        "cn": "把暖氣調低",
+        "ex": "It's too hot in here. Could you turn down the heat?",
+        "exCn": "這裡太熱了，可以把暖氣調低嗎？",
+        "ex2": "Please turn the heat down before you leave the office.",
+        "ex2Cn": "離開辦公室前請把暖氣調小。"
+      },
+      {
+        "p": "board member",
+        "cn": "董事會成員",
+        "ex": "Each board member received a copy of the report.",
+        "exCn": "每位董事會成員都收到一份報告。",
+        "ex2": "The new board members will meet the staff tomorrow.",
+        "ex2Cn": "新的董事會成員明天會跟員工見面。"
+      },
+      {
+        "p": "put + 物 + in its／their proper place",
+        "cn": "把……放在適當的位置",
+        "ex": "Please put the tools in their proper place after use.",
+        "exCn": "工具用完後請放回適當的位置。",
+        "ex2": "We put the boxes in their proper locations on the shelf.",
+        "ex2Cn": "我們把箱子放到架子上它們該放的位置。"
+      },
+      {
+        "p": "make extensive preparations for",
+        "cn": "為……做大量準備",
+        "ex": "The city made extensive preparations for the festival.",
+        "exCn": "這座城市為了這個節慶做了大量準備。",
+        "ex2": "She made extensive preparations for her job interview.",
+        "ex2Cn": "她為了求職面試做了充分的準備。"
+      },
+      {
+        "p": "hold／organize／throw a party",
+        "cn": "舉辦派對",
+        "ex": "The school will hold a party for the graduates.",
+        "exCn": "學校將為畢業生舉辦一場派對。",
+        "ex2": "My friends organized a surprise party for me.",
+        "ex2Cn": "我的朋友替我籌辦了一場驚喜派對。"
+      },
+      {
+        "p": "be optimistic about",
+        "cn": "對……感到樂觀",
+        "ex": "I'm optimistic about next year's sales.",
+        "exCn": "我對明年的銷售很樂觀。",
+        "ex2": "Are you optimistic about finding a new apartment?",
+        "ex2Cn": "你對找到新公寓有信心嗎？"
+      },
+      {
+        "p": "take corrective action／implement corrective actions",
+        "cn": "採取／執行矯正措施",
+        "ex": "The team took corrective action right away.",
+        "exCn": "團隊立刻採取了矯正措施。",
+        "ex2": "We must implement corrective actions before the next audit.",
+        "ex2Cn": "我們必須在下次稽核前執行矯正措施。"
+      },
+      {
+        "p": "I didn't quite catch that.",
+        "cn": "我沒聽清楚(口語，聽不清楚時用)",
+        "ex": "Sorry, I didn't quite catch that. Could you say it again?",
+        "exCn": "抱歉，我沒聽清楚，可以再說一次嗎？",
+        "ex2": "I didn't quite catch your name.",
+        "ex2Cn": "我沒聽清楚你的名字。"
+      },
+      {
+        "p": "speak to someone in person／leave a polite note",
+        "cn": "當面跟某人說／留一張有禮貌的字條",
+        "ex": "It's better to speak to him in person.",
+        "exCn": "最好是當面跟他說。",
+        "ex2": "I left a polite note on her door.",
+        "ex2Cn": "我在她的門上留了一張有禮貌的字條。"
+      },
+      {
+        "p": "picturesque scenery",
+        "cn": "風景如畫的景色",
+        "ex": "The train passes through picturesque scenery for two hours.",
+        "exCn": "火車有兩個小時穿過風景如畫的景色。",
+        "ex2": "Visitors come here for the picturesque scenery.",
+        "ex2Cn": "遊客是為了這裡風景如畫的景色而來。"
+      },
+      {
+        "p": "a picturesque mountain view",
+        "cn": "如畫般的山景",
+        "ex": "Our room has a picturesque mountain view.",
+        "exCn": "我們的房間看得到如畫般的山景。",
+        "ex2": "We ate breakfast with a picturesque mountain view in front of us.",
+        "ex2Cn": "我們面對著如畫般的山景吃早餐。"
+      },
+      {
+        "p": "a picturesque tourist spot",
+        "cn": "風景如畫的觀光景點",
+        "ex": "Sun Moon Lake is a picturesque tourist spot.",
+        "exCn": "日月潭是個風景如畫的觀光景點。",
+        "ex2": "This old bridge is a picturesque tourist spot in the city.",
+        "ex2Cn": "這座古橋是城裡一個風景如畫的觀光景點。"
+      },
+      {
+        "p": "live above／in the apartment above",
+        "cn": "住在……的樓上",
+        "ex": "The Lins live in the apartment above ours.",
+        "exCn": "林家住在我們樓上的那間公寓。",
+        "ex2": "Who lives above you?",
+        "ex2Cn": "誰住在你樓上？"
+      },
+      {
+        "p": "knock on the door",
+        "cn": "敲門",
+        "ex": "Please knock on the door before you come in.",
+        "exCn": "進來之前請先敲門。",
+        "ex2": "Someone is knocking on the front door.",
+        "ex2Cn": "有人在敲前門。"
+      },
+      {
+        "p": "close to／near／next to",
+        "cn": "靠近／附近／緊鄰",
+        "ex": "The hotel is close to the station.",
+        "exCn": "這間飯店離車站很近。",
+        "ex2": "Our office is next to a bank.",
+        "ex2Cn": "我們的辦公室就在一間銀行隔壁。"
+      },
+      {
+        "p": "used to + V",
+        "cn": "過去曾經(現在不是了)",
+        "ex": "We used to eat out a lot.",
+        "exCn": "我們以前常常外食。",
+        "ex2": "He used to work night shifts.",
+        "ex2Cn": "他以前上夜班。"
+      },
+      {
+        "p": "a polite way to + V",
+        "cn": "有禮貌的方式去做……",
+        "ex": "Is there a polite way to say no?",
+        "exCn": "有什麼有禮貌的方式可以拒絕嗎？",
+        "ex2": "She found a polite way to refuse the offer.",
+        "ex2Cn": "她找到一個有禮貌的方式回絕了這個提議。"
+      }
+    ],
+    "grammarTitle": "IV. 句型與文法解說 Sentence Patterns & Grammar",
+    "grammar": [
+      {
+        "k": "IV-A1",
+        "title": "課堂補充｜picturesque",
+        "pat": "picturesque",
+        "pts": [
+          "形容詞，「風景如畫的」，形容地方或景色，不形容人；重音在 resk。"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "Hoi An is a picturesque old town.",
+            "cn": "會安是個風景如畫的古城。"
+          }
+        ]
+      },
+      {
+        "k": "IV-A2",
+        "title": "課堂補充｜turn down／up",
+        "pat": "turn down／up",
+        "pts": [
+          "調低／調高(暖氣、音樂、音量)；可拆開，代名詞放中間：turn it down；turn down 另有「拒絕」的意思。"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "Could you turn it down a little?",
+            "cn": "可以把它調小一點嗎？"
+          }
+        ]
+      },
+      {
+        "k": "IV-A3",
+        "title": "課堂補充｜quiet vs quite",
+        "pat": "quiet vs quite",
+        "pts": [
+          "quiet 是安靜(兩音節)；quite 是相當、完全(一音節)；I didn't quite catch that. = 我沒完全聽懂。"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "This area is quite quiet at night.",
+            "cn": "這一帶晚上相當安靜。"
+          }
+        ]
+      },
+      {
+        "k": "IV-A4",
+        "title": "課堂補充｜close to／near／next to",
+        "pat": "close to／near／next to",
+        "pts": [
+          "close to 和 near 意思相近(near 後面不加 to)；next to 是緊鄰。"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "My apartment is near the park, but it isn't next to it.",
+            "cn": "我的公寓在公園附近，但不是緊鄰公園。"
+          }
+        ]
+      },
+      {
+        "k": "IV-A5",
+        "title": "課堂補充｜on vs above",
+        "pat": "on vs above",
+        "pts": [
+          "on 接觸表面；above 在上方、不接觸；住樓上說 live above；敲門是 knock on the door。"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "The clock is above the door, and a note is on the door.",
+            "cn": "時鐘在門的上方，門上貼著一張字條。"
+          }
+        ]
+      },
+      {
+        "k": "IV-A6",
+        "title": "課堂補充｜a polite way",
+        "pat": "a polite way",
+        "pts": [
+          "「方式」用 way，不用 method；advise + 人 + to + V。"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "My manager advised me to double-check the report.",
+            "cn": "我的經理建議我再檢查一次報告。"
+          }
+        ]
+      },
+      {
+        "k": "IV-B1",
+        "title": "閱讀文章中的文法｜should",
+        "pat": "should",
+        "pts": [
+          "建議(You should talk to him.)；也可以表示預期推測(He should be home now.)；must 比 should 語氣更強。"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "You should drink more water.",
+            "cn": "你應該多喝水。"
+          }
+        ]
+      },
+      {
+        "k": "IV-B2",
+        "title": "閱讀文章中的文法｜If + 現在簡單式, will + V",
+        "pat": "If + 現在簡單式, will + V",
+        "pts": [
+          "談未來可能的結果；if 子句不用 will。"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "If it rains tomorrow, we will stay home.",
+            "cn": "如果明天下雨，我們就待在家裡。"
+          }
+        ]
+      },
+      {
+        "k": "IV-B3",
+        "title": "閱讀文章中的文法｜used to + V",
+        "pat": "used to + V",
+        "pts": [
+          "過去的習慣或狀態、現在已不是；後面接原形動詞。"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "She used to play the piano every day.",
+            "cn": "她以前每天都彈鋼琴。"
+          }
+        ]
+      },
+      {
+        "k": "IV-B4",
+        "title": "閱讀文章中的文法｜have／has + 過去分詞",
+        "pat": "have／has + 過去分詞",
+        "pts": [
+          "現在完成式，連結過去與現在，常搭配 for／since。"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "We have worked here since 2020.",
+            "cn": "我們從 2020 年起就在這裡工作。"
+          }
+        ]
+      },
+      {
+        "k": "IV-B5",
+        "title": "閱讀文章中的文法｜was／were + V-ing",
+        "pat": "was／were + V-ing",
+        "pts": [
+          "過去進行式，描述被打斷的背景動作。"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "He was cooking when the phone rang.",
+            "cn": "電話響的時候他正在煮飯。"
+          }
+        ]
+      }
+    ],
+    "reading": [
+      {
+        "bar": "V. 閱讀 Reading：Should I tell my neighbour?",
+        "title": "Should I tell my neighbour? — Maria (Bristol)",
+        "titleCn": "我該跟鄰居說嗎？— Maria(布里斯托)｜文章用英式拼寫(neighbour、realise、flat)；考試或寫作統一用美式也可以：neighbor、realize、apartment。",
+        "paras": [
+          {
+            "en": "Dear Advice Corner,",
+            "cn": "親愛的建議專欄："
+          },
+          {
+            "en": "I have lived in my flat for six months. I like my home because it is small and comfortable, close to my office, and in a quiet, picturesque neighbourhood. I used to live in the countryside, so I need a peaceful environment. The neighbours are usually friendly and quiet.",
+            "cn": "我住在我的公寓已經六個月了。我喜歡我的家，因為它小而舒適、離辦公室近，而且位在安靜又風景如畫的社區。我以前住在鄉下，所以需要一個寧靜的環境。鄰居通常都很友善、很安靜。"
+          },
+          {
+            "en": "However, things have changed recently. Two weeks ago, a new neighbour moved into the flat upstairs. His name is Dan. He seems nice, but every evening he plays loud music. Sometimes the music goes on until midnight.",
+            "cn": "不過，最近情況改變了。兩週前，一位新鄰居搬進樓上的公寓。他叫 Dan。他看起來人不錯，但每天晚上都放很大聲的音樂。有時候音樂一直響到半夜。"
+          },
+          {
+            "en": "Last night, I was trying to sleep when the music started again. I felt tired and annoyed because I had an important meeting the next morning. I knocked on Dan’s door, but nobody answered. The music was still playing at 12:30 a.m.",
+            "cn": "昨晚我正想睡覺時，音樂又響起來了。我覺得又累又煩，因為隔天早上我有一場重要的會議。我去敲 Dan 的門，但沒有人應門。到了凌晨 12:30，音樂還在播。"
+          },
+          {
+            "en": "I don’t know what to do. I don’t want to argue with my neighbour because I have to see him every day. I think I should talk to him calmly and explain the situation. If he understands the problem, he will probably turn the music down.",
+            "cn": "我不知道該怎麼辦。我不想跟鄰居吵架，因為我每天都得見到他。我覺得我應該冷靜地跟他談，說明情況。如果他理解問題，他大概會把音樂關小聲。"
+          },
+          {
+            "en": "But I am also worried. What if he gets angry? He might think I am complaining too much. Some of my friends say I should leave a polite note. Others think I must speak to him in person.",
+            "cn": "但我也很擔心。如果他生氣了怎麼辦？他可能覺得我抱怨太多。我的一些朋友說我應該留一張有禮貌的字條。另一些人認為我必須當面跟他說。"
+          },
+          {
+            "en": "What do you think I should do?",
+            "cn": "你覺得我該怎麼做？"
+          }
+        ]
+      },
+      {
+        "bar": "V. 閱讀 Reading：Advice from Karen",
+        "title": "Advice from Karen (Gloucester)",
+        "titleCn": "Karen(格洛斯特)的建議",
+        "paras": [
+          {
+            "en": "Maria, I think you should speak to Dan in person, but you need to choose the right moment. Don’t talk to him late at night when you are tired and annoyed because you might say things that won’t help at all. Instead, speak to him during the day when you both feel calm. You should explain the situation politely and tell him how the noise makes you feel. If you stay calm and friendly, he will probably understand.",
+            "cn": "Maria，我認為你應該當面跟 Dan 說，但你需要選對時機。不要在深夜你又累又煩的時候去談，因為你可能會說出完全沒有幫助的話。相反地，白天你們兩個都心平氣和的時候再談。你應該有禮貌地說明情況，並告訴他噪音讓你有什麼感受。如果你保持冷靜又友善，他大概會理解。"
+          },
+          {
+            "en": "You shouldn’t ignore the problem because it might continue or even get worse. If you say nothing, he won’t know that the music is disturbing you. He might not realise how loud it is. You don’t need to argue — just explain that you have work in the morning and need to sleep. If he is reasonable, he will try to be more careful in the future.",
+            "cn": "你不應該忽視這個問題，因為它可能持續下去，甚至變得更糟。如果你什麼都不說，他就不會知道音樂打擾到你。他可能沒意識到音樂有多大聲。你不需要爭吵，只要說明你早上要工作、需要睡覺。如果他講理，以後就會比較小心。"
+          }
+        ],
+        "questions": [
+          {
+            "q": "What does Maria like most about where she lives? (A. the neighbours / B. the area / C. the countryside)",
+            "qCn": "Maria 最喜歡她住的地方哪一點？",
+            "a": "B. the area",
+            "aCn": "這一帶的環境。依據：她說喜歡自己的家，因為小而舒適、離辦公室近、在安靜又風景如畫的社區(neighbourhood)；鄰居只是「通常很友善」，countryside 是她以前住的地方。"
+          },
+          {
+            "q": "Dan ... (A. lives one floor below Maria. / B. turns on the music at midnight. / C. sometimes plays music very late.)",
+            "qCn": "關於 Dan，哪一項正確？",
+            "a": "C. sometimes plays music very late.",
+            "aCn": "有時候音樂放得很晚。依據：Dan 住在樓上(upstairs)，A 錯；他是每天晚上放音樂，「有時候」放到半夜，不是半夜才開始，B 錯。"
+          },
+          {
+            "q": "Maria knocked on Dan’s door, but he didn’t hear it. True／False／Not mentioned (A. True / B. False / C. Not mentioned)",
+            "qCn": "Maria 敲了 Dan 的門，但他沒聽到。對／錯／文中沒提到？",
+            "a": "C. Not mentioned",
+            "aCn": "文中沒說。依據：文章只說 nobody answered(沒人應門)，沒有說他有沒有聽到；他可能不在家、睡著或戴著耳機。"
+          },
+          {
+            "q": "Maria is worried that if she talks to Dan in person ... (A. she might not be able to control herself. / B. he might get angry. / C. she will complain too much.)",
+            "qCn": "Maria 擔心如果當面跟 Dan 說會怎樣？",
+            "a": "B. he might get angry.",
+            "aCn": "他可能會生氣。依據：原文：What if he gets angry? 她擔心的是對方的反應；「抱怨太多」是她擔心 Dan 的想法(He might think I am complaining too much)，不是她自己會抱怨。"
+          },
+          {
+            "q": "How does Maria feel about her friends’ advice? (A. She prefers the idea of leaving a note. / B. She agrees that she should speak in person. / C. She isn’t sure.)",
+            "qCn": "Maria 對朋友的建議有什麼看法？",
+            "a": "C. She isn’t sure.",
+            "aCn": "她不確定。依據：她只說朋友的意見分成兩派(留字條、當面說)，最後還問 What do you think I should do? 表示她還沒決定。"
+          },
+          {
+            "q": "What should Maria do, according to Karen? (A. control her anger when she talks to Dan. / B. calmly let him know how she feels. / C. ignore the problem and see if it stops.)",
+            "qCn": "根據 Karen 的建議，Maria 應該怎麼做？",
+            "a": "B. calmly let him know how she feels.",
+            "aCn": "冷靜地讓他知道自己的感受。依據：Karen 建議白天、心情平靜時當面談，並告訴他噪音讓自己有什麼感受；她明確說不要忽視問題(You shouldn’t ignore the problem)。"
+          }
+        ]
+      }
+    ],
+    "extraTitle": "VII. 練習 Correct the Mistakes",
+    "extra": [
+      {
+        "title": "VII. 練習 Correct the Mistakes（找出句子裡的錯誤並改正）",
+        "exs": [
+          {
+            "tag": "1",
+            "en": "❌ Before sign the contract, please read every page. ✅ Before signing the contract, please read every page.",
+            "cn": "簽合約之前，請把每一頁都讀過。錯在哪裡：before 是介系詞，後面接 V-ing。"
+          },
+          {
+            "tag": "2",
+            "en": "❌ Our boss members will have a meeting tomorrow. ✅ Our board members will have a meeting tomorrow.",
+            "cn": "我們的董事會成員明天要開會。錯在哪裡：「董事會成員」是 board members，boss 是老闆。"
+          },
+          {
+            "tag": "3",
+            "en": "❌ The company placed a farewell party for him. ✅ The company held a farewell party for him.",
+            "cn": "公司為他舉辦了一場歡送會。錯在哪裡：辦派對用 hold／organize／throw／have，不用 place。"
+          },
+          {
+            "tag": "4",
+            "en": "❌ They visited to the factory last week. ✅ They visited the factory last week.",
+            "cn": "他們上週去參觀了工廠。錯在哪裡：visit 是及物動詞，直接接地點，不加 to。"
+          },
+          {
+            "tag": "5",
+            "en": "❌ He lives on Maria's apartment. ✅ He lives above Maria's apartment.",
+            "cn": "他住在 Maria 公寓的樓上。錯在哪裡：on 是接觸在表面；住樓上用 above。"
+          },
+          {
+            "tag": "6",
+            "en": "❌ She knocked the door, but nobody answered. ✅ She knocked on the door, but nobody answered.",
+            "cn": "她敲了門，但沒有人應門。錯在哪裡：敲門是 knock on the door。"
+          },
+          {
+            "tag": "7",
+            "en": "❌ The library is very quite at night. ✅ The library is very quiet at night.",
+            "cn": "圖書館晚上很安靜。錯在哪裡：「安靜」是 quiet；quite 是「相當」。"
+          },
+          {
+            "tag": "8",
+            "en": "❌ I used to living in Taipei. ✅ I used to live in Taipei.",
+            "cn": "我以前住在台北。錯在哪裡：used to 後面接原形動詞。"
+          }
+        ]
+      }
+    ],
+    "discussionTitle": "V. 課堂口說問答 In-class Q&A",
+    "discussion": [
+      {
+        "q": "Where does Dan live?",
+        "qCn": "Dan 住在哪裡？",
+        "a": "He lives in the apartment above Maria's.",
+        "aCn": "他住在 Maria 樓上的那間公寓。"
+      },
+      {
+        "q": "What did Maria's friends suggest?",
+        "qCn": "Maria 的朋友建議什麼？",
+        "a": "Some of her friends said she should leave a polite note.",
+        "aCn": "她有些朋友說她應該留一張有禮貌的字條。"
+      },
+      {
+        "q": "What did the factory do besides making preparations?",
+        "qCn": "除了做準備，工廠還做了什麼？",
+        "a": "We held a birthday party.",
+        "aCn": "我們辦了一場生日派對。"
+      }
+    ]
   }
   ]
 };
@@ -39031,6 +39891,7 @@ window.BOOK = {
     bk20261120:[[['ambulance','syringe','coin','candle','sofa'],'範例故事：健康保險很重要 → 生病或動手術時保險幫忙支付費用 → 保險不一定涵蓋全部治療費用，可能要自掏腰包 → 存錢以備不時之需、為緊急情況存錢 → 政府補助減輕退休、收入有限的老年人的經濟負擔。']],
     bk20261124:[[['controlPanel','extinguisher','quake','house','bowl'],'緊急應變準備會議：安全經理提醒工作場所要隨時備好緊急物資 → 飲用水、罐頭、手電筒、電池、急救箱和滅火器 → 以防天然災害 → 員工在家也要準備自己的緊急包 → 同事建議放食物容器，用來存放食物和水。']],
     bk20261027:[[['coffee','camera','nametag','basket','brainL'],'妮娜的品管一天：每天早上檢查產線 → 目視檢查刮痕、裂縫、鏽 → 坡度馬達故障，標示為不良品 → 與合格品分開、記錄序號 → 找出根本原因，預防同樣問題再發生。']],
+    bk20261202:[[['tree','elevator','music','bed','ballot'],'Maria 的煩惱：住在安靜又風景如畫的社區 → 兩週前新鄰居 Dan 搬進樓上 → 每晚放大聲音樂，有時到半夜 → 她想睡卻睡不著，又累又煩 → 朋友意見分兩派：留字條或當面說。'],[['coffee','smile','headphones','bus','brainL'],'Karen 的建議：選白天、彼此心平氣和的時候當面談 → 保持冷靜友善、有禮貌地說明情況 → 他可能沒意識到音樂有多大聲 → 說明自己早上要上班、需要睡覺 → 對方講理，以後就會比較小心。']],
   };;
   ((window.BOOK||{}).lessons||[]).forEach(function(b){
     var specs=S[b.id]; if(!specs) return;
