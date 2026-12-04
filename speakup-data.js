@@ -7,9 +7,20 @@
 // VOCABULARY DATA  ← 由 /sync-notes 指令自動維護
 // ═══════════════════════════════════════════════
 // 已處理的課程筆記日期（跨批次累計，避免重複處理）
-// ===SYNC:PROCESSED_LESSONS=== 20250709, 20250717, 20250722, 20250724, 20250729, 20250805, 20250807, 20251016, 20251202, 20251209, 20251216, 20251218, 20251226, 20260106, 20260108, 20260113, 20260120, 20260122, 20260127, 20260129, 20260203, 20260210, 20260212, 20260224, 20260226, 20260305, 20260310, 20260312, 20260317, 20260319, 20260324, 20260326, 20260331, 20260402, 20260407, 20260409, 20260421, 20260423, 20260507, 20260512, 20260514, 20260519, 20260521, 20260526, 20260528, 20260602, 20260604, 20260609, 20260611, 20260618, 20260624, 20260625, 20260701, 20260708, 20260709, 20260716, 20260721, 20260731, 20260804, 20260811, 20260813, 20260818, 20260821, 20260825, 20260827, 20260903, 20260910, 20260915, 20260917, 20260922, 20261001, 20261006, 20261008, 20261013, 20261015, 20261021, 20261023, 20261027, 20261029, 20261103, 20261105, 20261110, 20261112, 20261119, 20261120, 20261124, 20261126
+// ===SYNC:PROCESSED_LESSONS=== 20250709, 20250717, 20250722, 20250724, 20250729, 20250805, 20250807, 20251016, 20251202, 20251209, 20251216, 20251218, 20251226, 20260106, 20260108, 20260113, 20260120, 20260122, 20260127, 20260129, 20260203, 20260210, 20260212, 20260224, 20260226, 20260305, 20260310, 20260312, 20260317, 20260319, 20260324, 20260326, 20260331, 20260402, 20260407, 20260409, 20260421, 20260423, 20260507, 20260512, 20260514, 20260519, 20260521, 20260526, 20260528, 20260602, 20260604, 20260609, 20260611, 20260618, 20260624, 20260625, 20260701, 20260708, 20260709, 20260716, 20260721, 20260731, 20260804, 20260811, 20260813, 20260818, 20260821, 20260825, 20260827, 20260903, 20260910, 20260915, 20260917, 20260922, 20261001, 20261006, 20261008, 20261013, 20261015, 20261021, 20261023, 20261027, 20261029, 20261103, 20261105, 20261110, 20261112, 20261119, 20261120, 20261124, 20261126, 20261202
 const vocab = [
-// ===SYNC:VOCAB_START=== sync_date:2026-11-26 count:932
+// ===SYNC:VOCAB_START=== sync_date:2026-12-04 count:942
+  // --- 20261202 企業訪廠、風景描寫與鄰居噪音 ---
+  {w:"picturesque",ipa:"/ˌpɪk.tʃəˈresk/",pos:"adj.",cn:"風景如畫的",def:"Very pretty, like a painting.",exEn:"We stayed in a picturesque fishing village.",exCn:"我們住在一個風景如畫的漁村。",cat:"daily"},
+  {w:"landscape",ipa:"/ˈlænd.skeɪp/",pos:"n.",cn:"風景、景觀",def:"Everything you can see in an area of land.",exEn:"The landscape changes a lot in autumn.",exCn:"秋天的風景變化很大。",cat:"daily"},
+  {w:"extensive",ipa:"/ɪkˈsten.sɪv/",pos:"adj.",cn:"大量的、廣泛的",def:"Large in amount or covering a lot.",exEn:"The team did extensive research before the trip.",exCn:"團隊在旅行前做了大量的研究。",cat:"workplace"},
+  {w:"qualification",ipa:"/ˌkwɑːlɪfɪˈkeɪʃn/",pos:"n.",cn:"資格、資歷",def:"A skill or training that makes you right for a job.",exEn:"She has the right qualifications for this job.",exCn:"她具備這份工作所需的資格。",cat:"workplace"},
+  {w:"organize",ipa:"/ˈɔːr.ɡə.naɪz/",pos:"v.",cn:"籌辦、組織、整理",def:"To plan an event or put things in order.",exEn:"We organized a team dinner last Friday.",exCn:"我們上週五辦了一場團隊聚餐。",cat:"daily"},
+  {w:"annoyed",ipa:"/əˈnɔɪd/",pos:"adj.",cn:"惱怒的、心煩的",def:"A little angry about something.",exEn:"I was annoyed because the bus was late.",exCn:"我很煩，因為公車晚到了。",cat:"daily"},
+  {w:"disturb",ipa:"/dɪˈstɝːb/",pos:"v.",cn:"打擾、干擾",def:"To stop someone from working, sleeping, or resting.",exEn:"Please don't disturb him while he is working.",exCn:"他在工作時請不要打擾他。",cat:"daily"},
+  {w:"argue",ipa:"/ˈɑːr.ɡjuː/",pos:"v.",cn:"爭論、吵架",def:"To speak angrily with someone because you disagree.",exEn:"They argued about where to eat.",exCn:"他們為了去哪裡吃飯而爭論。",cat:"daily"},
+  {w:"reasonable",ipa:"/ˈriː.zən.ə.bəl/",pos:"adj.",cn:"講理的、合理的",def:"Fair and willing to listen.",exEn:"He is a reasonable person, so we can talk to him.",exCn:"他是個講理的人，所以我們可以跟他談。",cat:"daily"},
+  {w:"midnight",ipa:"/ˈmɪd.naɪt/",pos:"n.",cn:"午夜、半夜十二點",def:"Twelve o'clock at night.",exEn:"The party ended at midnight.",exCn:"派對在午夜結束。",cat:"daily"},
   // --- 20261126 顧問、負載條件與熱脹冷縮 ---
   {w:"consultant",ipa:"/kənˈsʌl.tənt/",pos:"n.",cn:"顧問",def:"A person who gives expert advice to a company.",exEn:"Our company hired a safety consultant.",exCn:"我們公司聘請了一位安全顧問。",cat:"workplace"},
   {w:"advise",ipa:"/ədˈvaɪz/",pos:"v.",cn:"建議、勸告",def:"To tell someone what you think they should do.",exEn:"The doctor advised me to rest.",exCn:"醫生建議我休息。",cat:"daily"},
@@ -1031,8 +1042,10 @@ const vocab = [
 ];
 
 // 每個單字的筆記來源 (key = word, value = note title)
-// ===SYNC:SOURCES_START=== sync_date:2026-11-26
+// ===SYNC:SOURCES_START=== sync_date:2026-12-04
 const vocabSources = {
+  // --- 20261202 企業訪廠、風景描寫與鄰居噪音 ---
+  "picturesque":"20261202 企業訪廠、風景描寫與鄰居噪音","landscape":"20261202 企業訪廠、風景描寫與鄰居噪音","extensive":"20261202 企業訪廠、風景描寫與鄰居噪音","qualification":"20261202 企業訪廠、風景描寫與鄰居噪音","organize":"20261202 企業訪廠、風景描寫與鄰居噪音","annoyed":"20261202 企業訪廠、風景描寫與鄰居噪音","disturb":"20261202 企業訪廠、風景描寫與鄰居噪音","argue":"20261202 企業訪廠、風景描寫與鄰居噪音","reasonable":"20261202 企業訪廠、風景描寫與鄰居噪音","midnight":"20261202 企業訪廠、風景描寫與鄰居噪音",
   // --- 20261126 顧問、負載條件與熱脹冷縮 ---
   "consultant":"20261126 顧問、負載條件與熱脹冷縮","advise":"20261126 顧問、負載條件與熱脹冷縮","advice":"20261126 顧問、負載條件與熱脹冷縮","optimistic":"20261126 顧問、負載條件與熱脹冷縮","pessimistic":"20261126 顧問、負載條件與熱脹冷縮","twist":"20261126 顧問、負載條件與熱脹冷縮","vibrate":"20261126 顧問、負載條件與熱脹冷縮","deform":"20261126 顧問、負載條件與熱脹冷縮","expand":"20261126 顧問、負載條件與熱脹冷縮","contract":"20261126 顧問、負載條件與熱脹冷縮",
   // --- 20261124 品質投訴、退休傳承與 in case ---
@@ -1573,8 +1586,19 @@ const vocabSources = {
 };
 // ===SYNC:SOURCES_END===
 
-// ===SYNC:TRANS_START=== sync_date:2026-11-26 count:535
+// ===SYNC:TRANS_START=== sync_date:2026-12-04 count:545
 const allTrans = [
+  // --- 20261202 企業訪廠、風景描寫與鄰居噪音 cn-en ---
+  {p:"在執行矯正措施之前，供應商應該先諮詢品質經理。",a:"Before implementing the corrective actions, the supplier should consult the quality manager.",h:"Before + V-ing；consult + 人（不加 to／with）",kw:["before implementing","corrective actions","consult"],src:"20261202 企業訪廠、風景描寫與鄰居噪音"},
+  {p:"看過測試結果之後，我對解決馬達震動的問題很樂觀。",a:"After reviewing the test results, I am optimistic about solving the motor vibration issue.",h:"After + V-ing；optimistic about + V-ing",kw:["after reviewing","optimistic about","vibration"],src:"20261202 企業訪廠、風景描寫與鄰居噪音"},
+  {p:"在安排替補檢驗員之前，主管應該先確認對方的資格。",a:"Before arranging a replacement inspector, the supervisor should confirm their qualifications.",h:"Before + V-ing；qualifications 用複數",kw:["replacement inspector","confirm","qualifications"],src:"20261202 企業訪廠、風景描寫與鄰居噪音"},
+  {p:"昨天大約有十位董事會成員來參觀我們在越南的工廠。",a:"Yesterday, about ten board members visited our factory in Vietnam.",h:"board members（不是 boss members）；visit + 地點（不加 to）",kw:["board members","visited"],src:"20261202 企業訪廠、風景描寫與鄰居噪音"},
+  {p:"他們來訪之前，我們工廠做了許多準備，包括清潔生產區域，以及把機器放在適當的位置。",a:"Before their visit, our factory made extensive preparations, including cleaning the production areas and putting the machines in their proper locations.",h:"make extensive preparations；including + V-ing ... and V-ing；put + 物 + in + 地點",kw:["extensive preparations","including","proper locations"],src:"20261202 企業訪廠、風景描寫與鄰居噪音"},
+  {p:"有幾位董事會成員這個月也過生日，所以公司辦了一場生日派對。",a:"Several board members also had birthdays this month, so the company held a birthday party.",h:"this month（不加 around）；hold a party（不用 place）",kw:["board members","this month","held a party"],src:"20261202 企業訪廠、風景描寫與鄰居噪音"},
+  {p:"雖然大家都忙著為這次來訪做準備，我覺得這是一次很棒的經驗。",a:"Although everyone was very busy preparing for the visit, I think it was a wonderful experience.",h:"Although + 子句（後面不加 but）；be busy + V-ing",kw:["although","busy preparing","prepare for"],src:"20261202 企業訪廠、風景描寫與鄰居噪音"},
+  {p:"他住在 Maria 樓上的那間公寓。",a:"He lives in the apartment above Maria's.",h:"live above／in the apartment above（不用 on）",kw:["apartment","above"],src:"20261202 企業訪廠、風景描寫與鄰居噪音"},
+  {p:"這裡太熱了，可以把暖氣調低嗎？",a:"It's too hot in here. Could you turn down the heat?",h:"turn down the heat 把暖氣調低",kw:["turn down","heat"],src:"20261202 企業訪廠、風景描寫與鄰居噪音"},
+  {p:"抱歉，我沒聽清楚，可以再說一次嗎？",a:"Sorry, I didn't quite catch that. Could you say it again?",h:"I didn't quite catch that. 我沒聽清楚",kw:["quite","catch"],src:"20261202 企業訪廠、風景描寫與鄰居噪音"},
   // --- 20261126 顧問、負載條件與熱脹冷縮 cn-en ---
   {p:"Tom 計劃退休後擔任品質講師。",a:"Tom plans to work as a quality teacher after retirement.",h:"plan to + V；work as + a + 職業",kw:["plan to","work as","retirement"],src:"20261126 顧問、負載條件與熱脹冷縮"},
   {p:"今天我們有一位作業員因病缺勤。",a:"Today, one of our operators was absent because of illness.",h:"one of our + 複數名詞 + 單數動詞；because of + 名詞",kw:["one of our operators","absent","illness"],src:"20261126 顧問、負載條件與熱脹冷縮"},
@@ -2176,7 +2200,23 @@ const allTrans = [
 ];
 
 const allKW = [
-// ===SYNC:KW_START=== sync_date:2026-11-26 count:114
+// ===SYNC:KW_START=== sync_date:2026-12-04 count:117
+  // --- 20261202 企業訪廠、風景描寫與鄰居噪音（例句全部取自筆記）---
+  {w:"picturesque",ipa:"/ˌpɪk.tʃəˈresk/",tag:"風景如畫的 · adj.（形容地方或景色，不形容人；重音在 resk）",exs:[
+    {en:"We took photos in a picturesque village near the lake.",cn:"我們在湖邊一個風景如畫的村莊拍了照。"},
+    {en:"Sapa is a picturesque town in northern Vietnam.",cn:"Sapa 是越南北部一個風景優美的小鎮。"},
+    {en:"Hoi An is a picturesque old town.",cn:"會安是個風景如畫的古城。"},
+  ]},
+  {w:"turn down",ipa:"/tɝːn daʊn/",tag:"調低（暖氣、音樂、音量） · phr. v.（代名詞放中間：turn it down；turn up ＝ 調高）",exs:[
+    {en:"Please turn the heat down before you leave the office.",cn:"離開辦公室前請把暖氣調小。"},
+    {en:"Could you turn it down a little?",cn:"可以把它調小一點嗎？"},
+    {en:"If he understands the problem, he will probably turn the music down.",cn:"如果他理解問題，他大概會把音樂關小聲。"},
+  ]},
+  {w:"above",ipa:"/əˈbʌv/",tag:"在……上方 · prep.（不接觸；on 是接觸表面；住樓上說 live above）",exs:[
+    {en:"The lamp is above the table.",cn:"燈在桌子的上方。"},
+    {en:"The Lins live in the apartment above ours.",cn:"林家住在我們樓上的那間公寓。"},
+    {en:"The clock is above the door, and a note is on the door.",cn:"時鐘在門的上方，門上貼著一張字條。"},
+  ]},
   // --- 20261126 顧問、負載條件與熱脹冷縮（例句全部取自筆記）---
   {w:"consult",ipa:"/kənˈsʌlt/",tag:"請教、諮詢 · v.（consult + 人 + about + 事；consult with + 人；直接接人，不加 to）",exs:[
     {en:"I consulted my supervisor about the quality issues.",cn:"我向主管請教了品質問題。"},
@@ -2787,7 +2827,55 @@ const allKW = [
 // READING ARTICLES  ← 由 /sync-notes 指令自動維護
 // ═══════════════════════════════════════════════
 const articles = [
-// ===SYNC:ARTICLES_START=== sync_date:2026-11-19 count:38
+// ===SYNC:ARTICLES_START=== sync_date:2026-12-04 count:39
+  {
+    title:"Should I Tell My Neighbour?",
+    titleCn:"我該跟鄰居說嗎？",
+    source:"Based on 20261202 lesson notes",
+    highlightWords:["picturesque","used to live","countryside","upstairs","midnight","annoyed","knocked on","argue","calmly","turn the music down","polite note","in person","disturbing","reasonable"],
+    paras:[
+      {en:"I have lived in my flat for six months. I like my home because it is small and comfortable, close to my office, and in a quiet, <span class='hl' onclick='speakText(\"picturesque\")'>picturesque</span> neighbourhood. I <span class='hl' onclick='speakText(\"used to live\")'>used to live</span> in the <span class='hl' onclick='speakText(\"countryside\")'>countryside</span>, so I need a peaceful environment. The neighbours are usually friendly and quiet.",
+       cn:"我住在我的公寓已經六個月了。我喜歡我的家，因為它小而舒適、離辦公室近，而且位在安靜又風景如畫的社區。我以前住在鄉下，所以需要一個寧靜的環境。鄰居通常都很友善、很安靜。"},
+      {en:"However, things have changed recently. Two weeks ago, a new neighbour moved into the flat <span class='hl' onclick='speakText(\"upstairs\")'>upstairs</span>. His name is Dan. He seems nice, but every evening he plays loud music. Sometimes the music goes on until <span class='hl' onclick='speakText(\"midnight\")'>midnight</span>.",
+       cn:"不過，最近情況改變了。兩週前，一位新鄰居搬進樓上的公寓。他叫 Dan。他看起來人不錯，但每天晚上都放很大聲的音樂。有時候音樂一直響到半夜。"},
+      {en:"Last night, I was trying to sleep when the music started again. I felt tired and <span class='hl' onclick='speakText(\"annoyed\")'>annoyed</span> because I had an important meeting the next morning. I <span class='hl' onclick='speakText(\"knocked on\")'>knocked on</span> Dan's door, but nobody answered. The music was still playing at 12:30 a.m.",
+       cn:"昨晚我正想睡覺時，音樂又響起來了。我覺得又累又煩，因為隔天早上我有一場重要的會議。我去敲 Dan 的門，但沒有人應門。到了凌晨 12:30，音樂還在播。"},
+      {en:"I don't know what to do. I don't want to <span class='hl' onclick='speakText(\"argue\")'>argue</span> with my neighbour because I have to see him every day. I think I should talk to him <span class='hl' onclick='speakText(\"calmly\")'>calmly</span> and explain the situation. If he understands the problem, he will probably <span class='hl' onclick='speakText(\"turn the music down\")'>turn the music down</span>.",
+       cn:"我不知道該怎麼辦。我不想跟鄰居吵架，因為我每天都得見到他。我覺得我應該冷靜地跟他談，說明情況。如果他理解問題，他大概會把音樂關小聲。"},
+      {en:"But I am also worried. What if he gets angry? He might think I am <span class='hl' onclick='speakText(\"complaining\")'>complaining</span> too much. Some of my friends say I should leave a <span class='hl' onclick='speakText(\"polite note\")'>polite note</span>. Others think I must speak to him <span class='hl' onclick='speakText(\"in person\")'>in person</span>.",
+       cn:"但我也很擔心。如果他生氣了怎麼辦？他可能覺得我抱怨太多。我的一些朋友說我應該留一張有禮貌的字條。另一些人認為我必須當面跟他說。"},
+      {en:"Karen's advice: Maria, I think you should speak to Dan in person, but you need to <span class='hl' onclick='speakText(\"choose the right moment\")'>choose the right moment</span>. Don't talk to him late at night when you are tired and annoyed because you might say things that won't help at all. Instead, speak to him during the day when you both feel calm. You should explain the situation politely and tell him how the noise makes you feel. If you stay calm and friendly, he will probably understand.",
+       cn:"Karen 的建議：Maria，我認為你應該當面跟 Dan 說，但你需要選對時機。不要在深夜你又累又煩的時候去談，因為你可能會說出完全沒有幫助的話。相反地，白天你們兩個都心平氣和的時候再談。你應該有禮貌地說明情況，並告訴他噪音讓你有什麼感受。如果你保持冷靜又友善，他大概會理解。"},
+      {en:"You shouldn't <span class='hl' onclick='speakText(\"ignore\")'>ignore</span> the problem because it might continue or even get worse. If you say nothing, he won't know that the music is <span class='hl' onclick='speakText(\"disturbing\")'>disturbing</span> you. He might not realise how loud it is. You don't need to argue — just explain that you have work in the morning and need to sleep. If he is <span class='hl' onclick='speakText(\"reasonable\")'>reasonable</span>, he will try to be more careful in the future.",
+       cn:"你不應該忽視這個問題，因為它可能持續下去，甚至變得更糟。如果你什麼都不說，他就不會知道音樂打擾到你。他可能沒意識到音樂有多大聲。你不需要爭吵，只要說明你早上要工作、需要睡覺。如果他講理，以後就會比較小心。"},
+    ],
+    questions:[
+      {q:"What does Maria like most about where she lives?",
+       opts:["A. the neighbours","B. the area","C. the countryside"],
+       ans:1,
+       expl:"她喜歡家小而舒適、離辦公室近、在安靜又風景如畫的社區；鄰居只是「通常很友善」，countryside 是她以前住的地方。"},
+      {q:"Dan ...",
+       opts:["A. lives one floor below Maria.","B. turns on the music at midnight.","C. sometimes plays music very late."],
+       ans:2,
+       expl:"Dan 住在樓上(upstairs)；他每天晚上放音樂，「有時候」放到半夜，不是半夜才開始。"},
+      {q:"Maria knocked on Dan's door, but he didn't hear it.",
+       opts:["A. True","B. False","C. Not mentioned"],
+       ans:2,
+       expl:"文章只說 nobody answered(沒人應門)，沒有說他有沒有聽到。"},
+      {q:"Maria is worried that if she talks to Dan in person ...",
+       opts:["A. she might not be able to control herself.","B. he might get angry.","C. she will complain too much."],
+       ans:1,
+       expl:"原文：What if he gets angry?「抱怨太多」是她擔心 Dan 的想法，不是她自己會抱怨。"},
+      {q:"How does Maria feel about her friends' advice?",
+       opts:["A. She prefers the idea of leaving a note.","B. She agrees that she should speak in person.","C. She isn't sure."],
+       ans:2,
+       expl:"朋友意見分兩派，她最後還問 What do you think I should do? 表示還沒決定。"},
+      {q:"What should Maria do, according to Karen?",
+       opts:["A. control her anger when she talks to Dan.","B. calmly let him know how she feels.","C. ignore the problem and see if it stops."],
+       ans:1,
+       expl:"Karen 建議心情平靜時當面談，告訴他噪音讓自己有什麼感受；並說不要忽視問題。"},
+    ]
+  },
   {
     title:"Insurance and Saving Money",
     titleCn:"保險與存錢",
@@ -3934,7 +4022,29 @@ const articles = [
 // 題型：mc（answer 為 0-based 索引）、fill（answer 為可接受答案陣列）。請勿手動更動 SYNC 標記行。
 // ═══════════════════════════════════════════════
 const DAYQUIZ = {
-// ===SYNC:DAYQUIZ_START=== sync_date:2026-11-26 count:50
+// ===SYNC:DAYQUIZ_START=== sync_date:2026-12-04 count:51
+  "20261202": {
+    title: "企業訪廠、風景描寫與鄰居噪音",
+    subtitle: "Board Members, Picturesque & Noisy Neighbour",
+    questions: [
+      {type:"mc",tag:"改錯",q:"哪一句正確？",options:["Before use the corrective actions, the supplier should consult the quality manager.","Before implementing the corrective actions, the supplier should consult the quality manager."],answer:1,explain:"before 是介系詞，後面接 V-ing；implement 是「執行(措施、計畫)」，比 use 精確。"},
+      {type:"fill",tag:"V-ing",q:"I am optimistic about ___ the motor vibration issue. (solve)",cn:"我對解決馬達震動的問題很樂觀。",answer:["solving"],explain:"about 是介系詞，後面接 V-ing。"},
+      {type:"mc",tag:"用字",q:"Yesterday, about ten ___ members visited our factory in Vietnam.",options:["boss","board"],answer:1,explain:"boss 是老闆；「董事會成員」是 board members。"},
+      {type:"mc",tag:"visit",q:"哪一句正確？",options:["They visited to the factory last week.","They visited the factory last week."],answer:1,explain:"visit 是及物動詞，直接接地點，不加 to。"},
+      {type:"mc",tag:"搭配詞",q:"The company ___ a birthday party.",options:["placed","held"],answer:1,explain:"辦派對用 hold／organize／throw a party，不用 place。"},
+      {type:"fill",tag:"搭配詞",q:"Before their visit, our factory made extensive ___. (prepare)",cn:"他們來訪之前，我們工廠做了許多準備。",answer:["preparations"],explain:"make extensive preparations；這個意思的 preparation 用複數。"},
+      {type:"mc",tag:"put",q:"... and ___ the machines in their proper locations.",options:["making","putting"],answer:1,explain:"「放置」用 put；並列動作詞性一致：including cleaning ... and putting ...。"},
+      {type:"mc",tag:"although",q:"哪一句正確？",options:["Although everyone was very busy, but it was a wonderful experience.","Although everyone was very busy, it was a wonderful experience."],answer:1,explain:"although 引導的句子後面不能再加 but。"},
+      {type:"mc",tag:"on／above",q:"He lives ___ Maria's apartment.",options:["on","above"],answer:1,explain:"on 是接觸在表面；住樓上用 above。"},
+      {type:"fill",tag:"knock",q:"She knocked ___ the door, but nobody answered.",cn:"她敲了門，但沒有人應門。",answer:["on"],explain:"敲門是 knock on the door。"},
+      {type:"mc",tag:"quiet／quite",q:"The library is very ___ at night.",options:["quite","quiet"],answer:1,explain:"「安靜」是 quiet(兩音節)；quite 是「相當」(一音節)。"},
+      {type:"fill",tag:"used to",q:"I used to ___ in Taipei. (live)",cn:"我以前住在台北。",answer:["live"],explain:"used to 後面接原形動詞。"},
+      {type:"mc",tag:"near",q:"The station is ___ my house.",options:["near to","near"],answer:1,explain:"near 後面不加 to；close to 才加 to。"},
+      {type:"mc",tag:"turn down",q:"It's too hot in here. Could you ___ the heat?",options:["turn down","turn up"],answer:0,explain:"turn down 調低；turn up 調高。"},
+      {type:"mc",tag:"If 條件句",q:"If he ___ the problem, he will probably turn the music down.",options:["will understand","understands"],answer:1,explain:"if 子句用現在簡單式，不用 will。"},
+      {type:"trans",tag:"翻譯",q:"有幾位董事會成員這個月也過生日，所以公司辦了一場生日派對。",answer:"Several board members also had birthdays this month, so the company held a birthday party.",explain:"this month 不加 around；hold a party。"},
+    ]
+  },
   "20261126": {
     title: "顧問、負載條件與熱脹冷縮",
     subtitle: "Advisors, Load Conditions & Thermal Expansion",
@@ -6154,7 +6264,21 @@ const DAYQUIZ = {
 // 沒有腳本的日期會自動退回「教練只說引導語」的模式。
 // ═══════════════════════════════════════════════
 const DAYTALK = {
-// ===SYNC:DAYTALK_START=== sync_date:2026-11-26 count:24
+// ===SYNC:DAYTALK_START=== sync_date:2026-12-04 count:25
+  "20261202": {
+    title: "企業訪廠、風景描寫與鄰居噪音",
+    turns: [
+      {q:"Your manager asks what the supplier should do before the corrective actions. What do you say?",qCn:"主管問供應商在矯正措施前應該做什麼。你怎麼說？",en:"Before implementing the corrective actions, the supplier should consult the quality manager.",cn:"在執行矯正措施之前，供應商應該先諮詢品質經理。",hint:"Before + V-ing；consult + 人"},
+      {q:"Your boss asks how you feel about the motor vibration issue after the tests. What do you say?",qCn:"老闆問你看過測試後，對馬達震動的問題有什麼看法。你怎麼說？",en:"After reviewing the test results, I am optimistic about solving the motor vibration issue.",cn:"看過測試結果之後，我對解決馬達震動的問題很樂觀。",hint:"optimistic about + V-ing"},
+      {q:"A coworker asks who visited the factory yesterday. What do you say?",qCn:"同事問昨天誰來參觀工廠。你怎麼說？",en:"Yesterday, about ten board members visited our factory in Vietnam.",cn:"昨天大約有十位董事會成員來參觀我們在越南的工廠。",hint:"board members；visit + 地點"},
+      {q:"A friend asks what your factory did before the board members came. What do you say?",qCn:"朋友問董事會成員來之前你們工廠做了什麼。你怎麼說？",en:"Before their visit, our factory made extensive preparations, including cleaning the production areas and putting the machines in their proper locations.",cn:"他們來訪之前，我們工廠做了許多準備，包括清潔生產區域，以及把機器放在適當的位置。",hint:"make extensive preparations；including + V-ing"},
+      {q:"A coworker asks why the company had a party during the visit. What do you say?",qCn:"同事問參訪期間公司為什麼辦派對。你怎麼說？",en:"Several board members also had birthdays this month, so the company held a birthday party.",cn:"有幾位董事會成員這個月也過生日，所以公司辦了一場生日派對。",hint:"hold a party；this month"},
+      {q:"Your friend asks if the visit was stressful for you. What do you say?",qCn:"朋友問這次參訪對你來說壓力大不大。你怎麼說？",en:"Although everyone was very busy preparing for the visit, I think it was a wonderful experience.",cn:"雖然大家都忙著為這次來訪做準備，我覺得這是一次很棒的經驗。",hint:"Although + 子句；be busy + V-ing"},
+      {q:"Someone asks where Maria's noisy neighbor Dan lives. What do you say?",qCn:"有人問 Maria 吵鬧的鄰居 Dan 住在哪裡。你怎麼說？",en:"He lives in the apartment above Maria's.",cn:"他住在 Maria 樓上的那間公寓。",hint:"live in the apartment above"},
+      {q:"The meeting room feels too warm. What do you ask your coworker?",qCn:"會議室太熱了。你怎麼請同事幫忙？",en:"It's too hot in here. Could you turn down the heat?",cn:"這裡太熱了，可以把暖氣調低嗎？",hint:"turn down the heat"},
+      {q:"A customer says something on a bad phone line, and you miss it. What do you say?",qCn:"客戶在收訊不好的電話裡講了話，你沒聽到。你怎麼說？",en:"Sorry, I didn't quite catch that. Could you say it again?",cn:"抱歉，我沒聽清楚，可以再說一次嗎？",hint:"I didn't quite catch that."},
+    ]
+  },
   "20261126": {
     title: "顧問、負載條件與熱脹冷縮",
     turns: [
