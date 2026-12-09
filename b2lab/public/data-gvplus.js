@@ -32,6 +32,698 @@
    ⚠ 文字欄位一律寫純文字，不要寫 HTML 標籤（渲染時會被轉義顯示出來）。
    ============================================================ */
 window.GVPLUS = {
+/* ---------- 2026-12-09 每日文法（could (do) and could have (done)／must and can't） ---------- */
+"dg20261209a2": {
+  "vis": true,
+  "oneLine": "could 一個字兩份工作：配上過去的時間，它是「那時候做得到」；配上今天以後的時間，它變成「我們可以…」的提議。",
+  "map": {
+    "when": "要講過去某段時間做得到或做不到的事，或是要很溫和地提一個建議",
+    "why": "英文把時間標在前面那個小字上，不標在動詞上，所以 can 一換成 could，整句就搬回過去了",
+    "form": "過去的能力 could + 原形　|　提議 We could + 原形"
+  },
+  "visual": {
+    "type": "cols",
+    "cap": "三欄從左到右：過去做得到、過去做不到、今天以後的提議。三欄後面接的動詞長得一模一樣，差別只在最前面那個小字和句子裡的時間字。語法重點：could 後面永遠是原形動詞，而時間字才是判斷「回憶」還是「提議」的鑰匙。",
+    "cols": [
+      {
+        "tag": "THEN",
+        "tagCn": "過去做得到",
+        "tone": 1,
+        "items": [
+          {
+            "en": "At seven I could peel garlic.",
+            "cn": "七歲的時候我就會剝蒜頭。",
+            "nt": "時間字在過去"
+          },
+          {
+            "en": "My aunt could bake without a scale.",
+            "cn": "我阿姨不用秤就烤得出來。",
+            "nt": "主詞換人，could 不變"
+          }
+        ]
+      },
+      {
+        "tag": "NOT THEN",
+        "tagCn": "過去做不到",
+        "tone": 2,
+        "items": [
+          {
+            "en": "I couldn't hold a wok that year.",
+            "cn": "那一年我連炒鍋都拿不穩。",
+            "nt": "能力不夠，不是不想"
+          },
+          {
+            "en": "We couldn't reach the top shelf.",
+            "cn": "我們那時候碰不到最上層。",
+            "nt": "條件不允許"
+          }
+        ]
+      },
+      {
+        "tag": "TONIGHT",
+        "tagCn": "提議",
+        "tone": 3,
+        "items": [
+          {
+            "en": "We could share one big bowl.",
+            "cn": "我們可以合吃一大碗。",
+            "nt": "時間字在未來"
+          },
+          {
+            "en": "You could bring the small pan.",
+            "cn": "你可以帶那個小平底鍋來。",
+            "nt": "建議，不是命令"
+          }
+        ]
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "then",
+      "icon": "clock",
+      "title": "Could looks back",
+      "titleCn": "could 往回看",
+      "ask": "為什麼句子裡一定要有過去的時間字？",
+      "en": "At seven I could peel garlic for my mother.",
+      "cn": "七歲的時候我就會幫我媽剝蒜頭。",
+      "why": "因為 could 本身只告訴你「過去式」，沒有告訴你是哪一段過去。英文習慣在句子裡放一個時間字當錨——at seven、last year、when I was small——讀者才知道你在回憶。少了那個字，母語者會傾向把它讀成提議，整句的意思就歪了。"
+    },
+    {
+      "key": "now",
+      "icon": "check",
+      "title": "Can is today",
+      "titleCn": "can 講今天",
+      "ask": "同一件事要怎麼從過去搬到現在？",
+      "en": "Now I can cut a whole chicken in ten minutes.",
+      "cn": "現在我十分鐘就可以把一整隻雞切好。",
+      "why": "只要把 could 換回 can，後面一個字都不用改。這是 can 這一家最方便的地方：它不像一般動詞那樣有過去式、過去分詞、第三人稱 s 三種變化，它只有 can 和 could 兩個形狀，時間全靠這兩個字分。"
+    },
+    {
+      "key": "no",
+      "icon": "cross",
+      "title": "Couldn't is not won't",
+      "titleCn": "couldn't 不等於不想",
+      "ask": "辦不到和不想做，差在哪裡？",
+      "en": "I couldn't lift that pot of soup alone.",
+      "cn": "我一個人抬不起那鍋湯。",
+      "why": "couldn't 講的是力氣、時間、條件不夠，聽的人會想幫你；didn't want to 講的是意願，聽的人會覺得你在推辭。中文的「我不能」兩種都能帶過，英文不行。講清楚是哪一種，對方的反應就會完全不同。"
+    },
+    {
+      "key": "plan",
+      "icon": "calendar",
+      "title": "Could also means let's",
+      "titleCn": "could 也可以是「要不要」",
+      "ask": "為什麼 We could 比 Let's 客氣？",
+      "en": "We could make dumplings on Saturday.",
+      "cn": "我們星期六可以包水餃。",
+      "why": "Let's 是直接把兩個人都算進去了，We could 只是把一個選項放到桌上，決定權還在對方手上。對不太熟的人、對長輩、對同事提議的時候，用 could 不會讓人覺得被推著走。這個 could 跟過去完全沒有關係。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "你要跟朋友講自己學做菜的經過，再順便約他一起煮。"
+    },
+    {
+      "label": "先看時間字",
+      "text": "句子裡有 last year、when I was eight 這種過去的時間嗎？有的話用 could。"
+    },
+    {
+      "label": "再看是做得到還是做不到",
+      "text": "做不到就在後面加 not，寫成 couldn't，後面的動詞還是原形。"
+    },
+    {
+      "label": "確認動詞乾不乾淨",
+      "text": "could 後面不加 s、不加 to、不用過去式，只留原形：cook、cut、hold。"
+    },
+    {
+      "label": "最後換成提議",
+      "text": "要約人的時候把時間字換成 tonight、on Sunday，整句就從回憶變成建議了。"
+    }
+  ],
+  "comparison": {
+    "title": "could（過去做得到）　vs　could（我們可以…）",
+    "left": {
+      "tag": "LOOK BACK",
+      "tagCn": "回憶",
+      "icon": "book",
+      "head": "a past ability",
+      "headCn": "那時候的本事",
+      "en": "Last winter I could cook three dishes.",
+      "cn": "去年冬天我會煮三道菜。",
+      "pts": [
+        "句子裡有過去的時間字",
+        "講的是能力",
+        "換成 can 就變成現在"
+      ]
+    },
+    "right": {
+      "tag": "LOOK AHEAD",
+      "tagCn": "提議",
+      "icon": "arrow",
+      "head": "a gentle suggestion",
+      "headCn": "溫和的建議",
+      "en": "Tonight we could cook three dishes.",
+      "cn": "今天晚上我們可以煮三道菜。",
+      "pts": [
+        "時間字在今天以後",
+        "主詞常常是 we 或 you",
+        "比 Let's 客氣一階"
+      ]
+    },
+    "note": "判斷口訣：先找時間字。時間字在過去就是回憶，時間字在未來就是提議。"
+  },
+  "quizMore": [
+    {
+      "q": "When I was five, I ___ hold chopsticks properly.",
+      "opts": [
+        "couldn't",
+        "can't",
+        "couldn't to",
+        "didn't can"
+      ],
+      "ans": 0,
+      "expl": "When I was five 把句子鎖在過去，做不到用 couldn't，後面接原形 hold。can't 是現在；couldn't to 多了 to；didn't can 兩個助動詞不能並排。"
+    },
+    {
+      "q": "\"___ we buy the fish tomorrow?\" \"Sure.\"",
+      "opts": [
+        "Could",
+        "Did",
+        "Were",
+        "Couldn't"
+      ],
+      "ans": 0,
+      "expl": "tomorrow 在未來，所以這是提議，用 Could 開頭最自然。Did 和 Were 把句子拉回過去；Couldn't 聽起來像在質疑對方為什麼不買。"
+    }
+  ]
+},
+"dg20261209b1": {
+  "vis": true,
+  "oneLine": "could have done 不是在講能力，是在講一條沒走的路——句子裡那個動作，實際上沒有發生。",
+  "map": {
+    "when": "要說明「本來有這個選項、但最後沒做」，或是替一個沒發生的更糟版本鬆一口氣",
+    "why": "英文用 have + 過去分詞把可能性釘回過去，釘回去之後它就只是一條沒被選的路，不是現在的選項了",
+    "form": "could have + 過去分詞　|　否定 couldn't have + 過去分詞"
+  },
+  "visual": {
+    "type": "branch",
+    "cap": "中間那句是當天真正的處境，三條岔路是從那個處境長出來的。往下那兩條是實際發生的事，往上那條用 could have 標起來的，是存在過但沒有被走的路。語法重點：could have + 過去分詞一律指向沒發生的那一條，所以它永遠不能用來報告結果。",
+    "cond": {
+      "en": "The vegetables were in the fridge and Anita finished work at eight.",
+      "cn": "菜在冰箱裡，而Anita八點才下班。"
+    },
+    "fan": [
+      {
+        "tag": "沒走的路",
+        "tone": "unreal",
+        "prob": "沒發生",
+        "en": "She could have made soup with them.",
+        "cn": "她本來可以拿那些菜煮湯。"
+      },
+      {
+        "tag": "實際發生",
+        "tone": "real",
+        "prob": "發生了",
+        "en": "She ordered noodles on her phone.",
+        "cn": "她用手機點了麵。"
+      },
+      {
+        "tag": "根本不可能",
+        "tone": "impossible",
+        "prob": "排除",
+        "en": "She couldn't have shopped again; the market had closed.",
+        "cn": "她不可能再去買一次，市場已經收了。"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "road",
+      "icon": "fork",
+      "title": "The road not taken",
+      "titleCn": "沒有走的那條路",
+      "ask": "為什麼 could have done 一定代表沒發生？",
+      "en": "I could have paid in cash and saved the fee.",
+      "cn": "我本來可以付現，省下那筆手續費。",
+      "why": "因為 have + 過去分詞把這個可能性整個釘回過去，而過去已經定案了。既然定案了還說它「可以」，唯一說得通的解讀就是：那個可能性沒有被實現。所以你一講 could have paid，對方立刻知道你沒付現。"
+    },
+    {
+      "key": "blame",
+      "icon": "bubble",
+      "title": "You could have told me",
+      "titleCn": "你本來可以先說",
+      "ask": "同一個形狀怎麼變成抱怨？",
+      "en": "You could have warned me about the queue.",
+      "cn": "你本來可以先跟我說要排隊。",
+      "why": "主詞換成 you，再把重音壓在 could 上面，語氣就從「說明」變成「你為什麼不」。這在口語裡很常用，但寫信給客戶或主管時很傷人。要保留事實但不指責，可以改成 It would have helped to know about the queue。"
+    },
+    {
+      "key": "relief",
+      "icon": "balance",
+      "title": "It could have been worse",
+      "titleCn": "幸好沒更糟",
+      "ask": "為什麼安慰人也用這個形狀？",
+      "en": "The bill could have doubled if we had ordered wine.",
+      "cn": "如果我們還點了酒，帳單本來會翻倍。",
+      "why": "因為安慰的本質就是指出一個沒發生的版本。你把更糟的那條路講出來，再用 could have 標明它沒成真，對方就會覺得現在的結果其實還可以。這是 could have done 少見的「正面」用法。"
+    },
+    {
+      "key": "guess",
+      "icon": "eye",
+      "title": "A past guess",
+      "titleCn": "對過去的猜測",
+      "ask": "怎麼看出這一句是猜測而不是遺憾？",
+      "en": "She could have taken the earlier bus.",
+      "cn": "她說不定搭了早一班公車。",
+      "why": "看上下文有沒有「結果已知」的訊息。如果你正在找人、不知道她怎麼走的，這句就是猜測，意思接近 may have。如果你已經知道她遲到了，同一句就變成遺憾。這也是為什麼這個形狀一定要配上下文才能定調。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "你要在訊息裡解釋昨天那頓飯為什麼花得比預期多。"
+    },
+    {
+      "label": "先確認動作到底發生了沒",
+      "text": "發生了就用過去簡單式；沒發生而你想提它，才輪到 could have。"
+    },
+    {
+      "label": "把三塊排好",
+      "text": "could、have、過去分詞，一塊都不能少，而且 have 不跟主詞變成 has。"
+    },
+    {
+      "label": "看是不是要排除某個可能",
+      "text": "要說「那時候根本不可能」就把 not 放中間，寫成 couldn't have。"
+    },
+    {
+      "label": "最後檢查語氣",
+      "text": "主詞是 you 的時候很容易變成責備，正式場合改用別的說法比較安全。"
+    }
+  ],
+  "comparison": {
+    "title": "could + 原形（可能性還在）　vs　could have + 過去分詞（可能性沒用掉）",
+    "left": {
+      "tag": "COULD",
+      "tagCn": "還有機會",
+      "icon": "arrow",
+      "head": "the option is open",
+      "headCn": "選項還在桌上",
+      "en": "We could split the bill tonight.",
+      "cn": "我們今天晚上可以分開付。",
+      "pts": [
+        "時間在現在或未來",
+        "動作還沒定案",
+        "常常用來提議"
+      ]
+    },
+    "right": {
+      "tag": "COULD HAVE",
+      "tagCn": "機會過了",
+      "icon": "cross",
+      "head": "the option was wasted",
+      "headCn": "那個選項沒被用掉",
+      "en": "We could have split the bill last night.",
+      "cn": "我們昨天晚上本來可以分開付。",
+      "pts": [
+        "時間鎖在過去",
+        "動作確定沒發生",
+        "常帶遺憾或抱怨"
+      ]
+    },
+    "note": "判斷口訣：動作到底做了沒？沒做而你還想提它，就一定要補上 have 和過去分詞。"
+  },
+  "quizMore": [
+    {
+      "q": "I walked for forty minutes. I ___ the bus, but I forgot my card.",
+      "opts": [
+        "could have taken",
+        "could take",
+        "could have taking",
+        "can have taken"
+      ],
+      "ans": 0,
+      "expl": "他最後是走路，公車沒搭，所以用 could have + 過去分詞 taken。could take 會變成現在還有機會；taking 形狀錯；can have taken 不用來講過去沒做的事。"
+    },
+    {
+      "q": "The gas was cut off all evening, so she ___ anything.",
+      "opts": [
+        "couldn't have cooked",
+        "could have cooked",
+        "mustn't have cooked",
+        "couldn't cook have"
+      ],
+      "ans": 0,
+      "expl": "整晚沒有瓦斯，等於「根本不可能」，用 couldn't have + 過去分詞。B 的意思剛好相反；C 的 mustn't have 不用來推測；D 語序錯。"
+    }
+  ]
+},
+"dg20261209b1p": {
+  "vis": true,
+  "oneLine": "must 在這裡不是「必須」，是把握度最高的那一格——而它的反面不是 mustn't，是 can't。",
+  "map": {
+    "when": "手上有線索、還沒親眼確認，但你已經很有把握要說出結論的時候",
+    "why": "英文把「我有幾分把握」寫進前面那個小字裡，中文則是靠「一定」「大概」「說不定」這些副詞來標",
+    "form": "一定是 must be　|　一定不是 can't be　|　一定正在 must be + V-ing"
+  },
+  "visual": {
+    "type": "scale",
+    "cap": "從左到右是把握度由低到高的刻度：左端是 can't（幾乎確定不是），右端是 must（幾乎確定是），中間放的是你只有一半把握時該用的字。四個停點的句子講的是同一件事，差別只在你敢把話說到哪裡。語法重點：must 的否定不在 mustn't，而是跳到刻度的另一端用 can't。",
+    "lo": "幾乎確定不是",
+    "hi": "幾乎確定是",
+    "stops": [
+      {
+        "at": 5,
+        "label": "can't be",
+        "labelCn": "不可能是",
+        "en": "The stall can't be open; the shutters are down.",
+        "cn": "那個攤子不可能有開，鐵門是拉下來的。"
+      },
+      {
+        "at": 35,
+        "label": "might be",
+        "labelCn": "可能是",
+        "en": "The stall might be open until nine.",
+        "cn": "那個攤子可能開到九點。"
+      },
+      {
+        "at": 65,
+        "label": "should be",
+        "labelCn": "按理應該是",
+        "en": "The stall should be open on a weekday.",
+        "cn": "平常日那個攤子應該會開。"
+      },
+      {
+        "at": 95,
+        "label": "must be",
+        "labelCn": "一定是",
+        "en": "The stall must be open; I can smell the oil.",
+        "cn": "那個攤子一定有開，我聞得到油味。"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "clue",
+      "icon": "eye",
+      "title": "Clue first, then must",
+      "titleCn": "先有線索，才有 must",
+      "ask": "為什麼 must be 的句子幾乎都會帶一個線索？",
+      "en": "Two bowls are still warm, so somebody must be upstairs.",
+      "cn": "有兩個碗還是溫的，所以樓上一定有人。",
+      "why": "因為 must be 不是在報告你看到的事，而是在報告你推出來的事。母語者說這種句子時，習慣把線索擺在同一句裡或前一句，讀者才知道你的把握從哪裡來。少了線索，must be 會聽起來像在硬拗。"
+    },
+    {
+      "key": "flip",
+      "icon": "cross",
+      "title": "Flip to can't",
+      "titleCn": "否定要跳到 can't",
+      "ask": "為什麼不能寫 mustn't be？",
+      "en": "That can't be the delivery driver; he just left.",
+      "cn": "那不可能是外送員，他剛剛才走。",
+      "why": "因為 mustn't 這個位置已經被「不准」佔走了：You mustn't park here 是規定。英文沒有多的形狀可以用，只好借 can't 來表示「一定不是」。這裡的 can't 跟能力無關，純粹是把 must 的箭頭反過來指。"
+    },
+    {
+      "key": "ing",
+      "icon": "cycle",
+      "title": "Must be plus -ing",
+      "titleCn": "推測正在發生的事",
+      "ask": "動作正在進行的時候要加什麼？",
+      "en": "The queue has not moved, so they must be waiting for a new batch.",
+      "cn": "隊伍完全沒動，所以他們一定正在等新的一批。",
+      "why": "推測現在正在進行的動作，形狀是 must be + V-ing，中間那個 be 不能省。檢查方法很簡單：把 must 拿掉，剩下的部分要能自己站成一句話。they be waiting 站不住，they are waiting 才站得住，所以 be 一定要在。"
+    },
+    {
+      "key": "rule",
+      "icon": "flag",
+      "title": "The other must",
+      "titleCn": "另一個 must",
+      "ask": "怎麼一眼分出規定和推測？",
+      "en": "All visitors must leave their bags at the counter.",
+      "cn": "所有訪客都必須把包包寄放在櫃台。",
+      "why": "看三件事：主詞是不是一群人、動詞是不是人主動去做、能不能改寫成 have to。三個都成立就是規定。推測句通常接 be、have、know、feel 這類狀態，而且改成 have to 會讀起來很怪。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "你站在一家沒開燈的小吃店前面，要跟同事說你的判斷。"
+    },
+    {
+      "label": "先問自己把握有幾分",
+      "text": "九成以上才用 must 或 can't；一半左右用 might 或 may。"
+    },
+    {
+      "label": "確認結論是肯定還是否定",
+      "text": "肯定用 must be，否定直接跳到 can't be，不要寫 mustn't be。"
+    },
+    {
+      "label": "看被推測的是狀態還是動作",
+      "text": "狀態直接接形容詞；動作正在進行就接 be + V-ing。"
+    },
+    {
+      "label": "最後把線索講出來",
+      "text": "補一句 the shutters are down 這類證據，你的推測才站得住。"
+    }
+  ],
+  "comparison": {
+    "title": "must（義務）　vs　must（推測）",
+    "left": {
+      "tag": "RULE",
+      "tagCn": "義務",
+      "icon": "flag",
+      "head": "somebody has to do it",
+      "headCn": "有人被要求去做",
+      "en": "Staff must wash their hands before service.",
+      "cn": "員工在上工前必須洗手。",
+      "pts": [
+        "可以改寫成 have to",
+        "動作是人主動做的",
+        "否定是 mustn't（不准）"
+      ]
+    },
+    "right": {
+      "tag": "GUESS",
+      "tagCn": "推測",
+      "icon": "eye",
+      "head": "I am sure this is true",
+      "headCn": "我很確定是這樣",
+      "en": "Her hands are wet, so she must be on duty.",
+      "cn": "她的手是濕的，所以她一定在值班。",
+      "pts": [
+        "改成 have to 會很怪",
+        "常接 be、know、feel",
+        "否定要跳到 can't"
+      ]
+    },
+    "note": "判斷口訣：把 must 換成 have to 讀一次。讀得通就是義務，讀不通就是推測。"
+  },
+  "quizMore": [
+    {
+      "q": "Nobody answered the bell, so they ___ out.",
+      "opts": [
+        "must be",
+        "must",
+        "mustn't be",
+        "can't be"
+      ],
+      "ans": 0,
+      "expl": "沒人應門是線索，推出「一定出去了」，用 must be out。B 少了 be；C 是「不准」；D 把結論反過來，跟線索不合。"
+    },
+    {
+      "q": "Her bike is still in the yard. She ___ to the market yet.",
+      "opts": [
+        "can't have gone",
+        "mustn't have gone",
+        "must be going",
+        "can't go"
+      ],
+      "ans": 0,
+      "expl": "車還在院子裡，所以「還沒去」是對過去的否定推測，用 can't have gone。B 的形狀現代英文幾乎不用；C 的意思相反；D 只是說她不能去。"
+    }
+  ]
+},
+"dg20261209b2": {
+  "vis": true,
+  "oneLine": "同一個 must，往右移是時間（現在到過去），往下移是把握度（must 到 may）——書面英文的風險就藏在這兩個方向裡。",
+  "map": {
+    "when": "要從現有的紀錄、數字或痕跡推論一件已經發生的事，而且得讓讀者看出你的把握有幾分",
+    "why": "英文把把握度與時間都塞進情態動詞，所以換一個字就等於換掉整句的責任歸屬",
+    "form": "現在 must be　|　過去 must have + 過去分詞　|　否定一律 can't have"
+  },
+  "visual": {
+    "type": "matrix",
+    "cap": "橫軸是被推測的時間（現在、過去），縱軸是把握度（幾乎確定是、有可能是、幾乎確定不是）。同一格裡的句子講同一個現場，只是把握度不同。亮起來的那兩格是這一課的重點：過去那一欄一律要補 have + 過去分詞，而否定永遠走 can't 那一列。語法重點：mustn't have 不是選項。",
+    "cols": [
+      "推測現在",
+      "推測過去"
+    ],
+    "rows": [
+      {
+        "h": "幾乎確定是",
+        "cells": [
+          {
+            "en": "The valve must be half open.",
+            "cn": "那個閥一定是半開的。"
+          },
+          {
+            "en": "The valve must have been left half open.",
+            "cn": "那個閥一定是被留在半開的狀態。",
+            "hi": true
+          }
+        ]
+      },
+      {
+        "h": "有可能是",
+        "cells": [
+          {
+            "en": "A sensor may be reading high.",
+            "cn": "也許有一個感測器讀數偏高。"
+          },
+          {
+            "en": "A gasket may have slipped during the night.",
+            "cn": "也許有一個墊片在夜間移位了。"
+          }
+        ]
+      },
+      {
+        "h": "幾乎確定不是",
+        "cells": [
+          {
+            "en": "The night team can't be short of hands.",
+            "cn": "夜班不可能人手不足。"
+          },
+          {
+            "en": "The night team can't have missed a leak that size.",
+            "cn": "夜班不可能漏掉那麼大的一個漏點。",
+            "hi": true
+          }
+        ]
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "layer",
+      "icon": "clock",
+      "title": "Two time layers",
+      "titleCn": "兩個時間層",
+      "ask": "為什麼時間層搞錯會誤導讀者？",
+      "en": "The seal is intact, so the crate must have travelled upright.",
+      "cn": "封條完好，所以那個木箱一定是直立運送的。",
+      "why": "因為讀者會依照你寫的時間層決定要不要行動。寫 must be travelling，他會以為貨還在路上、還能攔；寫 must have travelled，他知道事情已經結束，只能事後確認。證據都在現在，被推測的事件卻可能在過去，這一層要自己標清楚。"
+    },
+    {
+      "key": "dial",
+      "icon": "balance",
+      "title": "Turn the dial down",
+      "titleCn": "把刻度往下轉",
+      "ask": "還在查證的時候該用哪一格？",
+      "en": "The log suggests the alarm may have fired twice that night.",
+      "cn": "記錄顯示那個警報那天晚上可能響了兩次。",
+      "why": "因為 must have 在正式文件裡等於下了結論，一旦後續證據翻盤，整份報告的可信度都會被拖下水。may have、might have 把句子留在「待查」的位置，既不隱瞞也不越線。加上 the log suggests 這種來源，讀者還知道你的依據是什麼。"
+    },
+    {
+      "key": "passive",
+      "icon": "person",
+      "title": "Move the person out",
+      "titleCn": "把人移出句子",
+      "ask": "同一個推測怎麼寫才不指認人？",
+      "en": "The step appears to have been skipped on two of the four runs.",
+      "cn": "四批當中有兩批的那個步驟看起來是被跳過的。",
+      "why": "主動句一定要有人當主詞，寫下去就等於點名。改成被動之後，句子的主詞變成那個步驟，責任留給後續調查去認定。這不是推託，而是把「發生了什麼」和「誰造成的」分成兩件事寫，正式報告的慣例就是如此。"
+    },
+    {
+      "key": "state",
+      "icon": "book",
+      "title": "No -ing for states",
+      "titleCn": "狀態動詞不進行",
+      "ask": "為什麼 must have been knowing 不成立？",
+      "en": "The buyer must have known about the recall before signing.",
+      "cn": "買方在簽約前一定就知道那次召回了。",
+      "why": "know、believe、own、understand 這些字描述的是一種狀態，不是一段在進行的動作，所以沒有進行式。推測過去的狀態就用 must have + 過去分詞。進行式留給真的持續了一段時間的動作，例如 must have been waiting。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "你要在一份還沒結案的異常報告裡寫下自己的判斷。"
+    },
+    {
+      "label": "先定時間層",
+      "text": "被推測的事發生在現在還是過去？過去就一定要補 have + 過去分詞。"
+    },
+    {
+      "label": "再定把握度",
+      "text": "證據齊了用 must 或 can't；還在查就降到 may 或 might。"
+    },
+    {
+      "label": "檢查否定走哪一條",
+      "text": "否定推測一律 can't have，mustn't have 不要出現在文件裡。"
+    },
+    {
+      "label": "最後處理責任歸屬",
+      "text": "句子裡有具體的人就改成被動，並補上 the log suggests 這類來源。"
+    }
+  ],
+  "comparison": {
+    "title": "must have done（結論已下）　vs　may have done（仍在查證）",
+    "left": {
+      "tag": "MUST HAVE",
+      "tagCn": "幾乎確定",
+      "icon": "check",
+      "head": "the case is closed",
+      "headCn": "我已經下了結論",
+      "en": "The seal must have been fitted the wrong way round.",
+      "cn": "那個封條一定是裝反了。",
+      "pts": [
+        "證據已經齊全",
+        "讀者會據此行動",
+        "翻盤的代價很高"
+      ]
+    },
+    "right": {
+      "tag": "MAY HAVE",
+      "tagCn": "仍有空間",
+      "icon": "eye",
+      "head": "the case is open",
+      "headCn": "還在查證",
+      "en": "The seal may have been fitted the wrong way round.",
+      "cn": "那個封條可能是裝反了。",
+      "pts": [
+        "保留其他可能",
+        "適合初步報告",
+        "後面好補資料"
+      ]
+    },
+    "note": "判斷口訣：如果明天出現新證據，你願不願意把這句話收回？不願意就降刻度。"
+  },
+  "quizMore": [
+    {
+      "q": "The tray was still warm when we opened it, so it ___ only minutes earlier.",
+      "opts": [
+        "must have come out",
+        "must come out",
+        "mustn't have come out",
+        "must be coming out"
+      ],
+      "ans": 0,
+      "expl": "證據在現在（還是溫的），事件在過去（幾分鐘前出爐），用 must have + 過去分詞。B 的時間層不對；C 是否定，跟線索相反；D 講的是現在正在進行。"
+    },
+    {
+      "q": "Which sentence keeps the finding open for review?",
+      "opts": [
+        "The seal may have been broken before loading.",
+        "The loader must have broken the seal.",
+        "The loader can't have checked the seal.",
+        "The seal mustn't have been broken."
+      ],
+      "ans": 0,
+      "expl": "A 同時降了刻度（may have）並用被動把人移出句子，結論還能修。B 和 C 都在結案前指認了人；D 的 mustn't have 這個形狀現代英文幾乎不用。"
+    }
+  ]
+},
 /* ---------- 2026-12-02 每日文法（can, could and (be) able to／could (do) and could have (done)） ---------- */
 "dg20261202a2": {
   "vis": true,

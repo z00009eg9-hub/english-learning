@@ -14,6 +14,974 @@ window.LISTEN = {
 
 /* ========== 依課堂筆記自製（每週三更新） ========== */
 notes:[
+/* ---------- 2026-12-09 每日聽力（食物與生活：could／could have done ＋ must／can't 推測） ---------- */
+{
+  "id": "dl20261209a2",
+  "date": "2026-12-09",
+  "level": "A2",
+  "minutes": 2,
+  "kind": "note",
+  "title": "The Lunch Box Shop by the Office",
+  "titleCn": "公司旁邊那家便當店",
+  "series": "本站自製聽力 · 食物與生活主題",
+  "topic": "🍱 Tom跟便當店老闆娘聊他學會煮飯了",
+  "focus": "could 和 couldn't 講過去做得到、做不到；配上今天以後的時間，could 變成「我們可以…」的提議",
+  "intro": "Tom在公司旁邊那家便當店買了一年便當，最近他開始自己煮了。這段對話很短，數字卻不少：便當的價錢、他一週來幾次、他是幾月開始學的。請數一數Tom和林太太一共用了幾次 could 和 couldn't，每一次後面那個動詞都是原形。最後林太太說的那句 could，講的不是過去，是在提議。",
+  "tip": "第一次聽只抓三個數字：一個便當多少錢、Tom現在一週來幾次、他幾月開始學煮飯。第二次聽專心數 could 和 couldn't——聽到以後馬上在心裡補下一個字，確認它是原形動詞（cook、boil、find），不是 cooked 也不是 to cook。",
+  "pre": [
+    {
+      "w": "stall",
+      "ipa": "/stɑːl/",
+      "pos": "n.",
+      "cn": "攤子、小店面",
+      "def": "A small shop with an open front."
+    },
+    {
+      "w": "tray",
+      "ipa": "/treɪ/",
+      "pos": "n.",
+      "cn": "托盤",
+      "def": "A flat thing you carry food on."
+    },
+    {
+      "w": "salt",
+      "ipa": "/sɑːlt/",
+      "pos": "n.",
+      "cn": "鹽",
+      "def": "A white thing you put on food to give it taste."
+    },
+    {
+      "w": "boil",
+      "ipa": "/bɔɪl/",
+      "pos": "v.",
+      "cn": "煮、燒開",
+      "def": "To heat water until it bubbles."
+    },
+    {
+      "w": "plain",
+      "ipa": "/pleɪn/",
+      "pos": "adj.",
+      "cn": "清淡的、沒加什麼的",
+      "def": "Simple, with nothing added to it."
+    },
+    {
+      "w": "together",
+      "ipa": "/təˈɡeð.ɚ/",
+      "pos": "adv.",
+      "cn": "一起",
+      "def": "With another person, at the same time."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Mrs. Lin",
+      "en": "Tom! I don't see you much now. Where were you?",
+      "cn": "Tom！現在很少看到你。你跑哪去了？"
+    },
+    {
+      "sp": "Tom",
+      "en": "I cook at home now. Last year I couldn't cook at all.",
+      "cn": "我現在在家煮。去年我完全不會煮。"
+    },
+    {
+      "sp": "Mrs. Lin",
+      "en": "Really? You came here five times a week.",
+      "cn": "真的嗎？你以前一週來五次。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Yes. Now I come on Fridays only.",
+      "cn": "對。現在我只有星期五來。"
+    },
+    {
+      "sp": "Mrs. Lin",
+      "en": "Who taught you? Your mother?",
+      "cn": "誰教你的？你媽媽嗎？"
+    },
+    {
+      "sp": "Tom",
+      "en": "My friend Wei. He showed me in June.",
+      "cn": "我朋友Wei。他六月的時候教我的。"
+    },
+    {
+      "sp": "Mrs. Lin",
+      "en": "And what can you make?",
+      "cn": "那你會做什麼？"
+    },
+    {
+      "sp": "Tom",
+      "en": "Rice and eggs. I can boil noodles too.",
+      "cn": "飯和蛋。我也會煮麵。"
+    },
+    {
+      "sp": "Mrs. Lin",
+      "en": "That is enough for one person.",
+      "cn": "一個人吃這樣就夠了。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Last night I made soup, but I couldn't find the salt.",
+      "cn": "昨天晚上我煮了湯，可是我找不到鹽。"
+    },
+    {
+      "sp": "Mrs. Lin",
+      "en": "So the soup was very plain!",
+      "cn": "所以那鍋湯很沒味道吧！"
+    },
+    {
+      "sp": "Tom",
+      "en": "It was. I ate all of it anyway.",
+      "cn": "是啊。我還是全部吃光了。"
+    },
+    {
+      "sp": "Mrs. Lin",
+      "en": "Good boy. A lunch box here is ninety dollars now.",
+      "cn": "乖。現在這裡一個便當九十元。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Ninety? It was eighty in the summer.",
+      "cn": "九十？夏天的時候是八十。"
+    },
+    {
+      "sp": "Mrs. Lin",
+      "en": "Eggs and fish cost more. We could cook together one day.",
+      "cn": "蛋和魚都變貴了。我們哪天可以一起煮。"
+    },
+    {
+      "sp": "Tom",
+      "en": "I would like that. Please put a tray by the door for me.",
+      "cn": "我很想。那請幫我在門邊放一個托盤。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "How often did Tom come to the stall last year?",
+      "qCn": "去年Tom多常來這個攤子？",
+      "opts": [
+        "A. Once a week",
+        "B. Three times a week",
+        "C. Five times a week",
+        "D. Only on Fridays"
+      ],
+      "optsCn": [
+        "A. 一週一次",
+        "B. 一週三次",
+        "C. 一週五次",
+        "D. 只有星期五"
+      ],
+      "ans": 2,
+      "expl": "You came here five times a week.——林太太說的。只有星期五是他現在的情況，不是去年。"
+    },
+    {
+      "q": "Who taught Tom to cook, and when?",
+      "qCn": "是誰教Tom煮飯的，什麼時候？",
+      "opts": [
+        "A. His mother, in June",
+        "B. His friend Wei, in June",
+        "C. Mrs. Lin, last year",
+        "D. His friend Wei, last night"
+      ],
+      "optsCn": [
+        "A. 他媽媽，六月",
+        "B. 他朋友Wei，六月",
+        "C. 林太太，去年",
+        "D. 他朋友Wei，昨天晚上"
+      ],
+      "ans": 1,
+      "expl": "My friend Wei. He showed me in June.——林太太先猜他媽媽，Tom否認了。昨天晚上是他煮湯的時間。"
+    },
+    {
+      "q": "How much is a lunch box now?",
+      "qCn": "現在一個便當多少錢？",
+      "opts": [
+        "A. Eighty dollars",
+        "B. Ninety dollars",
+        "C. Fifty dollars",
+        "D. One hundred dollars"
+      ],
+      "optsCn": [
+        "A. 八十元",
+        "B. 九十元",
+        "C. 五十元",
+        "D. 一百元"
+      ],
+      "ans": 1,
+      "expl": "A lunch box here is ninety dollars now.——八十元是夏天的價錢，Tom自己提到的。"
+    },
+    {
+      "q": "Why was the soup plain?",
+      "qCn": "那鍋湯為什麼很沒味道？",
+      "opts": [
+        "A. He used cold water",
+        "B. He could not find the salt",
+        "C. He put in too many eggs",
+        "D. He boiled it too long"
+      ],
+      "optsCn": [
+        "A. 他用了冷水",
+        "B. 他找不到鹽",
+        "C. 他放了太多蛋",
+        "D. 他煮太久了"
+      ],
+      "ans": 1,
+      "expl": "Last night I made soup, but I couldn't find the salt.——couldn't 講的是那時候辦不到。"
+    },
+    {
+      "q": "Mrs. Lin says, \"We ___ cook together one day.\" What is she doing?",
+      "qCn": "林太太說：「我們哪天可以一起煮。」她在做什麼？",
+      "opts": [
+        "A. Talking about the past",
+        "B. Giving an order",
+        "C. Making a suggestion",
+        "D. Asking for money"
+      ],
+      "optsCn": [
+        "A. 在講過去",
+        "B. 在下命令",
+        "C. 在提議",
+        "D. 在要錢"
+      ],
+      "ans": 2,
+      "expl": "one day 指的是今天以後，所以這個 could 不是過去的能力，而是一個溫和的提議。"
+    }
+  ]
+},
+{
+  "id": "dl20261209b1",
+  "date": "2026-12-09",
+  "level": "B1",
+  "minutes": 3,
+  "kind": "note",
+  "title": "The Bag of Vegetables That Went Soft",
+  "titleCn": "那袋軟掉的菜",
+  "series": "本站自製聽力 · 食物與生活主題",
+  "topic": "🥬 Anita跟Tom承認那袋菜她一次都沒煮",
+  "focus": "could have + 過去分詞：事情本來做得到，但實際上沒有發生",
+  "intro": "Anita買了一袋菜，結果整週都在叫外送。她跟Tom在線上聊這件事，一邊自己算帳。這段對話裡 could have 出現了好幾次，每一次指的都是「沒發生的事」。請特別注意Tom那句 couldn't have——它的意思不是後悔，而是「根本不可能」。",
+  "tip": "第一次聽抓三個數字：她叫了幾次外送、一週花了多少錢、她現在固定在星期幾煮。第二次聽把每一句 could have 挑出來，問自己「這件事到底做了沒」——答案一律是沒做，這就是這個句型的重點。",
+  "pre": [
+    {
+      "w": "vegetable",
+      "ipa": "/ˈvedʒtəbl/",
+      "pos": "n.",
+      "cn": "蔬菜",
+      "def": "A plant you eat, like a carrot or a bean."
+    },
+    {
+      "w": "fridge",
+      "ipa": "/frɪdʒ/",
+      "pos": "n.",
+      "cn": "冰箱",
+      "def": "A cold machine that keeps food fresh."
+    },
+    {
+      "w": "delivery",
+      "ipa": "/dɪˈlɪv.ɚ.i/",
+      "pos": "n.",
+      "cn": "外送、送貨",
+      "def": "When someone brings food or goods to your door."
+    },
+    {
+      "w": "soup",
+      "ipa": "/suːp/",
+      "pos": "n.",
+      "cn": "湯",
+      "def": "A hot liquid food you eat with a spoon."
+    },
+    {
+      "w": "pot",
+      "ipa": "/pɑːt/",
+      "pos": "n.",
+      "cn": "鍋子",
+      "def": "A deep round container you cook in."
+    },
+    {
+      "w": "meal",
+      "ipa": "/miːl/",
+      "pos": "n.",
+      "cn": "一餐",
+      "def": "The food you eat at one time, like lunch or dinner."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Tom",
+      "en": "You sound annoyed. What happened?",
+      "cn": "你聽起來有點煩。發生什麼事了？"
+    },
+    {
+      "sp": "Anita",
+      "en": "I threw away a whole bag of vegetables this morning.",
+      "cn": "我今天早上丟掉了一整袋菜。"
+    },
+    {
+      "sp": "Tom",
+      "en": "The ones you bought on Thursday?",
+      "cn": "你星期四買的那些嗎？"
+    },
+    {
+      "sp": "Anita",
+      "en": "Yes. They sat in the fridge for ten days.",
+      "cn": "對。它們在冰箱裡放了十天。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Why didn't you cook them?",
+      "cn": "你為什麼沒煮？"
+    },
+    {
+      "sp": "Anita",
+      "en": "My meetings kept running late. I ordered food four times instead.",
+      "cn": "我的會議一直開很晚。我反而叫了四次外送。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Four deliveries in one week? That is not cheap.",
+      "cn": "一週四次外送？那不便宜。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Almost nine hundred dollars. I could have cooked six meals with that.",
+      "cn": "將近九百元。那些錢本來可以煮六餐。"
+    },
+    {
+      "sp": "Tom",
+      "en": "And the vegetables could have gone into a soup.",
+      "cn": "那些菜本來也可以煮成一鍋湯。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Exactly. I could have made one pot on Sunday and eaten it all week.",
+      "cn": "就是說。我本來可以星期天煮一鍋，吃一整個星期。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Could you have cooked on Friday? You finished at eight.",
+      "cn": "你星期五有可能煮嗎？你八點就下班了。"
+    },
+    {
+      "sp": "Anita",
+      "en": "In theory, yes. But I couldn't have stood in the kitchen that night.",
+      "cn": "理論上可以。但那天晚上我根本沒辦法站在廚房裡。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Then the plan was wrong, not you.",
+      "cn": "那是計畫的問題，不是你的問題。"
+    },
+    {
+      "sp": "Anita",
+      "en": "That is what I decided. Now I cook every Sunday afternoon.",
+      "cn": "我也是這樣想。現在我每個星期天下午煮。"
+    },
+    {
+      "sp": "Tom",
+      "en": "How much do you put in the fridge?",
+      "cn": "你會放多少進冰箱？"
+    },
+    {
+      "sp": "Anita",
+      "en": "Six small boxes. A tired person on Friday will not cook.",
+      "cn": "六個小盒子。星期五那個累壞的人是不會煮飯的。"
+    },
+    {
+      "sp": "Tom",
+      "en": "You could have told me. I would have cooked for you.",
+      "cn": "你本來可以跟我說。我會煮給你吃。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Next time I will. Bring a pot.",
+      "cn": "下次我會。帶一個鍋子來。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "How long did the vegetables stay in the fridge?",
+      "qCn": "那些菜在冰箱裡放了多久？",
+      "opts": [
+        "A. Four days",
+        "B. Six days",
+        "C. Ten days",
+        "D. Two weeks"
+      ],
+      "optsCn": [
+        "A. 四天",
+        "B. 六天",
+        "C. 十天",
+        "D. 兩個星期"
+      ],
+      "ans": 2,
+      "expl": "They sat in the fridge for ten days.——四是外送的次數，六是她現在裝的盒數。"
+    },
+    {
+      "q": "How much did the four deliveries cost?",
+      "qCn": "那四次外送花了多少錢？",
+      "opts": [
+        "A. About six hundred dollars",
+        "B. Almost nine hundred dollars",
+        "C. Exactly nine hundred dollars",
+        "D. Over one thousand dollars"
+      ],
+      "optsCn": [
+        "A. 大約六百元",
+        "B. 將近九百元",
+        "C. 剛好九百元",
+        "D. 超過一千元"
+      ],
+      "ans": 1,
+      "expl": "Almost nine hundred dollars.——almost 表示「接近但沒有到」，所以不是剛好九百。"
+    },
+    {
+      "q": "What does Anita do now?",
+      "qCn": "Anita現在怎麼做？",
+      "opts": [
+        "A. She orders food every Friday",
+        "B. She cooks one pot every Sunday afternoon",
+        "C. She stopped buying vegetables",
+        "D. She eats at Tom's place"
+      ],
+      "optsCn": [
+        "A. 她每個星期五叫外送",
+        "B. 她每個星期天下午煮一鍋",
+        "C. 她不再買菜了",
+        "D. 她去Tom家吃"
+      ],
+      "ans": 1,
+      "expl": "Now I cook every Sunday afternoon.——她還是買菜，只是換了時間煮。"
+    },
+    {
+      "q": "When Anita says \"I couldn't have stood in the kitchen that night,\" she means ___.",
+      "qCn": "Anita說「那天晚上我根本沒辦法站在廚房裡」，意思是什麼？",
+      "opts": [
+        "A. She did stand in the kitchen",
+        "B. It was simply not possible for her that night",
+        "C. She will not cook in the future",
+        "D. The kitchen was locked"
+      ],
+      "optsCn": [
+        "A. 她那天真的站在廚房裡",
+        "B. 那天晚上她根本不可能做到",
+        "C. 她以後都不煮了",
+        "D. 廚房被鎖住了"
+      ],
+      "ans": 1,
+      "expl": "couldn't have + 過去分詞是「那時候根本不可能」，比 could have 更強，不是遺憾而是排除。廚房被鎖在對話裡沒有提到。"
+    },
+    {
+      "q": "\"The vegetables ___ into a soup.\" Which fits what Tom said?",
+      "qCn": "「那些菜本來可以煮成一鍋湯。」哪一個符合Tom說的話？",
+      "opts": [
+        "A. could have gone",
+        "B. could go",
+        "C. could have going",
+        "D. can have gone"
+      ],
+      "ans": 0,
+      "expl": "菜最後是被丟掉的，動作沒發生，所以用 could have + 過去分詞 gone。could go 會變成現在還有機會；going 形狀錯；can have gone 不用來講過去沒做的事。"
+    }
+  ]
+},
+{
+  "id": "dl20261209b1p",
+  "date": "2026-12-09",
+  "level": "B1+",
+  "minutes": 4,
+  "kind": "note",
+  "title": "Reading the Price Report at Lunch",
+  "titleCn": "午休時間讀那份物價報告",
+  "series": "本站自製聽力 · 食物與生活主題",
+  "topic": "📈 Anita跟同事Mai在員工餐廳討論物價新聞",
+  "focus": "被動語態（are passed on、will be raised）和 must／can't 的推測，兩種結構在同一段對話裡交替出現",
+  "intro": "Anita和越南同事Mai在員工餐廳一邊吃飯一邊看手機上的物價新聞。對話裡會出現兩種結構：一是被動語態，講成本被轉到誰身上、利率會不會被調高；二是 must be 和 can't be，兩個人根據數字做推測。數字很多，先聽過一遍，第二次再對。",
+  "tip": "第一次聽抓三個數字：指數比去年高多少、外食漲了多少、連續幾個月超過警戒線。第二次聽數被動語態——聽到 be 動詞加過去分詞（are passed on、will be raised、is being watched）就在心裡標一下，並問自己「做這件事的人在哪裡」。",
+  "pre": [
+    {
+      "w": "index",
+      "ipa": "/ˈɪn.deks/",
+      "pos": "n.",
+      "cn": "指數",
+      "def": "A number that shows how something changes over time."
+    },
+    {
+      "w": "warning",
+      "ipa": "/ˈwɔːr.nɪŋ/",
+      "pos": "n.",
+      "cn": "警戒、警告",
+      "def": "Something that tells you trouble may come."
+    },
+    {
+      "w": "vendor",
+      "ipa": "/ˈvendɚ/",
+      "pos": "n.",
+      "cn": "小商家、攤販",
+      "def": "A person who sells things, often in a small shop or stall."
+    },
+    {
+      "w": "absorb",
+      "ipa": "/əbˈzɔːrb/",
+      "pos": "v.",
+      "cn": "自行吸收（成本）",
+      "def": "To take a cost yourself instead of passing it on."
+    },
+    {
+      "w": "customer",
+      "ipa": "/ˈkʌs.tə.mɚ/",
+      "pos": "n.",
+      "cn": "客人、顧客",
+      "def": "A person who buys something from a shop."
+    },
+    {
+      "w": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n.",
+      "cn": "利息",
+      "def": "The extra money a bank pays you or charges you."
+    },
+    {
+      "w": "rise",
+      "ipa": "/raɪz/",
+      "pos": "v.",
+      "cn": "上升、上漲",
+      "def": "To go up to a higher level."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Mai",
+      "en": "Look at this. The price index was 2.53 percent higher than last November.",
+      "cn": "你看這個。物價指數比去年十一月高百分之二點五三。"
+    },
+    {
+      "sp": "Anita",
+      "en": "That must be the seventh month above the warning line.",
+      "cn": "那一定是連續第七個月超過警戒線了。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Seven in a row, yes. In October it was 2.35.",
+      "cn": "對，連續七個月。十月是二點三五。"
+    },
+    {
+      "sp": "Anita",
+      "en": "So it is still climbing. What pushed it up?",
+      "cn": "所以還在往上爬。是什麼推上去的？"
+    },
+    {
+      "sp": "Mai",
+      "en": "Food, partly. Eggs rose 5.77 percent and vegetables 4.08.",
+      "cn": "一部分是食物。蛋漲了百分之五點七七，蔬菜四點○八。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Eggs again! That can't be only the weather.",
+      "cn": "又是蛋！那不可能只是天氣的問題。"
+    },
+    {
+      "sp": "Mai",
+      "en": "The report says eating out rose 3.16 percent.",
+      "cn": "報告說外食漲了百分之三點一六。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Our canteen has not changed its price all year, though.",
+      "cn": "不過我們的員工餐廳整年都沒調價。"
+    },
+    {
+      "sp": "Mai",
+      "en": "A canteen is paid for by the company. Street stalls are not.",
+      "cn": "員工餐廳的錢是公司出的，路邊攤不是。"
+    },
+    {
+      "sp": "Anita",
+      "en": "True. Their costs are passed straight on to customers.",
+      "cn": "也對。他們的成本直接轉到客人身上。"
+    },
+    {
+      "sp": "Mai",
+      "en": "A small vendor can't absorb higher eggs and higher wages for long.",
+      "cn": "小店家沒辦法一直吸收變貴的蛋和變高的工資。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Six months above three percent. That must hurt the regulars.",
+      "cn": "連續六個月超過百分之三。常客一定很有感。"
+    },
+    {
+      "sp": "Mai",
+      "en": "The seventeen everyday items are watched by the government too.",
+      "cn": "十七項民生物資也被政府盯著。"
+    },
+    {
+      "sp": "Anita",
+      "en": "And that basket rose how much?",
+      "cn": "那個項目組合漲了多少？"
+    },
+    {
+      "sp": "Mai",
+      "en": "2.30 percent, after only 1.60 in October.",
+      "cn": "百分之二點三，十月才一點六。"
+    },
+    {
+      "sp": "Anita",
+      "en": "That jump can't be ignored. Will rates be raised next week?",
+      "cn": "那個跳升不能被忽略。利率下週會被調高嗎？"
+    },
+    {
+      "sp": "Mai",
+      "en": "Several banks expect it. Nothing has been decided yet.",
+      "cn": "好幾家銀行預期會。目前還沒有任何決定。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Then my loan must be getting more expensive too.",
+      "cn": "那我的貸款一定也會變貴。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Probably. At least the weather is helping the vegetables.",
+      "cn": "可能吧。至少天氣對蔬菜是有幫助的。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Small comfort. Pass me the rice.",
+      "cn": "小小的安慰。飯遞給我。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "How much higher was the price index than a year earlier?",
+      "qCn": "物價指數比一年前高多少？",
+      "opts": [
+        "A. 1.60 percent",
+        "B. 2.35 percent",
+        "C. 2.53 percent",
+        "D. 3.16 percent"
+      ],
+      "optsCn": [
+        "A. 百分之一點六",
+        "B. 百分之二點三五",
+        "C. 百分之二點五三",
+        "D. 百分之三點一六"
+      ],
+      "ans": 2,
+      "expl": "The price index was 2.53 percent higher than last November.——2.35 是十月的數字，3.16 是外食，1.60 是民生物資十月的漲幅。"
+    },
+    {
+      "q": "Why has the canteen price not changed?",
+      "qCn": "員工餐廳的價錢為什麼沒變？",
+      "opts": [
+        "A. Because eggs did not rise there",
+        "B. Because the company pays for it",
+        "C. Because the government controls it",
+        "D. Because nobody eats there"
+      ],
+      "optsCn": [
+        "A. 因為那裡的蛋沒漲",
+        "B. 因為是公司出錢",
+        "C. 因為政府在管制",
+        "D. 因為沒有人在那裡吃"
+      ],
+      "ans": 1,
+      "expl": "A canteen is paid for by the company. Street stalls are not.——Mai用被動語態講出錢的人是公司。"
+    },
+    {
+      "q": "According to Mai, what cannot a small vendor do?",
+      "qCn": "根據Mai的說法，小店家做不到什麼？",
+      "opts": [
+        "A. Buy eggs at all",
+        "B. Absorb higher costs for long",
+        "C. Open after six",
+        "D. Raise prices"
+      ],
+      "optsCn": [
+        "A. 根本買不到蛋",
+        "B. 長期自行吸收變高的成本",
+        "C. 六點以後營業",
+        "D. 調高價錢"
+      ],
+      "ans": 1,
+      "expl": "A small vendor can't absorb higher eggs and higher wages for long.——他們反而是靠調高價錢把成本轉出去，所以 D 剛好相反。"
+    },
+    {
+      "q": "What has been decided about interest rates?",
+      "qCn": "關於利率，已經決定了什麼？",
+      "opts": [
+        "A. They will be raised next week",
+        "B. They will stay the same",
+        "C. Nothing has been decided yet",
+        "D. They were raised in October"
+      ],
+      "optsCn": [
+        "A. 下週會被調高",
+        "B. 會維持不變",
+        "C. 目前還沒有任何決定",
+        "D. 十月已經調高了"
+      ],
+      "ans": 2,
+      "expl": "Several banks expect it. Nothing has been decided yet.——銀行的預期不等於決定，這是現在完成式被動最常見的用法。"
+    },
+    {
+      "q": "\"That ___ be only the weather,\" says Anita about the egg price.",
+      "qCn": "Anita談到蛋價時說：「那不可能只是天氣的問題。」",
+      "opts": [
+        "A. can't",
+        "B. mustn't",
+        "C. must",
+        "D. couldn't been"
+      ],
+      "ans": 0,
+      "expl": "否定推測一律用 can't。mustn't 是「不准」；must 的意思剛好相反；couldn't been 形狀錯，少了 have。"
+    }
+  ]
+},
+{
+  "id": "dl20261209b2",
+  "date": "2026-12-09",
+  "level": "B2",
+  "minutes": 4,
+  "kind": "note",
+  "title": "What the Shoebox Proved",
+  "titleCn": "鞋盒證明了什麼",
+  "series": "本站自製聽力 · 食物與生活主題",
+  "topic": "☕ Anita跟Tom攤開一個月的收據，推論錢到哪去了",
+  "focus": "must be／can't be 推測現在，must have done／can't have done 推測過去；把握度要跟手上的證據對得上",
+  "intro": "Anita把一個月的吃飯收據全部留下來，這天跟Tom一起攤開來看。兩個人手上只有紙片，沒有帳戶明細，所以整段對話都在推測：must be、can't be、must have done、can't have done 交替出現。請注意他們什麼時候改口用 might have——那是把握不夠的時候。",
+  "tip": "第一次聽抓三個數字：總共幾張收據、咖啡攤的有幾張、四週後少了多少錢。第二次聽把每一句推測挑出來，分成兩堆：講現在的（must be、can't be）和講過去的（must have、can't have）。順便注意Tom什麼時候把 must 降成 might。",
+  "pre": [
+    {
+      "w": "receipt",
+      "ipa": "/rɪˈsiːt/",
+      "pos": "n.",
+      "cn": "收據",
+      "def": "A small paper that shows what you paid."
+    },
+    {
+      "w": "canteen",
+      "ipa": "/kænˈtiːn/",
+      "pos": "n.",
+      "cn": "員工餐廳",
+      "def": "A place in a workplace or school where meals are served."
+    },
+    {
+      "w": "slip",
+      "ipa": "/slɪp/",
+      "pos": "n.",
+      "cn": "小紙片、單據",
+      "def": "A small narrow piece of paper."
+    },
+    {
+      "w": "pile",
+      "ipa": "/paɪl/",
+      "pos": "n.",
+      "cn": "一疊、一堆",
+      "def": "Things put on top of each other."
+    },
+    {
+      "w": "total",
+      "ipa": "/ˈtoʊ.t̬əl/",
+      "pos": "n.",
+      "cn": "總額",
+      "def": "The amount you get when you add everything up."
+    },
+    {
+      "w": "otherwise",
+      "ipa": "/ˈʌð.ɚ.waɪz/",
+      "pos": "adv.",
+      "cn": "不是這樣、相反地",
+      "def": "In a different way from what was just said."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Anita",
+      "en": "Forty-one receipts. One month, nothing thrown away.",
+      "cn": "四十一張收據。一個月，一張都沒丟。"
+    },
+    {
+      "sp": "Tom",
+      "en": "You actually did it. So where did the money go?",
+      "cn": "你真的做到了。那錢到哪裡去了？"
+    },
+    {
+      "sp": "Anita",
+      "en": "Guess first. Everybody guesses the same thing.",
+      "cn": "你先猜。大家猜的都一樣。"
+    },
+    {
+      "sp": "Tom",
+      "en": "The delivery app must be the problem.",
+      "cn": "問題一定出在外送App。"
+    },
+    {
+      "sp": "Anita",
+      "en": "That is what I thought. The receipts said otherwise.",
+      "cn": "我本來也是這樣想。收據說的不是這樣。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Only six deliveries? Then they can't be the main cost.",
+      "cn": "只有六次外送？那它們不可能是主要的開銷。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Twenty-two slips came from the coffee stand by the gate.",
+      "cn": "有二十二張是大門旁邊那個咖啡攤的。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Twenty-two in thirty days. You must have gone almost every working day.",
+      "cn": "三十天裡二十二張。你幾乎每個工作日都去了。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Not quite. Look at the dates.",
+      "cn": "沒有那麼多。你看日期。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Tuesdays and Wednesdays, mostly. That can't be a coincidence.",
+      "cn": "大部分是星期二和星期三。那不可能是巧合。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Those are the two mornings I leave without breakfast.",
+      "cn": "那兩個早上我都沒吃早餐就出門。"
+    },
+    {
+      "sp": "Tom",
+      "en": "So the coffee must have been standing in for a meal.",
+      "cn": "所以那杯咖啡一定是在替代一餐。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Exactly. And the canteen price had not moved all month.",
+      "cn": "就是這樣。而員工餐廳的價錢整個月都沒動過。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Then the gap must have come from somewhere small and repeated.",
+      "cn": "那差額一定是來自某個金額小、但重複出現的東西。"
+    },
+    {
+      "sp": "Anita",
+      "en": "I bought a flask and started boiling water on Monday nights.",
+      "cn": "我買了一個保溫瓶，開始在星期一晚上燒水。"
+    },
+    {
+      "sp": "Tom",
+      "en": "And the Tuesday slips disappeared?",
+      "cn": "然後星期二的紙片就不見了？"
+    },
+    {
+      "sp": "Anita",
+      "en": "Four weeks later the total was about seven hundred dollars lower.",
+      "cn": "四週之後，總額少了大約七百元。"
+    },
+    {
+      "sp": "Tom",
+      "en": "That might have been the weather too. Cold weeks are cheaper.",
+      "cn": "那也可能是天氣的關係。冷的那幾週本來就比較省。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Fair. One month can't prove very much on its own.",
+      "cn": "有道理。光靠一個月證明不了太多。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Still, something must have changed. Your shoebox is nearly empty.",
+      "cn": "不過一定有什麼變了。你的鞋盒幾乎是空的。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "How many receipts did Anita keep in total?",
+      "qCn": "Anita總共留了幾張收據？",
+      "opts": [
+        "A. Six",
+        "B. Twenty-two",
+        "C. Thirty",
+        "D. Forty-one"
+      ],
+      "optsCn": [
+        "A. 六張",
+        "B. 二十二張",
+        "C. 三十張",
+        "D. 四十一張"
+      ],
+      "ans": 3,
+      "expl": "Forty-one receipts. One month, nothing thrown away.——六是外送次數，二十二是咖啡攤的張數，三十是天數。"
+    },
+    {
+      "q": "Why does Tom decide the deliveries are not the main cost?",
+      "qCn": "Tom為什麼判斷外送不是主要開銷？",
+      "opts": [
+        "A. Because Anita never used the app",
+        "B. Because there were only six of them",
+        "C. Because the app refunded her",
+        "D. Because the canteen was cheaper"
+      ],
+      "optsCn": [
+        "A. 因為Anita從來沒用那個App",
+        "B. 因為只有六次",
+        "C. 因為App退她錢",
+        "D. 因為員工餐廳比較便宜"
+      ],
+      "ans": 1,
+      "expl": "Only six deliveries? Then they can't be the main cost.——他看到次數太少，才把這個可能排除掉。"
+    },
+    {
+      "q": "What pattern did the coffee slips show?",
+      "qCn": "咖啡的紙片呈現什麼規律？",
+      "opts": [
+        "A. They were all from weekends",
+        "B. They were mostly from Tuesdays and Wednesdays",
+        "C. They were all over one hundred dollars",
+        "D. They stopped after the first week"
+      ],
+      "optsCn": [
+        "A. 全部都是週末",
+        "B. 大部分是星期二和星期三",
+        "C. 每一張都超過一百元",
+        "D. 第一週之後就沒有了"
+      ],
+      "ans": 1,
+      "expl": "Tuesdays and Wednesdays, mostly.——Anita接著解釋那兩個早上她沒吃早餐就出門。"
+    },
+    {
+      "q": "Why does Tom say \"That might have been the weather too\"?",
+      "qCn": "Tom為什麼說「那也可能是天氣的關係」？",
+      "opts": [
+        "A. He is certain the weather caused it",
+        "B. He is offering another possible cause he is not sure about",
+        "C. He thinks Anita is lying",
+        "D. He wants to change the subject"
+      ],
+      "optsCn": [
+        "A. 他確定是天氣造成的",
+        "B. 他提出另一個他自己也不確定的可能原因",
+        "C. 他覺得Anita在說謊",
+        "D. 他想換話題"
+      ],
+      "ans": 1,
+      "expl": "might have been 的把握度比 must have been 低很多，用在這裡表示「這也是一種可能，還沒有辦法確定」。Anita接著也承認一個月證明不了太多。"
+    },
+    {
+      "q": "\"Something ___ changed,\" Tom says, pointing at the empty shoebox.",
+      "qCn": "Tom指著那個空鞋盒說：「一定有什麼變了。」",
+      "opts": [
+        "A. must have",
+        "B. must",
+        "C. can't have",
+        "D. mustn't have"
+      ],
+      "ans": 0,
+      "expl": "他沒有看到過程，只看到鞋盒變空這個結果，所以是對過去的推測，用 must have + 過去分詞。B 少了 have；C 的意思相反；D 的 mustn't have 這個形狀現代英文幾乎不用。"
+    }
+  ]
+},
 /* ---------- 2026-12-02 每日聽力（金錢與居住：can/could 與 could have done） ---------- */
 {
   "id": "dl20261202a2",
