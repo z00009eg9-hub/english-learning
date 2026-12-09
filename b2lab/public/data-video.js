@@ -60745,3 +60745,1030 @@ window.VIDEO["bk20261202"] = {
   }
  ]
 };
+
+/* ---- bk20261208 新插圖：costOfLiving（房子＋一疊硬幣＋帳單上漲紅線：生活成本） ---- */
+window.VIDEO_ART.costOfLiving = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#fdf6ec" stroke="#2b2118" stroke-width="3"/><path d="M22 72L62 36L102 72" fill="#e8813a" stroke="#2b2118" stroke-width="3.5" stroke-linejoin="round"/><rect x="32" y="70" width="60" height="52" fill="#fff" stroke="#2b2118" stroke-width="3.5"/><rect x="54" y="92" width="16" height="30" fill="#f7e3c9" stroke="#2b2118" stroke-width="3"/><rect x="40" y="80" width="10" height="10" fill="#3b82c4" stroke="#2b2118" stroke-width="2.5"/><rect x="74" y="80" width="10" height="10" fill="#3b82c4" stroke="#2b2118" stroke-width="2.5"/><path d="M22 122h156" stroke="#2b2118" stroke-width="3.5" stroke-linecap="round"/><g stroke="#2b2118" stroke-width="3"><ellipse cx="146" cy="114" rx="20" ry="7" fill="#f7e3c9"/><path d="M126 114v-9M166 114v-9" /><ellipse cx="146" cy="105" rx="20" ry="7" fill="#f7e3c9"/><path d="M126 105v-9M166 105v-9"/><ellipse cx="146" cy="96" rx="20" ry="7" fill="#f7e3c9"/><path d="M126 96v-9M166 96v-9"/><ellipse cx="146" cy="87" rx="20" ry="7" fill="#e8813a"/></g><rect x="118" y="26" width="56" height="40" rx="4" fill="#fff" stroke="#2b2118" stroke-width="3"/><path d="M126 38h22M126 48h30M126 58h16" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/><path d="M156 58l8 -16l8 6" fill="none" stroke="#d9534f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+window.VIDEO["bk20261208"] = {
+ "title": "Cost of Living, Implement & In One's Element",
+ "titleCn": "生活成本、鄰居關係與如魚得水",
+ "date": "2026-12-08",
+ "level": "B1",
+ "scene": "Rent, Neighbors and a New Contest",
+ "sceneCn": "房租、鄰居與新比賽",
+ "sceneArt": "costOfLiving",
+ "titleArt": [
+  "costOfLiving",
+  "house",
+  "trophy"
+ ],
+ "cast": {
+  "N": {
+   "name": "Narrator",
+   "cn": "旁白",
+   "voice": "n"
+  },
+  "A": {
+   "name": "Anita",
+   "cn": "Anita・品保工程師",
+   "voice": "f"
+  },
+  "T": {
+   "name": "Tom",
+   "cn": "Tom・資深工程師",
+   "voice": "m"
+  }
+ },
+ "chapters": [
+  {
+   "en": "Intro",
+   "cn": "開場"
+  },
+  {
+   "en": "Rent, Neighbors and a New Contest",
+   "cn": "情境：房租、鄰居與新比賽"
+  },
+  {
+   "en": "Key Expressions",
+   "cn": "重點表達"
+  },
+  {
+   "en": "Phrases & Collocations",
+   "cn": "片語搭配"
+  },
+  {
+   "en": "Grammar",
+   "cn": "文法"
+  },
+  {
+   "en": "Homework Fixes",
+   "cn": "作業訂正"
+  },
+  {
+   "en": "Quick Quiz",
+   "cn": "小測驗"
+  }
+ ],
+ "expr": {
+  "costOfLiving": {
+   "t": "cost of living",
+   "cn": "生活成本",
+   "tag": [
+    "名詞片語",
+    "生活"
+   ],
+   "note": "某地的整體花費用 cost of living；每天的小花費是 daily expenses。",
+   "ex": "The cost of living in Tokyo is high.",
+   "exCn": "東京的生活成本很高。"
+  },
+  "expense": {
+   "t": "biggest expense",
+   "cn": "最大的開銷",
+   "tag": [
+    "名詞",
+    "花費"
+   ],
+   "note": "expense 是開銷；每天的花費說 daily expenses（複數）。",
+   "ex": "Rent is my biggest expense.",
+   "exCn": "房租是我最大的開銷。"
+  },
+  "cutDown": {
+   "t": "cut down on",
+   "cn": "減少（花費、用量）",
+   "tag": [
+    "片語動詞",
+    "花費"
+   ],
+   "note": "cut down on + 名詞：cut down on coffee／daily expenses。",
+   "ex": "I'm trying to cut down on coffee.",
+   "exCn": "我在試著少喝咖啡。"
+  },
+  "endsMeet": {
+   "t": "make ends meet",
+   "cn": "收支平衡",
+   "tag": [
+    "慣用語",
+    "花費"
+   ],
+   "note": "ends 一定是複數；意思是錢剛好夠用、勉強過得去。",
+   "ex": "He works two jobs to make ends meet.",
+   "exCn": "他兼兩份工作才能收支打平。"
+  },
+  "comfortably": {
+   "t": "live comfortably",
+   "cn": "過得舒適、寬裕",
+   "tag": [
+    "搭配詞",
+    "生活"
+   ],
+   "note": "live 後面用副詞 comfortably，不用形容詞 comfortable。",
+   "ex": "You don't need to be rich to live comfortably.",
+   "exCn": "不用很有錢也能過得舒適。"
+  },
+  "relationship": {
+   "t": "maintain a good relationship with",
+   "cn": "與……維持良好關係",
+   "tag": [
+    "搭配詞",
+    "人際"
+   ],
+   "note": "對象不只一位時用複數：good relationships with my neighbors。",
+   "ex": "We try to maintain a good relationship with our suppliers.",
+   "exCn": "我們盡量和供應商維持良好關係。"
+  },
+  "catchFire": {
+   "t": "catches fire",
+   "cn": "起火",
+   "tag": [
+    "片語",
+    "安全"
+   ],
+   "note": "catch fire 起火；put out the fire 滅火。",
+   "ex": "The old car suddenly caught fire.",
+   "exCn": "那台舊車突然起火。"
+  },
+  "contest": {
+   "t": "organizing an AI contest",
+   "cn": "舉辦 AI 比賽",
+   "tag": [
+    "搭配詞",
+    "職場"
+   ],
+   "note": "contest 搭配 organize／hold／host，不用 implement。",
+   "ex": "Our club organized a drawing contest.",
+   "exCn": "我們社團籌辦了繪畫比賽。"
+  },
+  "prize": {
+   "t": "prize",
+   "cn": "獎品、獎金",
+   "tag": [
+    "名詞",
+    "易混淆"
+   ],
+   "note": "prize 是獎品、獎金；price 是價格，只差一個字母。",
+   "ex": "First prize is a new bike.",
+   "exCn": "頭獎是一台新腳踏車。"
+  },
+  "implement": {
+   "t": "implementing",
+   "cn": "實施、導入",
+   "tag": [
+    "動詞",
+    "職場"
+   ],
+   "note": "implement 接 a plan／a system／a policy／new technology。",
+   "ex": "The factory is implementing new technology.",
+   "exCn": "工廠正在導入新科技。"
+  },
+  "likeAPro": {
+   "t": "like a pro",
+   "cn": "像專家一樣熟練",
+   "tag": [
+    "口語",
+    "稱讚"
+   ],
+   "note": "不要只說 like a fish；要說 like a pro 或 be in one's element。",
+   "ex": "You parked that big truck like a pro.",
+   "exCn": "你停那台大卡車停得好熟練。"
+  },
+  "element": {
+   "t": "in my element",
+   "cn": "如魚得水",
+   "tag": [
+    "慣用語",
+    "稱讚"
+   ],
+   "note": "be in one's element：在擅長的領域發揮所長、很自在。",
+   "ex": "Dad is in his element in the garden.",
+   "exCn": "爸爸一到花園就如魚得水。"
+  },
+  "although": {
+   "t": "Although",
+   "cn": "雖然",
+   "tag": [
+    "連接詞",
+    "文法"
+   ],
+   "note": "although／even though 後面的主要子句不可再加 but。",
+   "ex": "She cooks like a pro, even though she's never worked in a restaurant.",
+   "exCn": "雖然她從未在餐廳工作過，但她做菜像專業廚師一樣。"
+  },
+  "helpV": {
+   "t": "help you reduce",
+   "cn": "幫你減少",
+   "tag": [
+    "句型",
+    "文法"
+   ],
+   "note": "help + 人 + 原形動詞，不用 to 也可以。",
+   "ex": "This tool helps me work efficiently.",
+   "exCn": "這個工具讓我工作很有效率。"
+  }
+ },
+ "lines": [
+  {
+   "ch": 0,
+   "sp": "N",
+   "vis": {
+    "type": "title"
+   },
+   "en": "Welcome back. Today, Anita talks about her new place, her neighbors, and a contest at work.",
+   "cn": "歡迎回來。今天 Anita 聊到她的新家、她的鄰居，還有公司的一場比賽。"
+  },
+  {
+   "ch": 0,
+   "sp": "N",
+   "vis": {
+    "type": "title"
+   },
+   "en": "Listen for cost of living, make ends meet, like a pro, and in my element.",
+   "cn": "注意聽 cost of living、make ends meet、like a pro 和 in my element。"
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "sharedApartment"
+   },
+   "en": "Hey Anita, you moved, right? How's the new place?",
+   "cn": "嘿 Anita，你搬家了對吧？新家怎麼樣？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "costOfLiving"
+   },
+   "en": "Love it. It's far from the city, but the cost of living is lower.",
+   "cn": "很喜歡。離市區很遠，但生活成本比較低。",
+   "hi": [
+    {
+     "t": "cost of living",
+     "cn": "生活成本",
+     "k": "costOfLiving",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "rentNotice"
+   },
+   "en": "Lucky you. Rent's my biggest expense.",
+   "cn": "真好。房租是我最大的開銷。",
+   "hi": [
+    {
+     "t": "biggest expense",
+     "cn": "最大的開銷",
+     "k": "expense",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "leftoverBento"
+   },
+   "en": "Same here. So I cut down on eating out — I cook at home now.",
+   "cn": "我也是。所以我少在外面吃——現在都在家煮。",
+   "hi": [
+    {
+     "t": "cut down on",
+     "cn": "減少",
+     "k": "cutDown",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "bigBill"
+   },
+   "en": "Smart. Is one salary enough to make ends meet?",
+   "cn": "聰明。一份薪水夠收支平衡嗎？",
+   "hi": [
+    {
+     "t": "make ends meet",
+     "cn": "收支平衡",
+     "k": "endsMeet",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "peacefulHouse"
+   },
+   "en": "Yeah. I'm single, so I can live comfortably.",
+   "cn": "夠啊。我單身，所以可以過得很舒適。",
+   "hi": [
+    {
+     "t": "live comfortably",
+     "cn": "過得舒適",
+     "k": "comfortably",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "noisyHouse"
+   },
+   "en": "And the neighbors? Friendly?",
+   "cn": "那鄰居呢？友善嗎？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "lendAHand"
+   },
+   "en": "So far. I want to maintain a good relationship with them.",
+   "cn": "目前還不錯。我想跟他們維持良好的關係。",
+   "hi": [
+    {
+     "t": "maintain a good relationship with",
+     "cn": "與……維持良好關係",
+     "k": "relationship",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "flame"
+   },
+   "en": "Good call. If your house catches fire, they can call for help.",
+   "cn": "好主意。如果你家起火，他們可以幫忙求救。",
+   "hi": [
+    {
+     "t": "catches fire",
+     "cn": "起火",
+     "k": "catchFire",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "trophy"
+   },
+   "en": "True. Oh — guess what? We're organizing an AI contest.",
+   "cn": "沒錯。對了——你猜怎樣？我們在舉辦一場 AI 比賽。",
+   "hi": [
+    {
+     "t": "organizing an AI contest",
+     "cn": "舉辦 AI 比賽",
+     "k": "contest",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "luckyDraw"
+   },
+   "en": "Seriously? What's the prize?",
+   "cn": "真的假的？獎金是什麼？",
+   "hi": [
+    {
+     "t": "prize",
+     "cn": "獎金",
+     "k": "prize",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "moneyWorld"
+   },
+   "en": "The winner gets 100,000 NT dollars.",
+   "cn": "優勝者可以拿到新台幣十萬元。"
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "sopUpdate"
+   },
+   "en": "Not bad. And we're implementing the new QC system, too.",
+   "cn": "不錯喔。而且我們也在導入新的品管系統。",
+   "hi": [
+    {
+     "t": "implementing",
+     "cn": "導入",
+     "k": "implement",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "functionalTestPass"
+   },
+   "en": "Busy month. Good thing you handle quality issues like a pro.",
+   "cn": "這個月好忙。還好你處理品質問題像專家一樣熟練。",
+   "hi": [
+    {
+     "t": "like a pro",
+     "cn": "像專家一樣熟練",
+     "k": "likeAPro",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "assemblyLine"
+   },
+   "en": "Ha, thanks. Honestly, I'm in my element on the line.",
+   "cn": "哈，謝啦。說真的，我在產線上就如魚得水。",
+   "hi": [
+    {
+     "t": "in my element",
+     "cn": "如魚得水",
+     "k": "element",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "vs",
+    "a": {
+     "w": "cost of living",
+     "ipa": "/kɑːst əv ˈlɪv.ɪŋ/",
+     "cn": "生活成本",
+     "def": "How much it costs to live in a place.",
+     "art": "costOfLiving"
+    },
+    "b": {
+     "w": "daily expenses",
+     "ipa": "/ˈdeɪ.li ɪkˈspen.sɪz/",
+     "cn": "日常開銷",
+     "def": "Money you spend every day, like food and transport.",
+     "art": "leftoverBento"
+    }
+   },
+   "en": "Cost of living is the total cost of a place. Daily expenses are what you spend every day.",
+   "cn": "cost of living 是某地的整體花費；daily expenses 是每天花的錢。",
+   "hi": [
+    {
+     "t": "Cost of living",
+     "cn": "生活成本",
+     "k": "costOfLiving",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "slide",
+    "w": "implement",
+    "ipa": "/ˈɪmplɪment/",
+    "pos": "v.",
+    "art": "sopUpdate",
+    "def": "To start using a plan, rule, or system.",
+    "cn": "實施、導入。",
+    "note": "implement a plan／a system；比賽不用 implement。"
+   },
+   "en": "Implement means to start using a plan or a system. You implement a rule, not a contest.",
+   "cn": "implement 是開始執行計畫或系統。規定可以 implement，比賽不行。",
+   "hi": [
+    {
+     "t": "implement",
+     "cn": "實施",
+     "k": "implement",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "vs",
+    "a": {
+     "w": "prize",
+     "ipa": "/praɪz/",
+     "cn": "獎品、獎金",
+     "def": "Something you get when you win.",
+     "art": "trophy"
+    },
+    "b": {
+     "w": "price",
+     "ipa": "/praɪs/",
+     "cn": "價格",
+     "def": "How much money something costs.",
+     "art": "receipt"
+    }
+   },
+   "en": "A prize is what you win. A price is what you pay.",
+   "cn": "prize 是贏來的獎品；price 是要付的價格。",
+   "hi": [
+    {
+     "t": "prize",
+     "cn": "獎品",
+     "k": "prize",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "slide",
+    "w": "be in one's element",
+    "ipa": "/bi ɪn wʌnz ˈel.ə.mənt/",
+    "pos": "idiom",
+    "art": "stagePerformance",
+    "def": "To be happy and good at what you are doing.",
+    "cn": "如魚得水。",
+    "note": "只說 like a fish 不行；可以說 like a pro。"
+   },
+   "en": "When you're in your element, you feel happy and do it well. Don't just say like a fish.",
+   "cn": "in your element 是做得開心又順手。不要只說 like a fish。",
+   "hi": [
+    {
+     "t": "in your element",
+     "cn": "如魚得水",
+     "k": "element",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "implement",
+    "coreCn": "實施、導入……",
+    "art": "sopUpdate",
+    "items": [
+     {
+      "t": "~ a plan",
+      "cn": "實施計畫"
+     },
+     {
+      "t": "~ a strategy",
+      "cn": "執行策略"
+     },
+     {
+      "t": "~ a policy",
+      "cn": "推行政策"
+     },
+     {
+      "t": "~ new technology",
+      "cn": "導入新科技"
+     }
+    ]
+   },
+   "en": "Implement a plan, implement a strategy, implement a policy, implement new technology.",
+   "cn": "實施計畫、執行策略、推行政策、導入新科技。",
+   "hi": [
+    {
+     "t": "Implement a plan",
+     "cn": "實施計畫",
+     "k": "implement",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "a contest",
+    "coreCn": "比賽",
+    "art": "trophy",
+    "items": [
+     {
+      "t": "hold ~",
+      "cn": "舉辦比賽"
+     },
+     {
+      "t": "organize ~",
+      "cn": "籌辦比賽"
+     },
+     {
+      "t": "enter ~",
+      "cn": "報名參賽"
+     },
+     {
+      "t": "take part in ~",
+      "cn": "參加比賽"
+     }
+    ]
+   },
+   "en": "Hold a contest, organize a contest, enter a contest, take part in a contest.",
+   "cn": "舉辦比賽、籌辦比賽、報名參賽、參加比賽。",
+   "hi": [
+    {
+     "t": "organize a contest",
+     "cn": "籌辦比賽",
+     "k": "contest",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "daily expenses",
+    "coreCn": "日常開銷",
+    "art": "leftoverBento",
+    "items": [
+     {
+      "t": "cut down on ~",
+      "cn": "減少日常開銷"
+     },
+     {
+      "t": "reduce your ~",
+      "cn": "減少你的日常開銷"
+     },
+     {
+      "t": "write down my ~",
+      "cn": "記錄日常開銷"
+     }
+    ]
+   },
+   "en": "Cut down on your daily expenses, reduce your daily expenses, write down my daily expenses.",
+   "cn": "減少日常開銷、減少你的日常開銷、記錄我的日常開銷。",
+   "hi": [
+    {
+     "t": "Cut down on",
+     "cn": "減少",
+     "k": "cutDown",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "Although + 子句, 子句（不加 but）",
+    "art": "costOfLiving",
+    "rows": [
+     {
+      "lab": "although 後面不再加 but",
+      "blocks": [
+       {
+        "t": "Although",
+        "k": "n"
+       },
+       {
+        "t": "this neighborhood",
+        "k": "s"
+       },
+       {
+        "t": "is far from the city,",
+        "k": "o"
+       },
+       {
+        "t": "but",
+        "k": "n",
+        "x": true
+       },
+       {
+        "t": "the cost of living",
+        "k": "s"
+       },
+       {
+        "t": "is lower",
+        "k": "v"
+       }
+      ]
+     }
+    ],
+    "note": "even though 也一樣，後面的主要子句不加 but。"
+   },
+   "en": "Although this neighborhood is far from the city, the cost of living is lower.",
+   "cn": "雖然這個社區離市區很遠，但生活成本比較低。",
+   "hi": [
+    {
+     "t": "Although",
+     "cn": "雖然",
+     "k": "although",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "V-ing 當主詞 + can + V",
+    "art": "lendAHand",
+    "rows": [
+     {
+      "lab": "V-ing 開頭當主詞",
+      "blocks": [
+       {
+        "t": "Maintaining good relationships",
+        "k": "s"
+       },
+       {
+        "t": "can prevent",
+        "k": "v"
+       },
+       {
+        "t": "a lot",
+        "k": "o"
+       },
+       {
+        "t": "of",
+        "k": "n",
+        "add": true
+       },
+       {
+        "t": "problems",
+        "k": "o"
+       }
+      ]
+     }
+    ],
+    "note": "a lot of + 名詞，of 不能省。"
+   },
+   "en": "Maintaining good relationships with my neighbors can prevent a lot of problems.",
+   "cn": "和鄰居維持良好的關係可以避免很多問題。",
+   "hi": [
+    {
+     "t": "Maintaining good relationships",
+     "cn": "維持良好關係",
+     "k": "relationship",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "help + 人 + 原形動詞",
+    "art": "peacefulHouse",
+    "rows": [
+     {
+      "lab": "help 後面接人＋原形動詞",
+      "blocks": [
+       {
+        "t": "Living in the countryside",
+        "k": "s"
+       },
+       {
+        "t": "can help",
+        "k": "v"
+       },
+       {
+        "t": "you",
+        "k": "o"
+       },
+       {
+        "t": "reduce",
+        "k": "v"
+       },
+       {
+        "t": "your daily expenses",
+        "k": "o"
+       }
+      ]
+     }
+    ],
+    "note": "V-ing 片語也可以當主詞。"
+   },
+   "en": "Living in the countryside can help you reduce your daily expenses.",
+   "cn": "住在鄉下可以幫助你減少日常開銷。",
+   "hi": [
+    {
+     "t": "help you reduce",
+     "cn": "幫你減少",
+     "k": "helpV",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 5,
+   "sp": "N",
+   "vis": {
+    "type": "fix",
+    "n": 3,
+    "wrong": "Our company is implementing a new AI cntest can help us work more efficiently.",
+    "bad": [
+     "implementing",
+     "cntest can help"
+    ],
+    "fix": "Our company is organizing a new AI contest to help us work more efficiently.",
+    "good": [
+     "organizing",
+     "contest to help"
+    ],
+    "why": "We organize or hold a contest. Use to help to show the purpose.",
+    "whyCn": "比賽用 organize／hold；用 to help 表示目的。"
+   },
+   "en": "Our company is organizing a new AI contest to help us work more efficiently.",
+   "cn": "我們公司正在舉辦一場新的 AI 比賽，幫助我們更有效率地工作。",
+   "hi": [
+    {
+     "t": "organizing a new AI contest",
+     "cn": "舉辦新的 AI 比賽",
+     "k": "contest",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 5,
+   "sp": "N",
+   "vis": {
+    "type": "fix",
+    "n": 4,
+    "wrong": "Tom has extensive experience in the fitness equipment industry so he can handle most quality issues like a fish.",
+    "bad": [
+     "industry so",
+     "like a fish"
+    ],
+    "fix": "Tom has extensive experience in the fitness equipment industry, so he can handle most quality issues like a pro.",
+    "good": [
+     "industry, so",
+     "like a pro"
+    ],
+    "why": "Like a fish is not enough. Say like a pro, or he is in his element.",
+    "whyCn": "只說 like a fish 不行；用 like a pro 或 be in his element。"
+   },
+   "en": "Tom has extensive experience in the fitness equipment industry, so he can handle most quality issues like a pro.",
+   "cn": "Tom 在健身器材產業經驗豐富，所以大部分的品質問題他都能熟練地處理。",
+   "hi": [
+    {
+     "t": "like a pro",
+     "cn": "像專家一樣熟練",
+     "k": "likeAPro",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "The ___ of living in Tokyo is high.",
+    "a": "cost",
+    "n": 1
+   },
+   "en": "The ___ of living in Tokyo is high.",
+   "cn": "填空：東京的生活成本很高。",
+   "say": "The, blank, of living in Tokyo is high.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "The ___ of living in Tokyo is high.",
+    "a": "cost",
+    "n": 1,
+    "show": true
+   },
+   "en": "The cost of living in Tokyo is high.",
+   "cn": "東京的生活成本很高。",
+   "hi": [
+    {
+     "t": "cost of living",
+     "cn": "生活成本",
+     "k": "costOfLiving",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "He works two jobs to make ends ___.",
+    "a": "meet",
+    "n": 2
+   },
+   "en": "He works two jobs to make ends ___.",
+   "cn": "填空：他兼兩份工作才能收支打平。",
+   "say": "He works two jobs to make ends, blank.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "He works two jobs to make ends ___.",
+    "a": "meet",
+    "n": 2,
+    "show": true
+   },
+   "en": "He works two jobs to make ends meet.",
+   "cn": "他兼兩份工作才能收支打平。",
+   "hi": [
+    {
+     "t": "make ends meet",
+     "cn": "收支平衡",
+     "k": "endsMeet",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "Put her on a stage and she is in her ___.",
+    "a": "element",
+    "n": 3
+   },
+   "en": "Put her on a stage and she is in her ___.",
+   "cn": "填空：讓她上台，她就如魚得水。",
+   "say": "Put her on a stage and she is in her, blank.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "Put her on a stage and she is in her ___.",
+    "a": "element",
+    "n": 3,
+    "show": true
+   },
+   "en": "Put her on a stage and she is in her element.",
+   "cn": "讓她上台，她就如魚得水。",
+   "hi": [
+    {
+     "t": "in her element",
+     "cn": "如魚得水",
+     "k": "element",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "end"
+   },
+   "en": "Great job! Tap any line to hear it again, or turn on shadowing to practice speaking.",
+   "cn": "做得好！點任何一句可以再聽一次，或打開跟讀模式練習開口說。"
+  }
+ ]
+};

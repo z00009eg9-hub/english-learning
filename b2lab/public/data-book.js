@@ -38906,7 +38906,7 @@ window.BOOK = {
       },
       {
         "w": "neighbourhood",
-        "ipa": "/ˈneɪ.bɚ.hʊd/",
+        "ipa": "/ˈneɪbɚˌhʊd/",
         "pos": "n.",
         "cn": "社區、街坊(美式拼法 neighborhood)",
         "ex": "It is a safe and quiet neighbourhood.",
@@ -39562,6 +39562,591 @@ window.BOOK = {
         "qCn": "除了做準備，工廠還做了什麼？",
         "a": "We held a birthday party.",
         "aCn": "我們辦了一場生日派對。"
+      }
+    ]
+  },
+  /* ---- bk20261208 Cost of Living, Implement & In One's Element ---- */
+  {
+    "id": "bk20261208",
+    "video": true,
+    "icon": "🏠",
+    "date": "2026-12-08",
+    "doc": "https://docs.google.com/document/d/1FjOUhw3Z70_1hEnH53gGYPtxojZABq87q96rS6TFZ2A/edit",
+    "title": "Cost of Living, Implement & In One's Element",
+    "titleCn": "生活成本、鄰居關係與如魚得水",
+    "topics": "作業複習(cost of living／good relationships／organize a contest／like a pro／子句, and + 子句)・單字(生活與花費／工作與品質)・片語與搭配詞・implement 的搭配・contest 的搭配・contest／competition／race・participate in・金額寫法・although／even though・課堂句子與中翻英・口說問答",
+    "iconSvg": "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"48\" cy=\"48\" r=\"45\" fill=\"#fff\" stroke=\"#f0c9a0\" stroke-width=\"3\"/><path d=\"M14 48L36 28L58 48\" fill=\"#e8813a\" stroke=\"#2b2118\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><rect x=\"20\" y=\"46\" width=\"32\" height=\"26\" fill=\"#fdf6ec\" stroke=\"#2b2118\" stroke-width=\"3.5\"/><rect x=\"31\" y=\"56\" width=\"10\" height=\"16\" fill=\"#f7e3c9\" stroke=\"#2b2118\" stroke-width=\"3\"/><ellipse cx=\"68\" cy=\"70\" rx=\"13\" ry=\"5\" fill=\"#f7e3c9\" stroke=\"#2b2118\" stroke-width=\"3\"/><path d=\"M55 70v-7M81 70v-7\" stroke=\"#2b2118\" stroke-width=\"3\"/><ellipse cx=\"68\" cy=\"63\" rx=\"13\" ry=\"5\" fill=\"#f7e3c9\" stroke=\"#2b2118\" stroke-width=\"3\"/><path d=\"M55 63v-7M81 63v-7\" stroke=\"#2b2118\" stroke-width=\"3\"/><ellipse cx=\"68\" cy=\"56\" rx=\"13\" ry=\"5\" fill=\"#e8813a\" stroke=\"#2b2118\" stroke-width=\"3\"/><path d=\"M72 26v18M66 38l6 6l6-6\" fill=\"none\" stroke=\"#d9534f\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(180 72 35)\"/></svg>",
+    "hwTitle": "I. ★ 12/08 作業複習 Homework Review",
+    "hw": [
+      {
+        "n": 1,
+        "wrong": "Although this neighborhood is far from city, the daliy expenses are lower.",
+        "fix": "Although this neighborhood is far from the city, the cost of living is lower.",
+        "cn": "雖然這個社區離市區很遠，但生活成本比較低。",
+        "pat": "Although + 子句, 子句 ／ be far from the city ／ the cost of living",
+        "note": "地點的整體花費用 cost of living，不是 daily expenses。far from the city 要加 the。"
+      },
+      {
+        "n": 2,
+        "wrong": "Maintaining a good relationship with my neighors can prevent a lot problems.",
+        "fix": "Maintaining good relationships with my neighbors can prevent a lot of problems.",
+        "cn": "和鄰居維持良好的關係可以避免很多問題。",
+        "pat": "V-ing 當主詞 + can + V ／ a lot of + 名詞",
+        "note": "鄰居不只一位：good relationships。a lot of + 名詞，of 不能省。"
+      },
+      {
+        "n": 3,
+        "wrong": "Our company is implementing a new AI cntest can help us work more efficiently and the prize is NT100,000.",
+        "fix": "Our company is organizing a new AI contest to help us work more efficiently. The winner will receive NT$100,000.",
+        "cn": "我們公司正在舉辦一場新的 AI 比賽，幫助我們更有效率地工作。優勝者可以拿到新台幣十萬元。",
+        "pat": "organize a contest ／ to + V（目的） ／ help + 人 + V",
+        "note": "contest 搭配 organize／hold，不用 implement。用 to help 接兩個動作；prize 是獎金（price 是價格）。"
+      },
+      {
+        "n": 4,
+        "wrong": "Tom has extensive experience in the fitness equipment industry so he can handle most quality issues like a fish.",
+        "fix": "Tom has extensive experience in the fitness equipment industry, so he can handle most quality issues like a pro.",
+        "cn": "Tom 在健身器材產業經驗豐富，所以大部分的品質問題他都能熟練地處理。",
+        "pat": "have experience in + 領域 ／ , so + 子句 ／ like a pro",
+        "note": "如魚得水完整說法是 feel like a fish in water，只說 like a fish 不行。更自然：like a pro 或 be in his element。"
+      },
+      {
+        "n": 5,
+        "wrong": "We tested three motors, one motor vibration was above the acceptable limit. Our design manger is analysising this problem now.",
+        "fix": "We tested three motors, and the vibration level of one motor was above the acceptable limit. Our design manager is analyzing the problem now.",
+        "cn": "我們測試了三顆馬達，其中一顆的震動值超過允收上限。我們的設計經理正在分析這個問題。",
+        "pat": "子句, and + 子句 ／ the vibration level of + 物 ／ be + V-ing",
+        "note": "兩個完整句用 and 連接，不能只用逗號。拼字：manager、analyzing。"
+      }
+    ],
+    "vocabTitle": "II-A. 生活與花費 Life & Money",
+    "vocab": [
+      {
+        "w": "expense",
+        "ipa": "/ɪkˈspens/",
+        "pos": "n.",
+        "cn": "開銷、費用",
+        "ex": "Rent is my biggest expense.",
+        "exCn": "房租是我最大的開銷。"
+      },
+      {
+        "w": "utilities",
+        "ipa": "/juːˈtɪl.ə.tiz/",
+        "pos": "n.",
+        "cn": "公用事業費用（水電瓦斯等）",
+        "ex": "The rent doesn't include utilities.",
+        "exCn": "房租不含水電瓦斯。"
+      },
+      {
+        "w": "salary",
+        "ipa": "/ˈsæləri/",
+        "pos": "n.",
+        "cn": "薪水",
+        "ex": "She got a higher salary this year.",
+        "exCn": "她今年加薪了。"
+      },
+      {
+        "w": "single",
+        "ipa": "/ˈsɪŋ.ɡəl/",
+        "pos": "adj.",
+        "cn": "單身的",
+        "ex": "My brother is still single.",
+        "exCn": "我哥哥還是單身。"
+      },
+      {
+        "w": "comfortably",
+        "ipa": "/ˈkʌmf.tɚ.bli/",
+        "pos": "adv.",
+        "cn": "舒適地、寬裕地",
+        "ex": "We can all sit comfortably in this car.",
+        "exCn": "這台車我們全部都能坐得很舒服。"
+      },
+      {
+        "w": "affordable",
+        "ipa": "/əˈfɔːrdəbl/",
+        "pos": "adj.",
+        "cn": "負擔得起的",
+        "ex": "We found an affordable hotel near the station.",
+        "exCn": "我們在車站附近找到一間平價飯店。"
+      },
+      {
+        "w": "reduce",
+        "ipa": "/rɪˈduːs/",
+        "pos": "v.",
+        "cn": "減少",
+        "ex": "We need to reduce waste in the office.",
+        "exCn": "我們需要減少辦公室的浪費。"
+      },
+      {
+        "w": "increase",
+        "ipa": "/ɪnˈkriːs/",
+        "pos": "v.",
+        "cn": "增加",
+        "ex": "Orders increased last month.",
+        "exCn": "上個月訂單增加了。"
+      },
+      {
+        "w": "neighborhood",
+        "ipa": "/ˈneɪbɚˌhʊd/",
+        "pos": "n.",
+        "cn": "社區、街坊",
+        "ex": "There is a new bakery in our neighborhood.",
+        "exCn": "我們社區開了一家新麵包店。"
+      }
+    ],
+    "vocab2Title": "II-B. 工作與品質 Work & Quality",
+    "vocab2": [
+      {
+        "w": "maintain",
+        "ipa": "/meɪnˈteɪn/",
+        "pos": "v.",
+        "cn": "維持、保養",
+        "ex": "It's important to maintain the machines.",
+        "exCn": "保養機器很重要。"
+      },
+      {
+        "w": "prevent",
+        "ipa": "/prɪˈvent/",
+        "pos": "v.",
+        "cn": "防止、避免",
+        "ex": "A checklist can prevent mistakes.",
+        "exCn": "檢查表可以避免出錯。"
+      },
+      {
+        "w": "implement",
+        "ipa": "/ˈɪmplɪment/",
+        "pos": "v.",
+        "cn": "實施、導入",
+        "ex": "The school will implement a new rule.",
+        "exCn": "學校將實施一項新規定。"
+      },
+      {
+        "w": "contest",
+        "ipa": "/ˈkɑːn.test/",
+        "pos": "n.",
+        "cn": "比賽、競賽",
+        "ex": "He won first place in the photo contest.",
+        "exCn": "他在攝影比賽得了第一名。"
+      },
+      {
+        "w": "efficiently",
+        "ipa": "/ɪˈfɪʃəntli/",
+        "pos": "adv.",
+        "cn": "有效率地",
+        "ex": "This tool helps me work efficiently.",
+        "exCn": "這個工具讓我工作很有效率。"
+      },
+      {
+        "w": "extensive",
+        "ipa": "/ɪkˈsten.sɪv/",
+        "pos": "adj.",
+        "cn": "豐富的、廣泛的",
+        "ex": "She has extensive knowledge of plants.",
+        "exCn": "她對植物的知識很淵博。",
+        "star": true
+      },
+      {
+        "w": "handle",
+        "ipa": "/ˈhændl/",
+        "pos": "v.",
+        "cn": "處理",
+        "ex": "Can you handle this customer?",
+        "exCn": "你可以處理這位客人嗎？"
+      },
+      {
+        "w": "vibration",
+        "ipa": "/vaɪˈbreɪ.ʃən/",
+        "pos": "n.",
+        "cn": "震動",
+        "ex": "I can feel the vibration of the floor.",
+        "exCn": "我感覺得到地板在震動。"
+      },
+      {
+        "w": "acceptable",
+        "ipa": "/əkˈsep.tə.bəl/",
+        "pos": "adj.",
+        "cn": "可接受的、允收的",
+        "ex": "The noise level is acceptable.",
+        "exCn": "噪音值在可接受範圍。"
+      },
+      {
+        "w": "analyze",
+        "ipa": "/ˈæn.ə.laɪz/",
+        "pos": "v.",
+        "cn": "分析",
+        "ex": "We will analyze the data tomorrow.",
+        "exCn": "我們明天會分析資料。"
+      },
+      {
+        "w": "element",
+        "ipa": "/ˈel.ə.mənt/",
+        "pos": "n.",
+        "cn": "要素；in one's element 如魚得水",
+        "ex": "Trust is a key element of teamwork.",
+        "exCn": "信任是團隊合作的重要元素。"
+      },
+      {
+        "w": "competition",
+        "ipa": "/ˌkɑːmpəˈtɪʃən/",
+        "pos": "n.",
+        "cn": "比賽（範圍較廣、可分多階段）",
+        "ex": "The swimming competition lasts three days.",
+        "exCn": "游泳賽事為期三天。"
+      },
+      {
+        "w": "race",
+        "ipa": "/reɪs/",
+        "pos": "n.",
+        "cn": "競速比賽",
+        "ex": "He came second in the race.",
+        "exCn": "他賽跑得第二名。"
+      },
+      {
+        "w": "prize",
+        "ipa": "/praɪz/",
+        "pos": "n.",
+        "cn": "獎品、獎金",
+        "ex": "First prize is a new bike.",
+        "exCn": "頭獎是一台新腳踏車。"
+      },
+      {
+        "w": "price",
+        "ipa": "/praɪs/",
+        "pos": "n.",
+        "cn": "價格",
+        "ex": "The price of eggs went up.",
+        "exCn": "雞蛋價格漲了。"
+      },
+      {
+        "w": "strategy",
+        "ipa": "/ˈstrætədʒi/",
+        "pos": "n.",
+        "cn": "策略",
+        "ex": "We need a better sales strategy.",
+        "exCn": "我們需要更好的銷售策略。"
+      },
+      {
+        "w": "technology",
+        "ipa": "/tekˈnɑː.lə.dʒi/",
+        "pos": "n.",
+        "cn": "科技、技術",
+        "ex": "New technology saves time.",
+        "exCn": "新科技省時間。"
+      }
+    ],
+    "phrasesTitle": "III. 片語與搭配詞 Phrases & Collocations",
+    "phrasesCard": true,
+    "phrases": [
+      {
+        "p": "cost of living",
+        "cn": "生活成本（某地的整體花費：房租、飲食、交通、水電）",
+        "ex": "The cost of living in Tokyo is high.",
+        "exCn": "東京的生活成本很高。",
+        "ex2": "Many young people worry about the rising cost of living.",
+        "ex2Cn": "很多年輕人擔心生活成本上漲。"
+      },
+      {
+        "p": "daily expenses",
+        "cn": "日常開銷（吃飯、交通、咖啡等每天的花費）",
+        "ex": "I write down my daily expenses in an app.",
+        "exCn": "我用 App 記錄日常開銷。",
+        "ex2": "Bringing lunch can cut your daily expenses.",
+        "ex2Cn": "帶便當可以減少日常開銷。"
+      },
+      {
+        "p": "make ends meet",
+        "cn": "收支平衡、勉強過得去",
+        "ex": "He works two jobs to make ends meet.",
+        "exCn": "他兼兩份工作才能收支打平。",
+        "ex2": "It's hard to make ends meet with such high rent.",
+        "ex2Cn": "房租這麼高，很難收支平衡。"
+      },
+      {
+        "p": "support a family",
+        "cn": "養家",
+        "ex": "He needs a stable job to support a family.",
+        "exCn": "他需要一份穩定的工作來養家。",
+        "ex2": "She supports her family by running a small shop.",
+        "ex2Cn": "她靠經營一家小店養家。"
+      },
+      {
+        "p": "monthly salary",
+        "cn": "月薪",
+        "ex": "My monthly salary is paid on the fifth.",
+        "exCn": "我的月薪每月五號入帳。",
+        "ex2": "They offered a higher monthly salary.",
+        "ex2Cn": "他們開出更高的月薪。"
+      },
+      {
+        "p": "live comfortably",
+        "cn": "過得舒適、寬裕",
+        "ex": "They saved enough to live comfortably after retiring.",
+        "exCn": "他們存夠了錢，退休後可以過得很舒適。",
+        "ex2": "You don't need to be rich to live comfortably.",
+        "ex2Cn": "不用很有錢也能過得舒適。"
+      },
+      {
+        "p": "maintain a good relationship with",
+        "cn": "與……維持良好關係",
+        "ex": "We try to maintain a good relationship with our suppliers.",
+        "exCn": "我們盡量和供應商維持良好關係。",
+        "ex2": "She still maintains a good relationship with her old boss.",
+        "ex2Cn": "她和前主管仍保持良好關係。"
+      },
+      {
+        "p": "like a pro",
+        "cn": "像專家一樣、非常熟練（口語）",
+        "ex": "You parked that big truck like a pro.",
+        "exCn": "你停那台大卡車停得好熟練。",
+        "ex2": "After two weeks, he was using the software like a pro.",
+        "ex2Cn": "兩週後他用那套軟體就很上手了。"
+      },
+      {
+        "p": "be in one's element",
+        "cn": "如魚得水、在擅長的領域發揮所長",
+        "ex": "Put her on a stage and she is in her element.",
+        "exCn": "讓她上台，她就如魚得水。",
+        "ex2": "Dad is in his element in the garden.",
+        "ex2Cn": "爸爸一到花園就如魚得水。"
+      },
+      {
+        "p": "cut down on",
+        "cn": "減少（花費、用量）",
+        "ex": "Living in the countryside can help you cut down on your daily expenses.",
+        "exCn": "住鄉下可以幫你減少日常開銷。",
+        "ex2": "I'm trying to cut down on coffee.",
+        "ex2Cn": "我在試著少喝咖啡。"
+      },
+      {
+        "p": "catch fire／put out the fire",
+        "cn": "起火／滅火",
+        "ex": "The old car suddenly caught fire.",
+        "exCn": "那台舊車突然起火。",
+        "ex2": "Firefighters put out the fire quickly.",
+        "ex2Cn": "消防員很快把火撲滅。"
+      },
+      {
+        "p": "feel like a fish in water",
+        "cn": "如魚得水（沒有上下文時可能不清楚）",
+        "ex": "In the lab, she feels like a fish in water.",
+        "exCn": "在實驗室裡她如魚得水。",
+        "ex2": "After a month, I felt like a fish in water at the new job.",
+        "ex2Cn": "一個月後，我在新工作就如魚得水了。"
+      }
+    ],
+    "grammarTitle": "IV. 搭配詞與用法 Collocations & Usage",
+    "grammar": [
+      {
+        "k": "IV-A",
+        "title": "implement 的搭配",
+        "patLabel": "implement + a plan／a strategy／a rule／a policy／a new system／changes／new technology／a solution",
+        "pts": [],
+        "exs": [
+          {
+            "tag": "implement a plan 實施計畫",
+            "en": "We will implement the plan next month.",
+            "cn": "我們下個月執行這個計畫。"
+          },
+          {
+            "tag": "implement a strategy 執行策略",
+            "en": "The team implemented a sales strategy.",
+            "cn": "團隊執行了一套銷售策略。"
+          },
+          {
+            "tag": "implement a rule 實施規定",
+            "en": "The gym implemented a new rule.",
+            "cn": "健身房實施了新規定。"
+          },
+          {
+            "tag": "implement a policy 推行政策",
+            "en": "The company implemented a no-smoking policy.",
+            "cn": "公司推行禁菸政策。"
+          },
+          {
+            "tag": "implement a new system 導入新系統",
+            "en": "They implemented a new attendance system.",
+            "cn": "他們導入了新的出勤系統。"
+          },
+          {
+            "tag": "implement changes 實施變革",
+            "en": "It takes time to implement changes.",
+            "cn": "實施變革需要時間。"
+          },
+          {
+            "tag": "implement new technology 導入新科技",
+            "en": "The factory is implementing new technology.",
+            "cn": "工廠正在導入新科技。"
+          },
+          {
+            "tag": "implement a solution 採取解決方案",
+            "en": "We need to implement a solution quickly.",
+            "cn": "我們需要盡快採取解決方案。"
+          }
+        ]
+      },
+      {
+        "k": "IV-B",
+        "title": "contest 的搭配",
+        "patLabel": "hold／organize／host a contest ／ enter／join／participate in／take part in a contest",
+        "pts": [],
+        "exs": [
+          {
+            "tag": "hold a contest 舉辦比賽",
+            "en": "The city holds a cooking contest every year.",
+            "cn": "市政府每年舉辦料理比賽。"
+          },
+          {
+            "tag": "organize a contest 籌辦比賽",
+            "en": "Our club organized a drawing contest.",
+            "cn": "我們社團籌辦了繪畫比賽。"
+          },
+          {
+            "tag": "host a contest 主辦比賽",
+            "en": "The school will host a speech contest.",
+            "cn": "學校將主辦演講比賽。"
+          },
+          {
+            "tag": "enter a contest 報名參賽",
+            "en": "I entered a writing contest online.",
+            "cn": "我在網路上報名了寫作比賽。"
+          },
+          {
+            "tag": "join a contest 參加比賽",
+            "en": "Do you want to join the contest with me?",
+            "cn": "你要跟我一起參加比賽嗎？"
+          },
+          {
+            "tag": "participate in a contest 參與比賽（較正式）",
+            "en": "Fifty people participated in the contest.",
+            "cn": "有五十人參與比賽。"
+          },
+          {
+            "tag": "take part in a contest 參加比賽",
+            "en": "She took part in a singing contest.",
+            "cn": "她參加了歌唱比賽。"
+          }
+        ]
+      },
+      {
+        "k": "IV-C",
+        "title": "用法重點 Usage Notes",
+        "pts": [
+          "contest／competition／race：contest：常有獎品的單場活動；competition：範圍較廣；race：比速度。AI 比賽用 AI contest。",
+          "participate in：一定要有 in；hold／organize／host 是主辦方，enter／join／take part in 是參賽者。",
+          "金額寫法：口語數字在前：100,000 NT dollars；書面可寫 NT$100,000。",
+          "daily expenses 的範圍：吃飯、咖啡、交通等每天花的錢；電費等帳單定期繳，算在 cost of living。",
+          "although／even though：後面的主要子句不可再加 but。"
+        ],
+        "exs": [
+          {
+            "tag": "成本上漲",
+            "en": "Prices are increasing, so the cost of living is increasing.",
+            "cn": "物價在漲，所以生活成本在增加。"
+          }
+        ]
+      }
+    ],
+    "extraTitle": "V. 課堂句子與中翻英 Class Sentences",
+    "extra": [
+      {
+        "title": "V. 課堂句子與中翻英 Class Sentences",
+        "exs": [
+          {
+            "tag": "1",
+            "en": "My daily expenses are quite low because I cook at home.",
+            "cn": "我的日常開銷很低，因為我都在家煮飯。（重點：quite = 相當）"
+          },
+          {
+            "tag": "2",
+            "en": "Living in the countryside can help you reduce your daily expenses.",
+            "cn": "住在鄉下可以幫助你減少日常開銷。（重點：help + 人 + 原形動詞）"
+          },
+          {
+            "tag": "3",
+            "en": "My daily expenses have increased because food prices are going up.",
+            "cn": "因為食物價格上漲，我的日常開銷增加了。（重點：現在完成式表示到現在的變化）"
+          },
+          {
+            "tag": "4",
+            "en": "She cooks like a pro, even though she's never worked in a restaurant.",
+            "cn": "雖然她從未在餐廳工作過，但她做菜像專業廚師一樣。（重點：even though = 雖然，後面接子句）"
+          },
+          {
+            "tag": "5",
+            "en": "Our company is implementing a new quality control system.",
+            "cn": "我們公司正在導入新的品質管制系統。（重點：現在進行式 + implement a system）"
+          },
+          {
+            "tag": "6",
+            "en": "He speaks English like a pro.",
+            "cn": "他講英文講得非常流利、專業。（重點：動詞 + like a pro）"
+          },
+          {
+            "tag": "7",
+            "en": "My friend fixed my computer like a pro.",
+            "cn": "我的朋友非常熟練地修好了我的電腦。（重點：過去式 fixed）"
+          }
+        ]
+      },
+      {
+        "title": "老師說明 Teacher’s Notes",
+        "exs": [
+          {
+            "tag": "like a pro",
+            "en": "like a pro",
+            "cn": "口語說法，形容做某件事很熟練、很有自信，像專業人士一樣。"
+          },
+          {
+            "tag": "in one's element",
+            "en": "I'm in my element when I'm teaching.",
+            "cn": "教學時我如魚得水。想描述某人面對品質問題既有經驗又自在，最適合的說法是 be in his element。"
+          }
+        ]
+      }
+    ],
+    "discussionTitle": "VI. 口說問答 Speaking Questions",
+    "discussion": [
+      {
+        "q": "Do you think the cost of living in Taiwan is high?",
+        "qCn": "你覺得台灣的生活成本高嗎？",
+        "a": "Yes, I think it is high because daily expenses are going up.",
+        "aCn": "我覺得很高，因為日常開銷一直增加。"
+      },
+      {
+        "q": "What are your biggest daily expenses?",
+        "qCn": "你最大的日常開銷是什麼？",
+        "a": "My biggest daily expenses are food and drinks.",
+        "aCn": "我最大的日常開銷是吃的和喝的。"
+      },
+      {
+        "q": "How do you manage to keep your daily expenses low?",
+        "qCn": "你怎麼讓日常開銷維持很低？",
+        "a": "I cook at home and bring my own lunch to work.",
+        "aCn": "我在家煮飯、帶便當上班。"
+      },
+      {
+        "q": "Can a single person live comfortably on a monthly salary of NT$40,000 in Taiwan?",
+        "qCn": "在台灣，單身的人月薪四萬能過得舒適嗎？",
+        "a": "If they're single and don't have children, they can definitely live comfortably on a monthly salary of NT$40,000. They can make ends meet because they don't have a family to support.",
+        "aCn": "單身又沒小孩的話，月薪四萬絕對可以過得舒適；不用養家，收支能打平。"
+      },
+      {
+        "q": "Which city in Taiwan has a more affordable cost of living?",
+        "qCn": "台灣哪個城市的生活成本比較好負擔？",
+        "a": "Taichung has a more affordable cost of living because it isn't as expensive as the center of a major city.",
+        "aCn": "台中的生活成本較好負擔，因為不像大都會市中心那麼貴。"
+      },
+      {
+        "q": "Do you have a good relationship with your neighbors?",
+        "qCn": "你和鄰居關係好嗎？",
+        "a": "Not really. I don't have a close relationship with them because I don't talk to them often.",
+        "aCn": "其實沒有。我不常跟他們聊天，所以不算熟。"
+      },
+      {
+        "q": "Why is it important to maintain good relationships with people in your neighborhood?",
+        "qCn": "為什麼和社區裡的人維持良好關係很重要？",
+        "a": "Sometimes we need our neighbors' help. If I'm not at home and my house catches fire, they can help put out the fire or call for help.",
+        "aCn": "有時需要鄰居幫忙。如果我不在家時房子起火，他們可以幫忙滅火或求救。"
       }
     ]
   }

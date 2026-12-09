@@ -7,9 +7,20 @@
 // VOCABULARY DATA  ← 由 /sync-notes 指令自動維護
 // ═══════════════════════════════════════════════
 // 已處理的課程筆記日期（跨批次累計，避免重複處理）
-// ===SYNC:PROCESSED_LESSONS=== 20250709, 20250717, 20250722, 20250724, 20250729, 20250805, 20250807, 20251016, 20251202, 20251209, 20251216, 20251218, 20251226, 20260106, 20260108, 20260113, 20260120, 20260122, 20260127, 20260129, 20260203, 20260210, 20260212, 20260224, 20260226, 20260305, 20260310, 20260312, 20260317, 20260319, 20260324, 20260326, 20260331, 20260402, 20260407, 20260409, 20260421, 20260423, 20260507, 20260512, 20260514, 20260519, 20260521, 20260526, 20260528, 20260602, 20260604, 20260609, 20260611, 20260618, 20260624, 20260625, 20260701, 20260708, 20260709, 20260716, 20260721, 20260731, 20260804, 20260811, 20260813, 20260818, 20260821, 20260825, 20260827, 20260903, 20260910, 20260915, 20260917, 20260922, 20261001, 20261006, 20261008, 20261013, 20261015, 20261021, 20261023, 20261027, 20261029, 20261103, 20261105, 20261110, 20261112, 20261119, 20261120, 20261124, 20261126, 20261202
+// ===SYNC:PROCESSED_LESSONS=== 20250709, 20250717, 20250722, 20250724, 20250729, 20250805, 20250807, 20251016, 20251202, 20251209, 20251216, 20251218, 20251226, 20260106, 20260108, 20260113, 20260120, 20260122, 20260127, 20260129, 20260203, 20260210, 20260212, 20260224, 20260226, 20260305, 20260310, 20260312, 20260317, 20260319, 20260324, 20260326, 20260331, 20260402, 20260407, 20260409, 20260421, 20260423, 20260507, 20260512, 20260514, 20260519, 20260521, 20260526, 20260528, 20260602, 20260604, 20260609, 20260611, 20260618, 20260624, 20260625, 20260701, 20260708, 20260709, 20260716, 20260721, 20260731, 20260804, 20260811, 20260813, 20260818, 20260821, 20260825, 20260827, 20260903, 20260910, 20260915, 20260917, 20260922, 20261001, 20261006, 20261008, 20261013, 20261015, 20261021, 20261023, 20261027, 20261029, 20261103, 20261105, 20261110, 20261112, 20261119, 20261120, 20261124, 20261126, 20261202, 20261208
 const vocab = [
-// ===SYNC:VOCAB_START=== sync_date:2026-12-04 count:942
+// ===SYNC:VOCAB_START=== sync_date:2026-12-09 count:952
+  // --- 20261208 生活成本、鄰居關係與如魚得水 ---
+  {w:"utilities",ipa:"/juːˈtɪl.ə.tiz/",pos:"n.",cn:"公用事業費用（水電瓦斯等）",def:"Bills for water, electricity, and gas.",exEn:"The rent doesn't include utilities.",exCn:"房租不含水電瓦斯。",cat:"daily"},
+  {w:"salary",ipa:"/ˈsæləri/",pos:"n.",cn:"薪水",def:"Money you get from your job every month.",exEn:"She got a higher salary this year.",exCn:"她今年加薪了。",cat:"workplace"},
+  {w:"contest",ipa:"/ˈkɑːn.test/",pos:"n.",cn:"比賽、競賽",def:"An event where people try to win a prize.",exEn:"He won first place in the photo contest.",exCn:"他在攝影比賽得了第一名。",cat:"daily"},
+  {w:"prize",ipa:"/praɪz/",pos:"n.",cn:"獎品、獎金",def:"Something you get when you win.",exEn:"First prize is a new bike.",exCn:"頭獎是一台新腳踏車。",cat:"daily"},
+  {w:"race",ipa:"/reɪs/",pos:"n.",cn:"競速比賽",def:"A contest to see who is the fastest.",exEn:"He came second in the race.",exCn:"他賽跑得第二名。",cat:"daily"},
+  {w:"handle",ipa:"/ˈhændl/",pos:"v.",cn:"處理",def:"To deal with a person or a problem.",exEn:"Can you handle this customer?",exCn:"你可以處理這位客人嗎？",cat:"workplace"},
+  {w:"acceptable",ipa:"/əkˈsep.tə.bəl/",pos:"adj.",cn:"可接受的、允收的",def:"Good enough to be allowed.",exEn:"The noise level is acceptable.",exCn:"噪音值在可接受範圍。",cat:"workplace"},
+  {w:"analyze",ipa:"/ˈæn.ə.laɪz/",pos:"v.",cn:"分析",def:"To study something carefully to understand it.",exEn:"We will analyze the data tomorrow.",exCn:"我們明天會分析資料。",cat:"workplace"},
+  {w:"element",ipa:"/ˈel.ə.mənt/",pos:"n.",cn:"要素；in one's element 如魚得水",def:"An important part of something.",exEn:"Trust is a key element of teamwork.",exCn:"信任是團隊合作的重要元素。",cat:"workplace"},
+  {w:"strategy",ipa:"/ˈstrætədʒi/",pos:"n.",cn:"策略",def:"A plan to reach a goal.",exEn:"We need a better sales strategy.",exCn:"我們需要更好的銷售策略。",cat:"workplace"},
   // --- 20261202 企業訪廠、風景描寫與鄰居噪音 ---
   {w:"picturesque",ipa:"/ˌpɪk.tʃəˈresk/",pos:"adj.",cn:"風景如畫的",def:"Very pretty, like a painting.",exEn:"We stayed in a picturesque fishing village.",exCn:"我們住在一個風景如畫的漁村。",cat:"daily"},
   {w:"landscape",ipa:"/ˈlænd.skeɪp/",pos:"n.",cn:"風景、景觀",def:"Everything you can see in an area of land.",exEn:"The landscape changes a lot in autumn.",exCn:"秋天的風景變化很大。",cat:"daily"},
@@ -455,7 +466,7 @@ const vocab = [
   {w:"fall off",ipa:"/fɑːl ɑːf/",pos:"phr. v.",cn:"掉落、脫落",def:"to drop down from something.",exEn:"The picture fell off the wall.",exCn:"圖畫從牆上掉下來。",cat:"daily"},
   // --- 20260806 成功之鑰與Effectively vs Efficiently ---
   {w:"effectively",ipa:"/ɪˈfek.tɪv.li/",pos:"adv.",cn:"有效地（達到正確目標）",def:"achieving the right result or goal.",exEn:"She communicates effectively with her team.",exCn:"她和團隊溝通很有效。",cat:"workplace"},
-  {w:"efficiently",ipa:"/ɪˈfɪʃ.ənt.li/",pos:"adv.",cn:"有效率地（省時省力）",def:"doing something with less time, energy, or resources.",exEn:"He manages his time efficiently.",exCn:"他有效率地管理時間。",cat:"workplace"},
+  {w:"efficiently",ipa:"/ɪˈfɪʃəntli/",pos:"adv.",cn:"有效率地（省時省力）",def:"doing something with less time, energy, or resources.",exEn:"He manages his time efficiently.",exCn:"他有效率地管理時間。",cat:"workplace"},
   {w:"miscommunication",ipa:"/ˌmɪs.kə.mjuː.nɪˈkeɪ.ʃən/",pos:"n.",cn:"溝通不良",def:"a failure to communicate ideas or intentions clearly.",exEn:"There were some miscommunication issues between team members.",exCn:"團隊成員之間有溝通不良的問題。",cat:"workplace"},
   {w:"intelligent",ipa:"/ɪnˈtel.ɪ.dʒənt/",pos:"adj.",cn:"聰明的",def:"able to think and understand things well.",exEn:"She is intelligent because she thinks carefully before taking action.",exCn:"她很聰明，因為她在採取行動前會仔細思考。",cat:"daily"},
   {w:"encourage",ipa:"/ɪnˈkɝː.ɪdʒ/",pos:"v.",cn:"鼓勵",def:"to give someone support or confidence to do something.",exEn:"Her manager often encouraged her to keep a positive mindset.",exCn:"她的主管經常鼓勵她保持正面心態。",cat:"daily"},
@@ -672,7 +683,7 @@ const vocab = [
   {w:"leadership",ipa:"/ˈliː.dɚ.ʃɪp/",pos:"n.",cn:"領導力",def:"The ability to guide or direct a group of people.",exEn:"Good leadership is important for a team.",exCn:"好的領導力對團隊很重要。",cat:"workplace"},
   {w:"responsibility",ipa:"/rɪˌspɑːn.sɪˈbɪl.ə.ti/",pos:"n.",cn:"責任感",def:"A duty or job that you are expected to do.",exEn:"It is your responsibility to finish the work.",exCn:"完成工作是你的責任。",cat:"workplace"},
   {w:"confidence",ipa:"/ˈkɑːn.fɪ.dəns/",pos:"n.",cn:"自信",def:"A feeling of trust in your own abilities.",exEn:"She has a lot of confidence in herself.",exCn:"她對自己很有自信。",cat:"learning"},
-  {w:"competition",ipa:"/ˌkɑːm.pəˈtɪʃ.ən/",pos:"n.",cn:"比賽、競爭",def:"An event in which people try to win against each other.",exEn:"There is a lot of competition in the market.",exCn:"市場競爭很激烈。",cat:"workplace"},
+  {w:"competition",ipa:"/ˌkɑːmpəˈtɪʃən/",pos:"n.",cn:"比賽、競爭",def:"An event in which people try to win against each other.",exEn:"There is a lot of competition in the market.",exCn:"市場競爭很激烈。",cat:"workplace"},
   {w:"performance",ipa:"/pɚˈfɔːr.məns/",pos:"n.",cn:"表現、表演",def:"How well a person does something, or a show in front of an audience.",exEn:"The band gave an amazing performance.",exCn:"樂團帶來了精彩的演出。",cat:"learning"},
   {w:"audience",ipa:"/ˈɔː.di.əns/",pos:"n.",cn:"觀眾",def:"A group of people who watch or listen to a show or speech.",exEn:"The audience clapped loudly.",exCn:"觀眾大聲鼓掌。",cat:"daily"},
   {w:"environment",ipa:"/ɪnˈvaɪ.rən.mənt/",pos:"n.",cn:"環境",def:"The natural world, including land, air, and water around us.",exEn:"We must protect the environment.",exCn:"我們必須保護環境。",cat:"daily"},
@@ -1042,8 +1053,10 @@ const vocab = [
 ];
 
 // 每個單字的筆記來源 (key = word, value = note title)
-// ===SYNC:SOURCES_START=== sync_date:2026-12-04
+// ===SYNC:SOURCES_START=== sync_date:2026-12-09
 const vocabSources = {
+  // --- 20261208 生活成本、鄰居關係與如魚得水 ---
+  "utilities":"20261208 生活成本、鄰居關係與如魚得水","salary":"20261208 生活成本、鄰居關係與如魚得水","contest":"20261208 生活成本、鄰居關係與如魚得水","prize":"20261208 生活成本、鄰居關係與如魚得水","race":"20261208 生活成本、鄰居關係與如魚得水","handle":"20261208 生活成本、鄰居關係與如魚得水","acceptable":"20261208 生活成本、鄰居關係與如魚得水","analyze":"20261208 生活成本、鄰居關係與如魚得水","element":"20261208 生活成本、鄰居關係與如魚得水","strategy":"20261208 生活成本、鄰居關係與如魚得水",
   // --- 20261202 企業訪廠、風景描寫與鄰居噪音 ---
   "picturesque":"20261202 企業訪廠、風景描寫與鄰居噪音","landscape":"20261202 企業訪廠、風景描寫與鄰居噪音","extensive":"20261202 企業訪廠、風景描寫與鄰居噪音","qualification":"20261202 企業訪廠、風景描寫與鄰居噪音","organize":"20261202 企業訪廠、風景描寫與鄰居噪音","annoyed":"20261202 企業訪廠、風景描寫與鄰居噪音","disturb":"20261202 企業訪廠、風景描寫與鄰居噪音","argue":"20261202 企業訪廠、風景描寫與鄰居噪音","reasonable":"20261202 企業訪廠、風景描寫與鄰居噪音","midnight":"20261202 企業訪廠、風景描寫與鄰居噪音",
   // --- 20261126 顧問、負載條件與熱脹冷縮 ---
@@ -1586,8 +1599,19 @@ const vocabSources = {
 };
 // ===SYNC:SOURCES_END===
 
-// ===SYNC:TRANS_START=== sync_date:2026-12-04 count:545
+// ===SYNC:TRANS_START=== sync_date:2026-12-09 count:555
 const allTrans = [
+  // --- 20261208 生活成本、鄰居關係與如魚得水 cn-en ---
+  {p:"我的日常開銷很低，因為我都在家煮飯。",a:"My daily expenses are quite low because I cook at home.",h:"daily expenses；quite = 相當",kw:["daily expenses","quite"],src:"20261208 生活成本、鄰居關係與如魚得水"},
+  {p:"住在鄉下可以幫助你減少日常開銷。",a:"Living in the countryside can help you reduce your daily expenses.",h:"V-ing 當主詞；help + 人 + 原形動詞",kw:["countryside","help","reduce"],src:"20261208 生活成本、鄰居關係與如魚得水"},
+  {p:"因為食物價格上漲，我的日常開銷增加了。",a:"My daily expenses have increased because food prices are going up.",h:"現在完成式表示到現在的變化；go up 上漲",kw:["increase","prices","go up"],src:"20261208 生活成本、鄰居關係與如魚得水"},
+  {p:"雖然她從未在餐廳工作過，但她做菜像專業廚師一樣。",a:"She cooks like a pro, even though she's never worked in a restaurant.",h:"even though + 子句；like a pro",kw:["like a pro","even though"],src:"20261208 生活成本、鄰居關係與如魚得水"},
+  {p:"我們公司正在導入新的品質管制系統。",a:"Our company is implementing a new quality control system.",h:"現在進行式 + implement a system",kw:["implement","quality control system"],src:"20261208 生活成本、鄰居關係與如魚得水"},
+  {p:"他講英文講得非常流利、專業。",a:"He speaks English like a pro.",h:"動詞 + like a pro",kw:["like a pro"],src:"20261208 生活成本、鄰居關係與如魚得水"},
+  {p:"我的朋友非常熟練地修好了我的電腦。",a:"My friend fixed my computer like a pro.",h:"過去式 fixed；like a pro",kw:["fixed","like a pro"],src:"20261208 生活成本、鄰居關係與如魚得水"},
+  {p:"雖然這個社區離市區很遠，但生活成本比較低。",a:"Although this neighborhood is far from the city, the cost of living is lower.",h:"Although + 子句（不加 but）；far from the city 加 the；cost of living",kw:["although","far from the city","cost of living"],src:"20261208 生活成本、鄰居關係與如魚得水"},
+  {p:"和鄰居維持良好的關係可以避免很多問題。",a:"Maintaining good relationships with my neighbors can prevent a lot of problems.",h:"V-ing 當主詞；good relationships 複數；a lot of",kw:["maintain","relationships","prevent","a lot of"],src:"20261208 生活成本、鄰居關係與如魚得水"},
+  {p:"Tom 在健身器材產業經驗豐富，所以大部分的品質問題他都能熟練地處理。",a:"Tom has extensive experience in the fitness equipment industry, so he can handle most quality issues like a pro.",h:"have experience in + 領域；, so + 子句；like a pro（不說 like a fish）",kw:["extensive experience","handle","like a pro"],src:"20261208 生活成本、鄰居關係與如魚得水"},
   // --- 20261202 企業訪廠、風景描寫與鄰居噪音 cn-en ---
   {p:"在執行矯正措施之前，供應商應該先諮詢品質經理。",a:"Before implementing the corrective actions, the supplier should consult the quality manager.",h:"Before + V-ing；consult + 人（不加 to／with）",kw:["before implementing","corrective actions","consult"],src:"20261202 企業訪廠、風景描寫與鄰居噪音"},
   {p:"看過測試結果之後，我對解決馬達震動的問題很樂觀。",a:"After reviewing the test results, I am optimistic about solving the motor vibration issue.",h:"After + V-ing；optimistic about + V-ing",kw:["after reviewing","optimistic about","vibration"],src:"20261202 企業訪廠、風景描寫與鄰居噪音"},
@@ -2200,7 +2224,25 @@ const allTrans = [
 ];
 
 const allKW = [
-// ===SYNC:KW_START=== sync_date:2026-12-04 count:117
+// ===SYNC:KW_START=== sync_date:2026-12-09 count:120
+  // --- 20261208 生活成本、鄰居關係與如魚得水（例句全部取自筆記）---
+  {w:"cost of living",ipa:"/kɑːst əv ˈlɪv.ɪŋ/",tag:"生活成本 · n. phr.（某地的整體花費：房租、飲食、交通、水電；每天的小花費是 daily expenses）",exs:[
+    {en:"The cost of living in Tokyo is high.",cn:"東京的生活成本很高。"},
+    {en:"Many young people worry about the rising cost of living.",cn:"很多年輕人擔心生活成本上漲。"},
+    {en:"Although this neighborhood is far from the city, the cost of living is lower.",cn:"雖然這個社區離市區很遠，但生活成本比較低。"},
+    {en:"Taichung has a more affordable cost of living because it isn't as expensive as the center of a major city.",cn:"台中的生活成本較好負擔，因為不像大都會市中心那麼貴。"},
+  ]},
+  {w:"like a pro",ipa:"/laɪk ə proʊ/",tag:"像專家一樣、非常熟練 · 口語（如魚得水不能只說 like a fish）",exs:[
+    {en:"You parked that big truck like a pro.",cn:"你停那台大卡車停得好熟練。"},
+    {en:"After two weeks, he was using the software like a pro.",cn:"兩週後他用那套軟體就很上手了。"},
+    {en:"She cooks like a pro, even though she's never worked in a restaurant.",cn:"雖然她從未在餐廳工作過，但她做菜像專業廚師一樣。"},
+    {en:"My friend fixed my computer like a pro.",cn:"我的朋友非常熟練地修好了我的電腦。"},
+  ]},
+  {w:"implement",ipa:"/ˈɪmplɪment/",tag:"實施、導入 · v.（搭配 plan／strategy／rule／policy／system；比賽不用 implement，用 organize／hold）",exs:[
+    {en:"We will implement the plan next month.",cn:"我們下個月執行這個計畫。"},
+    {en:"The factory is implementing new technology.",cn:"工廠正在導入新科技。"},
+    {en:"Our company is implementing a new quality control system.",cn:"我們公司正在導入新的品質管制系統。"},
+  ]},
   // --- 20261202 企業訪廠、風景描寫與鄰居噪音（例句全部取自筆記）---
   {w:"picturesque",ipa:"/ˌpɪk.tʃəˈresk/",tag:"風景如畫的 · adj.（形容地方或景色，不形容人；重音在 resk）",exs:[
     {en:"We took photos in a picturesque village near the lake.",cn:"我們在湖邊一個風景如畫的村莊拍了照。"},
@@ -2589,7 +2631,7 @@ const allKW = [
     {en:"This medicine works effectively to reduce pain.",cn:"這種藥有效地減輕疼痛。"},
     {en:"We need to solve this problem effectively.",cn:"我們需要有效地解決這個問題。"},
   ]},
-  {w:"efficiently",ipa:"/ɪˈfɪʃ.ənt.li/",tag:"有效率地 · adv.",exs:[
+  {w:"efficiently",ipa:"/ɪˈfɪʃəntli/",tag:"有效率地 · adv.",exs:[
     {en:"He manages his time efficiently.",cn:"他有效率地管理時間。"},
     {en:"The technician repaired the machine efficiently and saved time.",cn:"技師有效率地修理機器並節省時間。"},
     {en:"The company uses energy efficiently.",cn:"公司有效率地使用能源。"},
@@ -4022,7 +4064,28 @@ const articles = [
 // 題型：mc（answer 為 0-based 索引）、fill（answer 為可接受答案陣列）。請勿手動更動 SYNC 標記行。
 // ═══════════════════════════════════════════════
 const DAYQUIZ = {
-// ===SYNC:DAYQUIZ_START=== sync_date:2026-12-04 count:51
+// ===SYNC:DAYQUIZ_START=== sync_date:2026-12-09 count:52
+  "20261208": {
+    title: "生活成本、鄰居關係與如魚得水",
+    subtitle: "Cost of Living, Implement & In One's Element",
+    questions: [
+      {type:"mc",tag:"用字",q:"Although this neighborhood is far from the city, the ___ is lower.",options:["daily expenses","cost of living"],answer:1,explain:"地點的整體花費用 cost of living；daily expenses 是吃飯、交通等每天的花費。"},
+      {type:"mc",tag:"冠詞",q:"This neighborhood is far from ___ city.",options:["(不加)","the"],answer:1,explain:"far from the city 要加 the。"},
+      {type:"fill",tag:"a lot of",q:"Maintaining good relationships with my neighbors can prevent a lot ___ problems.",cn:"和鄰居維持良好的關係可以避免很多問題。",answer:["of"],explain:"a lot of + 名詞，of 不能省。"},
+      {type:"mc",tag:"單複數",q:"Maintaining good ___ with my neighbors can prevent a lot of problems.",options:["relationship","relationships"],answer:1,explain:"鄰居不只一位，用 good relationships。"},
+      {type:"mc",tag:"搭配詞",q:"Our company is ___ a new AI contest.",options:["implementing","organizing"],answer:1,explain:"contest 搭配 organize／hold，不用 implement。"},
+      {type:"mc",tag:"prize／price",q:"First ___ is a new bike.",options:["price","prize"],answer:1,explain:"prize 是獎品、獎金；price 是價格。"},
+      {type:"mc",tag:"如魚得水",q:"Tom can handle most quality issues like a ___.",options:["fish","pro"],answer:1,explain:"只說 like a fish 不行；要說 like a pro 或 be in his element。"},
+      {type:"fill",tag:"in one's element",q:"Put her on a stage and she is in her ___.",cn:"讓她上台，她就如魚得水。",answer:["element"],explain:"be in one's element ＝ 如魚得水、發揮所長。"},
+      {type:"mc",tag:"連接詞",q:"哪一句正確？",options:["We tested three motors, one motor was above the acceptable limit.","We tested three motors, and the vibration level of one motor was above the acceptable limit."],answer:1,explain:"兩個完整句用 and 連接，不能只用逗號。"},
+      {type:"fill",tag:"拼字",q:"Our design manager is ___ the problem now. (analyze)",cn:"我們的設計經理正在分析這個問題。",answer:["analyzing"],explain:"analyze → analyzing（不是 analysising）。"},
+      {type:"mc",tag:"participate",q:"Fifty people participated ___ the contest.",options:["(不加)","in"],answer:1,explain:"participate in 一定要有 in。"},
+      {type:"mc",tag:"although",q:"哪一句正確？",options:["Although this neighborhood is far from the city, but the cost of living is lower.","Although this neighborhood is far from the city, the cost of living is lower."],answer:1,explain:"although／even though 後面的主要子句不可再加 but。"},
+      {type:"fill",tag:"片語",q:"He works two jobs to make ends ___.",cn:"他兼兩份工作才能收支打平。",answer:["meet"],explain:"make ends meet ＝ 收支平衡。"},
+      {type:"fill",tag:"help + V",q:"Living in the countryside can help you ___ your daily expenses. (reduce)",cn:"住在鄉下可以幫助你減少日常開銷。",answer:["reduce"],explain:"help + 人 + 原形動詞。"},
+      {type:"trans",tag:"翻譯",q:"因為食物價格上漲，我的日常開銷增加了。",answer:"My daily expenses have increased because food prices are going up.",explain:"現在完成式表示到現在的變化；daily expenses。"},
+    ]
+  },
   "20261202": {
     title: "企業訪廠、風景描寫與鄰居噪音",
     subtitle: "Board Members, Picturesque & Noisy Neighbour",
@@ -6264,7 +6327,23 @@ const DAYQUIZ = {
 // 沒有腳本的日期會自動退回「教練只說引導語」的模式。
 // ═══════════════════════════════════════════════
 const DAYTALK = {
-// ===SYNC:DAYTALK_START=== sync_date:2026-12-04 count:25
+// ===SYNC:DAYTALK_START=== sync_date:2026-12-09 count:26
+  "20261208": {
+    title: "生活成本、鄰居關係與如魚得水",
+    turns: [
+      {q:"A friend asks if the cost of living in Taiwan is high. What do you say?",qCn:"朋友問台灣的生活成本高不高。你怎麼說？",en:"Yes, I think it is high because daily expenses are going up.",cn:"我覺得很高，因為日常開銷一直增加。",hint:"daily expenses are going up"},
+      {q:"A coworker asks what you spend the most money on every day. What do you say?",qCn:"同事問你每天最大的花費是什麼。你怎麼說？",en:"My biggest daily expenses are food and drinks.",cn:"我最大的日常開銷是吃的和喝的。",hint:"biggest daily expenses"},
+      {q:"Your friend asks how you keep your daily expenses low. What do you say?",qCn:"朋友問你怎麼讓日常開銷維持很低。你怎麼說？",en:"I cook at home and bring my own lunch to work.",cn:"我在家煮飯、帶便當上班。",hint:"bring my own lunch"},
+      {q:"Someone asks why you moved to a neighborhood far from the city. What do you say?",qCn:"有人問你為什麼搬到離市區很遠的社區。你怎麼說？",en:"Although this neighborhood is far from the city, the cost of living is lower.",cn:"雖然這個社區離市區很遠，但生活成本比較低。",hint:"Although + 子句（不加 but）"},
+      {q:"A visitor asks which city in Taiwan is cheaper to live in. What do you say?",qCn:"訪客問台灣哪個城市住起來比較便宜。你怎麼說？",en:"Taichung has a more affordable cost of living because it isn't as expensive as the center of a major city.",cn:"台中的生活成本較好負擔，因為不像大都會市中心那麼貴。",hint:"a more affordable cost of living"},
+      {q:"Your neighbor asks if you know the other people in your building well. What do you say?",qCn:"鄰居問你跟大樓其他住戶熟不熟。你怎麼說？",en:"Not really. I don't have a close relationship with them because I don't talk to them often.",cn:"其實沒有。我不常跟他們聊天，所以不算熟。",hint:"a close relationship with"},
+      {q:"A friend asks why being friendly with neighbors matters. What do you say?",qCn:"朋友問為什麼和鄰居友好很重要。你怎麼說？",en:"Maintaining good relationships with my neighbors can prevent a lot of problems.",cn:"和鄰居維持良好的關係可以避免很多問題。",hint:"V-ing 當主詞；a lot of"},
+      {q:"Your manager asks what's new at your company this month. What do you say?",qCn:"主管問你公司這個月有什麼新動態。你怎麼說？",en:"Our company is implementing a new quality control system.",cn:"我們公司正在導入新的品質管制系統。",hint:"implement a system"},
+      {q:"A new coworker asks why Tom solves quality problems so easily. What do you say?",qCn:"新同事問為什麼 Tom 處理品質問題這麼輕鬆。你怎麼說？",en:"Tom has extensive experience in the fitness equipment industry, so he can handle most quality issues like a pro.",cn:"Tom 在健身器材產業經驗豐富，所以大部分的品質問題他都能熟練地處理。",hint:"like a pro（不說 like a fish）"},
+      {q:"Your friend asks how the motor test went. What do you say?",qCn:"朋友問馬達測試結果如何。你怎麼說？",en:"We tested three motors, and the vibration level of one motor was above the acceptable limit.",cn:"我們測試了三顆馬達，其中一顆的震動值超過允收上限。",hint:"子句, and + 子句"},
+      {q:"Someone asks how your friend's computer repair went. What do you say?",qCn:"有人問你朋友修電腦修得怎樣。你怎麼說？",en:"My friend fixed my computer like a pro.",cn:"我的朋友非常熟練地修好了我的電腦。",hint:"fixed ... like a pro"},
+    ]
+  },
   "20261202": {
     title: "企業訪廠、風景描寫與鄰居噪音",
     turns: [
