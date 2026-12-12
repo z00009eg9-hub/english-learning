@@ -2543,6 +2543,150 @@ window.READING = [
      b2Cn:"他有十天把衣服搬到轉角的自助洗衣店去洗。",
      spCn:"他連續十天把要洗的衣服搬到街上那家店。"}
   ]
+},
+
+/* ---------------------------------------------------------- 42 */
+{
+  id:"r42", level:"B1+", topic:"冬天電費與暖氣", words:253,
+  title:"The Heater and the February Bill",
+  titleCn:"電暖器與二月的帳單",
+  focus:"so / such 與 enough / too",
+  intro:"一月的寒流讓 Anita 的電暖器整晚沒關，二月的帳單讓她把那張紙看了兩遍。注意四個字的分工：so ＋形容詞／副詞（so thin、so high），such ＋ a／an ＋（形容詞）＋單數名詞（such a cold month），兩個後面都可以接 that 變成「這麼…以至於…」；too ＋形容詞是「太…（所以不行）」，enough 則要放在形容詞後面（warm enough）、名詞前面（enough blankets）。中文都講成「太冷」「夠暖」，英文卻會因為後面接的是形容詞還是名詞而換字、換位置，放錯邊句子就壞了。",
+  spoken:[
+    {en:"Last January was such a cold month that Anita slept in two pairs of socks.",cn:"去年一月冷到 Anita 要穿兩雙襪子睡覺。"},
+    {en:"The bill was so high that she read it twice.",cn:"帳單高到她看了兩遍。"},
+    {en:"The gap along the frame was wide enough to put a finger through.",cn:"窗框邊的縫大到可以塞進一根手指。"},
+    {en:"A heater like yours is too old to be left on for eight hours.",cn:"你那種電暖器太舊了，不能連開八個小時。"}
+  ],
+  paras:[
+    {en:"Last January was such a cold month that Anita slept in two pairs of socks. Her flat in Taoyuan is on the top floor, and the walls are so thin that she can hear the rain next door. She has an old electric heater with one setting, and for three weeks she left it on all night, because the bedroom was never warm enough.",
+     cn:"去年一月冷到 Anita 要穿兩雙襪子睡覺。她在桃園的公寓在頂樓，牆壁薄到隔壁的雨聲她都聽得見。她有一台只有一段的舊電暖器，而且她連續三個星期整晚都開著，因為臥室從來沒有暖到夠。"},
+    {en:"The bill came in February. It was so high that she read it twice. Anita earns enough to pay it, but that money was for a ticket home. She phoned the power company, and a woman checked the meter and said nothing was broken. \"A heater like yours is too old to be left on for eight hours,\" she said. \"It uses too much electricity.\"",
+     cn:"帳單二月到了。金額高到她看了兩遍。Anita 賺的錢夠付，但那筆錢本來是要買回家的車票。她打電話到電力公司，一位小姐查了電表，說什麼都沒壞。「你那種電暖器太舊了，不能連開八個小時，」她說。「它太吃電了。」"},
+    {en:"Her colleague Mai came over with a roll of foam tape. The bedroom window was too old to shut properly, and the gap along the frame was wide enough to put a finger through. They taped the frame, hung a heavy curtain, and moved the bed off the outside wall. \"Your heater was working hard enough,\" Mai said. \"The room was giving it back to the street.\"",
+     cn:"她的同事 Mai 帶了一捲泡棉膠帶過來。臥室的窗戶太舊，關不緊，窗框邊的縫大到可以塞進一根手指。她們把窗框貼起來、掛上一面厚窗簾，再把床移離外牆。「你的電暖器已經夠努力了，」Mai 說。「是房間把熱全還給街上了。」"},
+    {en:"The next bill was a third lower, and the bedroom is now warm enough to read in without a jacket. Anita runs the heater for twenty minutes before bed and then switches it off. She had thought the problem was too big for her to fix; in fact a roll of tape and a curtain were enough.",
+     cn:"下一張帳單少了三分之一，臥室現在暖到不用穿外套就能看書。Anita 睡前讓電暖器開二十分鐘，然後就關掉。她本來以為這個問題太大、她修不了；事實上一捲膠帶和一面窗簾就夠了。"}
+  ],
+  target:[
+    {w:"heater",ipa:"/ˈhiː.t̬ɚ/",pos:"n.",cn:"暖氣機；電暖器",def:"A machine that makes a room or water warm.",ex:"The office heater smells of dust every November.",exCn:"辦公室的暖氣機每年十一月都有灰塵味。"},
+    {w:"setting",ipa:"/ˈset̬.ɪŋ/",pos:"n.",cn:"（機器的）段；設定值",def:"One of the positions you can choose on a machine.",ex:"Put the oven on the lowest setting and wait.",exCn:"把烤箱調到最小那一段，然後等。"},
+    {w:"bill",ipa:"/bɪl/",pos:"n.",cn:"帳單",def:"A piece of paper that says how much money you have to pay.",ex:"The water bill goes up every time my sister visits.",exCn:"每次我妹來住，水費帳單就會變高。"},
+    {w:"meter",ipa:"/ˈmiː.t̬ɚ/",pos:"n.",cn:"電（水、瓦斯）表",def:"A machine that measures how much electricity, water or gas you use.",ex:"A man in a blue shirt reads the meter on the last Friday of the month.",exCn:"一位穿藍襯衫的先生每個月最後一個星期五來抄表。"},
+    {w:"electricity",ipa:"/ɪˌlekˈtrɪs.ə.t̬i/",pos:"n.",cn:"電；電力",def:"The power that comes through wires and makes machines work.",ex:"Half of the night market runs on one line of electricity.",exCn:"那個夜市有一半是靠一條電線在供電。"},
+    {w:"gap",ipa:"/ɡæp/",pos:"n.",cn:"縫隙",def:"A space between two things or two parts of something.",ex:"Cold air comes in through the gap under the kitchen door.",exCn:"冷空氣從廚房門下面的縫隙灌進來。"},
+    {w:"frame",ipa:"/freɪm/",pos:"n.",cn:"（門窗的）框",def:"The bars around the edge of a window, door or picture.",ex:"The wooden frame of the back door swells up in the rain.",exCn:"後門的木頭門框一下雨就會脹起來。"},
+    {w:"curtain",ipa:"/ˈkɝː.t̬ən/",pos:"n.",cn:"窗簾",def:"A piece of cloth that you pull across a window.",ex:"A dark curtain keeps the afternoon sun out of the baby's room.",exCn:"深色窗簾可以把下午的太陽擋在嬰兒房外面。"}
+  ],
+  questions:[
+    {q:"Why did Anita leave the heater on all night for three weeks?",
+     opts:["A. The bedroom was never warm enough","B. The heater had too many settings to turn off","C. Her neighbour asked her to keep the wall warm","D. She wanted to dry her socks"],
+     ans:0,
+     expl:"第一段：for three weeks she left it on all night, because the bedroom was never warm enough。"},
+    {q:"What did the woman at the power company tell Anita?",
+     opts:["A. The meter was broken and would be changed","B. Nothing was broken; the old heater uses too much electricity","C. February bills are always higher in Taoyuan","D. She should buy a second heater"],
+     ans:1,
+     expl:"第二段：a woman checked the meter number and said that nothing was broken，然後說 A heater like yours is too old to be left on for eight hours. It uses too much electricity。"},
+    {q:"文章寫 such a cold month that ... 和 so high that ...，為什麼不能互換成 so cold month、such high？",
+     opts:["A. so ＋形容詞／副詞，such ＋ a／an ＋（形容詞）＋單數名詞；後面接的是名詞就要用 such","B. so 用在過去式，such 用在現在式","C. such 只能放句首，so 只能放句中","D. so 後面一定要接 that，such 後面不能接 that"],
+     ans:0,
+     expl:"high 是形容詞，所以 so high that she read it twice；a cold month 是「a ＋形容詞＋單數名詞」，所以 such a cold month that ...。✗ so cold month、✗ such high 都是把兩個對調了。"},
+    {q:"What did Mai and Anita do to the bedroom?",
+     opts:["A. They replaced the window and the heater","B. They taped the frame, hung a heavy curtain and moved the bed away from the outside wall","C. They put the bed next to the heater","D. They asked the power company to check the gap"],
+     ans:1,
+     expl:"第三段：They taped the frame, hung a heavy curtain, and pushed the bed away from the outside wall。"}
+  ],
+  upgrade:[
+    {b1:"January was very cold. Anita slept in two pairs of socks.",
+     b2:"Last January was such a cold month that Anita slept in two pairs of socks.",
+     note:"so 和 such 都是「這麼…」，差別只在後面接什麼：so ＋形容詞或副詞（so thin、so high、so quickly），such ＋ a／an ＋（形容詞）＋單數名詞（such a cold month、such a long night）。名詞是複數或不可數時不加 a／an：such cold weather、such long nights。兩個都可以再接 that ＋結果（so high that she read it twice），口語常把 that 省掉。⚠ ✗ so cold month 和 ✗ such high 是最常見的對調錯誤；另外「這麼多」要用 so much／so many ＋名詞（so much electricity、so many bills），不是 ✗ such much。",
+     sp:"It got so cold in January she ended up sleeping in two pairs of socks.",
+     spNote:"got so cold 後面的 that 在口語常直接省掉；ended up -ing 是「最後變成…」。",
+     b1Cn:"一月很冷。Anita 穿兩雙襪子睡覺。",
+     b2Cn:"去年一月冷到 Anita 要穿兩雙襪子睡覺。",
+     spCn:"一月冷到她最後穿兩雙襪子在睡。"},
+    {b1:"The bedroom was not warm. The heater used a lot of electricity.",
+     b2:"The bedroom was never warm enough, and the heater used too much electricity.",
+     note:"enough 的位置看詞性：放在形容詞和副詞「後面」（warm enough、wide enough、hard enough），放在名詞「前面」（enough money、enough blankets）。✗ enough warm 是錯的。too 則一律放在形容詞前面（too old、too big），「太多＋名詞」要用 too much（不可數）或 too many（可數複數）：too much electricity、too many bills。⚠ 形容詞前面要加強「太過」不能用 too much，要用 much too：✗ too much cold ／ ✓ much too cold。接動作時兩個句型剛好相反：too ＋形容詞＋ to do ＝「太…所以做不到」（too old to be left on），形容詞＋ enough ＋ to do ＝「夠…可以做到」（wide enough to put a finger through）。",
+     sp:"The room never really warmed up, and that heater just ate electricity.",
+     spNote:"warm up 是「暖起來」；ate electricity 是口語的「超吃電」，比 used too much electricity 更有畫面。",
+     b1Cn:"臥室不暖。電暖器用了很多電。",
+     b2Cn:"臥室從來沒有暖到夠，而且電暖器太吃電了。",
+     spCn:"那個房間根本沒真正暖起來，而那台電暖器超吃電。"}
+  ]
+},
+
+/* ---------------------------------------------------------- 43 */
+{
+  id:"r43", level:"B2", topic:"登山健行與迷路", words:290,
+  title:"The Ridge in the Cloud",
+  titleCn:"雲裡的稜線",
+  focus:"can / could / be able to 與 could have done",
+  intro:"Tom 第三次走那條稜線，卻在雲裡弄不清自己在哪一邊。注意這組字的分工：can 講現在的能力與可能；could 講「過去那段時間一直都做得到」的能力，或現在、未來「有可能」；但過去「某一次終於辦到了」的肯定句要用 was／were able to 或 managed to，不用 could。否定不受這條限制（couldn't 講一次性完全正確），而 see、hear、smell、understand、remember 這類動詞的過去一律用 could。最後 could have ＋過去分詞是「當時做得到、也有機會，但實際上沒做」——文章裡那兩句都是這個意思。",
+  spoken:[
+    {en:"He could have checked the forecast again at the gate, where there was still a signal.",cn:"他本來可以在大門口再查一次天氣預報，那裡還有訊號。"},
+    {en:"He could hear water below, but he could not tell which side of the ridge it was on.",cn:"他聽得見下面有水聲，卻分不出來那是稜線的哪一邊。"},
+    {en:"Nobody was able to get a signal.",cn:"沒有一個人收得到訊號。"},
+    {en:"After forty minutes the cloud thinned and Lisa was able to spot the ribbon.",cn:"四十分鐘後雲變薄了，Lisa 終於看出那條布條。"}
+  ],
+  paras:[
+    {en:"Tom had walked the ridge trail above Jiaoxi twice before, so when a colleague asked him to lead a Saturday hike he said yes without really thinking. They left at seven, and for two hours they could see the valley behind them. The forecast had mentioned low cloud after noon. He could have checked it again at the gate, where there was still a signal, and he did not.",
+     cn:"Tom 之前走過礁溪上面那條稜線步道兩次，所以同事問他要不要帶一趟星期六的健行，他沒多想就答應了。他們七點出發，有兩個小時都看得見身後的山谷。天氣預報提過中午過後會有低雲。他本來可以在大門口再查一次，那裡還有訊號，但他沒有。"},
+    {en:"By eleven the cloud had come up the valley onto the ridge. Within twenty minutes Tom could not see the next marker, a red ribbon tied to a branch ahead. He could hear water below, but he could not tell which side of the ridge it was on. Nobody was able to get a signal. Lisa, a retired nurse who walked at the back, said they could have taken the lower path at the junction, where the forest gives shelter. She was right.",
+     cn:"十一點的時候，雲已經從山谷升上來，蓋上稜線。二十分鐘之內，Tom 就看不見下一個標記了——那是一條綁在前面樹枝上的紅布條。他聽得見下面有水聲，卻分不出來那是稜線的哪一邊。沒有一個人收得到訊號。走在最後面的 Lisa 是一位退休護理師，她說他們本來可以在岔路口走下面那條，那裡有森林遮著。她說得對。"},
+    {en:"Tom did the one thing he was able to do: he stopped. They put on every layer they had and waited. After forty minutes the cloud thinned and Lisa was able to spot the ribbon. They followed the markers back to the junction in under an hour, and nobody was hurt. In the car one of them said he could not have found the way down alone.",
+     cn:"Tom 做了他唯一做得到的事：停下來。他們把身上帶的每一層衣服都穿上，待在原地等。四十分鐘後雲變薄了，Lisa 終於看出那條布條。他們沿著標記回到岔路口，不到一個小時，沒有人受傷。在車上有人說他一個人絕對找不到下山的路。"},
+    {en:"Tom has led six hikes since then, and he can recite three rules: check the forecast while you still have a signal; carry a paper map even if you can read a phone well; turn back an hour early. He could have repeated all three mistakes on the next trip; he says the only reason he did not is that he can still remember how the ribbon looked when it disappeared.",
+     cn:"從那次之後 Tom 帶過六趟健行，而他現在可以把三條規則背出來：還有訊號的時候就把天氣預報查好；就算手機看得很順，也要帶一張紙本地圖；要回頭就早一個小時回頭。下一趟他其實完全可以把這三個錯再犯一遍；他說他沒有再犯的唯一原因，是他還記得那條布條消失時是什麼樣子。"}
+  ],
+  target:[
+    {w:"ridge",ipa:"/rɪdʒ/",pos:"n.",cn:"稜線；山脊",def:"The long narrow top of a line of hills or mountains.",ex:"From the temple you can see three ridges one behind the other.",exCn:"從廟那裡看得到三道稜線，一道在另一道後面。"},
+    {w:"trail",ipa:"/treɪl/",pos:"n.",cn:"步道；小徑",def:"A path through the countryside or up a mountain.",ex:"The river trail is closed until the new bridge opens.",exCn:"那條河邊步道要等新橋通了才開放。"},
+    {w:"valley",ipa:"/ˈvæl.i/",pos:"n.",cn:"山谷",def:"The low land between two lines of hills or mountains.",ex:"Tea grows well on the warm side of the valley.",exCn:"茶在山谷向陽的那一側長得很好。"},
+    {w:"forecast",ipa:"/ˈfɔːrkæst/",pos:"n.",cn:"預報",def:"A statement about what the weather will probably be like.",ex:"Our driver trusts his knee more than any forecast.",exCn:"我們的司機相信自己的膝蓋，比相信任何預報都多。"},
+    {w:"marker",ipa:"/ˈmɑːr.kɚ/",pos:"n.",cn:"標記；指標",def:"An object or sign that shows you where something is.",ex:"Volunteers repaint the markers on the coastal path every spring.",exCn:"志工每年春天重漆海岸小徑上的那些標記。"},
+    {w:"ribbon",ipa:"/ˈrɪb.ən/",pos:"n.",cn:"（細長的）布條；緞帶",def:"A long narrow piece of cloth.",ex:"A yellow ribbon on the gate means the dog is loose.",exCn:"門上綁黃布條就表示狗沒綁。"},
+    {w:"junction",ipa:"/ˈdʒʌŋk.ʃən/",pos:"n.",cn:"交會處；岔路口",def:"A place where two roads or paths meet.",ex:"Turn left at the junction by the police box.",exCn:"在派出所旁邊那個岔路口左轉。"},
+    {w:"shelter",ipa:"/ˈʃel.t̬ɚ/",pos:"n.",cn:"遮蔽；掩蔽處",def:"Protection from rain, wind or danger.",ex:"The old bus stop still gives shelter to anyone caught in a shower.",exCn:"那個舊公車站現在還能讓被雨淋到的人躲一下。"},
+    {w:"layer",ipa:"/ˈleɪ.ɚ/",pos:"n.",cn:"（衣服的）一層",def:"One thickness of clothing or material on top of another.",ex:"In March I take one layer off at noon and put it back at five.",exCn:"三月我中午會脫掉一層，五點再穿回去。"},
+    {w:"signal",ipa:"/ˈsɪɡnəl/",pos:"n.",cn:"訊號",def:"Radio waves that carry a phone call or data.",ex:"There is no signal in the basement of the market building.",exCn:"那棟市場大樓的地下室沒有訊號。"}
+  ],
+  questions:[
+    {q:"Why did Tom agree to lead the hike?",
+     opts:["A. He had walked the same ridge trail twice before","B. Lisa asked him to take her group","C. The forecast promised a clear day","D. Nobody else in the office knew the valley"],
+     ans:0,
+     expl:"第一段：Tom had walked the ridge trail above Jiaoxi twice before, so when a colleague asked him to lead a Saturday hike he said yes。"},
+    {q:"What happened after the cloud settled on the ridge?",
+     opts:["A. The group walked down to the junction straight away","B. Tom could hear water below but could not see the next marker, and nobody could get a signal","C. Lisa led them along the lower path","D. They lost sight of each other in the forest"],
+     ans:1,
+     expl:"第二段：Tom could not see the next marker…He could hear water below…Nobody was able to get a signal。"},
+    {q:"文章寫 Lisa was able to spot the ribbon，為什麼不寫成 Lisa could spot the ribbon？",
+     opts:["A. 過去「某一次辦到了」的肯定句用 was／were able to 或 managed to；could 講的是那段時間一直都有的能力","B. was able to 比 could 正式，意思完全一樣，可以隨便換","C. could 不能用在過去式的句子裡","D. 主詞是 Nobody 或人名時只能用 be able to"],
+     ans:0,
+     expl:"could 的本職是「那段時間一直都做得到」（When he was twenty, he could walk thirty kilometres in a day.）；講「某一次終於辦到」要用 was／were able to 或 managed to。所以 ✓ Lisa was able to spot the ribbon、✗ Lisa could spot the ribbon。這條限制只管肯定句：否定的一次性「那次做不到」用 couldn't 完全正確（Tom could not see the next marker.），文章裡的 Nobody was able to get a signal 其實也可以寫成 Nobody could get a signal。另外 see、hear 這類動詞的過去一律用 could（He could hear water below.）。"},
+    {q:"What does the article mean by \"he could have checked it again at the gate\"?",
+     opts:["A. He was not allowed to check it at the gate","B. He checked it at the gate and the forecast was wrong","C. He had the chance to check it there but did not","D. He will check it at the gate next time"],
+     ans:2,
+     expl:"could have ＋過去分詞是「當時做得到、也有機會，但實際上沒做」，所以後面緊接著 and he did not。同一段的 they could have taken the lower path 也一樣：本來可以走，但沒有走。"}
+  ],
+  upgrade:[
+    {b1:"The cloud was thick. Lisa saw the ribbon after forty minutes.",
+     b2:"After forty minutes the cloud thinned and Lisa was able to spot the ribbon.",
+     note:"講過去「某一次終於做到了」，肯定句要用 was／were able to 或 managed to，不用 could：✓ Lisa was able to spot the ribbon ／ ✗ Lisa could spot the ribbon（could 會變成「她一向有看出布條的本事」）。could 的本職是「那段時間一直都做得到」：When he was twenty, he could walk thirty kilometres in a day. 否定不受這條限制，一次性的「那次做不到」用 couldn't 很自然（Tom could not see the next marker.）；而 see、hear、smell、understand、remember 這類動詞的過去一律用 could（He could hear water somewhere below.）。另外 can／could 沒有的形式就靠 be able to 補：will be able to、has been able to。",
+     sp:"Forty minutes in, it cleared a bit and Lisa managed to pick out the ribbon.",
+     spNote:"Forty minutes in 是口語的「過了四十分鐘」；managed to 和 was able to 同義，口語更常用；pick out 是「從一片模糊裡看出來」。",
+     b1Cn:"雲很厚。四十分鐘後 Lisa 看到了布條。",
+     b2Cn:"四十分鐘後雲變薄了，Lisa 終於看出那條布條。",
+     spCn:"過了四十分鐘，稍微開了一點，Lisa 就把那條布條看出來了。"},
+    {b1:"He did not check the forecast again. There was a signal at the gate.",
+     b2:"He could have checked the forecast again at the gate, where there was still a signal.",
+     note:"could have ＋過去分詞 ＝「當時做得到、也有機會，但實際上沒做」，所以這句本身就表示「他沒有再查」，後面再補 and he did not 只是把話說滿。同樣的結構也可以講「本來有可能發生卻沒發生」：They could have taken the lower path at the junction.（本來可以走下面那條，但沒走）。⚠ 不要和 could ＋原形混掉：那個講的是現在或未來的可能（We could go next Saturday. ＝ 下週六可以去），不是過去。否定的 couldn't have ＋過去分詞是「當時根本不可能」：He could not have found the way down on his own.",
+     sp:"He could've just checked it again at the gate — there was still signal up there.",
+     spNote:"could've 是 could have 的口語縮讀；there was still signal 在口語常把 a 省掉，聽起來更自然。",
+     b1Cn:"他沒有再查天氣預報。大門口有訊號。",
+     b2Cn:"他本來可以在大門口再查一次天氣預報，那裡還有訊號。",
+     spCn:"他其實在大門口再查一下就好了——那邊還有訊號。"}
+  ]
 }
 
 ];
