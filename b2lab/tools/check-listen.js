@@ -12,6 +12,17 @@ const TODAY = process.argv[2] || new Date().toISOString().slice(0, 10);
 global.window = {};
 ['data-book.js', 'data-listen.js'].forEach(f => require(path.join(pub, f)));
 
+
+/* 分鐘數照字數標（DAILY_TASK 的 minutes 表）：對話英文字數 ÷ 110 字／分；
+   離整數 0.25 以內就標整數，否則標區間字串（例 "1–2"）。最少 1。 */
+function expectMinutes(sc) {
+  const w = sc.map(s => s.en || "").join(" ").split(/\s+/).filter(Boolean).length;
+  const m = w / 110, lo = Math.floor(m), hi = Math.ceil(m);
+  if (hi - m < 0.25) return { w, v: String(Math.max(1, hi)) };
+  if (m - lo < 0.25) return { w, v: String(Math.max(1, lo)) };
+  return { w, v: Math.max(1, lo) + "–" + hi };
+}
+
 function main() {
   const L = window.LISTEN.notes || [];
   const LV = ['A2', 'B1', 'B1+', 'B2'];
@@ -29,6 +40,8 @@ function main() {
     const sc = x.script || [];
     if (sc.length < MIN[x.level]) throw x.id + ' 對話不足 ' + MIN[x.level] + ' 句，實際 ' + sc.length;
     sc.forEach((s, i) => { if (!s.en || !s.cn) throw x.id + ' 第 ' + (i + 1) + ' 句缺英文或中譯'; });
+    const em = expectMinutes(sc);
+    if (String(x.minutes) !== em.v) throw x.id + ' minutes 要照字數標：對話 ' + em.w + ' 字 → ' + JSON.stringify(/–/.test(em.v) ? em.v : Number(em.v)) + '，實際寫 ' + JSON.stringify(x.minutes) + '（見 DAILY_TASK 的 minutes 表）';
     if (new Set(sc.map(s => s.sp).filter(Boolean)).size < 2) throw x.id + ' 對話至少要有兩個說話者';
     const pre = x.pre || [];
     if (pre.length < 5 || pre.length > 7) throw x.id + ' 聽前單字要 5–7 個，實際 ' + pre.length;
