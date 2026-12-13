@@ -105,7 +105,7 @@ window.GVIDEO.dg20261209b1 = {
     T: { name: 'Owen', voice: 'm' }
   },
   expr: {
-    ch: { t: 'could have + 過去分詞', cn: '本來可以，沒做', ex: 'We could have reserved seats for half the price.', exCn: '我們本來可以用一半的價錢訂到座位。', note: '動作一律沒發生' },
+    ch: { t: 'could have + 過去分詞', cn: '本來可以，沒做', ex: 'We could have reserved seats for half the price.', exCn: '我們本來可以用一半的價錢訂到座位。', note: '動作通常沒發生' },
     nh: { t: "couldn't have + 過去分詞", cn: '那時候根本不可能', ex: "She couldn't have caught the earlier train.", exCn: '她當時根本趕不上早一班的火車。', note: '用來排除某個可能' },
     op: { t: 'could + 原形', cn: '機會還在', ex: 'We could reserve seats for the return trip.', exCn: '回程我們可以訂座位。', note: '時間在現在或以後' }
   },

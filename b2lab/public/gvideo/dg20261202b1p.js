@@ -94,7 +94,7 @@ window.GVIDEO.dg20261202b1p = {
   title: 'could do and could have done',
   titleCn: '往前看的 could，往回看的 could have',
   titleArt: ['dg20261202b1p_open', 'dg20261202b1p_closed', 'dg20261202b1p_barrier'],
-  scene: '仲介辦公室 At the letting office',
+  scene: '仲介辦公室 At the rental office',
   sceneArt: 'dg20261202b1p_office',
   cast: {
     N: { name: '旁白', voice: 'n' },
@@ -102,7 +102,7 @@ window.GVIDEO.dg20261202b1p = {
     T: { name: 'Daniel', voice: 'm' }
   },
   expr: {
-    fwd: { t: 'could + 原形', cn: '還開著的選項', ex: 'We could visit the second flat on Friday.', exCn: '我們星期五可以去看第二間。', note: '時間在現在或未來' },
+    fwd: { t: 'could + 原形', cn: '還開著的選項', ex: 'We could visit the second apartment on Friday.', exCn: '我們星期五可以去看第二間。', note: '時間在現在或未來' },
     bwd: { t: 'could have + 過去分詞', cn: '已經關掉的選項', ex: 'They could have kept the previous tenant.', exCn: '他們本來可以留住上一位房客。', note: '結果通常是否定的' },
     neg: { t: "couldn't have + 過去分詞", cn: '當時根本不可能', ex: "The surveyor couldn't have reached the roof that morning.", exCn: '那天早上測量師不可能上得去屋頂。', note: '這是推理的結論' }
   },
@@ -128,7 +128,7 @@ window.GVIDEO.dg20261202b1p = {
     { ch: 1, sp: 'N', zh: '三張卡，三種不同的門。', vis: { type: 'cards', show: 0 } },
     { ch: 1, sp: 'N', zh: '第一張是半開的門：選項還在，你隨時可以走進去。',
       hi: [{ t: '選項還在', k: 'fwd', c: 3 }], vis: { type: 'cards', show: 1, pop: true } },
-    { ch: 1, sp: 'A', en: 'We could visit the second flat on Friday.', cn: '我們星期五可以去看第二間。',
+    { ch: 1, sp: 'A', en: 'We could visit the second apartment on Friday.', cn: '我們星期五可以去看第二間。',
       hi: [{ t: 'could visit', cn: '還沒去，時間在未來', k: 'fwd', c: 3 }], vis: { type: 'cards', show: 1, lit: 0 } },
     { ch: 1, sp: 'N', zh: '第二張是關上的門：那個選項存在過，可是沒有被選。',
       hi: [{ t: '沒有被選', k: 'bwd', c: 4 }], vis: { type: 'cards', show: 2, pop: true } },
@@ -247,7 +247,7 @@ window.GVIDEO.dg20261202b1p = {
       vis: { type: 'speak', n: 3, show: true, sit: '你要說系統當時停機，所以他們不可能在星期天登錄資料。', a: "They couldn't have entered the data on Sunday." } },
 
     /* ---- 7 總結 ---- */
-    { ch: 7, sp: 'N', zh: '總結：先找 have。有 have 就是回頭看一件沒發生的事，沒有 have 就是往前看一個還開著的選項。',
+    { ch: 7, sp: 'N', zh: '總結：先找 have。有 have 通常是回頭看過去，講「本來可以」時就是一件沒發生的事；沒有 have 多半是往前看一個還開著的選項。',
       vis: { type: 'flow', at: 3, all: true, kick: 'Summary 總結' } },
     { ch: 7, sp: 'N', zh: '最後對一次時間詞：下星期配原形動詞，上星期配過去分詞，寫反了讀者會卡住。', vis: { type: 'end' } }
   ]

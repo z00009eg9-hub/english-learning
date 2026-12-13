@@ -36728,7 +36728,7 @@ window.BOOK = {
         "fix": "Recently, we received a customer complaint about the first batch, so we need to evaluate the rework costs.",
         "cn": "最近我們收到客訴，是關於第一批產品的，所以我們需要評估重工成本。",
         "pat": "complaint about + 名詞；so + 子句",
-        "note": "complaint(投訴)後面接 about + 事情，不是 from。 first batch 是「第一批」，特定的那一批，前面要加 the。 老師把 expenses 改成 costs：rework costs = 重工「成本」，工廠常用說法。"
+        "note": "complaint(投訴)後面接 about + 事情；from 後面接人（a complaint from a customer），不接「第一批」這種事情。 first batch 是「第一批」，特定的那一批，前面要加 the。 老師把 expenses 改成 costs：rework costs = 重工「成本」，工廠常用說法。"
       },
       {
         "n": 3,
@@ -38098,7 +38098,7 @@ window.BOOK = {
         "star": true,
         "ipa": "/ˌriː.ɪmˈbɝːs/",
         "pos": "v.",
-        "cn": "償還、賠償",
+        "cn": "償還（費用）、報帳",
         "ex": "The company will reimburse my taxi fare.",
         "exCn": "公司會支付我的計程車費（讓我報帳）。"
       },
@@ -38262,7 +38262,7 @@ window.BOOK = {
         "star": true,
         "ipa": "/ˌriː.ɪmˈbɝːs.mənt/",
         "pos": "n.",
-        "cn": "賠償、報帳（名詞）",
+        "cn": "報帳、費用補付（名詞）",
         "ex": "Send the receipts to Finance for reimbursement.",
         "exCn": "把收據交給財務部報帳。"
       },
@@ -38656,7 +38656,7 @@ window.BOOK = {
           {
             "tag": "動詞／名詞",
             "en": "The supplier will reimburse us. ／ We need reimbursement from the supplier.",
-            "cn": "供應商會賠償我們。／我們需要供應商的賠償。"
+            "cn": "供應商會把費用補還給我們。／我們需要供應商補付這筆費用。"
           },
           {
             "tag": "動詞／名詞",
@@ -39319,7 +39319,7 @@ window.BOOK = {
         "title": "課堂補充｜a polite way",
         "pat": "a polite way",
         "pts": [
-          "「方式」用 way，不用 method；advise + 人 + to + V。"
+          "「方式」用 way 比 method 自然；advise + 人 + to + V。"
         ],
         "exs": [
           {
@@ -39349,7 +39349,7 @@ window.BOOK = {
         "title": "閱讀文章中的文法｜If + 現在簡單式, will + V",
         "pat": "If + 現在簡單式, will + V",
         "pts": [
-          "談未來可能的結果；if 子句不用 will。"
+          "談未來可能的結果；if 子句通常不用 will。"
         ],
         "exs": [
           {
@@ -39444,7 +39444,7 @@ window.BOOK = {
       {
         "bar": "V. 閱讀 Reading：Advice from Karen",
         "title": "Advice from Karen (Gloucester)",
-        "titleCn": "Karen(格洛斯特)的建議",
+        "titleCn": "Karen(格洛斯特)的建議｜文章用英式拼寫(realise、neighbour)；美式寫 realize、neighbor",
         "paras": [
           {
             "en": "Maria, I think you should speak to Dan in person, but you need to choose the right moment. Don’t talk to him late at night when you are tired and annoyed because you might say things that won’t help at all. Instead, speak to him during the day when you both feel calm. You should explain the situation politely and tell him how the noise makes you feel. If you stay calm and friendly, he will probably understand.",
@@ -39608,7 +39608,7 @@ window.BOOK = {
         "fix": "Tom has extensive experience in the fitness equipment industry, so he can handle most quality issues like a pro.",
         "cn": "Tom 在健身器材產業經驗豐富，所以大部分的品質問題他都能熟練地處理。",
         "pat": "have experience in + 領域 ／ , so + 子句 ／ like a pro",
-        "note": "如魚得水完整說法是 feel like a fish in water，只說 like a fish 不行。更自然：like a pro 或 be in his element。"
+        "note": "如魚得水完整說法是 feel like a fish in water，只說 like a fish 不夠自然。更自然：like a pro 或 be in his element。"
       },
       {
         "n": 5,
@@ -40031,11 +40031,11 @@ window.BOOK = {
         "k": "IV-C",
         "title": "用法重點 Usage Notes",
         "pts": [
-          "contest／competition／race：contest：常有獎品的單場活動；competition：範圍較廣；race：比速度。AI 比賽用 AI contest。",
+          "contest／competition／race：contest：常有獎品的單場活動；competition：範圍較廣；race：比速度。AI 比賽說 AI contest 或 AI competition 都可以。",
           "participate in：一定要有 in；hold／organize／host 是主辦方，enter／join／take part in 是參賽者。",
           "金額寫法：口語數字在前：100,000 NT dollars；書面可寫 NT$100,000。",
           "daily expenses 的範圍：吃飯、咖啡、交通等每天花的錢；電費等帳單定期繳，算在 cost of living。",
-          "although／even though：後面的主要子句不可再加 but。"
+          "although／even though：後面的主要子句通常不再加 but。"
         ],
         "exs": [
           {

@@ -144,7 +144,7 @@ window.GVIDEO.dg20261202b2 = {
         { lab: '推測', blocks: [{ t: 'They', k: 's' }, { t: 'might have', k: 'n' }, { t: 'filed', k: 'v' }, { t: 'it already', k: 'o' }] },
         { lab: '指出', blocks: [{ t: 'They', k: 's' }, { t: 'could have', k: 'n' }, { t: 'filed', k: 'v' }, { t: 'it earlier', k: 'o' }] },
         { lab: '追究', blocks: [{ t: 'They', k: 's' }, { t: 'should have', k: 'n' }, { t: 'filed', k: 'v' }, { t: 'it on time', k: 'o' }] }
-      ], note: 'have 後面永遠是過去分詞' } },
+      ], note: 'have 後面一定是過去分詞' } },
     { ch: 2, sp: 'N', zh: '換主詞是第二個調節器。主詞寫成文件或流程，責任就離開人身上。',
       hi: [{ t: '換主詞', k: 'cd', c: 4 }],
       vis: { type: 'pattern', kick: '換主詞', rows: [

@@ -13,14 +13,14 @@ articles:[
   "date": "2026-12-09",
   "level": "A2",
   "topic": "飲食",
-  "words": 81,
+  "words": 89,
   "kind": "orig",
   "title": "Tom Could Not Cook Last Year",
   "titleCn": "Tom去年還不會煮飯",
   "focus": "could 和 couldn't 講過去做得到、做不到的事；後面一律接原形動詞，跟 can 一樣不變形",
   "upFrom": "A2",
   "upTo": "B1",
-  "intro": "這一篇講Tom學煮飯的過程。請盯住 could、couldn't 和 can 三個形狀：could 是「過去做得到」，couldn't 是「過去做不到」，can 是「現在做得到」。三個後面都接原形動詞，不會變成 cooks 或 to cook。最後一句的 could 不是過去，是在提議「我們可以一起煮」。",
+  "intro": "這一篇講Tom學煮飯的過程。請盯住 could、couldn't 和 can 三個形狀：could 是「過去做得到」（By July he could cook it），couldn't 是「過去做不到」，can 是「現在做得到」。三個後面都接原形動詞，不會變成 cooks 或 to cook。最後一句的 could 不是過去，是在提議「我們可以一起煮」。",
   "spoken": [
     {
       "en": "Last year Tom could not cook.",
@@ -28,7 +28,7 @@ articles:[
     },
     {
       "en": "Now Tom can make rice and eggs at home.",
-      "cn": "現在Tom在家可以做飯和蛋。"
+      "cn": "現在Tom在家會煮飯、煎蛋。"
     },
     {
       "en": "He couldn't find the salt, so the soup was very plain.",
@@ -45,15 +45,15 @@ articles:[
       "cn": "去年Tom還不會煮飯。他每天在公司附近買便當。那些食物很便宜，但他吃膩了。"
     },
     {
-      "en": "In June his friend Wei showed him how to cook rice. Now Tom can make rice and eggs at home.",
-      "cn": "六月的時候，他的朋友Wei教他怎麼煮飯。現在Tom在家可以做飯和蛋。"
+      "en": "In June his friend Wei showed him how to cook rice. By July he could cook it without help. Now Tom can make rice and eggs at home.",
+      "cn": "六月的時候，他的朋友Wei教他怎麼煮飯。到了七月，他已經可以自己煮好了。現在Tom在家會煮飯、煎蛋。"
     },
     {
       "en": "Last night he cooked noodles for the first time. He couldn't find the salt, so the soup was very plain.",
       "cn": "昨天晚上他第一次煮麵。他找不到鹽，所以那鍋湯很沒味道。"
     },
     {
-      "en": "He still ate it all. On Sunday he says to Wei, \"We could cook together.\"",
+      "en": "He still ate it all. On Sunday he said to Wei, \"We could cook together.\"",
       "cn": "他還是全部吃完了。星期天他對Wei說：「我們可以一起煮。」"
     }
   ],
@@ -232,7 +232,7 @@ articles:[
       "pos": "n.",
       "cn": "蔬菜",
       "def": "A plant you eat, like a carrot or a bean.",
-      "ex": "The old man grows three kinds of vegetable on his roof.",
+      "ex": "The old man grows three kinds of vegetables on his roof.",
       "exCn": "那位老先生在屋頂上種三種蔬菜。"
     },
     {
@@ -319,8 +319,8 @@ articles:[
       "expl": "could have + 過去分詞的意思就是「本來可以，實際上沒發生」。她有錢也有菜，能力不是問題，所以 D 不對；真的煮了就會寫成 she cooked。"
     },
     {
-      "q": "The vegetables were still in the fridge, so she ___ them into the soup.",
-      "qCn": "那些菜一直放在冰箱裡，所以她本來可以把它們下湯的。",
+      "q": "The vegetables were still in the fridge, so she ___ them into the soup, but she ordered noodles instead.",
+      "qCn": "那些菜一直放在冰箱裡，所以她本來可以把它們下湯的，但她改點了麵。",
       "opts": [
         "A. could have put",
         "B. could put",
@@ -349,7 +349,7 @@ articles:[
   "date": "2026-12-09",
   "level": "B1+",
   "topic": "新聞·食物與生活",
-  "words": 172,
+  "words": 173,
   "kind": "news",
   "source": "改寫自 Focus Taiwan／中央社報導（2026/12/08）— 事實取自原文，英文由本站重寫",
   "sourceUrl": "https://focustaiwan.tw/business/202612080026",
@@ -358,7 +358,7 @@ articles:[
   "focus": "被動語態（are passed on、will be raised）和現在完成式（has stayed、has become）：新聞最常用的兩個結構",
   "upFrom": "B1+",
   "upTo": "B2",
-  "intro": "這是一則物價新聞的改寫。請注意兩種結構：一是現在完成式 has stayed、has become，用來講「到現在為止一直這樣」；二是被動語態 are passed on、will be raised、are being helped，句子的重點放在事情本身，做事的人退到 by 後面，甚至不出現。數字很多，先讀過一遍再回來對。",
+  "intro": "這是一則物價新聞的改寫。請注意兩種結構：一是現在完成式 has stayed、has become，用來講「到現在為止一直這樣」；二是被動語態 are passed on、will be raised、are being held down，句子的重點放在事情本身，做事的人退到 by 後面，甚至不出現。數字很多，先讀過一遍再回來對。",
   "spoken": [
     {
       "en": "It has now stayed above the central bank's two percent warning line for seven months in a row.",
@@ -391,7 +391,7 @@ articles:[
       "cn": "外食變成最明顯的指標。餐廳和小店的一餐比去年貴了百分之三點一六，是連續第六個月超過百分之三。一位政府的統計人員解釋，變貴的食材和人工成本被小店家轉到客人身上，因為他們撐不了太久。"
     },
     {
-      "en": "She expects December to look similar, because food prices are being helped by good weather. Even so, several banks believe interest rates will be raised at the central bank's meeting next week.",
+      "en": "She expects December to look similar, because food prices are being held down by good weather. Even so, several banks believe interest rates will be raised at the central bank's meeting next week.",
       "cn": "她預期十二月的情況差不多，因為天氣不錯，食物價格正被壓住。即使這樣，好幾家銀行認為利率會在央行下週的會議上被調高。"
     }
   ],
@@ -555,7 +555,7 @@ articles:[
   "date": "2026-12-09",
   "level": "B2",
   "topic": "食物與生活",
-  "words": 267,
+  "words": 274,
   "kind": "original",
   "title": "Forty-One Receipts in a Shoebox",
   "titleCn": "鞋盒裡的四十一張收據",
@@ -581,16 +581,16 @@ articles:[
   ],
   "paras": [
     {
-      "en": "The week the inflation numbers came out, Anita stopped arguing with herself about money and started collecting paper. Every receipt for food went into an old shoebox on her desk: the canteen at the plant, the coffee stand by the gate, the noodle shop on the corner, the delivery app on quiet Friday nights. She promised herself thirty days and no judgement until the end.",
+      "en": "The week the inflation numbers came out, Anita stopped arguing with herself about money and started collecting paper. Every receipt for food went into an old shoebox on her desk: the cafeteria at the plant, the coffee stand by the gate, the noodle shop on the corner, the delivery app on quiet Friday nights. She promised herself thirty days and no judgment until the end.",
       "cn": "物價數字公布的那一週，Anita不再跟自己爭論錢的事，開始收集紙片。每一張吃的收據都丟進桌上一個舊鞋盒：廠裡的員工餐廳、大門旁的咖啡攤、轉角的麵店、安靜的星期五晚上那個外送App。她跟自己約好三十天，期間不下任何判斷。"
     },
     {
-      "en": "On the first of December she spread forty-one receipts across the table. The canteen lunches were the dullest line in the pile: sixty dollars a day, almost never missed. The deliveries were worse than she expected, but there were only six of them. What really filled the box were twenty-two small slips from the same coffee stand, most of them between thirty and fifty-five dollars.",
-      "cn": "十二月一號，她把四十一張收據攤在桌上。員工餐廳的午餐是整疊裡最無聊的一條線：一天六十元，幾乎沒有漏過。外送比她想的還貴，但只有六次。真正塞滿鞋盒的，是同一個咖啡攤的二十二張小紙片，大多在三十到五十五元之間。"
+      "en": "On the first of December she spread forty-one receipts across the table. The cafeteria lunches were the dullest line in the pile: sixty dollars each, the same price every time. The deliveries were worse than she expected, but there were only six of them. What really filled the box were twenty-two small slips from the same coffee stand, most of them between thirty and fifty-five dollars.",
+      "cn": "十二月一號，她把四十一張收據攤在桌上。員工餐廳的午餐是整疊裡最無聊的一條線：一份六十元，每次都一樣。外送比她想的還貴，但只有六次。真正塞滿鞋盒的，是同一個咖啡攤的二十二張小紙片，大多在三十到五十五元之間。"
     },
     {
-      "en": "Her first thought was the one everybody has: the delivery app must be the problem. The receipts said otherwise. Six deliveries could not explain a difference of nine hundred dollars, and the canteen price had not moved all month. The coffee must be the answer, and the shape of the pile told her something else as well: almost every slip came from a Tuesday or a Wednesday, the two days she left home without breakfast.",
-      "cn": "她的第一個念頭跟大家一樣：問題一定出在外送App。但收據說的不是這樣。六次外送解釋不了九百元的差距，而員工餐廳的價錢整個月都沒動過。答案一定是咖啡；而且那疊紙片的形狀還告訴她另一件事：幾乎每一張都是星期二或星期三，正好是她沒吃早餐就出門的那兩天。"
+      "en": "Her first thought was the one everybody has: the delivery app must be the problem. The receipts said otherwise. Six deliveries could not explain a difference of nine hundred dollars, and the cafeteria price had not moved all month. The coffee must be the answer, and the shape of the pile told her something else as well: most of them came from a Tuesday or a Wednesday, often two on the same day, the two days she left home without breakfast.",
+      "cn": "她的第一個念頭跟大家一樣：問題一定出在外送App。但收據說的不是這樣。六次外送解釋不了九百元的差距，而員工餐廳的價錢整個月都沒動過。答案一定是咖啡；而且那疊紙片的形狀還告訴她另一件事：大部分都是星期二或星期三，常常一天就有兩張，正好是她沒吃早餐就出門的那兩天。"
     },
     {
       "en": "She did not cancel anything. She bought a flask, started boiling water on Monday nights, and the Tuesday slips disappeared. Four weeks later her food total was about seven hundred dollars lower, which can hardly be called a transformation. Still, something must have changed in the way she shops, because the shoebox is almost empty at the end of every week now.",
@@ -608,12 +608,12 @@ articles:[
       "exCn": "想退那個水壺的話，收據要留著。"
     },
     {
-      "w": "canteen",
-      "ipa": "/kænˈtiːn/",
+      "w": "cafeteria",
+      "ipa": "/ˌkæf.əˈtɪr.i.ə/",
       "pos": "n.",
       "cn": "員工餐廳",
       "def": "A place in a workplace or school where meals are served.",
-      "ex": "The canteen at her old factory closed at one sharp.",
+      "ex": "The cafeteria at her old factory closed at one sharp.",
       "exCn": "她之前那家工廠的員工餐廳一點整就關。"
     },
     {
@@ -697,7 +697,7 @@ articles:[
         "A. Because she never used the app",
         "B. Because six deliveries could not explain a nine hundred dollar gap",
         "C. Because the app refunded her",
-        "D. Because the canteen price went up instead"
+        "D. Because the cafeteria price went up instead"
       ],
       "optsCn": [
         "A. 因為她從來沒用那個App",
@@ -706,7 +706,7 @@ articles:[
         "D. 因為是員工餐廳漲價了"
       ],
       "ans": 1,
-      "expl": "Six deliveries could not explain a difference of nine hundred dollars——數字對不起來。文章也寫 the canteen price had not moved all month，所以 D 剛好相反。"
+      "expl": "Six deliveries could not explain a difference of nine hundred dollars——數字對不起來。文章也寫 the cafeteria price had not moved all month，所以 D 剛好相反。"
     },
     {
       "q": "In \"The coffee must be the answer,\" what is Anita doing?",
@@ -733,7 +733,7 @@ articles:[
         "A. The deliveries were worse than she expected.",
         "B. Twenty-two small slips came from the same coffee stand.",
         "C. Something must have changed in the way she shops.",
-        "D. The canteen price had not moved all month."
+        "D. The cafeteria price had not moved all month."
       ],
       "optsCn": [
         "A. 外送比她想的還貴。",
@@ -917,7 +917,7 @@ articles:[
   "upgrade": [
     {
       "b1": "I can cook here. The kitchen is small.",
-      "b2": "I can cook here because the kitchen has a gas ring.",
+      "b2": "I can cook here because the kitchen has a stove.",
       "note": "A2 常寫成兩個短句，讀者得自己猜兩句的關係。用 because 把原因掛上去，一句話就同時交代了「做得到」和「為什麼做得到」。can 的位置和形狀完全不用改，只是句子長大了。",
       "b1Cn": "我可以在這裡煮飯。廚房很小。",
       "b2Cn": "我可以在這裡煮飯，因為廚房有一個瓦斯爐。"
@@ -943,7 +943,7 @@ articles:[
   "focus": "could 和 couldn't 講過去「一段時間都做得到／做不到」；某一次真的辦到了，肯定句要用 was able to",
   "upFrom": "B1",
   "upTo": "B1+",
-  "intro": "Anita在越南租屋，為了通勤費找了半年。這一篇請分開看兩種過去：could not find 是「那整段時間都找不到」，was able to get 是「那一次真的談成了」。中文兩個都翻成「可以」或「沒辦法」，所以要靠英文的字形記住差別：講結果就用 was able to。另外注意 smaller、noisier 這些比較級是怎麼把兩個房子放在同一句裡比的。",
+  "intro": "Anita在越南租屋，住的地方離工廠太遠，計程車錢越花越多。這一篇請分開看兩種過去：could not find 是「那整段時間都找不到」，was able to get 是「那一次真的談成了」。中文兩個都翻成「可以」或「沒辦法」，所以要靠英文的字形記住差別：講結果就用 was able to。另外注意 smaller、noisier 這些比較級是怎麼把兩個房子放在同一句裡比的。",
   "spoken": [
     {
       "en": "Last year she could not find anything cheaper near work.",
@@ -964,11 +964,11 @@ articles:[
   ],
   "paras": [
     {
-      "en": "Anita has lived in the same flat for two years. It is quiet, but it sits far from the plant, so her taxi bills keep growing. Last year she could not find anything cheaper near work.",
+      "en": "Anita has lived in the same apartment for two years. It is quiet, but it sits far from the plant, so her taxi bills keep growing. Last year she could not find anything cheaper near work.",
       "cn": "Anita在同一間公寓住了兩年。那裡很安靜，但離廠區很遠，所以她的計程車費一直增加。去年她在公司附近找不到更便宜的。"
     },
     {
-      "en": "In October she looked at five places. Three of them were smaller and noisier than her old flat. She could see the problem clearly: the cheap rooms all stood on busy roads.",
+      "en": "In October she looked at five places. Three of them were smaller and noisier than her old apartment. She could see the problem clearly: the cheap rooms all stood on busy roads.",
       "cn": "十月她看了五個地方。其中三間比她原來的公寓更小、更吵。她看得很清楚問題在哪裡：便宜的房間都在大馬路上。"
     },
     {
@@ -976,18 +976,18 @@ articles:[
       "cn": "後來她的同事Mai提到一棟離廠區兩條街的樓。Anita星期六一早去見了屋主，第一個早上就把房租談下來了。她在午餐前就簽了約。"
     },
     {
-      "en": "She has saved money every month since then. She still cannot afford a flat of her own, but she walks to work now and sleeps thirty minutes longer.",
+      "en": "She has saved money every month since then. She still cannot afford an apartment of her own, but she walks to work now and sleeps thirty minutes longer.",
       "cn": "從那之後她每個月都存下一點錢。她還是買不起自己的房子，但她現在走路上班，也多睡三十分鐘。"
     }
   ],
   "target": [
     {
-      "w": "flat",
-      "ipa": "/flæt/",
+      "w": "apartment",
+      "ipa": "/əˈpɑːrtmənt/",
       "pos": "n.",
       "cn": "公寓",
       "def": "A home on one floor inside a bigger building.",
-      "ex": "Their flat has one bedroom and a long balcony.",
+      "ex": "Their apartment has one bedroom and a long balcony.",
       "exCn": "他們的公寓有一間臥室和一個長陽台。"
     },
     {
@@ -1041,8 +1041,8 @@ articles:[
       "q": "Why did Anita's taxi bills keep growing?",
       "qCn": "為什麼Anita的計程車費一直增加？",
       "opts": [
-        "A. Her flat was too small",
-        "B. Her flat was far from the plant",
+        "A. Her apartment was too small",
+        "B. Her apartment was far from the plant",
         "C. The drivers raised their prices",
         "D. She went to the night market often"
       ],
@@ -1062,7 +1062,7 @@ articles:[
         "A. Anita moved all her boxes",
         "B. Mai met the owner for her",
         "C. Anita got the rent lowered",
-        "D. Anita bought a flat of her own"
+        "D. Anita bought an apartment of her own"
       ],
       "optsCn": [
         "A. Anita把所有箱子搬過去了",
@@ -1095,7 +1095,7 @@ articles:[
   "upgrade": [
     {
       "b1": "She looked at five places. Three places were small. Three places were noisy.",
-      "b2": "Three of the five places were smaller and noisier than her old flat.",
+      "b2": "Three of the five places were smaller and noisier than her old apartment.",
       "note": "三個短句講同一組房子，讀起來像在念清單。比較級 smaller、noisier 加上 than 可以把「跟誰比」寫進同一句，而 Three of the five 又交代了比例。這樣一句話就同時給出數量、比較對象和結論。",
       "b1Cn": "她看了五個地方。三個地方很小。三個地方很吵。",
       "b2Cn": "那五個地方裡有三個比她原來的公寓更小、更吵。"
@@ -1185,7 +1185,7 @@ articles:[
       "pos": "v.",
       "cn": "修（法）",
       "def": "To change part of a law or a document.",
-      "ex": "Lawmakers voted to amend the parking fine last spring.",
+      "ex": "Lawmakers voted to amend the parking rules last spring.",
       "exCn": "立委去年春天表決修改了停車罰款。"
     },
     {
@@ -1312,7 +1312,7 @@ articles:[
     {
       "b1": "They wanted to apply earlier. The rules did not let them.",
       "b2": "They could have applied months earlier, but the rules did not let them.",
-      "note": "兩個短句把「想做」和「不能做」分開講，讀者還要自己拼。could have applied 一個形狀就同時說了三件事：這件事辦得到、本來應該更早、而且實際上沒有發生。新聞和工作信件很愛用它，因為它能批評一個制度而不必指名道姓。",
+      "note": "兩個短句把「想做」和「不能做」分開講，讀者還要自己拼。could have applied 一個形狀就同時說了三件事：這件事辦得到、本來可以更早、而且實際上沒有發生。新聞和工作信件很愛用它，因為它能批評一個制度而不必指名道姓。",
       "sp": "They should have been able to apply earlier.",
       "spNote": "口語常改用 should have been able to，語氣更像抱怨，不像報導。",
       "b1Cn": "他們想早一點申請。規定不讓他們申請。",
@@ -1396,7 +1396,7 @@ articles:[
       "pos": "adj.",
       "cn": "未成年的",
       "def": "Younger than the legal adult age.",
-      "ex": "Tickets are free for any minor travelling with a parent.",
+      "ex": "Tickets are free for any minor traveling with a parent.",
       "exCn": "任何與父母同行的未成年人都免票。"
     },
     {
@@ -1516,7 +1516,7 @@ articles:[
         "D. 審查人員因為要證明而被處分"
       ],
       "ans": 2,
-      "expl": "could have + 過去分詞永遠指向一件沒有發生的事，而且常常帶一點「其實早就該這樣」的評論味道。後半句 but there was no box on the form for it 就是在解釋為什麼沒有發生。"
+      "expl": "這裡的 could have + 過去分詞指向一件沒有發生的事（表示「本來可以」時通常如此；它也能用來推測過去），而且常常帶一點「其實早就該這樣」的評論味道。後半句 but there was no box on the form for it 就是在解釋為什麼沒有發生。"
     },
     {
       "q": "In the last paragraph, \"that number could stay flat for years\" means the writer is ___.",
@@ -1534,7 +1534,7 @@ articles:[
         "D. 引用某個住宅團體的話"
       ],
       "ans": 1,
-      "expl": "could 加原形動詞看向現在或未來，而且語氣保留，是「有可能」而不是「一定會」。如果作者要講一件沒發生的過去，會寫 could have stayed；如果要報導事實，就不會用 could。"
+      "expl": "could 加原形動詞看向現在或未來，而且語氣保留，是「有可能」而不是「一定會」。如果作者要講一件沒發生的過去，會寫 could have stayed；如果要報導事實，通常不會用 could。"
     }
   ],
   "upgrade": [
@@ -1751,7 +1751,7 @@ articles:[
   "focus": "when 與 if 的分工，以及 when 後面可以用現在完成式（when I have seen…）表示「做完那件事之後」",
   "upFrom": "B1",
   "upTo": "B1+",
-  "intro": "同一個找工作的情境，這次換成Anita，而且她手上已經有一份錄取通知。請注意三個地方：when 後面用現在式或現在完成式（has seen），而不是 will；if 用在她還不確定的條件上；以及 when she has seen the lab 用現在完成式，強調「看完以後」才回答。中文的「等我看過」沒有這些記號，所以要靠連接詞後面那個動詞的形狀來判斷。",
+  "intro": "同一個找工作的情境，這次換成Anita，而且她手上已經有一份錄取通知。請注意三個地方：when 後面用現在式或現在完成式（have seen），而不是 will；if 用在她還不確定的條件上；以及 when I have seen the lab 用現在完成式，強調「看完以後」才回答。中文的「等我看過」沒有這些記號，所以要靠連接詞後面那個動詞的形狀來判斷。",
   "spoken": [
     {
       "en": "She said, \"When I have seen the lab, I will give you an answer.\"",
@@ -18613,7 +18613,7 @@ grammar:[
   "title": "could and couldn't",
   "titleCn": "could 和 couldn't：過去做得到、做不到",
   "srcDays": [],
-  "summary": "could 就是 can 的過去式，講的是「過去那時候做得到」。後面永遠接原形動詞，主詞是誰都不變形。另外 could 還有一個完全不同的工作：講「我們可以…」的提議，那時候跟過去沒有關係。",
+  "summary": "could 就是 can 的過去式，講的是「過去那時候做得到」。後面一定接原形動詞，主詞是誰都不變形。另外 could 還有一個完全不同的工作：講「我們可以…」的提議，那時候跟過去沒有關係。",
   "sections": [
     {
       "h": "could 就是 can 搬回過去",
@@ -18667,7 +18667,7 @@ grammar:[
     },
     {
       "h": "couldn't 是「那時候辦不到」",
-      "body": "否定很簡單，在 could 後面加 not，平常寫成 couldn't。它講的是那時候條件不允許或能力不夠，跟「不想做」沒有關係。這一點要特別注意：如果你想說的是「我不想」，英文是 I didn't want to，不是 I couldn't。兩句給人的感覺差很多——前者會讓人想幫你，後者會讓人覺得你在推辭。",
+      "body": "否定很簡單，在 could 後面加 not，平常寫成 couldn't。它講的是那時候條件不允許或能力不夠，跟「不想做」沒有關係。這一點要特別注意：如果你想說的是「我不想」，英文是 I didn't want to，不是 I couldn't。兩句給人的感覺差很多——前者會讓人覺得你在推辭，後者會讓人想幫你。",
       "bullets": [
         "couldn't ＝ could not，意思是那時候辦不到",
         "不想做要說 didn't want to，不要用 couldn't",
@@ -18797,10 +18797,10 @@ grammar:[
         "A. Could",
         "B. Did",
         "C. Were",
-        "D. Can't"
+        "D. Must"
       ],
       "ans": 0,
-      "expl": "tonight 告訴你這是在提議今天晚上的事，用 Could 最自然，而且比 Let's 客氣。Did 和 Were 會把句子拉回過去；Can't 變成在質疑對方。"
+      "expl": "tonight 告訴你這是在提議今天晚上的事，用 Could 最自然，而且比 Let's 客氣。Did 和 Were 會把句子拉回過去；Must 變成在問「非得在家吃嗎」，接不上 Good idea。"
     },
     {
       "q": "Which sentence means the person was not able to do it?",
@@ -18830,7 +18830,7 @@ grammar:[
   "title": "could have done",
   "titleCn": "could have done：本來可以，但沒發生",
   "srcDays": [],
-  "summary": "could have + 過去分詞講的是「那時候有這個可能，但實際上沒有做」。句子裡的動作一律沒發生，這是它跟單獨的 could 最大的差別。否定 couldn't have 則是「那時候根本不可能」。",
+  "summary": "could have + 過去分詞講的是「那時候有這個可能，但實際上沒有做」。表示「本來可以」時，句子裡的動作通常沒發生，這是它跟單獨的 could 最大的差別（could have 也能用來推測過去，例如 He could have left early）。否定 couldn't have 則是「那時候根本不可能」。",
   "sections": [
     {
       "h": "關鍵在於：事情沒有發生",
@@ -18883,7 +18883,7 @@ grammar:[
       ]
     },
     {
-      "h": "形狀：have 永遠是 have，不跟著主詞變",
+      "h": "形狀：have 一定是 have，不跟著主詞變",
       "body": "整個結構是 could + have + 過去分詞，三塊缺一不可。這裡的 have 不受主詞影響，he、she、they 一律用 have，不是 has，因為 could 是助動詞，後面必須接原形，而 have 的原形就是 have。另外 have 在口語裡常被念得很輕，聽起來像 could've，甚至像 coulda，這就是為什麼很多學習者寫成 could of——那是聽寫錯誤，不是另一種寫法。",
       "bullets": [
         "could have + 過去分詞，三塊都要寫出來",
@@ -18984,8 +18984,8 @@ grammar:[
   ],
   "quiz": [
     {
-      "q": "The vegetables were still fresh. She ___ them in the soup.",
-      "qCn": "那些菜還很新鮮，她本來可以把它們放進湯裡。",
+      "q": "The vegetables were still fresh. She ___ them in the soup, but she ordered noodles instead.",
+      "qCn": "那些菜還很新鮮，她本來可以把它們放進湯裡，但她改點了麵。",
       "opts": [
         "A. could have used",
         "B. could use",
@@ -19047,11 +19047,11 @@ grammar:[
   "title": "must and can't",
   "titleCn": "must 和 can't：有把握的推測",
   "srcDays": [],
-  "summary": "must 除了「必須」，還有一個完全不同的工作：講一個你很有把握的推測。它的否定不是 mustn't，而是 can't——因為 mustn't 是「不准」，跟推測無關。",
+  "summary": "must 除了「必須」，還有一個完全不同的工作：講一個你很有把握的推測。它的否定通常不是 mustn't，而是 can't（couldn't 也可以）——因為 mustn't 是「不准」，跟推測無關。",
   "sections": [
     {
       "h": "must 的第二份工作",
-      "body": "看到 must，很多人只想到「必須」。但在日常英文裡，must 有一半以上的時候其實在做推測：說話的人手上有線索，於是推出一個他幾乎確定的結論。He must be at lunch 不是「他必須去吃飯」，而是「他一定是去吃飯了」。怎麼分？看有沒有「規定」的味道，以及主詞是不是人在做動作。接 be、have、know、feel 這類狀態動詞的時候，幾乎都是推測。",
+      "body": "看到 must，很多人只想到「必須」。但在日常英文裡，must 常常其實在做推測：說話的人手上有線索，於是推出一個他幾乎確定的結論。He must be at lunch 不是「他必須去吃飯」，而是「他一定是去吃飯了」。怎麼分？看有沒有「規定」的味道，以及主詞是不是人在做動作。接 be、have、know、feel 這類狀態動詞的時候，幾乎都是推測。",
       "table": {
         "head": [
           "意思",
@@ -19120,7 +19120,7 @@ grammar:[
           "note": "這是規定，不是推測"
         },
         {
-          "en": "He might be in the canteen, but I am not sure.",
+          "en": "He might be in the cafeteria, but I am not sure.",
           "cn": "他可能在員工餐廳，但我不確定。",
           "note": "把握不夠就用 might"
         }
@@ -19181,12 +19181,12 @@ grammar:[
     {
       "bad": "He mustn't be the owner; he is far too young.",
       "good": "He can't be the owner; he is far too young.",
-      "why": "你想說的是「不可能是老闆」，這是推測的否定，英文一律用 can't。mustn't 的意思是「不准」，整句會變成「他不准當老闆」，聽起來莫名其妙。這個錯誤特別常見，因為中文的「一定不」和「不准」都可以用「不能」帶過。"
+      "why": "你想說的是「不可能是老闆」，這是推測的否定，英文通常用 can't（couldn't 也可以）。mustn't 的意思是「不准」，整句會變成「他不准當老闆」，聽起來莫名其妙。這個錯誤特別常見，因為中文的「一定不」和「不准」都可以用「不能」帶過。"
     },
     {
       "bad": "The report must to be wrong.",
       "good": "The report must be wrong.",
-      "why": "must 是助動詞，後面直接接原形動詞，中間不加 to。會多一個 to，常常是把 must 跟 have to 混在一起——have to 需要 to，因為 have 在那裡是一般動詞。must 後面永遠乾淨。"
+      "why": "must 是助動詞，後面直接接原形動詞，中間不加 to。會多一個 to，常常是把 must 跟 have to 混在一起——have to 需要 to，因為 have 在那裡是一般動詞。must 後面一定直接接原形。"
     },
     {
       "bad": "She must know the answer, but I am not sure.",
@@ -19222,14 +19222,14 @@ grammar:[
         "D. couldn't been"
       ],
       "ans": 0,
-      "expl": "否定推測用 can't be。B 和 C 都讀成「不准是」，在推測句裡不自然；D 的形狀錯，而且 couldn't been 少了 have。"
+      "expl": "否定推測最常用 can't be。B 讀成「不准是」；C 的 must not be 在推測句裡較少用；D 的形狀錯，而且 couldn't been 少了 have。"
     },
     {
       "q": "Which sentence is about a rule, not a guess?",
       "qCn": "哪一句講的是規定，不是推測？",
       "opts": [
         "A. The soup must be cold by now.",
-        "B. All drivers must show their licence.",
+        "B. All drivers must show their license.",
         "C. He must be on the night shift.",
         "D. She must be tired after the trip."
       ],
@@ -19240,7 +19240,7 @@ grammar:[
         "D. 她旅行回來一定很累。"
       ],
       "ans": 1,
-      "expl": "只有 B 有「規定」的味道，主詞是人、動作是人去做的，而且可以改寫成 have to。A、C、D 都是從線索推出來的狀態。"
+      "expl": "只有 B 有「規定」的味道，主詞是人、動作是人去做的，講的是駕駛該遵守的規則。A、C、D 都是從線索推出來的狀態。"
     },
     {
       "q": "\"Is she in the meeting?\" \"She ___ be. I saw her leave ten minutes ago.\"",
@@ -19249,10 +19249,10 @@ grammar:[
         "A. can't",
         "B. mustn't",
         "C. must",
-        "D. couldn't"
+        "D. needn't"
       ],
       "ans": 0,
-      "expl": "看到她離開是線索，推出「不可能在」，用 can't be。B 是不准；C 跟線索相反；D 的 couldn't be 會把推測放到過去，跟這裡問的現在狀態不合。"
+      "expl": "看到她離開是線索，推出「不可能在」，用 can't be。B 是不准；C 跟線索相反；D 的 needn't be 是「不必在」，講的不是推測。"
     }
   ]
 },
@@ -19268,7 +19268,7 @@ grammar:[
   "sections": [
     {
       "h": "兩個時間層：現在的推測 vs 過去的推測",
-      "body": "must be 推測現在，must have been 推測過去，兩者的證據都在現在，差別只在被推測的那件事發生在什麼時候。寫報告時這個分界很要緊：The line must be running slow 是說現在正慢，The line must have been running slow 是說昨天那一批慢。把時間層搞錯，讀者會以為問題還在發生，或者以為已經解決了。否定一律交給 can't have，不要寫 mustn't have。",
+      "body": "must be 推測現在，must have been 推測過去，兩者的證據都在現在，差別只在被推測的那件事發生在什麼時候。寫報告時這個分界很要緊：The line must be running slow 是說現在正慢，The line must have been running slow 是說昨天那一批慢。把時間層搞錯，讀者會以為問題還在發生，或者以為已經解決了。否定通常交給 can't have（couldn't have 也可以），不要寫 mustn't have。",
       "table": {
         "head": [
           "被推測的時間",
@@ -19403,7 +19403,7 @@ grammar:[
     {
       "bad": "He must has forgotten the meeting.",
       "good": "He must have forgotten the meeting.",
-      "why": "must 是助動詞，後面必須接原形，而 have 的原形就是 have，不會跟著主詞變成 has。這個錯誤在第三人稱主詞後面特別容易出現，因為手習慣性地想加 s。檢查的時候只看 must 後面那一個字，它永遠是 have。"
+      "why": "must 是助動詞，後面必須接原形，而 have 的原形就是 have，不會跟著主詞變成 has。這個錯誤在第三人稱主詞後面特別容易出現，因為手習慣性地想加 s。檢查的時候只看 must 後面那一個字，它一定是 have。"
     },
     {
       "bad": "The operator must have skipped the step, but we are still checking.",
@@ -19482,7 +19482,7 @@ grammar:[
   "title": "can and can't",
   "titleCn": "can 和 can't：現在做得到、做不到",
   "srcDays": [],
-  "summary": "can 後面永遠接原形動詞，而且不管主詞是 I、he 還是 they，can 自己都不變形。否定寫 can't，講的是「現在做不到」，不是「不想做」。",
+  "summary": "can 後面一定接原形動詞，而且不管主詞是 I、he 還是 they，can 自己都不變形。否定寫 can't，講的是「現在做不到」，不是「不想做」。",
   "sections": [
     {
       "h": "can 只有一個形狀",
@@ -19539,7 +19539,7 @@ grammar:[
       "bullets": [
         "can't ＝ 能力不夠、條件不允許、或規定禁止",
         "不想做要說 I don't want to，不要用 can't",
-        "can't 永遠是現在；過去做不到要用 couldn't",
+        "can't 多半講現在（也能講已安排好的未來）；過去做不到要用 couldn't",
         "口語幾乎都說 can't，cannot 寫起來比較正式"
       ],
       "examples": [
@@ -19615,7 +19615,7 @@ grammar:[
     {
       "bad": "He can cooks dinner.",
       "good": "He can cook dinner.",
-      "why": "can 後面永遠是原形動詞。第三人稱的 s 本來就只能出現在句子的第一個動詞上，而這裡的第一個動詞是 can，s 的位置已經沒有了。中文沒有這個規則，所以寫 he cooks 寫習慣以後很容易順手加上去，寫完請回頭看 can 後面那個字有沒有多一個 s。"
+      "why": "can 後面一定是原形動詞。第三人稱的 s 本來就只能出現在句子的第一個動詞上，而這裡的第一個動詞是 can，s 的位置已經沒有了。中文沒有這個規則，所以寫 he cooks 寫習慣以後很容易順手加上去，寫完請回頭看 can 後面那個字有沒有多一個 s。"
     },
     {
       "bad": "I can to pay the rent.",
@@ -19630,7 +19630,7 @@ grammar:[
     {
       "bad": "I can't want to move again.",
       "good": "I don't want to move again.",
-      "why": "can't 講的是做不到，want 講的是想不想，兩個不能疊在一起。中文「我不能想再搬一次」根本說不通，英文也一樣。想不想的否定一律用 don't want to。"
+      "why": "can't 講的是做不到，want 講的是想不想，兩個不能疊在一起。中文「我不能想再搬一次」根本說不通，英文也一樣。想不想的否定要用 don't want to。"
     }
   ],
   "quiz": [
@@ -19799,7 +19799,7 @@ grammar:[
           ],
           [
             "未來",
-            "只有 will be able to",
+            "通常用 will be able to",
             "Next month I will be able to sign on my own."
           ],
           [
@@ -19842,7 +19842,7 @@ grammar:[
     {
       "bad": "Next week I will can move the boxes.",
       "good": "Next week I will be able to move the boxes.",
-      "why": "兩個助動詞不能並排，will can 這個形狀英文根本寫不出來。未來的能力只有 will be able to 一條路。同樣地，have could、to can 也都不存在，只要 can 前面需要另一個助動詞或 to，就換成 be able to。"
+      "why": "兩個助動詞不能並排，will can 這個形狀英文根本寫不出來。未來的能力通常用 will be able to。同樣地，have could、to can 也都不存在，只要 can 前面需要另一個助動詞或 to，就換成 be able to。"
     },
     {
       "bad": "I am able to cook rice.",
@@ -19886,11 +19886,11 @@ grammar:[
       "opts": [
         "A. will be able to",
         "B. will can",
-        "C. could",
+        "C. will able to",
         "D. are able"
       ],
       "ans": 0,
-      "expl": "By next spring 是未來，而未來的能力只有 will be able to。will can 兩個助動詞連用不成立；could 把時間拉回過去；are able 少了 to。"
+      "expl": "By next spring 是未來，未來的能力通常用 will be able to。will can 兩個助動詞連用不成立；will able to 少了 be；are able 少了 to。"
     },
     {
       "q": "Which sentence tells you the job really got done?",
@@ -19924,7 +19924,7 @@ grammar:[
   "sections": [
     {
       "h": "同一個 could，兩種時間",
-      "body": "很多人以為 could 就是 can 的過去式，所以看到 could 就往過去想，這會讀錯一半的句子。真正決定時間的是後面那一塊：接原形動詞時，could 講的是現在或未來的可能，We could ask the owner 的意思是「我們可以去問屋主」，還沒問；接過去分詞時，could have asked 才是回頭看一件沒發生的事。練習的時候先用眼睛找 have，有 have 就是過去，沒有就是現在或未來。",
+      "body": "很多人以為 could 就是 can 的過去式，所以看到 could 就往過去想，這會讀錯一半的句子。真正決定時間的是後面那一塊：接原形動詞時，could 講的是現在或未來的可能，We could ask the owner 的意思是「我們可以去問屋主」，還沒問；接過去分詞時，could have asked 才是回頭看一件沒發生的事。練習的時候先用眼睛找 have：有 have 通常是回頭看過去；沒有 have 時多半是現在或未來，但句子裡如果有過去時間詞（例如 At twenty），could 也是在講過去的能力。",
       "table": {
         "head": [
           "形狀",
@@ -19979,7 +19979,7 @@ grammar:[
     },
     {
       "h": "could have done：辦得到，但沒有發生",
-      "body": "這個形狀最常被中文母語者放過，因為中文要講同一件事得繞一圈：「其實當時可以…可是沒有」。英文一個 could have + 過去分詞就收完了，而且它永遠暗示結果是否定的——說出 I could have taken the earlier bus，對方立刻知道你沒搭到那班。寫信、寫報告的時候它特別好用，因為它能指出一個機會被錯過，卻不必說是誰的錯。",
+      "body": "這個形狀最常被中文母語者放過，因為中文要講同一件事得繞一圈：「其實當時可以…可是沒有」。英文一個 could have + 過去分詞就收完了，而且表示「本來可以」時，它通常暗示結果是否定的——說出 I could have taken the earlier bus，對方立刻知道你沒搭到那班。寫信、寫報告的時候它特別好用，因為它能指出一個機會被錯過，卻不必說是誰的錯。",
       "bullets": [
         "could have + 過去分詞＝辦得到，但實際上沒有",
         "聽的人會自動補上「可是沒有」，不用再寫一句",
@@ -19998,7 +19998,7 @@ grammar:[
           "note": "暗示她沒有這麼做"
         },
         {
-          "en": "The office could have sent the notice by post.",
+          "en": "The office could have sent the notice by mail.",
           "cn": "那個單位本來可以用郵寄寄出通知。",
           "note": "批評制度，不指名誰"
         }
@@ -20063,7 +20063,7 @@ grammar:[
   "traps": [
     {
       "bad": "Last month we could get a discount, but we forgot to ask.",
-      "good": "Last month we could have got a discount, but we forgot to ask.",
+      "good": "Last month we could have gotten a discount, but we forgot to ask.",
       "why": "後半句說你們忘了問，所以折扣根本沒拿到。要表達「本來辦得到卻沒發生」，一定要把 have 加進去。只寫 could get，母語者會理解成「上個月我們是有辦法拿到折扣的」，聽起來像在陳述一種長期存在的可能，跟 but we forgot 接不起來。"
     },
     {
@@ -20135,7 +20135,7 @@ grammar:[
         "D. 他打不開那個門。"
       ],
       "ans": 1,
-      "expl": "could have + 過去分詞在推測句裡表示「說不定真的是這樣」，鑰匙已經不見了，說話的人在猜它去了哪裡。A 和 C 都是 could 加原形，看向現在或未來；D 只是陳述過去做不到。"
+      "expl": "could have + 過去分詞在推測句裡表示「說不定真的是這樣」，說話的人不確定鑰匙在哪裡，在猜他可能放在哪。A 和 C 都是 could 加原形，看向現在或未來；D 只是陳述過去做不到。"
     }
   ]
 },
@@ -20206,7 +20206,7 @@ grammar:[
     },
     {
       "h": "could have、should have、might have 的距離",
-      "body": "三個形狀長得很像，語氣差很遠。could have 說的是「這個選項存在過」，責任落在情況上；should have 說的是「你本來就有義務這樣做」，責任落在人身上；might have 退得更遠，只剩「說不定」，連評價都沒有。所以在工作信件裡，寫 You could have copied me on that email 對方還能笑著回「下次一定」，寫 You should have copied me 就是正式的指責了。中文母語者最常犯的錯是把兩個當同義詞用，結果語氣一下子衝太高。",
+      "body": "三個形狀長得很像，語氣差很遠。could have 說的是「這個選項存在過」，責任落在情況上；should have 說的是「你本來就有義務這樣做」，責任落在人身上；might have 退得更遠，只剩「說不定」，連評價都沒有。所以在工作信件裡，寫 You could have copied me on that email 對方還能笑著回「下次一定」，寫 You should have copied me 語氣就重很多，像在說對方沒做到該做的事。中文母語者最常犯的錯是把 could have 和 should have 當同義詞用，結果語氣一下子衝太高。",
       "table": {
         "head": [
           "形狀",
@@ -20291,12 +20291,12 @@ grammar:[
     {
       "bad": "You should have told me the heater was old.",
       "good": "You could have told me the heater was old.",
-      "why": "如果你只是想指出「這件事你本來可以做」，用 could have 就夠了。should have 的意思是「你有義務這樣做而你沒做」，在中文裡聽起來只是「你應該告訴我」，但在英文裡那是正式的究責，收信的人通常會開始防衛。想維持合作關係，先用 could have，真的要追責任再升級。"
+      "why": "這句文法沒錯，問題在語氣。如果你只是想指出「這件事你本來可以做」，用 could have 就夠了。should have 的意思是「你本來應該這樣做而你沒做」，在中文裡聽起來只是「你應該告訴我」，但在英文裡帶有明顯的責備，收信的人可能會開始防衛。想維持合作關係，先用 could have，真的要追責任再升級。"
     },
     {
       "bad": "The landlord could have fix the leak last week.",
       "good": "The landlord could have fixed the leak last week.",
-      "why": "have 後面永遠接過去分詞，不是原形。這個錯在口說裡幾乎聽不出來，因為 fixed 的 -ed 很輕，但寫下來就很明顯。整組形狀是 could + have + 過去分詞，寫完請把三塊分開念一次確認。"
+      "why": "have 後面一定接過去分詞，不是原形。這個錯在口說裡幾乎聽不出來，因為 fixed 的 -ed 很輕，但寫下來就很明顯。整組形狀是 could + have + 過去分詞，寫完請把三塊分開念一次確認。"
     },
     {
       "bad": "Next quarter the committee could have reviewed the policy.",
@@ -20357,7 +20357,7 @@ grammar:[
       "qCn": "在「那張表格本來可以留一欄填到期日」這句裡，作者主要是在___。",
       "opts": [
         "A. blaming the person who filled in the form",
-        "B. criticising the design without blaming a person",
+        "B. criticizing the design without blaming a person",
         "C. guessing what happened to the form",
         "D. promising to change the form next time"
       ],
@@ -20867,7 +20867,7 @@ grammar:[
           ],
           [
             "未來",
-            "只有 will be able to",
+            "通常用 will be able to",
             "He will be able to start in May."
           ],
           [
@@ -21043,11 +21043,11 @@ grammar:[
       "opts": [
         "A. will be able to",
         "B. will can",
-        "C. could",
+        "C. will able to",
         "D. are able"
       ],
       "ans": 0,
-      "expl": "未來的能力只有 will be able to；will can 兩個助動詞連用不成立。could 把時間拉回過去；are able 少了 to。"
+      "expl": "未來的能力通常用 will be able to；will can 兩個助動詞連用不成立；will able to 少了 be；are able 少了 to。"
     },
     {
       "q": "___ you send me the sampling plan this afternoon?",
@@ -21306,7 +21306,7 @@ grammar:[
         "D. We could not ship before Friday."
       ],
       "optsCn": [
-        "A. （少了 to，文法錯誤）",
+        "A. 我們無法在星期五之前出貨。",
         "B. 我們無法在星期五之前出貨。",
         "C. 我們星期五之前不能出貨，抱歉。",
         "D. 我們當時無法在星期五之前出貨。"

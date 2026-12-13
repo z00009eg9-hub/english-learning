@@ -60474,7 +60474,7 @@ window.VIDEO["bk20261202"] = {
     "art": "noisyNeighbor",
     "rows": [
      {
-      "lab": "if 子句不用 will",
+      "lab": "if 子句通常不用 will",
       "blocks": [
        {
         "t": "If",
@@ -60615,7 +60615,7 @@ window.VIDEO["bk20261202"] = {
      "this month",
      "held"
     ],
-    "why": "We hold, organize, or throw a party. We never place one.",
+    "why": "We hold, organize, or throw a party. Place doesn't go with party.",
     "whyCn": "辦派對用 hold／organize／throw a party，不用 place；「這個月」不加 around。"
    },
    "en": "Several board members also had birthdays this month, so the company held a birthday party.",
@@ -60926,7 +60926,7 @@ window.VIDEO["bk20261208"] = {
     "口語",
     "稱讚"
    ],
-   "note": "不要只說 like a fish；要說 like a pro 或 be in one's element。",
+   "note": "只說 like a fish 不夠自然；可以說 like a pro 或 be in one's element。",
    "ex": "You parked that big truck like a pro.",
    "exCn": "你停那台大卡車停得好熟練。"
   },
@@ -60948,7 +60948,7 @@ window.VIDEO["bk20261208"] = {
     "連接詞",
     "文法"
    ],
-   "note": "although／even though 後面的主要子句不可再加 but。",
+   "note": "although／even though 後面的主要子句通常不再加 but。",
    "ex": "She cooks like a pro, even though she's never worked in a restaurant.",
    "exCn": "雖然她從未在餐廳工作過，但她做菜像專業廚師一樣。"
   },
@@ -61155,11 +61155,11 @@ window.VIDEO["bk20261208"] = {
     "art": "luckyDraw"
    },
    "en": "Seriously? What's the prize?",
-   "cn": "真的假的？獎金是什麼？",
+   "cn": "真的假的？獎品是什麼？",
    "hi": [
     {
      "t": "prize",
-     "cn": "獎金",
+     "cn": "獎品、獎金",
      "k": "prize",
      "c": 1
     }
@@ -61309,7 +61309,7 @@ window.VIDEO["bk20261208"] = {
    "hi": [
     {
      "t": "prize",
-     "cn": "獎品",
+     "cn": "獎品、獎金",
      "k": "prize",
      "c": 1
     }
@@ -61326,7 +61326,7 @@ window.VIDEO["bk20261208"] = {
     "art": "stagePerformance",
     "def": "To be happy and good at what you are doing.",
     "cn": "如魚得水。",
-    "note": "只說 like a fish 不行；可以說 like a pro。"
+    "note": "只說 like a fish 不夠自然；可以說 like a pro。"
    },
    "en": "When you're in your element, you feel happy and do it well. Don't just say like a fish.",
    "cn": "in your element 是做得開心又順手。不要只說 like a fish。",
@@ -61643,7 +61643,7 @@ window.VIDEO["bk20261208"] = {
      "like a pro"
     ],
     "why": "Like a fish is not enough. Say like a pro, or he is in his element.",
-    "whyCn": "只說 like a fish 不行；用 like a pro 或 be in his element。"
+    "whyCn": "只說 like a fish 不夠自然；用 like a pro 或 be in his element 更好。"
    },
    "en": "Tom has extensive experience in the fitness equipment industry, so he can handle most quality issues like a pro.",
    "cn": "Tom 在健身器材產業經驗豐富，所以大部分的品質問題他都能熟練地處理。",

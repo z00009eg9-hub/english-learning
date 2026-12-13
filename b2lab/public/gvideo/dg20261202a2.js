@@ -94,7 +94,7 @@ window.GVIDEO.dg20261202a2 = {
   kind: 'gram',
   date: '2026-12-02',
   title: "can and can't",
-  titleCn: 'can 後面永遠是原形動詞',
+  titleCn: 'can 後面一定是原形動詞',
   titleArt: ['dg20261202a2_washer', 'dg20261202a2_nocoin', 'dg20261202a2_hand'],
   scene: '自助洗衣店 At the laundromat',
   sceneArt: 'dg20261202a2_shop',
@@ -148,7 +148,7 @@ window.GVIDEO.dg20261202a2 = {
         { lab: '肯定', blocks: [{ t: 'She', k: 's' }, { t: 'can', k: 'n' }, { t: 'carry', k: 'v' }, { t: 'the basket', k: 'o' }] },
         { lab: '否定', blocks: [{ t: 'She', k: 's' }, { t: "can't", k: 'n' }, { t: 'carry', k: 'v' }, { t: 'the basket', k: 'o' }] }
       ], note: '主詞換成 she，carry 也不加 s' } },
-    { ch: 2, sp: 'N', zh: '問句不用請別人幫忙，直接把那個小字搬到主詞前面。',
+    { ch: 2, sp: 'N', zh: '問句不用 do 來幫忙，直接把那個小字搬到主詞前面。',
       hi: [{ t: '搬到主詞前面', k: 'cn1', c: 3 }],
       vis: { type: 'pattern', kick: '變成問句', rows: [
         { lab: '問句', blocks: [{ t: 'Can', k: 'n' }, { t: 'she', k: 's' }, { t: 'carry', k: 'v' }, { t: 'the basket', k: 'o' }] }
@@ -248,7 +248,7 @@ window.GVIDEO.dg20261202a2 = {
       vis: { type: 'speak', n: 3, show: true, sit: '你想客氣地請房東星期六來看一下水龍頭。', a: 'Could you check the tap on Saturday?' } },
 
     /* ---- 7 總結 ---- */
-    { ch: 7, sp: 'N', zh: '總結：辦得到用 can，辦不到加 not，請人幫忙換 Could，而後面那個動詞永遠保持原形。',
+    { ch: 7, sp: 'N', zh: '總結：辦得到用 can，辦不到加 not，請人幫忙換 Could，而後面那個動詞一定保持原形。',
       vis: { type: 'flow', at: 3, all: true, kick: 'Summary 總結' } },
     { ch: 7, sp: 'N', zh: '寫完以後看一眼 can 後面那個字：有沒有多一個 s，有沒有多一個 to。', vis: { type: 'end' } }
   ]

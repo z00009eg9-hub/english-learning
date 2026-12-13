@@ -104,7 +104,7 @@ window.GVIDEO.dg20261202b1 = {
   expr: {
     ab: { t: 'could + 原形', cn: '一段時間的本事', ex: 'At school he could carry two crates at once.', exCn: '上學的時候他一次就搬得動兩箱。', note: '只講本事，沒講結果' },
     rs: { t: 'was / were able to', cn: '那一次真的辦到', ex: 'On the second try they were able to turn the sofa sideways.', exCn: '第二次試的時候他們把沙發轉了過來。', note: '結果真的出現了' },
-    fu: { t: 'will be able to', cn: '未來的能力', ex: 'Once the lift is fixed we will be able to use a trolley.', exCn: '電梯修好以後我們就可以用推車了。', note: '英文沒有 will can' }
+    fu: { t: 'will be able to', cn: '未來的能力', ex: 'Once the elevator is fixed we will be able to use a cart.', exCn: '電梯修好以後我們就可以用推車了。', note: '英文沒有 will can' }
   },
   chapters: [
     { cn: '開場' }, { cn: '三張卡' }, { cn: '句型' }, { cn: '情境對話' },
@@ -136,7 +136,7 @@ window.GVIDEO.dg20261202b1 = {
       hi: [{ t: 'were able to turn', cn: '那一次成功了', k: 'rs', c: 4 }], vis: { type: 'cards', show: 2, lit: 1 } },
     { ch: 1, sp: 'N', zh: '第三張是補位用的。未來、完成式、不定詞這些格子，前兩張都進不去。',
       hi: [{ t: '補位', k: 'fu', c: 2 }], vis: { type: 'cards', show: 3, pop: true } },
-    { ch: 1, sp: 'A', en: 'Once the lift is fixed we will be able to use a trolley.', cn: '電梯修好以後我們就可以用推車了。',
+    { ch: 1, sp: 'A', en: 'Once the elevator is fixed we will be able to use a cart.', cn: '電梯修好以後我們就可以用推車了。',
       hi: [{ t: 'will be able to', cn: '未來只有這一種寫法', k: 'fu', c: 2 }], vis: { type: 'cards', show: 3, lit: 2 } },
 
     /* ---- 2 句型 ---- */
@@ -165,11 +165,11 @@ window.GVIDEO.dg20261202b1 = {
       vis: { type: 'scene', art: 'dg20261202b1_clock' } },
     { ch: 3, sp: 'T', en: 'Good. Last month I could not even book a truck for a Saturday.', cn: '很好。上個月我連星期六的貨車都訂不到。',
       hi: [{ t: 'could not even book', cn: '一整段時間都訂不到', k: 'ab', c: 3 }], vis: { type: 'scene', art: 'dg20261202b1_crate' } },
-    { ch: 3, sp: 'A', en: 'The lift was out of order, so the fridge went up the stairs.', cn: '電梯停用，所以冰箱是走樓梯上去的。',
+    { ch: 3, sp: 'A', en: 'The elevator was out of order, so the fridge went up the stairs.', cn: '電梯停用，所以冰箱是走樓梯上去的。',
       vis: { type: 'scene', art: 'dg20261202b1_lift' } },
     { ch: 3, sp: 'T', en: 'Four floors? And you were able to get it through the door?', cn: '四層樓？而且你們還真的把它弄進門了？',
       hi: [{ t: 'were able to get', cn: '在問那一次的結果', k: 'rs', c: 4 }], vis: { type: 'scene', art: 'dg20261202b1_stairs' } },
-    { ch: 3, sp: 'A', en: 'We took the handles off first. Then it fitted with two centimetres to spare.', cn: '我們先把把手拆下來，然後就剩兩公分剛好進去。',
+    { ch: 3, sp: 'A', en: 'We took the handles off first. Then it fitted with two centimeters to spare.', cn: '我們先把把手拆下來，然後就剩兩公分剛好進去。',
       vis: { type: 'scene', art: 'dg20261202b1_fridge' } },
     { ch: 3, sp: 'N', zh: '注意他問的是結果，所以用的是收據那一張卡，不是徽章。',
       hi: [{ t: '結果', k: 'rs', c: 4 }], vis: { type: 'scene', art: 'dg20261202b1_qmark' } },
@@ -177,7 +177,7 @@ window.GVIDEO.dg20261202b1 = {
       hi: [{ t: 'could lift', cn: '一段時間的本事', k: 'ab', c: 3 }], vis: { type: 'scene', art: 'dg20261202b1_sofa' } },
     { ch: 3, sp: 'A', en: 'We ran out of tape at noon, but the shop downstairs had three rolls.', cn: '中午膠帶用完了，不過樓下那家店還有三捲。',
       vis: { type: 'scene', art: 'dg20261202b1_tape' } },
-    { ch: 3, sp: 'T', en: 'Next time we will be able to borrow a trolley from the office.', cn: '下次我們就可以跟辦公室借推車了。',
+    { ch: 3, sp: 'T', en: 'Next time we will be able to borrow a cart from the office.', cn: '下次我們就可以跟辦公室借推車了。',
       hi: [{ t: 'will be able to borrow', cn: '未來的能力', k: 'fu', c: 2 }], vis: { type: 'scene', art: 'dg20261202b1_keys' } },
 
     /* ---- 4 左右比較 ---- */
@@ -248,7 +248,7 @@ window.GVIDEO.dg20261202b1 = {
       vis: { type: 'speak', n: 3, show: true, sit: '你要說等合約下來以後，你就可以自己付押金。', a: 'After the contract comes through I will be able to cover the deposit.' } },
 
     /* ---- 7 總結 ---- */
-    { ch: 7, sp: 'N', zh: '總結：一段時間的本事用 could，某一次的結果用 was able to，未來和完成式只能用 be able to。',
+    { ch: 7, sp: 'N', zh: '總結：一段時間的本事用 could，某一次的結果用 was able to，未來通常用 will be able to，完成式要用 be able to。',
       vis: { type: 'flow', at: 3, all: true, kick: 'Summary 總結' } },
     { ch: 7, sp: 'N', zh: '寫完問自己一句：對方看完這句話，知道事情成了沒有？', vis: { type: 'end' } }
   ]

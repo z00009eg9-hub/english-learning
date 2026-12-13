@@ -155,7 +155,7 @@ window.GVIDEO.dg20261209b1p = {
       hi: [{ t: '那個才是「必須」', k: 'mb', c: 1 }],
       vis: { type: 'pattern', kick: '規定版', rows: [
         { lab: '義務', blocks: [{ t: 'All guests', k: 's' }, { t: 'must', k: 'n' }, { t: 'register', k: 'v' }, { t: 'at the desk', k: 'o' }] }
-      ], note: '改成 have to 讀得通就是規定' } },
+      ], note: '有規定的味道、是人要去做的動作' } },
 
     /* ---- 3 情境對話 ---- */
     { ch: 3, sp: 'N', zh: '來聽 Grace 和 Victor 在辦公室找人。', vis: { type: 'scene', art: 'dg20261209b1p_office' } },
@@ -169,7 +169,7 @@ window.GVIDEO.dg20261209b1p = {
       hi: [{ t: 'must be taking', cn: '推測正在進行', k: 'mi', c: 2 }], vis: { type: 'scene', art: 'dg20261209b1p_door' } },
     { ch: 3, sp: 'N', zh: '注意他沒有看到人，他看到的是杯子和螢幕。',
       hi: [{ t: '沒有看到人', k: 'mi', c: 2 }], vis: { type: 'scene', art: 'dg20261209b1p_qmark' } },
-    { ch: 3, sp: 'A', en: 'She can’t be downstairs; the lift has been stuck since noon.', cn: '她不可能在樓下，電梯從中午就卡住了。',
+    { ch: 3, sp: 'A', en: 'She can’t be downstairs; the elevator has been stuck since noon.', cn: '她不可能在樓下，電梯從中午就卡住了。',
       hi: [{ t: 'can’t be downstairs', cn: '把這個可能排除', k: 'cb', c: 4 }], vis: { type: 'scene', art: 'dg20261209b1p_lift' } },
     { ch: 3, sp: 'T', en: 'Whose umbrella is this? It is soaking.', cn: '這把傘是誰的？濕透了。',
       hi: [{ t: 'It is soaking', cn: '又一個線索', k: 'cb', c: 1 }], vis: { type: 'scene', art: 'dg20261209b1p_umbrella' } },
@@ -184,16 +184,16 @@ window.GVIDEO.dg20261209b1p = {
         a: { w: 'All drivers must park outside the yard.', def: '所有駕駛都必須停在場外。', cn: '規定' },
         b: { w: 'The yard must be full again.', def: '場內一定又停滿了。', cn: '推測' } } },
     { ch: 4, sp: 'A', en: 'All drivers must park outside the yard.', cn: '所有駕駛都必須停在場外。',
-      hi: [{ t: 'must park', cn: '改成 have to 讀得通', k: 'mb', c: 1 }],
+      hi: [{ t: 'must park', cn: '人要遵守的規定', k: 'mb', c: 1 }],
       vis: { type: 'vs', sm: true, on: 'a', kick: '規定 vs 推測',
         a: { w: 'All drivers must park outside the yard.', def: '所有駕駛都必須停在場外。', cn: '規定' },
         b: { w: 'The yard must be full again.', def: '場內一定又停滿了。', cn: '推測' } } },
     { ch: 4, sp: 'T', en: 'The yard must be full again.', cn: '場內一定又停滿了。',
-      hi: [{ t: 'must be full', cn: '改成 have to 會很怪', k: 'mb', c: 3 }],
+      hi: [{ t: 'must be full', cn: '從線索推出的狀態', k: 'mb', c: 3 }],
       vis: { type: 'vs', sm: true, on: 'b', kick: '規定 vs 推測',
         a: { w: 'All drivers must park outside the yard.', def: '所有駕駛都必須停在場外。', cn: '規定' },
         b: { w: 'The yard must be full again.', def: '場內一定又停滿了。', cn: '推測' } } },
-    { ch: 4, sp: 'N', zh: '所以判斷方法很簡單：把 must 換成 have to 讀一次，讀不通的就是推測。',
+    { ch: 4, sp: 'N', zh: '所以判斷時先看有沒有規定、有沒有線索：從線索推出一個狀態的，就是推測。',
       vis: { type: 'vs', sm: true, kick: '規定 vs 推測',
         a: { w: 'All drivers must park outside the yard.', def: '所有駕駛都必須停在場外。', cn: '規定' },
         b: { w: 'The yard must be full again.', def: '場內一定又停滿了。', cn: '推測' } } },
@@ -221,7 +221,7 @@ window.GVIDEO.dg20261209b1p = {
     { ch: 5, sp: 'N', zh: '第二句：結論是否定的嗎？那就跳到另一端用 can’t。',
       hi: [{ t: '跳到另一端', k: 'cb', c: 4 }], vis: { type: 'flow', at: 2 } },
     { ch: 5, sp: 'T', en: 'The badge reader is offline, so this record can’t be from today.', cn: '讀卡機離線了，所以這筆紀錄不可能是今天的。',
-      hi: [{ t: 'can’t be from today', cn: '否定一律走 can’t', k: 'cb', c: 4 }], vis: { type: 'flow', at: 2 } },
+      hi: [{ t: 'can’t be from today', cn: '否定通常走 can’t', k: 'cb', c: 4 }], vis: { type: 'flow', at: 2 } },
     { ch: 5, sp: 'N', zh: '第三句：你推測的是一個正在進行的動作嗎？加 V-ing。',
       hi: [{ t: '正在進行', k: 'mi', c: 2 }], vis: { type: 'flow', at: 3 } },
     { ch: 5, sp: 'A', en: 'The floor is shaking, so they must be drilling next door.', cn: '地板在震，所以隔壁一定正在鑽牆。',
@@ -246,7 +246,7 @@ window.GVIDEO.dg20261209b1p = {
       vis: { type: 'speak', n: 3, show: true, sit: '會議室裡有說話聲，你要說他們一定正在開會。', a: 'I can hear voices, so they must be holding the meeting now.' } },
 
     /* ---- 7 總結 ---- */
-    { ch: 7, sp: 'N', zh: '總結：把握夠才用 must，否定一律跳到 can’t，推測正在進行的動作中間要補 be 再加 V-ing。',
+    { ch: 7, sp: 'N', zh: '總結：把握夠才用 must，否定通常跳到 can’t，推測正在進行的動作中間要補 be 再加 V-ing。',
       vis: { type: 'flow', at: 3, all: true, kick: 'Summary 總結' } },
     { ch: 7, sp: 'N', zh: '每次說出推測，順手把線索也講出來，對方才知道你的把握從哪裡來。', vis: { type: 'end' } }
   ]

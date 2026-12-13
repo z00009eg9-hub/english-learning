@@ -939,11 +939,11 @@ r41:{ unit:"g03", title:"during / for / while",
   ]
 },
 r42:{ unit:"g12", title:"so / such 與 enough / too",
-  formula:"so ＋形容詞／副詞　|　such ＋ a／an ＋（形容詞）＋單數名詞　|　so／such ＋ that ＋結果　‖　形容詞／副詞 ＋ enough（放後面）　|　enough ＋名詞（放前面）　|　too ＋形容詞（放前面）",
+  formula:"so ＋形容詞／副詞　|　such ＋ a／an ＋（形容詞）＋單數名詞　|　so／such ＋ that ＋結果　‖　形容詞／副詞 ＋ enough（放後面）　|　enough ＋名詞（放前面）　|　too ＋形容詞／副詞（放前面）",
   points:[
     "so 和 such 中文都是「這麼…」，差別只在後面接什麼詞：so ＋形容詞或副詞（so thin、so high、so quickly），such ＋ a／an ＋（形容詞）＋單數名詞（such a cold month、such a long night）。名詞是複數或不可數時不加 a／an：such cold weather、such long nights。✗ so cold month、✗ such high 是最常見的對調錯誤。",
     "兩個都可以再接 that ＋結果，變成「這麼…以至於…」：The bill was so high that she read it twice.、It was such a cold month that she slept in two pairs of socks. 口語常把 that 省掉（It got so cold she slept in two pairs of socks.）。「這麼多」要用 so much ＋不可數、so many ＋可數複數（so much electricity、so many bills），✗ such much 不存在。",
-    "enough 的位置看詞性：形容詞和副詞「後面」（warm enough、wide enough、hard enough），名詞「前面」（enough money、enough blankets）。✗ enough warm 是錯的。too 一律在形容詞前面（too old、too big）；「太多＋名詞」用 too much（不可數）／too many（可數複數）。",
+    "enough 的位置看詞性：形容詞和副詞「後面」（warm enough、wide enough、hard enough），名詞「前面」（enough money、enough blankets）。✗ enough warm 是錯的。too 放在形容詞或副詞前面（too old、too big、too quickly）；「太多＋名詞」用 too much（不可數）／too many（可數複數）。",
     "⚠ 接上動作時兩個句型剛好相反：too ＋形容詞＋ to do ＝「太…所以做不到」（The window was too old to shut properly.）；形容詞＋ enough ＋ to do ＝「夠…可以做到」（The gap was wide enough to put a finger through.）。要指明「對誰來說」就加 for：too big for her to fix、warm enough for the baby。另外形容詞前面要加強「太過」不能用 too much，要用 much too：✗ too much cold ／ ✓ much too cold。"
   ],
   examples:[
@@ -960,15 +960,15 @@ r42:{ unit:"g12", title:"so / such 與 enough / too",
 r43:{ unit:"g15", title:"can / could / be able to 與 could have done",
   formula:"現在能力／可能 → can　|　過去「一直都做得到」→ could　|　過去「某一次終於辦到」→ was／were able to ＝ managed to　|　can／could 沒有的形式 → be able to（will be able to、has been able to）　‖　當時做得到卻沒做 → could have ＋過去分詞",
   points:[
-    "can 講現在的能力與可能（He can recite three rules.）；could 的本職是「過去那段時間一直都做得到」：When he was twenty, he could walk thirty kilometres in a day. 這是能力，不是某一次的結果。",
+    "can 講現在的能力與可能（He can recite three rules.）；could 的本職是「過去那段時間一直都做得到」：When he was twenty, he could walk thirty kilometers in a day. 這是能力，不是某一次的結果。",
     "⚠ 過去「某一次終於辦到了」的肯定句要換成 was／were able to 或 managed to：✓ Lisa was able to spot the ribbon.、✓ She managed to spot the ribbon. ✗ Lisa could spot the ribbon.（會變成「她一向有看出布條的本事」）。否定不受這條限制，一次性的「那次做不到」用 couldn't 很自然：Tom could not see the next marker.",
-    "see、hear、smell、taste、feel、understand、remember 這類動詞的過去一律用 could，不用 was able to：He could hear water below.、He can still remember how it looked. 另外 can／could 本身沒有未來式和完成式，要靠 be able to 補：will be able to、has been able to、would like to be able to。",
+    "see、hear、smell、taste、feel、understand、remember 這類動詞的過去通常用 could，較少用 was able to：He could hear water below.、He can still remember how it looked. 另外 can／could 本身沒有未來式和完成式，要靠 be able to 補：will be able to、has been able to、would like to be able to。",
     "⚠ could have ＋過去分詞 ＝「當時做得到、也有機會，但實際上沒做（或沒發生）」：He could have checked the forecast again.（他沒查）、They could have taken the lower path.（他們沒走）。不要和 could ＋原形混掉，那個講的是現在或未來的可能：We could go next Saturday. 否定的 couldn't have ＋過去分詞是「當時根本不可能」：He could not have found the way down alone."
   ],
   examples:[
     {en:"My grandmother could swim all her life, and last summer she was able to cross the whole pool once more.",cn:"我阿嬤一輩子都會游泳，去年夏天她還又游完了整個池子一次。",note:"could ＝ 一直都有的能力；was able to ＝ 某一次辦到了"},
-    {en:"We could not open the gate, but a neighbour managed to lift it off its hinges.",cn:"我們打不開那道門，但一位鄰居把它從鉸鍊上抬了下來。",note:"否定用 could not；肯定的一次性成功用 managed to"},
-    {en:"I could have sent the form by post last week, so now I have to queue for it myself.",cn:"上週我其實可以用郵寄把表格送出去，所以現在只好自己去排隊。",note:"could have ＋過去分詞：當時做得到，但沒做"}
+    {en:"We could not open the gate, but a neighbor managed to lift it off its hinges.",cn:"我們打不開那道門，但一位鄰居把它從鉸鍊上抬了下來。",note:"否定用 could not；肯定的一次性成功用 managed to"},
+    {en:"I could have sent the form by mail last week, so now I have to stand in line for it myself.",cn:"上週我本來可以用郵寄把表格送出去，所以現在只好自己去排隊。",note:"could have ＋過去分詞：當時做得到，但沒做"}
   ],
   traps:[
     {bad:"The cloud thinned and Lisa could spot the ribbon.",good:"The cloud thinned and Lisa was able to spot the ribbon.",why:"這是「那一次終於看出來了」的單一結果，肯定句要用 was able to 或 managed to；could 會被讀成「她一向有這個本事」。"},

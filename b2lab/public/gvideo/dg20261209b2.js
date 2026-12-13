@@ -138,7 +138,7 @@ window.GVIDEO.dg20261209b2 = {
     { ch: 1, sp: 'N', zh: '第二張在低端：幾乎確定那件事沒發生。注意這裡要換字。',
       hi: [{ t: '幾乎確定那件事沒發生', k: 'nh', c: 4 }], vis: { type: 'cards', show: 2, pop: true } },
     { ch: 1, sp: 'T', en: "Housekeeping can't have reached this floor yet.", cn: '房務一定還沒上到這一層。',
-      hi: [{ t: "can't have reached", cn: '否定推測一律走 can’t', k: 'nh', c: 4 }], vis: { type: 'cards', show: 2, lit: 1 } },
+      hi: [{ t: "can't have reached", cn: '否定推測通常走 can’t', k: 'nh', c: 4 }], vis: { type: 'cards', show: 2, lit: 1 } },
     { ch: 1, sp: 'N', zh: '第三張在中間：同一件事，把刻度往下轉一格。',
       hi: [{ t: '往下轉一格', k: 'my', c: 2 }], vis: { type: 'cards', show: 3, pop: true } },
     { ch: 1, sp: 'A', en: 'The night porter may have opened the side door for them.', cn: '夜班門房可能幫他們開了側門。',
@@ -174,9 +174,9 @@ window.GVIDEO.dg20261209b2 = {
       hi: [{ t: 'must have showered', cn: '幾乎確定發生過', k: 'mh', c: 3 }], vis: { type: 'scene', art: 'dg20261209b2_window' } },
     { ch: 3, sp: 'N', zh: '注意他們兩個人都沒有看到房客，看到的只有痕跡。',
       hi: [{ t: '只有痕跡', k: 'mh', c: 3 }], vis: { type: 'scene', art: 'dg20261209b2_qmark' } },
-    { ch: 3, sp: 'A', en: "The trolley was on the third floor all morning, so the room can't have been serviced.", cn: '推車整個早上都在三樓，所以這間房不可能被整理過。',
+    { ch: 3, sp: 'A', en: "The cart was on the third floor all morning, so the room can't have been serviced.", cn: '推車整個早上都在三樓，所以這間房不可能被整理過。',
       hi: [{ t: "can't have been serviced", cn: '否定推測＋被動', k: 'nh', c: 4 }], vis: { type: 'scene', art: 'dg20261209b2_trolley' } },
-    { ch: 3, sp: 'T', en: 'The lift log stops at six forty.', cn: '電梯紀錄停在六點四十。',
+    { ch: 3, sp: 'T', en: 'The elevator log stops at six forty.', cn: '電梯紀錄停在六點四十。',
       hi: [{ t: 'stops at six forty', cn: '時間點是硬證據', k: 'nh', c: 1 }], vis: { type: 'scene', art: 'dg20261209b2_lift' } },
     { ch: 3, sp: 'A', en: 'So they may have used the stairs on the way out.', cn: '所以他們離開時可能走了樓梯。',
       hi: [{ t: 'may have used', cn: '把握不夠就降一格', k: 'my', c: 2 }], vis: { type: 'scene', art: 'dg20261209b2_note' } },
@@ -251,7 +251,7 @@ window.GVIDEO.dg20261209b2 = {
       vis: { type: 'speak', n: 3, show: true, sit: '報告還沒結案，你要寫那扇窗可能是整夜開著的。', a: 'The window may have been open all night.' } },
 
     /* ---- 7 總結 ---- */
-    { ch: 7, sp: 'N', zh: '總結：事件在過去就補 have 加過去分詞，否定一律走 can’t have，證據還沒齊就把刻度降到 may。',
+    { ch: 7, sp: 'N', zh: '總結：事件在過去就補 have 加過去分詞，否定通常走 can’t have，證據還沒齊就把刻度降到 may。',
       vis: { type: 'flow', at: 3, all: true, kick: 'Summary 總結' } },
     { ch: 7, sp: 'N', zh: '最後問自己一句：如果明天出現新證據，我願不願意把這句話收回？不願意就降刻度。', vis: { type: 'end' } }
   ]

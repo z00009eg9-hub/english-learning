@@ -2559,7 +2559,7 @@ window.READING = [
     {en:"A heater like yours is too old to be left on for eight hours.",cn:"你那種電暖器太舊了，不能連開八個小時。"}
   ],
   paras:[
-    {en:"Last January was such a cold month that Anita slept in two pairs of socks. Her flat in Taoyuan is on the top floor, and the walls are so thin that she can hear the rain next door. She has an old electric heater with one setting, and for three weeks she left it on all night, because the bedroom was never warm enough.",
+    {en:"Last January was such a cold month that Anita slept in two pairs of socks. Her apartment in Taoyuan is on the top floor, and the walls are so thin that she can hear the rain next door. She has an old electric heater with one setting, and for three weeks she left it on all night, because the bedroom was never warm enough.",
      cn:"去年一月冷到 Anita 要穿兩雙襪子睡覺。她在桃園的公寓在頂樓，牆壁薄到隔壁的雨聲她都聽得見。她有一台只有一段的舊電暖器，而且她連續三個星期整晚都開著，因為臥室從來沒有暖到夠。"},
     {en:"The bill came in February. It was so high that she read it twice. Anita earns enough to pay it, but that money was for a ticket home. She phoned the power company, and a woman checked the meter and said nothing was broken. \"A heater like yours is too old to be left on for eight hours,\" she said. \"It uses too much electricity.\"",
      cn:"帳單二月到了。金額高到她看了兩遍。Anita 賺的錢夠付，但那筆錢本來是要買回家的車票。她打電話到電力公司，一位小姐查了電表，說什麼都沒壞。「你那種電暖器太舊了，不能連開八個小時，」她說。「它太吃電了。」"},
@@ -2580,13 +2580,13 @@ window.READING = [
   ],
   questions:[
     {q:"Why did Anita leave the heater on all night for three weeks?",
-     opts:["A. The bedroom was never warm enough","B. The heater had too many settings to turn off","C. Her neighbour asked her to keep the wall warm","D. She wanted to dry her socks"],
+     opts:["A. The bedroom was never warm enough","B. The heater had too many settings to turn off","C. Her neighbor asked her to keep the wall warm","D. She wanted to dry her socks"],
      ans:0,
      expl:"第一段：for three weeks she left it on all night, because the bedroom was never warm enough。"},
     {q:"What did the woman at the power company tell Anita?",
      opts:["A. The meter was broken and would be changed","B. Nothing was broken; the old heater uses too much electricity","C. February bills are always higher in Taoyuan","D. She should buy a second heater"],
      ans:1,
-     expl:"第二段：a woman checked the meter number and said that nothing was broken，然後說 A heater like yours is too old to be left on for eight hours. It uses too much electricity。"},
+     expl:"第二段：a woman checked the meter and said nothing was broken，然後說 A heater like yours is too old to be left on for eight hours. It uses too much electricity。"},
     {q:"文章寫 such a cold month that ... 和 so high that ...，為什麼不能互換成 so cold month、such high？",
      opts:["A. so ＋形容詞／副詞，such ＋ a／an ＋（形容詞）＋單數名詞；後面接的是名詞就要用 such","B. so 用在過去式，such 用在現在式","C. such 只能放句首，so 只能放句中","D. so 後面一定要接 that，such 後面不能接 that"],
      ans:0,
@@ -2594,7 +2594,7 @@ window.READING = [
     {q:"What did Mai and Anita do to the bedroom?",
      opts:["A. They replaced the window and the heater","B. They taped the frame, hung a heavy curtain and moved the bed away from the outside wall","C. They put the bed next to the heater","D. They asked the power company to check the gap"],
      ans:1,
-     expl:"第三段：They taped the frame, hung a heavy curtain, and pushed the bed away from the outside wall。"}
+     expl:"第三段：They taped the frame, hung a heavy curtain, and moved the bed off the outside wall。"}
   ],
   upgrade:[
     {b1:"January was very cold. Anita slept in two pairs of socks.",
@@ -2607,7 +2607,7 @@ window.READING = [
      spCn:"一月冷到她最後穿兩雙襪子在睡。"},
     {b1:"The bedroom was not warm. The heater used a lot of electricity.",
      b2:"The bedroom was never warm enough, and the heater used too much electricity.",
-     note:"enough 的位置看詞性：放在形容詞和副詞「後面」（warm enough、wide enough、hard enough），放在名詞「前面」（enough money、enough blankets）。✗ enough warm 是錯的。too 則一律放在形容詞前面（too old、too big），「太多＋名詞」要用 too much（不可數）或 too many（可數複數）：too much electricity、too many bills。⚠ 形容詞前面要加強「太過」不能用 too much，要用 much too：✗ too much cold ／ ✓ much too cold。接動作時兩個句型剛好相反：too ＋形容詞＋ to do ＝「太…所以做不到」（too old to be left on），形容詞＋ enough ＋ to do ＝「夠…可以做到」（wide enough to put a finger through）。",
+     note:"enough 的位置看詞性：放在形容詞和副詞「後面」（warm enough、wide enough、hard enough），放在名詞「前面」（enough money、enough blankets）。✗ enough warm 是錯的。too 則放在形容詞或副詞前面（too old、too big、too quickly），「太多＋名詞」要用 too much（不可數）或 too many（可數複數）：too much electricity、too many bills。⚠ 形容詞前面要加強「太過」不能用 too much，要用 much too：✗ too much cold ／ ✓ much too cold。接動作時兩個句型剛好相反：too ＋形容詞＋ to do ＝「太…所以做不到」（too old to be left on），形容詞＋ enough ＋ to do ＝「夠…可以做到」（wide enough to put a finger through）。",
      sp:"The room never really warmed up, and that heater just ate electricity.",
      spNote:"warm up 是「暖起來」；ate electricity 是口語的「超吃電」，比 used too much electricity 更有畫面。",
      b1Cn:"臥室不暖。電暖器用了很多電。",
@@ -2622,7 +2622,7 @@ window.READING = [
   title:"The Ridge in the Cloud",
   titleCn:"雲裡的稜線",
   focus:"can / could / be able to 與 could have done",
-  intro:"Tom 第三次走那條稜線，卻在雲裡弄不清自己在哪一邊。注意這組字的分工：can 講現在的能力與可能；could 講「過去那段時間一直都做得到」的能力，或現在、未來「有可能」；但過去「某一次終於辦到了」的肯定句要用 was／were able to 或 managed to，不用 could。否定不受這條限制（couldn't 講一次性完全正確），而 see、hear、smell、understand、remember 這類動詞的過去一律用 could。最後 could have ＋過去分詞是「當時做得到、也有機會，但實際上沒做」——文章裡那兩句都是這個意思。",
+  intro:"Tom 第三次走那條稜線，卻在雲裡弄不清自己在哪一邊。注意這組字的分工：can 講現在的能力與可能；could 講「過去那段時間一直都做得到」的能力，或現在、未來「有可能」；但過去「某一次終於辦到了」的肯定句要用 was／were able to 或 managed to，不用 could。否定不受這條限制（couldn't 講一次性完全正確），而 see、hear、smell、understand、remember 這類動詞的過去通常用 could。最後 could have ＋過去分詞是「當時做得到、也有機會，但實際上沒做」——文章裡那三句都是這個意思。",
   spoken:[
     {en:"He could have checked the forecast again at the gate, where there was still a signal.",cn:"他本來可以在大門口再查一次天氣預報，那裡還有訊號。"},
     {en:"He could hear water below, but he could not tell which side of the ridge it was on.",cn:"他聽得見下面有水聲，卻分不出來那是稜線的哪一邊。"},
@@ -2636,8 +2636,8 @@ window.READING = [
      cn:"十一點的時候，雲已經從山谷升上來，蓋上稜線。二十分鐘之內，Tom 就看不見下一個標記了——那是一條綁在前面樹枝上的紅布條。他聽得見下面有水聲，卻分不出來那是稜線的哪一邊。沒有一個人收得到訊號。走在最後面的 Lisa 是一位退休護理師，她說他們本來可以在岔路口走下面那條，那裡有森林遮著。她說得對。"},
     {en:"Tom did the one thing he was able to do: he stopped. They put on every layer they had and waited. After forty minutes the cloud thinned and Lisa was able to spot the ribbon. They followed the markers back to the junction in under an hour, and nobody was hurt. In the car one of them said he could not have found the way down alone.",
      cn:"Tom 做了他唯一做得到的事：停下來。他們把身上帶的每一層衣服都穿上，待在原地等。四十分鐘後雲變薄了，Lisa 終於看出那條布條。他們沿著標記回到岔路口，不到一個小時，沒有人受傷。在車上有人說他一個人絕對找不到下山的路。"},
-    {en:"Tom has led six hikes since then, and he can recite three rules: check the forecast while you still have a signal; carry a paper map even if you can read a phone well; turn back an hour early. He could have repeated all three mistakes on the next trip; he says the only reason he did not is that he can still remember how the ribbon looked when it disappeared.",
-     cn:"從那次之後 Tom 帶過六趟健行，而他現在可以把三條規則背出來：還有訊號的時候就把天氣預報查好；就算手機看得很順，也要帶一張紙本地圖；要回頭就早一個小時回頭。下一趟他其實完全可以把這三個錯再犯一遍；他說他沒有再犯的唯一原因，是他還記得那條布條消失時是什麼樣子。"}
+    {en:"Tom has led six hikes since then, and he can recite three rules: check the forecast while you still have a signal; carry a paper map even if you are good at using a phone map; turn back an hour early. He could have repeated all three mistakes on the next trip; he says the only reason he did not is that he can still remember how the ribbon looked when it disappeared.",
+     cn:"從那次之後 Tom 帶過六趟健行，而他現在可以把三條規則背出來：還有訊號的時候就把天氣預報查好；就算你很會用手機地圖，也要帶一張紙本地圖；要回頭就早一個小時回頭。下一趟他本來很可能把這三個錯再犯一遍；他說他沒有再犯的唯一原因，是他還記得那條布條消失時是什麼樣子。"}
   ],
   target:[
     {w:"ridge",ipa:"/rɪdʒ/",pos:"n.",cn:"稜線；山脊",def:"The long narrow top of a line of hills or mountains.",ex:"From the temple you can see three ridges one behind the other.",exCn:"從廟那裡看得到三道稜線，一道在另一道後面。"},
@@ -2663,7 +2663,7 @@ window.READING = [
     {q:"文章寫 Lisa was able to spot the ribbon，為什麼不寫成 Lisa could spot the ribbon？",
      opts:["A. 過去「某一次辦到了」的肯定句用 was／were able to 或 managed to；could 講的是那段時間一直都有的能力","B. was able to 比 could 正式，意思完全一樣，可以隨便換","C. could 不能用在過去式的句子裡","D. 主詞是 Nobody 或人名時只能用 be able to"],
      ans:0,
-     expl:"could 的本職是「那段時間一直都做得到」（When he was twenty, he could walk thirty kilometres in a day.）；講「某一次終於辦到」要用 was／were able to 或 managed to。所以 ✓ Lisa was able to spot the ribbon、✗ Lisa could spot the ribbon。這條限制只管肯定句：否定的一次性「那次做不到」用 couldn't 完全正確（Tom could not see the next marker.），文章裡的 Nobody was able to get a signal 其實也可以寫成 Nobody could get a signal。另外 see、hear 這類動詞的過去一律用 could（He could hear water below.）。"},
+     expl:"could 的本職是「那段時間一直都做得到」（When he was twenty, he could walk thirty kilometers in a day.）；講「某一次終於辦到」要用 was／were able to 或 managed to。所以 ✓ Lisa was able to spot the ribbon、✗ Lisa could spot the ribbon。這條限制只管肯定句：否定的一次性「那次做不到」用 couldn't 完全正確（Tom could not see the next marker.），文章裡的 Nobody was able to get a signal 其實也可以寫成 Nobody could get a signal。另外 see、hear 這類動詞的過去通常用 could（He could hear water below.）。"},
     {q:"What does the article mean by \"he could have checked it again at the gate\"?",
      opts:["A. He was not allowed to check it at the gate","B. He checked it at the gate and the forecast was wrong","C. He had the chance to check it there but did not","D. He will check it at the gate next time"],
      ans:2,
@@ -2672,7 +2672,7 @@ window.READING = [
   upgrade:[
     {b1:"The cloud was thick. Lisa saw the ribbon after forty minutes.",
      b2:"After forty minutes the cloud thinned and Lisa was able to spot the ribbon.",
-     note:"講過去「某一次終於做到了」，肯定句要用 was／were able to 或 managed to，不用 could：✓ Lisa was able to spot the ribbon ／ ✗ Lisa could spot the ribbon（could 會變成「她一向有看出布條的本事」）。could 的本職是「那段時間一直都做得到」：When he was twenty, he could walk thirty kilometres in a day. 否定不受這條限制，一次性的「那次做不到」用 couldn't 很自然（Tom could not see the next marker.）；而 see、hear、smell、understand、remember 這類動詞的過去一律用 could（He could hear water somewhere below.）。另外 can／could 沒有的形式就靠 be able to 補：will be able to、has been able to。",
+     note:"講過去「某一次終於做到了」，肯定句要用 was／were able to 或 managed to，不用 could：✓ Lisa was able to spot the ribbon ／ ✗ Lisa could spot the ribbon（could 會變成「她一向有看出布條的本事」）。could 的本職是「那段時間一直都做得到」：When he was twenty, he could walk thirty kilometers in a day. 否定不受這條限制，一次性的「那次做不到」用 couldn't 很自然（Tom could not see the next marker.）；而 see、hear、smell、understand、remember 這類動詞的過去通常用 could（He could hear water somewhere below.）。另外 can／could 沒有的形式就靠 be able to 補：will be able to、has been able to。",
      sp:"Forty minutes in, it cleared a bit and Lisa managed to pick out the ribbon.",
      spNote:"Forty minutes in 是口語的「過了四十分鐘」；managed to 和 was able to 同義，口語更常用；pick out 是「從一片模糊裡看出來」。",
      b1Cn:"雲很厚。四十分鐘後 Lisa 看到了布條。",

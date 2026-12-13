@@ -97,7 +97,7 @@ window.GVIDEO.dg20261209a2 = {
   title: "could and couldn't",
   titleCn: 'could 是 can 搬回過去',
   titleArt: ['dg20261209a2_bike', 'dg20261209a2_tree', 'dg20261209a2_cal'],
-  scene: '社區公園 At the neighbourhood park',
+  scene: '社區公園 At the neighborhood park',
   sceneArt: 'dg20261209a2_park',
   cast: {
     N: { name: '旁白', voice: 'n' },
@@ -249,7 +249,7 @@ window.GVIDEO.dg20261209a2 = {
       vis: { type: 'speak', n: 3, show: true, sit: '你想提議星期六一起去公園走走。', a: 'We could take a walk in the park on Saturday.' } },
 
     /* ---- 7 總結 ---- */
-    { ch: 7, sp: 'N', zh: '總結：過去做得到用 could，辦不到加 not，時間字放到今天以後它就變成提議，而後面那個動詞永遠保持原形。',
+    { ch: 7, sp: 'N', zh: '總結：過去做得到用 could，辦不到加 not，時間字放到今天以後它就變成提議，而後面那個動詞一定保持原形。',
       vis: { type: 'flow', at: 3, all: true, kick: 'Summary 總結' } },
     { ch: 7, sp: 'N', zh: '寫完以後看一眼 could 後面那個字：有沒有多一個 s，有沒有多一個 to。', vis: { type: 'end' } }
   ]

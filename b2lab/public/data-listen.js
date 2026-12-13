@@ -19,7 +19,7 @@ notes:[
   "id": "dl20261209a2",
   "date": "2026-12-09",
   "level": "A2",
-  "minutes": 2,
+  "minutes": 1,
   "kind": "note",
   "title": "The Lunch Box Shop by the Office",
   "titleCn": "公司旁邊那家便當店",
@@ -135,8 +135,8 @@ notes:[
     },
     {
       "sp": "Mrs. Lin",
-      "en": "Good boy. A lunch box here is ninety dollars now.",
-      "cn": "乖。現在這裡一個便當九十元。"
+      "en": "Good for you. A lunch box at my stall is ninety dollars now.",
+      "cn": "很好啊。現在我這攤一個便當九十元。"
     },
     {
       "sp": "Tom",
@@ -150,8 +150,8 @@ notes:[
     },
     {
       "sp": "Tom",
-      "en": "I would like that. Please put a tray by the door for me.",
-      "cn": "我很想。那請幫我在門邊放一個托盤。"
+      "en": "I would like that. I can bring a tray of eggs.",
+      "cn": "我很想。我可以帶一盤蛋來。"
     }
   ],
   "questions": [
@@ -251,15 +251,15 @@ notes:[
   "id": "dl20261209b1",
   "date": "2026-12-09",
   "level": "B1",
-  "minutes": 3,
+  "minutes": "1–2",
   "kind": "note",
   "title": "The Bag of Vegetables That Went Soft",
   "titleCn": "那袋軟掉的菜",
   "series": "本站自製聽力 · 食物與生活主題",
   "topic": "🥬 Anita跟Tom承認那袋菜她一次都沒煮",
   "focus": "could have + 過去分詞：事情本來做得到，但實際上沒有發生",
-  "intro": "Anita買了一袋菜，結果整週都在叫外送。她跟Tom在線上聊這件事，一邊自己算帳。這段對話裡 could have 出現了好幾次，每一次指的都是「沒發生的事」。請特別注意Tom那句 couldn't have——它的意思不是後悔，而是「根本不可能」。",
-  "tip": "第一次聽抓三個數字：她叫了幾次外送、一週花了多少錢、她現在固定在星期幾煮。第二次聽把每一句 could have 挑出來，問自己「這件事到底做了沒」——答案一律是沒做，這就是這個句型的重點。",
+  "intro": "Anita買了一袋菜，結果整週都在叫外送。她跟Tom在線上聊這件事，一邊自己算帳。這段對話裡 could have 出現了好幾次，每一次指的都是「沒發生的事」。請特別注意Anita那句 couldn't have——它的意思不是後悔，而是「根本不可能」。",
+  "tip": "第一次聽抓三個數字：她叫了幾次外送、一週花了多少錢、她現在固定在星期幾煮。第二次聽把每一句 could have 挑出來，問自己「這件事到底做了沒」——在這段對話裡答案都是沒做；could have 表示「本來可以」時通常就是這樣。",
   "pre": [
     {
       "w": "vegetable",
@@ -357,8 +357,8 @@ notes:[
     },
     {
       "sp": "Tom",
-      "en": "Could you have cooked on Friday? You finished at eight.",
-      "cn": "你星期五有可能煮嗎？你八點就下班了。"
+      "en": "Could you have cooked on Friday? Your meeting ended at eight.",
+      "cn": "你星期五有可能煮嗎？你的會議八點就結束了。"
     },
     {
       "sp": "Anita",
@@ -487,7 +487,7 @@ notes:[
   "id": "dl20261209b1p",
   "date": "2026-12-09",
   "level": "B1+",
-  "minutes": 4,
+  "minutes": 2,
   "kind": "note",
   "title": "Reading the Price Report at Lunch",
   "titleCn": "午休時間讀那份物價報告",
@@ -495,7 +495,7 @@ notes:[
   "topic": "📈 Anita跟同事Mai在員工餐廳討論物價新聞",
   "focus": "被動語態（are passed on、will be raised）和 must／can't 的推測，兩種結構在同一段對話裡交替出現",
   "intro": "Anita和越南同事Mai在員工餐廳一邊吃飯一邊看手機上的物價新聞。對話裡會出現兩種結構：一是被動語態，講成本被轉到誰身上、利率會不會被調高；二是 must be 和 can't be，兩個人根據數字做推測。數字很多，先聽過一遍，第二次再對。",
-  "tip": "第一次聽抓三個數字：指數比去年高多少、外食漲了多少、連續幾個月超過警戒線。第二次聽數被動語態——聽到 be 動詞加過去分詞（are passed on、will be raised、is being watched）就在心裡標一下，並問自己「做這件事的人在哪裡」。",
+  "tip": "第一次聽抓三個數字：指數比去年高多少、外食漲了多少、連續幾個月超過警戒線。第二次聽數被動語態——聽到 be 動詞加過去分詞（are passed on、will be raised、are watched）就在心裡標一下，並問自己「做這件事的人在哪裡」。",
   "pre": [
     {
       "w": "index",
@@ -585,12 +585,12 @@ notes:[
     },
     {
       "sp": "Anita",
-      "en": "Our canteen has not changed its price all year, though.",
+      "en": "Our cafeteria has not changed its price all year, though.",
       "cn": "不過我們的員工餐廳整年都沒調價。"
     },
     {
       "sp": "Mai",
-      "en": "A canteen is paid for by the company. Street stalls are not.",
+      "en": "A cafeteria is paid for by the company. Street stalls are not.",
       "cn": "員工餐廳的錢是公司出的，路邊攤不是。"
     },
     {
@@ -601,7 +601,7 @@ notes:[
     {
       "sp": "Mai",
       "en": "A small vendor can't absorb higher eggs and higher wages for long.",
-      "cn": "小店家沒辦法一直吸收變貴的蛋和變高的工資。"
+      "cn": "小店家沒辦法一直吸收變貴的蛋和變高的薪資。"
     },
     {
       "sp": "Anita",
@@ -616,7 +616,7 @@ notes:[
     {
       "sp": "Anita",
       "en": "And that basket rose how much?",
-      "cn": "那個項目組合漲了多少？"
+      "cn": "那一籃子民生物資漲了多少？"
     },
     {
       "sp": "Mai",
@@ -625,13 +625,13 @@ notes:[
     },
     {
       "sp": "Anita",
-      "en": "That jump can't be ignored. Will rates be raised next week?",
+      "en": "That jump can't be ignored. Will interest rates be raised next week?",
       "cn": "那個跳升不能被忽略。利率下週會被調高嗎？"
     },
     {
       "sp": "Mai",
-      "en": "Several banks expect it. Nothing has been decided yet.",
-      "cn": "好幾家銀行預期會。目前還沒有任何決定。"
+      "en": "Several banks expect rates to rise. Nothing has been decided yet.",
+      "cn": "好幾家銀行預期利率會上升。目前還沒有任何決定。"
     },
     {
       "sp": "Anita",
@@ -669,7 +669,7 @@ notes:[
       "expl": "The price index was 2.53 percent higher than last November.——2.35 是十月的數字，3.16 是外食，1.60 是民生物資十月的漲幅。"
     },
     {
-      "q": "Why has the canteen price not changed?",
+      "q": "Why has the cafeteria price not changed?",
       "qCn": "員工餐廳的價錢為什麼沒變？",
       "opts": [
         "A. Because eggs did not rise there",
@@ -684,7 +684,7 @@ notes:[
         "D. 因為沒有人在那裡吃"
       ],
       "ans": 1,
-      "expl": "A canteen is paid for by the company. Street stalls are not.——Mai用被動語態講出錢的人是公司。"
+      "expl": "A cafeteria is paid for by the company. Street stalls are not.——Mai用被動語態講出錢的人是公司。"
     },
     {
       "q": "According to Mai, what cannot a small vendor do?",
@@ -720,7 +720,7 @@ notes:[
         "D. 十月已經調高了"
       ],
       "ans": 2,
-      "expl": "Several banks expect it. Nothing has been decided yet.——銀行的預期不等於決定，這是現在完成式被動最常見的用法。"
+      "expl": "Several banks expect rates to rise. Nothing has been decided yet.——銀行的預期不等於決定，這是現在完成式被動最常見的用法。"
     },
     {
       "q": "\"That ___ be only the weather,\" says Anita about the egg price.",
@@ -732,7 +732,7 @@ notes:[
         "D. couldn't been"
       ],
       "ans": 0,
-      "expl": "否定推測一律用 can't。mustn't 是「不准」；must 的意思剛好相反；couldn't been 形狀錯，少了 have。"
+      "expl": "否定推測最常用 can't（couldn't 也可以，但要寫成 couldn't be）。mustn't 是「不准」；must 的意思剛好相反；couldn't been 形狀錯，少了 have。"
     }
   ]
 },
@@ -740,7 +740,7 @@ notes:[
   "id": "dl20261209b2",
   "date": "2026-12-09",
   "level": "B2",
-  "minutes": 4,
+  "minutes": 2,
   "kind": "note",
   "title": "What the Shoebox Proved",
   "titleCn": "鞋盒證明了什麼",
@@ -758,8 +758,8 @@ notes:[
       "def": "A small paper that shows what you paid."
     },
     {
-      "w": "canteen",
-      "ipa": "/kænˈtiːn/",
+      "w": "cafeteria",
+      "ipa": "/ˌkæf.əˈtɪr.i.ə/",
       "pos": "n.",
       "cn": "員工餐廳",
       "def": "A place in a workplace or school where meals are served."
@@ -796,8 +796,8 @@ notes:[
   "script": [
     {
       "sp": "Anita",
-      "en": "Forty-one receipts. One month, nothing thrown away.",
-      "cn": "四十一張收據。一個月，一張都沒丟。"
+      "en": "Forty-one receipts in one pile. One month, nothing thrown away.",
+      "cn": "四十一張收據疊成一堆。一個月，一張都沒丟。"
     },
     {
       "sp": "Tom",
@@ -836,8 +836,8 @@ notes:[
     },
     {
       "sp": "Anita",
-      "en": "Not quite. Look at the dates.",
-      "cn": "沒有那麼多。你看日期。"
+      "en": "Not quite. Look at the dates. Often two in one day.",
+      "cn": "沒有那麼多天。你看日期，常常一天就兩張。"
     },
     {
       "sp": "Tom",
@@ -856,8 +856,8 @@ notes:[
     },
     {
       "sp": "Anita",
-      "en": "Exactly. And the canteen price had not moved all month.",
-      "cn": "就是這樣。而員工餐廳的價錢整個月都沒動過。"
+      "en": "Exactly. And it can't have been the cafeteria. Its price did not move all month.",
+      "cn": "就是這樣。而且不可能是員工餐廳，它的價錢整個月都沒動過。"
     },
     {
       "sp": "Tom",
@@ -921,7 +921,7 @@ notes:[
         "A. Because Anita never used the app",
         "B. Because there were only six of them",
         "C. Because the app refunded her",
-        "D. Because the canteen was cheaper"
+        "D. Because the cafeteria was cheaper"
       ],
       "optsCn": [
         "A. 因為Anita從來沒用那個App",
@@ -987,13 +987,13 @@ notes:[
   "id": "dl20261202a2",
   "date": "2026-12-02",
   "level": "A2",
-  "minutes": 2,
+  "minutes": 1,
   "kind": "note",
   "title": "Three Floors Up, by the Market",
   "titleCn": "市場旁邊、三樓的那一間",
   "series": "本站自製聽力 · 金錢與居住主題",
   "topic": "🔑 房東帶Tom看市場旁邊的小房間",
-  "focus": "can 和 can't 後面接原形動詞；要請房東幫忙時把 Can you 換成 Could you",
+  "focus": "can 和 can't 後面接原形動詞；要請房東幫忙時用 Could you 開頭比較客氣",
   "intro": "郭先生帶Tom看一間在三樓的小房間。這段對話很短，但數字很多：樓層、房租、押金、垃圾車的時間。請注意Tom和郭先生一共用了幾次 can 和 can't，每一次後面那個動詞都是原形，沒有加 s、也沒有 to。最後Tom要請房東裝一盞燈，他沒有用命令句，而是用 Could you。",
   "tip": "第一次聽只抓四個數字：房間在幾樓、房租多少、押金幾個月、垃圾車幾點來。第二次聽專心數 can、can't 和 Could you——聽到以後馬上在心裡補下一個字，確認它是原形動詞（cook、pay、keep、put），不是 cooks 或 to cook。",
   "pre": [
@@ -1026,8 +1026,8 @@ notes:[
       "def": "An animal you keep at home."
     },
     {
-      "w": "rubbish",
-      "ipa": "/ˈrʌb.ɪʃ/",
+      "w": "trash",
+      "ipa": "/træʃ/",
       "pos": "n.",
       "cn": "垃圾",
       "def": "Things you throw away."
@@ -1103,7 +1103,7 @@ notes:[
     },
     {
       "sp": "Tom",
-      "en": "Great. And when does the rubbish truck come?",
+      "en": "Great. And when does the trash truck come?",
       "cn": "太好了。那垃圾車什麼時候來？"
     },
     {
@@ -1185,15 +1185,15 @@ notes:[
   "id": "dl20261202b1",
   "date": "2026-12-02",
   "level": "B1",
-  "minutes": 3,
+  "minutes": "1–2",
   "kind": "note",
   "title": "Eight in the Morning",
   "titleCn": "早上八點那一趟",
   "series": "本站自製聽力 · 金錢與居住主題",
   "topic": "💰 Anita 跟同事說她怎麼把房租談下來",
   "focus": "could 和 couldn't 講過去一段時間的能力；那一次真的談成了，就要用 was able to",
-  "intro": "Anita剛簽了新的租約，同事Mai很想知道她是怎麼談的。請分開聽兩種過去：I could never do that 和 I could not find anything 講的是一段時間的狀態，而 I was able to talk the owner down 講的是星期六那一次真的成功了。Mai 最後還用 Were you able to…? 問了一個結果，注意這種問句的形狀。",
-  "tip": "第一次聽抓四個數字：房租降了多少、她幾點去、她現在走幾分鐘、她找了幾個月。第二次聽只注意 could 和 was able to 出現在哪幾句——凡是後面接著一個具體結果（降價、簽約、保住押金）的，用的都是 was able to。",
+  "intro": "Anita剛簽了新的租約，同事Mai很想知道她是怎麼談的。請分開聽兩種過去：I could not find anything 講的是去年那一段時間的狀態（Mai 說的 I could never do that 則是「我絕對做不到」，講的是她自己，不是過去），而 I was able to talk the owner down 講的是星期六那一次真的成功了。Mai 最後還用 Were you able to…? 問了一個結果，注意這種問句的形狀。",
+  "tip": "第一次聽抓四個數字：房租降了多少、她幾點去、她現在走幾分鐘、她找了幾個月。第二次聽只注意 could 和 was able to 出現在哪幾句——講某一次真的辦到的具體結果（例如把房租談下來），用的是 was able to；Mai 問押金時也用 Were you able to…?。",
   "pre": [
     {
       "w": "agent",
@@ -1306,8 +1306,8 @@ notes:[
     },
     {
       "sp": "Anita",
-      "en": "Six months. I saw more than twenty rooms.",
-      "cn": "六個月。我看了二十幾間。"
+      "en": "Six months. An agent showed me more than twenty rooms.",
+      "cn": "六個月。仲介帶我看了二十幾間。"
     },
     {
       "sp": "Mai",
@@ -1316,8 +1316,8 @@ notes:[
     },
     {
       "sp": "Anita",
-      "en": "One month only. I did not have to borrow anything.",
-      "cn": "只有一個月。我完全不用去借錢。"
+      "en": "Yes, I was. It is one month only, so I can afford it without borrowing.",
+      "cn": "有，我保住了。只要一個月，我不用借錢也付得起。"
     }
   ],
   "questions": [
@@ -1399,14 +1399,14 @@ notes:[
   "id": "dl20261202b1p",
   "date": "2026-12-02",
   "level": "B1+",
-  "minutes": 4,
+  "minutes": 2,
   "kind": "note",
   "title": "One Line in a Regulation",
   "titleCn": "法規裡的一行字",
   "series": "本站自製聽力 · 金錢與居住主題",
-  "topic": "📄 Tom 打電話跟 Anita 說台北社宅的新規定",
+  "topic": "📄 Tom 打電話跟 Anita 說內政部社宅的新規定",
   "focus": "could have + 過去分詞講「本來辦得到、卻沒發生」；新聞用語大量使用被動（were issued、is counted、was registered）",
-  "intro": "Tom的姊姊懷孕十週，正在等社會住宅。他打電話把台北的新規定講給Anita聽。這一課請抓兩件事：第一，被動語態——were issued、is counted、was told、is reserved，動作的人都被藏起來了；第二，She could have applied 這一句，它的意思是「申請是辦得到的，可是對她沒有幫助」。最後Anita用 could have been waiting 做了一個假設，語氣很值得學。",
+  "intro": "Tom的姊姊懷孕十週，正在等社會住宅。他打電話把內政部的新規定講給Anita聽。這一課請抓兩件事：第一，被動語態——were issued、is counted、was told、is reserved，動作的人都被藏起來了；第二，She could have applied 這一句，它的意思是「申請是辦得到的，可是對她沒有幫助」。最後Anita用 could have been waiting 做了一個假設，語氣很值得學。",
   "tip": "第一次聽抓四個事實：新規定哪一天發布、Tom的姊姊懷孕幾週、媽媽手冊在第幾週到第幾週發、保留給低收入申請人的比例是多少。第二次聽只數被動語態，每聽到一個 be 加過去分詞就問自己「這件事是誰做的，為什麼說話的人不講」。",
   "pre": [
     {
@@ -1455,8 +1455,8 @@ notes:[
   "script": [
     {
       "sp": "Tom",
-      "en": "Anita, did you see the housing news from Taipei?",
-      "cn": "Anita，你有看到台北那則住宅的新聞嗎？"
+      "en": "Anita, did you see the new housing notice from the Ministry of the Interior?",
+      "cn": "Anita，你有看到內政部那則新的住宅通知嗎？"
     },
     {
       "sp": "Anita",
@@ -1530,13 +1530,13 @@ notes:[
     },
     {
       "sp": "Tom",
-      "en": "At least twenty percent. Another forty percent is reserved for low-income applicants.",
-      "cn": "至少兩成。另外還有四成保留給低收入的申請人。"
+      "en": "At least twenty percent. Another forty percent is reserved for disadvantaged applicants.",
+      "cn": "至少兩成。另外還有四成保留給弱勢的申請人。"
     },
     {
       "sp": "Anita",
-      "en": "She could have been waiting another year without this change.",
-      "cn": "要是沒有這次修改，她可能還要再等一年。"
+      "en": "She could have been waiting another eight months without this change.",
+      "cn": "要是沒有這次修改，她可能還要再等八個月。"
     },
     {
       "sp": "Tom",
@@ -1582,8 +1582,8 @@ notes:[
       "expl": "The maternal health handbook, which is issued between the eighth and the twelfth week.——後面Tom又補了 and a letter from the hospital as a backup。出生登記是舊規定之下才要等的東西。"
     },
     {
-      "q": "What share of the units is reserved for low-income applicants?",
-      "qCn": "有多少比例的戶數保留給低收入的申請人？",
+      "q": "What share of the units is reserved for disadvantaged applicants?",
+      "qCn": "有多少比例的戶數保留給弱勢的申請人？",
       "opts": [
         "A. At least ten percent",
         "B. At least twenty percent",
@@ -1597,7 +1597,7 @@ notes:[
         "D. 至少六成"
       ],
       "ans": 2,
-      "expl": "Another forty percent is reserved for low-income applicants.——兩成是給像他姊姊這樣的育兒家庭，四成才是低收入申請人那一條。"
+      "expl": "Another forty percent is reserved for disadvantaged applicants.——兩成是給像他姊姊這樣的育兒家庭，四成才是弱勢申請人那一條。"
     },
     {
       "q": "\"She could have applied, but the baby was not counted at all.\" What does this mean?",
@@ -1623,14 +1623,14 @@ notes:[
   "id": "dl20261202b2",
   "date": "2026-12-02",
   "level": "B2",
-  "minutes": 4,
+  "minutes": 2,
   "kind": "note",
   "title": "Could Have, Should Have, Might Have",
   "titleCn": "本來可以、本來就該、說不定",
   "series": "本站自製聽力 · 金錢與居住主題",
   "topic": "🏢 Anita 跟同事爭論排序往前到底有沒有用",
   "focus": "could have、should have、might have 三種語氣的距離：指出選項、追究義務、單純推測",
-  "intro": "Anita和同事Khanh在午休時間爭論台北的新規定。這一課的重點不是事實，而是語氣：同一件事用 could have 說是在指出一個被錯過的選項，用 should have 說就變成追究責任，用 might have 說則只剩推測。請注意Khanh在第十一句換了字，Anita馬上把兩種說法的差別講出來。",
+  "intro": "Anita和同事Khanh在午休時間爭論台灣內政部的新規定。這一課的重點不是事實，而是語氣：同一件事用 could have 說是在指出一個被錯過的選項，用 should have 說就變成追究責任，用 might have 說則只剩推測。請注意Khanh在第十一句換了字，Anita馬上把兩種說法的差別講出來。",
   "tip": "第一次聽抓三個事實：新規定從哪一天開始、保留給育兒家庭的比例、Anita的姑姑在峴港等了多久。第二次聽只追三個助動詞——每次聽到 could have、should have 或 might have，就先判斷說話的人是在評論制度、追究個人，還是在猜。",
   "pre": [
     {
@@ -1679,13 +1679,13 @@ notes:[
   "script": [
     {
       "sp": "Khanh",
-      "en": "You have been reading about Taipei's housing rules all week.",
-      "cn": "你整個星期都在看台北住宅規定的事。"
+      "en": "You have been reading about Taiwan's new housing rules all week.",
+      "cn": "你整個星期都在看台灣新住宅規定的事。"
     },
     {
       "sp": "Anita",
-      "en": "Because the same argument is coming here. Who gets to the front of the queue?",
-      "cn": "因為一樣的爭論遲早會來這裡。誰可以排到最前面？"
+      "en": "Because the same argument is coming here. Young families or disadvantaged applicants: who gets to the front of the queue?",
+      "cn": "因為一樣的爭論遲早會來這裡。年輕家庭還是弱勢申請人：誰可以排到最前面？"
     },
     {
       "sp": "Khanh",
@@ -1694,8 +1694,8 @@ notes:[
     },
     {
       "sp": "Anita",
-      "en": "Since the eleventh of November. On paper it is one sentence.",
-      "cn": "從十一月十一日開始。寫在紙上就是一句話。"
+      "en": "Since the eleventh of November. A handbook is enough proof. On paper it is one sentence.",
+      "cn": "從十一月十一日開始。一本媽媽手冊就夠當證明。寫在紙上就是一句話。"
     },
     {
       "sp": "Khanh",
@@ -1704,8 +1704,8 @@ notes:[
     },
     {
       "sp": "Anita",
-      "en": "Or sideways. The measure does not build a single extra unit.",
-      "cn": "或者只是平移。這個措施沒有多蓋一戶出來。"
+      "en": "Or sideways. The measure does not add a single unit to the supply.",
+      "cn": "或者只是平移。這個措施沒有讓供給多出任何一戶。"
     },
     {
       "sp": "Khanh",
@@ -1795,7 +1795,7 @@ notes:[
         "D. 它不需要表決"
       ],
       "ans": 1,
-      "expl": "Or sideways. The measure does not build a single extra unit.——Anita第三次講話。她並沒有說名單沒變，反而承認好幾千個家戶會往前；需要表決的是兩成配額那條法律。"
+      "expl": "Or sideways. The measure does not add a single unit to the supply.——Anita第三次講話。她並沒有說名單沒變，反而承認好幾千個家戶會往前；需要表決的是兩成配額那條法律。"
     },
     {
       "q": "How long did Anita's aunt wait for a unit?",

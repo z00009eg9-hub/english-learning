@@ -43,7 +43,7 @@ window.GVPLUS = {
   },
   "visual": {
     "type": "cols",
-    "cap": "三欄從左到右：過去做得到、過去做不到、今天以後的提議。三欄後面接的動詞長得一模一樣，差別只在最前面那個小字和句子裡的時間字。語法重點：could 後面永遠是原形動詞，而時間字才是判斷「回憶」還是「提議」的鑰匙。",
+    "cap": "三欄從左到右：過去做得到、過去做不到、今天以後的提議。三欄後面接的動詞長得一模一樣，差別只在最前面那個小字和句子裡的時間字。語法重點：could 後面一定是原形動詞，而時間字才是判斷「回憶」還是「提議」的鑰匙。",
     "cols": [
       {
         "tag": "THEN",
@@ -212,10 +212,10 @@ window.GVPLUS = {
         "Could",
         "Did",
         "Were",
-        "Couldn't"
+        "Must"
       ],
       "ans": 0,
-      "expl": "tomorrow 在未來，所以這是提議，用 Could 開頭最自然。Did 和 Were 把句子拉回過去；Couldn't 聽起來像在質疑對方為什麼不買。"
+      "expl": "tomorrow 在未來，所以這是提議，用 Could 開頭最自然。Did 和 Were 把句子拉回過去；Must 變成在問「非得明天買嗎」，接不上 Sure。"
     }
   ]
 },
@@ -229,7 +229,7 @@ window.GVPLUS = {
   },
   "visual": {
     "type": "branch",
-    "cap": "中間那句是當天真正的處境，三條岔路是從那個處境長出來的。往下那兩條是實際發生的事，往上那條用 could have 標起來的，是存在過但沒有被走的路。語法重點：could have + 過去分詞一律指向沒發生的那一條，所以它永遠不能用來報告結果。",
+    "cap": "中間那句是當天真正的處境，三條岔路是從那個處境長出來的。往下那兩條是實際發生的事，往上那條用 could have 標起來的，是存在過但沒有被走的路。語法重點：表示「本來可以」時，could have + 過去分詞指向沒發生的那一條，所以不拿它來報告結果（它另外也能用來推測過去）。",
     "cond": {
       "en": "The vegetables were in the fridge and Anita finished work at eight.",
       "cn": "菜在冰箱裡，而Anita八點才下班。"
@@ -264,10 +264,10 @@ window.GVPLUS = {
       "icon": "fork",
       "title": "The road not taken",
       "titleCn": "沒有走的那條路",
-      "ask": "為什麼 could have done 一定代表沒發生？",
+      "ask": "為什麼「本來可以」的 could have done 通常代表沒發生？",
       "en": "I could have paid in cash and saved the fee.",
       "cn": "我本來可以付現，省下那筆手續費。",
-      "why": "因為 have + 過去分詞把這個可能性整個釘回過去，而過去已經定案了。既然定案了還說它「可以」，唯一說得通的解讀就是：那個可能性沒有被實現。所以你一講 could have paid，對方立刻知道你沒付現。"
+      "why": "因為 have + 過去分詞把這個可能性整個釘回過去，而過去已經定案了。既然定案了還說它「可以」，在這種句子裡最自然的解讀就是：那個可能性沒有被實現。所以你一講 could have paid，對方立刻知道你沒付現。"
     },
     {
       "key": "blame",
@@ -286,7 +286,7 @@ window.GVPLUS = {
       "titleCn": "幸好沒更糟",
       "ask": "為什麼安慰人也用這個形狀？",
       "en": "The bill could have doubled if we had ordered wine.",
-      "cn": "如果我們還點了酒，帳單本來會翻倍。",
+      "cn": "如果我們還點了酒，帳單本來有可能翻倍。",
       "why": "因為安慰的本質就是指出一個沒發生的版本。你把更糟的那條路講出來，再用 could have 標明它沒成真，對方就會覺得現在的結果其實還可以。這是 could have done 少見的「正面」用法。"
     },
     {
@@ -381,7 +381,7 @@ window.GVPLUS = {
 },
 "dg20261209b1p": {
   "vis": true,
-  "oneLine": "must 在這裡不是「必須」，是把握度最高的那一格——而它的反面不是 mustn't，是 can't。",
+  "oneLine": "must 在這裡不是「必須」，是把握度最高的那一格——而它的反面通常不是 mustn't，是 can't。",
   "map": {
     "when": "手上有線索、還沒親眼確認，但你已經很有把握要說出結論的時候",
     "why": "英文把「我有幾分把握」寫進前面那個小字裡，中文則是靠「一定」「大概」「說不定」這些副詞來標",
@@ -389,7 +389,7 @@ window.GVPLUS = {
   },
   "visual": {
     "type": "scale",
-    "cap": "從左到右是把握度由低到高的刻度：左端是 can't（幾乎確定不是），右端是 must（幾乎確定是），中間放的是你只有一半把握時該用的字。四個停點的句子講的是同一件事，差別只在你敢把話說到哪裡。語法重點：must 的否定不在 mustn't，而是跳到刻度的另一端用 can't。",
+    "cap": "從左到右是把握度由低到高的刻度：左端是 can't（幾乎確定不是），右端是 must（幾乎確定是），中間放的是你只有一半把握時該用的字。四個停點的句子講的是同一件事，差別只在你敢把話說到哪裡。語法重點：推測用的 must，否定通常不用 mustn't，而是跳到刻度的另一端用 can't（couldn't 也可以）。",
     "lo": "幾乎確定不是",
     "hi": "幾乎確定是",
     "stops": [
@@ -442,7 +442,7 @@ window.GVPLUS = {
       "ask": "為什麼不能寫 mustn't be？",
       "en": "That can't be the delivery driver; he just left.",
       "cn": "那不可能是外送員，他剛剛才走。",
-      "why": "因為 mustn't 這個位置已經被「不准」佔走了：You mustn't park here 是規定。英文沒有多的形狀可以用，只好借 can't 來表示「一定不是」。這裡的 can't 跟能力無關，純粹是把 must 的箭頭反過來指。"
+      "why": "因為 mustn't 這個位置已經被「不准」佔走了：You mustn't park here 是規定。所以英文通常借 can't（或 couldn't）來表示「一定不是」。這裡的 can't 跟能力無關，純粹是把 must 的箭頭反過來指。"
     },
     {
       "key": "ing",
@@ -462,7 +462,7 @@ window.GVPLUS = {
       "ask": "怎麼一眼分出規定和推測？",
       "en": "All visitors must leave their bags at the counter.",
       "cn": "所有訪客都必須把包包寄放在櫃台。",
-      "why": "看三件事：主詞是不是一群人、動詞是不是人主動去做、能不能改寫成 have to。三個都成立就是規定。推測句通常接 be、have、know、feel 這類狀態，而且改成 have to 會讀起來很怪。"
+      "why": "看兩件事：句子有沒有「規定」的味道、動詞是不是人主動去做。都成立就多半是規定。推測句通常接 be、have、know、feel 這類狀態，而且前後有線索可以推。注意 have to 也能表示推測（It has to be him.），所以不能只靠換成 have to 來判斷。"
     }
   ],
   "steps": [
@@ -476,7 +476,7 @@ window.GVPLUS = {
     },
     {
       "label": "確認結論是肯定還是否定",
-      "text": "肯定用 must be，否定直接跳到 can't be，不要寫 mustn't be。"
+      "text": "肯定用 must be，否定通常跳到 can't be（couldn't be 也可以），不要寫 mustn't be。"
     },
     {
       "label": "看被推測的是狀態還是動作",
@@ -498,7 +498,7 @@ window.GVPLUS = {
       "en": "Staff must wash their hands before service.",
       "cn": "員工在上工前必須洗手。",
       "pts": [
-        "可以改寫成 have to",
+        "有規定的味道",
         "動作是人主動做的",
         "否定是 mustn't（不准）"
       ]
@@ -512,12 +512,12 @@ window.GVPLUS = {
       "en": "Her hands are wet, so she must be on duty.",
       "cn": "她的手是濕的，所以她一定在值班。",
       "pts": [
-        "改成 have to 會很怪",
+        "從線索推出的狀態",
         "常接 be、know、feel",
         "否定要跳到 can't"
       ]
     },
-    "note": "判斷口訣：把 must 換成 have to 讀一次。讀得通就是義務，讀不通就是推測。"
+    "note": "判斷口訣：先找線索和規定。有規定、是人要去做的動作，就是義務；從線索推出狀態，就是推測。"
   },
   "quizMore": [
     {
@@ -550,11 +550,11 @@ window.GVPLUS = {
   "map": {
     "when": "要從現有的紀錄、數字或痕跡推論一件已經發生的事，而且得讓讀者看出你的把握有幾分",
     "why": "英文把把握度與時間都塞進情態動詞，所以換一個字就等於換掉整句的責任歸屬",
-    "form": "現在 must be　|　過去 must have + 過去分詞　|　否定一律 can't have"
+    "form": "現在 must be　|　過去 must have + 過去分詞　|　否定通常 can't have（couldn't have 也可）"
   },
   "visual": {
     "type": "matrix",
-    "cap": "橫軸是被推測的時間（現在、過去），縱軸是把握度（幾乎確定是、有可能是、幾乎確定不是）。同一格裡的句子講同一個現場，只是把握度不同。亮起來的那兩格是這一課的重點：過去那一欄一律要補 have + 過去分詞，而否定永遠走 can't 那一列。語法重點：mustn't have 不是選項。",
+    "cap": "橫軸是被推測的時間（現在、過去），縱軸是把握度（幾乎確定是、有可能是、幾乎確定不是）。同一格裡的句子講同一個現場，只是把握度不同。亮起來的那兩格是這一課的重點：過去那一欄一定要補 have + 過去分詞，而否定通常走 can't 那一列（couldn't 也可以）。語法重點：mustn't have 不是選項。",
     "cols": [
       "推測現在",
       "推測過去"
@@ -610,9 +610,9 @@ window.GVPLUS = {
       "title": "Two time layers",
       "titleCn": "兩個時間層",
       "ask": "為什麼時間層搞錯會誤導讀者？",
-      "en": "The seal is intact, so the crate must have travelled upright.",
+      "en": "The seal is intact, so the crate must have traveled upright.",
       "cn": "封條完好，所以那個木箱一定是直立運送的。",
-      "why": "因為讀者會依照你寫的時間層決定要不要行動。寫 must be travelling，他會以為貨還在路上、還能攔；寫 must have travelled，他知道事情已經結束，只能事後確認。證據都在現在，被推測的事件卻可能在過去，這一層要自己標清楚。"
+      "why": "因為讀者會依照你寫的時間層決定要不要行動。寫 must be traveling，他會以為貨還在路上、還能攔；寫 must have traveled，他知道事情已經結束，只能事後確認。證據都在現在，被推測的事件卻可能在過去，這一層要自己標清楚。"
     },
     {
       "key": "dial",
@@ -632,7 +632,7 @@ window.GVPLUS = {
       "ask": "同一個推測怎麼寫才不指認人？",
       "en": "The step appears to have been skipped on two of the four runs.",
       "cn": "四批當中有兩批的那個步驟看起來是被跳過的。",
-      "why": "主動句一定要有人當主詞，寫下去就等於點名。改成被動之後，句子的主詞變成那個步驟，責任留給後續調查去認定。這不是推託，而是把「發生了什麼」和「誰造成的」分成兩件事寫，正式報告的慣例就是如此。"
+      "why": "主動句通常要把做事的人放在主詞，寫下去就等於點名。改成被動之後，句子的主詞變成那個步驟，責任留給後續調查去認定。這不是推託，而是把「發生了什麼」和「誰造成的」分成兩件事寫，正式報告的慣例就是如此。"
     },
     {
       "key": "state",
@@ -660,7 +660,7 @@ window.GVPLUS = {
     },
     {
       "label": "檢查否定走哪一條",
-      "text": "否定推測一律 can't have，mustn't have 不要出現在文件裡。"
+      "text": "否定推測通常用 can't have（couldn't have 也可以），mustn't have 不要出現在文件裡。"
     },
     {
       "label": "最後處理責任歸屬",
@@ -744,7 +744,7 @@ window.GVPLUS = {
       },
       {
         "t": "can",
-        "c": "永遠不變形",
+        "c": "一定不變形",
         "role": "glue"
       },
       {
@@ -804,7 +804,7 @@ window.GVPLUS = {
     {
       "key": "no",
       "icon": "cross",
-      "title": "Cannot is not unwilling",
+      "title": "Can't is not won't",
       "titleCn": "做不到不等於不想做",
       "ask": "為什麼不能用 can't 表示不想做？",
       "en": "I can't hang the clothes in here.",
@@ -939,7 +939,7 @@ window.GVPLUS = {
     {
       "key": "licence",
       "icon": "star",
-      "title": "Could is a licence",
+      "title": "Could is a license",
       "titleCn": "could 是一張證照",
       "ask": "為什麼 could 不能用來報告結果？",
       "en": "In her first year she could handle the whole night shift.",
@@ -1021,7 +1021,7 @@ window.GVPLUS = {
       "icon": "pin",
       "head": "one occasion, one result",
       "headCn": "某一次，而且成功了",
-      "en": "Last Thursday he was able to cool the whole flat again.",
+      "en": "Last Thursday he was able to cool the whole apartment again.",
       "cn": "上星期四他終於又讓整間屋子涼下來了。",
       "pts": [
         "鎖定一次事件",
@@ -1113,10 +1113,10 @@ window.GVPLUS = {
       "icon": "cross",
       "title": "Have means it never happened",
       "titleCn": "有 have 就表示沒發生",
-      "ask": "為什麼 could have 一定暗示沒做到？",
+      "ask": "為什麼「本來可以」的 could have 通常暗示沒做到？",
       "en": "They could have split the deposit over two months.",
       "cn": "他們本來可以把押金分兩個月付。",
-      "why": "因為這個形狀的工作就是把一個沒有被選走的選項拿出來給人看。英文使用者聽到 could have split，不必再問結果，直接理解成「實際上沒有分期」。要說真的做到了，就得改成 was able to split 或 split 的過去式。"
+      "why": "因為這個形狀的工作就是把一個沒有被選走的選項拿出來給人看。在這種講選項的句子裡，英文使用者聽到 could have split，不必再問結果，直接理解成「實際上沒有分期」。要說真的做到了，就得改成 was able to split 或 split 的過去式。"
     },
     {
       "key": "impossible",
@@ -1195,7 +1195,7 @@ window.GVPLUS = {
   },
   "quizMore": [
     {
-      "q": "The lift was broken all day, so the movers ___ the sofa to the sixth floor.",
+      "q": "The elevator was broken all day, so the movers ___ the sofa to the sixth floor.",
       "opts": [
         "couldn't have carried",
         "could carry",
