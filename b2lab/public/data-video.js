@@ -61772,3 +61772,1065 @@ window.VIDEO["bk20261208"] = {
   }
  ]
 };
+
+/* ---- bk20261210 新插圖：earnPay（薪資袋＋硬幣上升：賺錢）、decentOffice（冷氣、檯燈、螢幕、椅子：像樣的工作環境）、aiCamera（產線攝影機偵測不良品） ---- */
+window.VIDEO_ART.earnPay = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#fdf6ec" stroke="#2b2118" stroke-width="3"/><rect x="46" y="26" width="72" height="34" rx="3" fill="#f7e3c9" stroke="#2b2118" stroke-width="3"/><path d="M56 36h40M56 46h28" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/><rect x="28" y="50" width="108" height="70" rx="4" fill="#fff" stroke="#2b2118" stroke-width="3.5"/><path d="M28 52L82 92L136 52" fill="none" stroke="#2b2118" stroke-width="3.5" stroke-linejoin="round"/><g stroke="#2b2118" stroke-width="3"><ellipse cx="164" cy="116" rx="18" ry="6" fill="#f7e3c9"/><path d="M146 116v-9M182 116v-9"/><ellipse cx="164" cy="107" rx="18" ry="6" fill="#f7e3c9"/><path d="M146 107v-9M182 107v-9"/><ellipse cx="164" cy="98" rx="18" ry="6" fill="#e8813a"/></g><path d="M164 82V48M154 58l10-10l10 10" fill="none" stroke="#e8813a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+window.VIDEO_ART.decentOffice = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#fdf6ec" stroke="#2b2118" stroke-width="3"/><rect x="118" y="20" width="62" height="20" rx="4" fill="#fff" stroke="#2b2118" stroke-width="3"/><path d="M126 33h46" stroke="#2b2118" stroke-width="2.5" stroke-linecap="round"/><path d="M132 46q5 7 0 14M149 46q5 7 0 14M166 46q5 7 0 14" fill="none" stroke="#3b82c4" stroke-width="3" stroke-linecap="round"/><path d="M98 56L122 56L114 92L106 92Z" fill="#f7e3c9" opacity=".7"/><path d="M110 92V58M100 58h20l-5-10h-10z" fill="#e8813a" stroke="#2b2118" stroke-width="3" stroke-linejoin="round"/><rect x="34" y="58" width="50" height="32" rx="3" fill="#fff" stroke="#2b2118" stroke-width="3.5"/><path d="M59 90v6M50 96h18" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/><rect x="20" y="96" width="112" height="9" fill="#e8813a" stroke="#2b2118" stroke-width="3"/><path d="M28 105v26M124 105v26" stroke="#2b2118" stroke-width="3.5" stroke-linecap="round"/><rect x="164" y="72" width="9" height="42" rx="3" fill="#3b82c4" stroke="#2b2118" stroke-width="3"/><rect x="142" y="104" width="32" height="9" rx="3" fill="#3b82c4" stroke="#2b2118" stroke-width="3"/><path d="M148 113v18M168 113v18" stroke="#2b2118" stroke-width="3.5" stroke-linecap="round"/></svg>';
+window.VIDEO_ART.aiCamera = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#fdf6ec" stroke="#2b2118" stroke-width="3"/><path d="M100 14v10" stroke="#2b2118" stroke-width="4" stroke-linecap="round"/><path d="M92 58L70 92L130 92L108 58Z" fill="#3b82c4" opacity=".22"/><rect x="74" y="24" width="52" height="28" rx="5" fill="#e8813a" stroke="#2b2118" stroke-width="3.5"/><circle cx="100" cy="52" r="8" fill="#fff" stroke="#2b2118" stroke-width="3"/><rect x="18" y="104" width="164" height="12" rx="6" fill="#f7e3c9" stroke="#2b2118" stroke-width="3"/><g fill="#fff" stroke="#2b2118" stroke-width="2.5"><circle cx="34" cy="110" r="3"/><circle cx="76" cy="110" r="3"/><circle cx="124" cy="110" r="3"/><circle cx="166" cy="110" r="3"/></g><rect x="26" y="80" width="34" height="24" rx="3" fill="#fff" stroke="#2b2118" stroke-width="3"/><rect x="83" y="80" width="34" height="24" rx="3" fill="#fff" stroke="#2b2118" stroke-width="3"/><rect x="140" y="80" width="34" height="24" rx="3" fill="#fff" stroke="#2b2118" stroke-width="3"/><path d="M92 85l16 14M108 85l-16 14" stroke="#d9534f" stroke-width="3.5" stroke-linecap="round"/><path d="M36 92l5 5l9-10M150 92l5 5l9-10" fill="none" stroke="#3b82c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+window.VIDEO["bk20261210"] = {
+ "title": "Earn, Decent & Strategy",
+ "titleCn": "賺錢用語、像樣的工作環境與 AI 策略",
+ "date": "2026-12-10",
+ "level": "B1",
+ "scene": "An Offer Overseas",
+ "sceneCn": "海外的工作機會",
+ "sceneArt": "earnPay",
+ "titleArt": [
+  "earnPay",
+  "decentOffice",
+  "aiCamera"
+ ],
+ "cast": {
+  "N": {
+   "name": "Narrator",
+   "cn": "旁白",
+   "voice": "n"
+  },
+  "A": {
+   "name": "Anita",
+   "cn": "Anita・品保工程師",
+   "voice": "f"
+  },
+  "T": {
+   "name": "Tom",
+   "cn": "Tom・資深工程師",
+   "voice": "m"
+  }
+ },
+ "chapters": [
+  {
+   "en": "Intro",
+   "cn": "開場"
+  },
+  {
+   "en": "An Offer Overseas",
+   "cn": "情境：海外的工作機會"
+  },
+  {
+   "en": "Key Expressions",
+   "cn": "重點表達"
+  },
+  {
+   "en": "Phrases & Collocations",
+   "cn": "片語搭配"
+  },
+  {
+   "en": "Grammar",
+   "cn": "文法"
+  },
+  {
+   "en": "Homework Fixes",
+   "cn": "作業訂正"
+  },
+  {
+   "en": "Quick Quiz",
+   "cn": "小測驗"
+  }
+ ],
+ "expr": {
+  "thatsWhy": {
+   "t": "that's why",
+   "cn": "這就是為什麼",
+   "tag": [
+    "句型",
+    "結果"
+   ],
+   "note": "that's why 後面接結果；that 後要有 be 動詞，不能寫 that why。",
+   "ex": "Working overseas may provide opportunities to earn a higher salary, so that's why I agreed to do this.",
+   "exCn": "到海外工作可能有機會賺到更高的薪水，所以我同意這麼做。"
+  },
+  "earnDecent": {
+   "t": "earn a decent income",
+   "cn": "賺取不錯的收入",
+   "tag": [
+    "搭配詞",
+    "薪水"
+   ],
+   "note": "decent ＝ 還不錯、像樣；也可說 earn a decent living。",
+   "ex": "With two jobs, they earn a decent income.",
+   "exCn": "靠兩份工作，他們收入還不錯。"
+  },
+  "decentCond": {
+   "t": "decent working conditions",
+   "cn": "不錯的工作條件",
+   "tag": [
+    "搭配詞",
+    "工作環境"
+   ],
+   "note": "working conditions 用複數。",
+   "ex": "Workers asked for decent working conditions.",
+   "exCn": "員工要求像樣的工作條件。"
+  },
+  "facilities": {
+   "t": "facilities",
+   "cn": "設施、設備",
+   "tag": [
+    "名詞",
+    "工作環境"
+   ],
+   "note": "常用複數 facilities；冷氣、照明、椅子都算。",
+   "ex": "The gym has modern facilities.",
+   "exCn": "這間健身房有現代化的設施。"
+  },
+  "supportive": {
+   "t": "supportive colleagues",
+   "cn": "互相支持的同事",
+   "tag": [
+    "搭配詞",
+    "工作環境"
+   ],
+   "note": "supportive ＝ 支持的、願意幫忙的。",
+   "ex": "My family is very supportive.",
+   "exCn": "我的家人非常支持我。"
+  },
+  "ratherThan": {
+   "t": "rather than",
+   "cn": "而不是",
+   "tag": [
+    "連接詞",
+    "句型"
+   ],
+   "note": "rather than 前後形式要一致：原形對原形、V-ing 對 V-ing。",
+   "ex": "I'd like to order takeout rather than dine in.",
+   "exCn": "我想點外帶，而不是在餐廳內用。"
+  },
+  "byVing": {
+   "t": "by + V-ing",
+   "cn": "藉由……（方法）",
+   "tag": [
+    "介系詞",
+    "句型"
+   ],
+   "note": "by 是介系詞，後面接 V-ing；可放句首（加逗號）或句尾。",
+   "ex": "I have improved my pronunciation by listening to podcasts every day.",
+   "exCn": "我每天聽 podcast 改善發音。"
+  },
+  "likeAPro": {
+   "t": "like a pro",
+   "cn": "像專家一樣",
+   "tag": [
+    "口語",
+    "程度"
+   ],
+   "note": "動詞 + like a pro，形容做得很熟練。",
+   "ex": "After one week, he used the software like a pro.",
+   "exCn": "才一週，他用這套軟體就很熟練了。"
+  },
+  "soThat": {
+   "t": "so that",
+   "cn": "好讓、為了",
+   "tag": [
+    "連接詞",
+    "目的"
+   ],
+   "note": "so that + 子句表示目的，常配 can。",
+   "ex": "Right now, my plan is to practice speaking every day so that I can answer with confidence.",
+   "exCn": "我打算每天練口說，好讓自己能有自信地回答。"
+  },
+  "decent": {
+   "t": "decent",
+   "cn": "還不錯、像樣的",
+   "tag": [
+    "形容詞",
+    "程度"
+   ],
+   "note": "decent ★★ ＜ good ★★★ ＜ excellent ★★★★。",
+   "ex": "The hotel was decent and clean.",
+   "exCn": "那家旅館還不錯，也很乾淨。"
+  },
+  "detect": {
+   "t": "detect",
+   "cn": "偵測、察覺",
+   "tag": [
+    "動詞",
+    "品質"
+   ],
+   "note": "defect（缺陷）和 detect（偵測）差在 f／t 和重音。",
+   "ex": "The sensor can detect small cracks.",
+   "exCn": "這個感測器能偵測細小裂痕。"
+  },
+  "earn": {
+   "t": "earn",
+   "cn": "賺得、贏得",
+   "tag": [
+    "動詞",
+    "薪水"
+   ],
+   "note": "earn + 錢，也能 earn + 尊重、信任、聲譽。",
+   "ex": "How much do interns earn here?",
+   "exCn": "這裡的實習生賺多少？"
+  },
+  "earnLiving": {
+   "t": "earn a living",
+   "cn": "維持生計",
+   "tag": [
+    "搭配詞",
+    "薪水"
+   ],
+   "note": "earn a living as + 職業：靠……謀生。",
+   "ex": "My uncle earns a living as a driver.",
+   "exCn": "我叔叔靠開車謀生。"
+  },
+  "reputation": {
+   "t": "earn a good reputation",
+   "cn": "建立良好的聲譽",
+   "tag": [
+    "搭配詞",
+    "成就"
+   ],
+   "note": "reputation 是聲譽；建立好名聲用 earn。",
+   "ex": "The bakery earned a good reputation in town.",
+   "exCn": "那家麵包店在鎮上建立了好口碑。"
+  },
+  "decentJob": {
+   "t": "a decent job",
+   "cn": "不錯的工作",
+   "tag": [
+    "搭配詞",
+    "工作"
+   ],
+   "note": "a decent + 名詞：salary／meal／place to live。",
+   "ex": "He finally found a decent job.",
+   "exCn": "他終於找到一份像樣的工作。"
+  },
+  "earnExtra": {
+   "t": "earn extra money",
+   "cn": "賺取額外收入",
+   "tag": [
+    "搭配詞",
+    "薪水"
+   ],
+   "note": "賺外快：earn extra money。",
+   "ex": "I sell handmade soap to earn extra money.",
+   "exCn": "我賣手工皂賺外快。"
+  },
+  "earnTrust": {
+   "t": "earn someone's trust",
+   "cn": "贏得某人的信任",
+   "tag": [
+    "搭配詞",
+    "人際"
+   ],
+   "note": "trust 前面放所有格：earn my trust／customers' trust。",
+   "ex": "Be honest if you want to earn my trust.",
+   "exCn": "想取得我的信任就要誠實。"
+  }
+ },
+ "lines": [
+  {
+   "ch": 0,
+   "sp": "N",
+   "vis": {
+    "type": "title"
+   },
+   "en": "Welcome back. Today, Anita gets a job offer overseas, and Tom asks about the money, the workplace, and her plans.",
+   "cn": "歡迎回來。今天 Anita 拿到海外的工作機會，Tom 問她薪水、工作環境和她的計畫。"
+  },
+  {
+   "ch": 0,
+   "sp": "N",
+   "vis": {
+    "type": "title"
+   },
+   "en": "Listen for earn a decent income, decent working conditions, rather than, and so that.",
+   "cn": "注意聽 earn a decent income、decent working conditions、rather than 和 so that。"
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "plane"
+   },
+   "en": "Hey Anita, I heard you got an offer overseas. Is that true?",
+   "cn": "嘿 Anita，聽說你拿到海外的工作機會，真的嗎？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "earnPay"
+   },
+   "en": "Yep, in Vietnam. The salary's higher, and that's why I agreed to take it.",
+   "cn": "對，在越南。薪水比較高，所以我才答應。",
+   "hi": [
+    {
+     "t": "that's why",
+     "cn": "這就是為什麼",
+     "k": "thatsWhy",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "moneyL"
+   },
+   "en": "Makes sense. So will you earn a decent income there?",
+   "cn": "有道理。那你在那邊收入會不錯嗎？",
+   "hi": [
+    {
+     "t": "earn a decent income",
+     "cn": "賺取不錯的收入",
+     "k": "earnDecent",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "redEnvelope"
+   },
+   "en": "Pretty decent, yeah. Plus a year-end bonus.",
+   "cn": "還不錯啦。另外還有年終獎金。"
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "decentOffice"
+   },
+   "en": "And the factory? Decent working conditions?",
+   "cn": "那工廠呢？工作條件還可以嗎？",
+   "hi": [
+    {
+     "t": "Decent working conditions",
+     "cn": "不錯的工作條件",
+     "k": "decentCond",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "airCon"
+   },
+   "en": "Air conditioning, good lighting, comfortable chairs. Really modern facilities.",
+   "cn": "有冷氣、照明好、椅子舒服，設施很新。",
+   "hi": [
+    {
+     "t": "facilities",
+     "cn": "設施",
+     "k": "facilities",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "people"
+   },
+   "en": "What about the people? That matters too.",
+   "cn": "那同事呢？這也很重要。"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "handshake"
+   },
+   "en": "Supportive colleagues and a reasonable workload. That's all I need.",
+   "cn": "互相支持的同事、合理的工作量。這樣就夠了。",
+   "hi": [
+    {
+     "t": "Supportive colleagues",
+     "cn": "互相支持的同事",
+     "k": "supportive",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "clipboard"
+   },
+   "en": "So what's the plan for the new team?",
+   "cn": "那新團隊的計畫是什麼？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "defectUp"
+   },
+   "en": "Our strategy is to prevent defects rather than detect them later.",
+   "cn": "我們的策略是預防缺陷，而不是事後才偵測。",
+   "hi": [
+    {
+     "t": "rather than",
+     "cn": "而不是",
+     "k": "ratherThan",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "question"
+   },
+   "en": "Prevent them? How?",
+   "cn": "預防？怎麼做？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "aiCamera"
+   },
+   "en": "By implementing AI tools. A camera checks every frame on the line.",
+   "cn": "靠導入 AI 工具。攝影機會檢查產線上的每一支車架。",
+   "hi": [
+    {
+     "t": "By implementing",
+     "cn": "藉由導入",
+     "k": "byVing",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "twoMonitors"
+   },
+   "en": "Nice. And you'll analyze the data like a pro.",
+   "cn": "不錯。而且你會像專家一樣分析資料。",
+   "hi": [
+    {
+     "t": "like a pro",
+     "cn": "像專家一樣",
+     "k": "likeAPro",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "speakWave"
+   },
+   "en": "That's the idea. I'm working on my English so that I can lead the team.",
+   "cn": "就是這樣。我在加強英文，好讓自己能帶這個團隊。",
+   "hi": [
+    {
+     "t": "so that",
+     "cn": "好讓",
+     "k": "soThat",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "trophy"
+   },
+   "en": "Well, you've earned it. Congrats, Anita.",
+   "cn": "這是你應得的。恭喜你，Anita。"
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "slide",
+    "w": "decent",
+    "ipa": "/ˈdiːsnt/",
+    "pos": "adj.",
+    "art": "decentOffice",
+    "def": "Good enough, of an acceptable standard.",
+    "cn": "還不錯、像樣的。",
+    "note": "decent ★★ ＜ good ★★★ ＜ excellent ★★★★"
+   },
+   "en": "Decent means good enough. It's better than okay, but not excellent.",
+   "cn": "decent 是「還不錯、夠水準」，比普通好，但還不到非常優秀。",
+   "hi": [
+    {
+     "t": "Decent",
+     "cn": "還不錯",
+     "k": "decent",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "vs",
+    "a": {
+     "w": "defect",
+     "ipa": "/ˈdiː.fekt/",
+     "cn": "缺陷",
+     "def": "A problem or fault in a product.",
+     "art": "defectUp"
+    },
+    "b": {
+     "w": "detect",
+     "ipa": "/dɪˈtekt/",
+     "cn": "偵測",
+     "def": "To notice or find something.",
+     "art": "aiCamera"
+    }
+   },
+   "en": "A defect is the problem. To detect is to find it. Defect, detect.",
+   "cn": "defect 是缺陷本身；detect 是把它找出來。",
+   "hi": [
+    {
+     "t": "detect",
+     "cn": "偵測",
+     "k": "detect",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "slide",
+    "w": "earn",
+    "ipa": "/ɝːn/",
+    "pos": "v.",
+    "art": "earnPay",
+    "def": "To get money or something good because of your work.",
+    "cn": "賺得、贏得。",
+    "note": "earn + 錢，也能 earn + 尊重、信任、聲譽。"
+   },
+   "en": "Earn means you get something because of your work. Money, respect, even trust.",
+   "cn": "earn 是靠努力得到：錢、尊重，甚至信任。",
+   "hi": [
+    {
+     "t": "Earn",
+     "cn": "賺得、贏得",
+     "k": "earn",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "slide",
+    "w": "rather than",
+    "ipa": "/ˈræð.ɚ ðæn/",
+    "pos": "conj.",
+    "art": "defectUp",
+    "def": "Instead of.",
+    "cn": "而不是。",
+    "note": "前後形式一致：prevent ... rather than detect。"
+   },
+   "en": "Rather than means instead of. Keep both sides the same: prevent rather than detect.",
+   "cn": "rather than 是「而不是」，前後形式要一致：prevent 對 detect。",
+   "hi": [
+    {
+     "t": "Rather than",
+     "cn": "而不是",
+     "k": "ratherThan",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "earn ~",
+    "coreCn": "賺（錢）",
+    "art": "earnPay",
+    "items": [
+     {
+      "t": "~ money",
+      "cn": "賺錢"
+     },
+     {
+      "t": "~ a living",
+      "cn": "維持生計"
+     },
+     {
+      "t": "~ extra money",
+      "cn": "賺取額外收入"
+     },
+     {
+      "t": "~ a bonus",
+      "cn": "賺取獎金"
+     }
+    ]
+   },
+   "en": "Earn money, earn a living, earn extra money, earn a bonus.",
+   "cn": "賺錢、維持生計、賺外快、拿獎金。",
+   "hi": [
+    {
+     "t": "earn a living",
+     "cn": "維持生計",
+     "k": "earnLiving",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "earn ~",
+    "coreCn": "贏得（尊重、信任）",
+    "art": "careerSteps",
+    "items": [
+     {
+      "t": "~ respect",
+      "cn": "贏得尊重"
+     },
+     {
+      "t": "~ someone's trust",
+      "cn": "贏得某人的信任"
+     },
+     {
+      "t": "~ a good reputation",
+      "cn": "建立良好的聲譽"
+     },
+     {
+      "t": "~ a promotion",
+      "cn": "獲得升遷"
+     }
+    ]
+   },
+   "en": "Earn respect, earn someone's trust, earn a good reputation, earn a promotion.",
+   "cn": "贏得尊重、贏得信任、建立好名聲、獲得升遷。",
+   "hi": [
+    {
+     "t": "earn a good reputation",
+     "cn": "建立良好的聲譽",
+     "k": "reputation",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "a decent ~",
+    "coreCn": "不錯的……",
+    "art": "restaurantCheck",
+    "items": [
+     {
+      "t": "~ salary",
+      "cn": "不錯的薪水"
+     },
+     {
+      "t": "~ job",
+      "cn": "不錯的工作"
+     },
+     {
+      "t": "~ meal",
+      "cn": "一頓不錯的飯"
+     },
+     {
+      "t": "~ place to live",
+      "cn": "不錯的居住環境"
+     }
+    ]
+   },
+   "en": "A decent salary, a decent job, a decent meal, a decent place to live.",
+   "cn": "不錯的薪水、不錯的工作、一頓像樣的飯、不錯的住處。",
+   "hi": [
+    {
+     "t": "a decent job",
+     "cn": "不錯的工作",
+     "k": "decentJob",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "A rather than B",
+    "art": "car",
+    "rows": [
+     {
+      "lab": "rather than 前後都用原形",
+      "blocks": [
+       {
+        "t": "We",
+        "k": "s"
+       },
+       {
+        "t": "decided to take",
+        "k": "v"
+       },
+       {
+        "t": "a taxi",
+        "k": "o"
+       },
+       {
+        "t": "rather than",
+        "k": "n"
+       },
+       {
+        "t": "walk",
+        "k": "v"
+       }
+      ]
+     }
+    ],
+    "note": "decided to 後面用原形，walk 比 walking 自然。"
+   },
+   "en": "We decided to take a taxi rather than walk.",
+   "cn": "我們決定搭計程車，不走路。",
+   "hi": [
+    {
+     "t": "rather than",
+     "cn": "而不是",
+     "k": "ratherThan",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "by + V-ing",
+    "art": "speakWave",
+    "rows": [
+     {
+      "lab": "by 是介系詞，後面接 V-ing",
+      "blocks": [
+       {
+        "t": "I",
+        "k": "s"
+       },
+       {
+        "t": "have improved",
+        "k": "v"
+       },
+       {
+        "t": "my pronunciation",
+        "k": "o"
+       },
+       {
+        "t": "by",
+        "k": "n"
+       },
+       {
+        "t": "practicing",
+        "k": "v",
+        "add": true
+       },
+       {
+        "t": "every day",
+        "k": "o"
+       }
+      ]
+     }
+    ],
+    "note": "by + V-ing 可放句首（加逗號）或句尾。"
+   },
+   "en": "I have improved my pronunciation by practicing every day.",
+   "cn": "我靠每天練習改善了發音。",
+   "hi": [
+    {
+     "t": "by practicing",
+     "cn": "藉由練習",
+     "k": "byVing",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "so that ／ that's why",
+    "art": "aimGoalTarget",
+    "rows": [
+     {
+      "lab": "so that ＝ 目的（好讓）",
+      "blocks": [
+       {
+        "t": "I",
+        "k": "s"
+       },
+       {
+        "t": "practice speaking",
+        "k": "v"
+       },
+       {
+        "t": "so that",
+        "k": "n"
+       },
+       {
+        "t": "I",
+        "k": "s"
+       },
+       {
+        "t": "can answer",
+        "k": "v"
+       },
+       {
+        "t": "with confidence",
+        "k": "o"
+       }
+      ]
+     },
+     {
+      "lab": "that's why ＝ 結果",
+      "blocks": [
+       {
+        "t": "so",
+        "k": "n"
+       },
+       {
+        "t": "that's why",
+        "k": "n",
+        "add": true
+       },
+       {
+        "t": "I",
+        "k": "s"
+       },
+       {
+        "t": "agreed",
+        "k": "v"
+       },
+       {
+        "t": "to do this",
+        "k": "o"
+       }
+      ]
+     }
+    ],
+    "note": "that 後要有 be 動詞：that's why，不是 that why。"
+   },
+   "en": "So that shows a goal. That's why shows a result.",
+   "cn": "so that 表示目的；that's why 表示結果。",
+   "hi": [
+    {
+     "t": "So that",
+     "cn": "好讓",
+     "k": "soThat",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 5,
+   "sp": "N",
+   "vis": {
+    "type": "fix",
+    "n": 3,
+    "wrong": "Working overseas may provide opportunities to earn a higher salary, so that why I agree to do this.",
+    "bad": [
+     "that why",
+     "agree"
+    ],
+    "fix": "Working overseas may provide opportunities to earn a higher salary, so that's why I agreed to do this.",
+    "good": [
+     "that's why",
+     "agreed"
+    ],
+    "why": "Why needs is before it: that's why. The decision is done, so use agreed.",
+    "whyCn": "why 前面要有 be 動詞：that's why；決定已經做了，用過去式 agreed。"
+   },
+   "en": "Working overseas may provide opportunities to earn a higher salary, so that's why I agreed to do this.",
+   "cn": "到海外工作可能有機會賺到更高的薪水，所以我同意這麼做。",
+   "hi": [
+    {
+     "t": "that's why",
+     "cn": "這就是為什麼",
+     "k": "thatsWhy",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 5,
+   "sp": "N",
+   "vis": {
+    "type": "fix",
+    "n": 4,
+    "wrong": "My current strategy is improving my English and AI skills so that I can analyze quality data like a pro.",
+    "bad": [
+     "is improving"
+    ],
+    "fix": "My current strategy is to improve my English and AI skills so that I can analyze quality data like a pro.",
+    "good": [
+     "is to improve"
+    ],
+    "why": "Improving is not wrong, but for a plan, is to improve sounds more natural.",
+    "whyCn": "improving 不算錯，但講目標、打算要做的事，is to improve 更自然。"
+   },
+   "en": "My current strategy is to improve my English and AI skills so that I can analyze quality data like a pro.",
+   "cn": "我目前的策略是提升英文和 AI 能力，好讓我能像專家一樣分析品質資料。",
+   "hi": [
+    {
+     "t": "so that",
+     "cn": "好讓",
+     "k": "soThat",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "He works hard to ___ a good reputation.",
+    "a": "earn",
+    "n": 1
+   },
+   "en": "He works hard to ___ a good reputation.",
+   "cn": "填空：他努力建立良好的聲譽。",
+   "say": "He works hard to, blank, a good reputation.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "He works hard to ___ a good reputation.",
+    "a": "earn",
+    "n": 1,
+    "show": true
+   },
+   "en": "He works hard to earn a good reputation.",
+   "cn": "他努力建立良好的聲譽。",
+   "hi": [
+    {
+     "t": "earn a good reputation",
+     "cn": "建立良好的聲譽",
+     "k": "reputation",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "She teaches English online to ___ extra money.",
+    "a": "earn",
+    "n": 2
+   },
+   "en": "She teaches English online to ___ extra money.",
+   "cn": "填空：她在線上教英文賺外快。",
+   "say": "She teaches English online to, blank, extra money.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "She teaches English online to ___ extra money.",
+    "a": "earn",
+    "n": 2,
+    "show": true
+   },
+   "en": "She teaches English online to earn extra money.",
+   "cn": "她在線上教英文賺外快。",
+   "hi": [
+    {
+     "t": "earn extra money",
+     "cn": "賺取額外收入",
+     "k": "earnExtra",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "It takes time to ___ customers' trust.",
+    "a": "earn",
+    "n": 3
+   },
+   "en": "It takes time to ___ customers' trust.",
+   "cn": "填空：贏得客戶的信任需要時間。",
+   "say": "It takes time to, blank, customers' trust.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "It takes time to ___ customers' trust.",
+    "a": "earn",
+    "n": 3,
+    "show": true
+   },
+   "en": "It takes time to earn customers' trust.",
+   "cn": "贏得客戶的信任需要時間。",
+   "hi": [
+    {
+     "t": "earn customers' trust",
+     "cn": "贏得客戶的信任",
+     "k": "earnTrust",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "end"
+   },
+   "en": "Great job! Tap any line to hear it again, or turn on shadowing to practice speaking.",
+   "cn": "做得好！點任何一句可以再聽一次，或打開跟讀模式練習開口說。"
+  }
+ ]
+};

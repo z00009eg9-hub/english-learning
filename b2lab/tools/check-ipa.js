@@ -34,6 +34,8 @@ const LIST = process.argv.includes('--list');
 /* 刻意保留、不算違規的例外。
    key 是「單字|音標」，value 是保留的理由（印在報告裡，方便日後覆核）。 */
 const ALLOW = {
+  'estimate|/ˈes.tə.meɪt/':
+    '動詞「估計」字尾 /meɪt/（bk20261210）；名詞「估計值」/ˈestəmət/（data-daily），兩個詞性發音不同',
   'elaborate|/ɪˈlæb.ɚ.ət/ (adj.) /ɪˈlæb.ɚ.eɪt/ (v.)':
     'adj. 與 v. 兩個詞性發音不同，是刻意合併的教學條目（data-book.js）',
   'contract|/kənˈtrækt/':

@@ -40149,6 +40149,961 @@ window.BOOK = {
         "aCn": "有時需要鄰居幫忙。如果我不在家時房子起火，他們可以幫忙滅火或求救。"
       }
     ]
+  },
+  /* ---- bk20261210 Earn, Decent & Strategy ---- */
+  {
+    "id": "bk20261210",
+    "video": true,
+    "icon": "💰",
+    "date": "2026-12-10",
+    "doc": "https://docs.google.com/document/d/1kLqEHTEHck6XjNaeMkn4bidZmYkN1wEeoYEsXgHIPzU/edit",
+    "title": "Earn, Decent & Strategy",
+    "titleCn": "賺錢用語、像樣的工作環境與 AI 策略",
+    "topics": "作業複習(By + V-ing／rather than／that's why／strategy is to + V)・單字(工作與策略／薪水與成就／工作環境／學科與其他)・片語與搭配詞(Earn＋錢／Earn＋尊重、信任、聲譽／A decent＋名詞)・rather than・defect／detect 詞性家族・decent／good／excellent・so that／that's why・課堂句子與中翻英・填空練習・口說問答・12/10 課堂補充(cost of living／eat out／by + V-ing／prevent 與 avoid／課堂訂正)",
+    "iconSvg": "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"48\" cy=\"48\" r=\"45\" fill=\"#fff\" stroke=\"#f0c9a0\" stroke-width=\"3\"/><rect x=\"14\" y=\"32\" width=\"46\" height=\"32\" rx=\"3\" fill=\"#fdf6ec\" stroke=\"#2b2118\" stroke-width=\"3.5\"/><path d=\"M14 34L37 51L60 34\" fill=\"none\" stroke=\"#2b2118\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><circle cx=\"28\" cy=\"68\" r=\"10\" fill=\"#e8813a\" stroke=\"#2b2118\" stroke-width=\"3.5\"/><path d=\"M28 62v12\" stroke=\"#2b2118\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M75 61L84 70\" stroke=\"#2b2118\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"66\" cy=\"52\" r=\"13\" fill=\"#fff\" stroke=\"#2b2118\" stroke-width=\"3.5\"/><path d=\"M61 47l10 10M71 47l-10 10\" stroke=\"#d9534f\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+    "hwTitle": "I. ★ 本次作業 Homework",
+    "hw": [
+      {
+        "n": 1,
+        "wrong": "By implementin AI tools, employees can work more comfortably and efficiently.",
+        "fix": "By implementing AI tools, employees can work more comfortably and efficiently.",
+        "cn": "透過導入 AI 工具，員工可以工作得更舒適、更有效率。",
+        "pat": "By + V-ing, 主詞 + can + V",
+        "note": "implementin 少了字尾的 g。by 是介系詞，後面接 V-ing，表示「藉由……（方法）」。"
+      },
+      {
+        "n": 2,
+        "ok": "Our ultimate strategy is to prevent defects rather than detect them after production.",
+        "cn": "我們的最終策略是預防缺陷，而不是等到生產後才偵測缺陷。",
+        "pat": "A is to + V ... rather than + V",
+        "note": "這句話文法正確。rather than 前後要用同樣的形式：prevent 和 detect 都是原形動詞。"
+      },
+      {
+        "n": 3,
+        "wrong": "Working overseas may provide opportunities to earn a higher salary, so that why I agree to do this.",
+        "fix": "Working overseas may provide opportunities to earn a higher salary, so that's why I agreed to do this.",
+        "cn": "到海外工作可能有機會賺到更高的薪水，所以我同意這麼做。",
+        "pat": "V-ing 當主詞 + may + V ..., so that's why + 子句",
+        "note": "why 前面要有 be 動詞：that is why，不能寫成 that why。決定已經做了，agree 用過去式 agreed。"
+      },
+      {
+        "n": 4,
+        "wrong": "My current strategy is improving my English and AI skills so that I can analyze quality data like a pro.",
+        "fix": "My current strategy is to improve my English and AI skills so that I can analyze quality data like a pro.",
+        "cn": "我目前的策略是提升英文和 AI 能力，好讓我能像專家一樣分析品質資料。",
+        "pat": "My strategy is to + V + so that + 主詞 + can + V",
+        "note": "原句的 improving 不算錯，但講「目標、打算要做的事」時，is to improve 更自然。so that + 子句表示目的：「好讓……」。"
+      }
+    ],
+    "vocabTitle": "II-A／II-B. 工作與策略、薪水與成就 Work & Strategy, Pay & Achievements",
+    "vocab": [
+      {
+        "w": "implement",
+        "ipa": "/ˈɪmplɪment/",
+        "pos": "v.",
+        "cn": "實施、導入",
+        "ex": "We will implement the new system in May.",
+        "exCn": "我們五月會導入新系統。",
+        "star": true
+      },
+      {
+        "w": "efficiently",
+        "ipa": "/ɪˈfɪʃəntli/",
+        "pos": "adv.",
+        "cn": "有效率地",
+        "ex": "This machine uses power efficiently.",
+        "exCn": "這台機器用電很有效率。",
+        "star": true
+      },
+      {
+        "w": "ultimate",
+        "ipa": "/ˈʌl.tə.mət/",
+        "pos": "adj.",
+        "cn": "最終的",
+        "ex": "Our ultimate goal is zero complaints.",
+        "exCn": "我們的最終目標是零客訴。",
+        "star": true
+      },
+      {
+        "w": "estimate",
+        "ipa": "/ˈes.tə.meɪt/",
+        "pos": "v.",
+        "cn": "估計",
+        "ex": "Can you estimate the repair time?",
+        "exCn": "你可以估一下維修時間嗎？"
+      },
+      {
+        "w": "strategy",
+        "ipa": "/ˈstrætədʒi/",
+        "pos": "n.",
+        "cn": "策略",
+        "ex": "The sales team has a new strategy.",
+        "exCn": "業務團隊有新的策略。"
+      },
+      {
+        "w": "defect",
+        "ipa": "/ˈdiː.fekt/",
+        "pos": "n.",
+        "cn": "缺陷、瑕疵",
+        "ex": "We found a defect on the frame.",
+        "exCn": "我們在車架上發現一個缺陷。"
+      },
+      {
+        "w": "defective",
+        "ipa": "/dɪˈfek.tɪv/",
+        "pos": "adj.",
+        "cn": "有缺陷的",
+        "ex": "Please return the defective parts.",
+        "exCn": "請把不良零件退回。"
+      },
+      {
+        "w": "detect",
+        "ipa": "/dɪˈtekt/",
+        "pos": "v.",
+        "cn": "偵測、察覺",
+        "ex": "The sensor can detect small cracks.",
+        "exCn": "這個感測器能偵測細小裂痕。",
+        "star": true
+      },
+      {
+        "w": "detective",
+        "ipa": "/dɪˈtek.tɪv/",
+        "pos": "n.",
+        "cn": "偵探",
+        "ex": "The detective asked many questions.",
+        "exCn": "那位偵探問了很多問題。"
+      },
+      {
+        "w": "prevent",
+        "ipa": "/prɪˈvent/",
+        "pos": "v.",
+        "cn": "預防",
+        "ex": "Regular checks prevent breakdowns.",
+        "exCn": "定期檢查可以防止故障。"
+      },
+      {
+        "w": "overseas",
+        "ipa": "/ˌoʊvɚˈsiːz/",
+        "pos": "adv. / adj.",
+        "cn": "在海外",
+        "ex": "My cousin lives overseas.",
+        "exCn": "我表親住在國外。"
+      },
+      {
+        "w": "earn",
+        "ipa": "/ɝːn/",
+        "pos": "v.",
+        "cn": "賺得、贏得",
+        "ex": "How much do interns earn here?",
+        "exCn": "這裡的實習生賺多少？"
+      },
+      {
+        "w": "salary",
+        "ipa": "/ˈsæləri/",
+        "pos": "n.",
+        "cn": "薪水",
+        "ex": "The salary is paid on the fifth.",
+        "exCn": "薪水在五號發放。"
+      },
+      {
+        "w": "income",
+        "ipa": "/ˈɪn.kʌm/",
+        "pos": "n.",
+        "cn": "收入",
+        "ex": "Rent takes half of his income.",
+        "exCn": "房租占掉他一半的收入。"
+      },
+      {
+        "w": "commission",
+        "ipa": "/kəˈmɪʃ.ən/",
+        "pos": "n.",
+        "cn": "佣金",
+        "ex": "She gets a 5% commission on each sale.",
+        "exCn": "她每筆銷售抽 5% 佣金。",
+        "star": true
+      },
+      {
+        "w": "bonus",
+        "ipa": "/ˈboʊ.nəs/",
+        "pos": "n.",
+        "cn": "獎金",
+        "ex": "We received a year-end bonus.",
+        "exCn": "我們拿到年終獎金。"
+      },
+      {
+        "w": "promotion",
+        "ipa": "/prəˈmoʊ.ʃən/",
+        "pos": "n.",
+        "cn": "升遷",
+        "ex": "He is hoping for a promotion.",
+        "exCn": "他希望能升職。"
+      },
+      {
+        "w": "reputation",
+        "ipa": "/ˌrepjuˈteɪʃən/",
+        "pos": "n.",
+        "cn": "聲譽",
+        "ex": "This brand has an excellent reputation.",
+        "exCn": "這個品牌的名聲極好。",
+        "star": true
+      },
+      {
+        "w": "respect",
+        "ipa": "/rɪˈspekt/",
+        "pos": "n. / v.",
+        "cn": "尊重",
+        "ex": "I have great respect for my teacher.",
+        "exCn": "我很敬重我的老師。"
+      },
+      {
+        "w": "competitive",
+        "ipa": "/kəmˈpet̬.ə.t̬ɪv/",
+        "pos": "adj.",
+        "cn": "有競爭力的",
+        "ex": "They offer competitive prices.",
+        "exCn": "他們的價格很有競爭力。",
+        "star": true
+      }
+    ],
+    "vocab2Title": "II-C／II-D／VII-A. 工作環境、學科與其他、課堂補充單字 Work Environment, Subjects & More from Class",
+    "vocab2": [
+      {
+        "w": "decent",
+        "ipa": "/ˈdiːsnt/",
+        "pos": "adj.",
+        "cn": "還不錯、像樣的",
+        "ex": "The hotel was decent and clean.",
+        "exCn": "那家旅館還不錯，也很乾淨。",
+        "star": true
+      },
+      {
+        "w": "facilities",
+        "ipa": "/fəˈsɪl.ə.t̬iz/",
+        "pos": "n.",
+        "cn": "設施、設備",
+        "ex": "The gym has modern facilities.",
+        "exCn": "這間健身房有現代化的設施。",
+        "star": true
+      },
+      {
+        "w": "lighting",
+        "ipa": "/ˈlaɪ.t̬ɪŋ/",
+        "pos": "n.",
+        "cn": "照明",
+        "ex": "Poor lighting hurts my eyes.",
+        "exCn": "照明不好讓我眼睛不舒服。"
+      },
+      {
+        "w": "supportive",
+        "ipa": "/səˈpɔːr.t̬ɪv/",
+        "pos": "adj.",
+        "cn": "支持的、願意幫忙的",
+        "ex": "My family is very supportive.",
+        "exCn": "我的家人非常支持我。",
+        "star": true
+      },
+      {
+        "w": "colleague",
+        "ipa": "/ˈkɑː.liːɡ/",
+        "pos": "n.",
+        "cn": "同事",
+        "ex": "A new colleague joined us today.",
+        "exCn": "今天有位新同事加入。"
+      },
+      {
+        "w": "reasonable",
+        "ipa": "/ˈriː.zən.ə.bəl/",
+        "pos": "adj.",
+        "cn": "合理的",
+        "ex": "That sounds like a reasonable price.",
+        "exCn": "這價格聽起來很合理。"
+      },
+      {
+        "w": "workload",
+        "ipa": "/ˈwɝːkloʊd/",
+        "pos": "n.",
+        "cn": "工作量",
+        "ex": "Her workload doubled last month.",
+        "exCn": "她上個月的工作量加倍了。"
+      },
+      {
+        "w": "technology",
+        "ipa": "/tekˈnɑː.lə.dʒi/",
+        "pos": "n.",
+        "cn": "科技",
+        "ex": "Technology changes very fast.",
+        "exCn": "科技變化得很快。"
+      },
+      {
+        "w": "biology",
+        "ipa": "/baɪˈɑː.lə.dʒi/",
+        "pos": "n.",
+        "cn": "生物學",
+        "ex": "I liked biology in high school.",
+        "exCn": "我高中時喜歡生物。"
+      },
+      {
+        "w": "psychology",
+        "ipa": "/saɪˈkɑː.lə.dʒi/",
+        "pos": "n.",
+        "cn": "心理學",
+        "ex": "He studies psychology at night.",
+        "exCn": "他晚上進修心理學。"
+      },
+      {
+        "w": "accent",
+        "ipa": "/ˈæk.sent/",
+        "pos": "n.",
+        "cn": "口音",
+        "ex": "She speaks with a British accent.",
+        "exCn": "她說話帶英國腔。"
+      },
+      {
+        "w": "native speaker",
+        "ipa": "/ˈneɪ.t̬ɪv ˈspiː.kɚ/",
+        "pos": "n.",
+        "cn": "母語人士",
+        "ex": "I practice with a native speaker weekly.",
+        "exCn": "我每週和母語人士練習。"
+      },
+      {
+        "w": "comfortably",
+        "ipa": "/ˈkʌmf.tɚ.bli/",
+        "pos": "adv.",
+        "cn": "舒適地",
+        "ex": "Six people can sit here comfortably.",
+        "exCn": "這裡能舒適地坐六個人。"
+      },
+      {
+        "w": "empty",
+        "ipa": "/ˈemp.ti/",
+        "pos": "adj.",
+        "cn": "空的",
+        "ex": "The meeting room is empty.",
+        "exCn": "會議室是空的。"
+      },
+      {
+        "w": "analyze",
+        "ipa": "/ˈæn.ə.laɪz/",
+        "pos": "v.",
+        "cn": "分析",
+        "ex": "Let's analyze last month's complaints.",
+        "exCn": "我們來分析上個月的客訴。",
+        "star": true
+      },
+      {
+        "w": "avoid",
+        "ipa": "/əˈvɔɪd/",
+        "pos": "v.",
+        "cn": "避免",
+        "ex": "I avoid eating too much at night.",
+        "exCn": "我避免晚上吃太多。"
+      },
+      {
+        "w": "utilities",
+        "ipa": "/juːˈtɪl.ə.tiz/",
+        "pos": "n.",
+        "cn": "水電瓦斯網路等費用",
+        "ex": "Utilities are included in the rent.",
+        "exCn": "水電等費用包含在房租裡。",
+        "star": true
+      },
+      {
+        "w": "transportation",
+        "ipa": "/ˌtræn.spɚˈteɪ.ʃən/",
+        "pos": "n.",
+        "cn": "交通",
+        "ex": "Public transportation is convenient here.",
+        "exCn": "這裡的大眾運輸很方便。"
+      },
+      {
+        "w": "rent",
+        "ipa": "/rent/",
+        "pos": "n.",
+        "cn": "房租",
+        "ex": "The rent is due next week.",
+        "exCn": "房租下週到期。"
+      },
+      {
+        "w": "serve",
+        "ipa": "/sɝːv/",
+        "pos": "v.",
+        "cn": "供應（餐點）",
+        "ex": "They serve breakfast all day.",
+        "exCn": "他們整天供應早餐。"
+      },
+      {
+        "w": "contest",
+        "ipa": "/ˈkɑːn.test/",
+        "pos": "n.",
+        "cn": "比賽",
+        "ex": "Our team won the contest.",
+        "exCn": "我們隊贏了比賽。"
+      },
+      {
+        "w": "shadowing",
+        "ipa": "/ˈʃæd.oʊ.ɪŋ/",
+        "pos": "n.",
+        "cn": "跟讀法",
+        "ex": "Shadowing helps my rhythm.",
+        "exCn": "跟讀法幫助我掌握節奏。",
+        "star": true
+      },
+      {
+        "w": "subtitle",
+        "ipa": "/ˈsʌbˌtaɪ.t̬əl/",
+        "pos": "n.",
+        "cn": "字幕",
+        "ex": "Turn off the subtitles.",
+        "exCn": "把字幕關掉。"
+      }
+    ],
+    "phrasesTitle": "III／VII-B. 片語與搭配詞 Phrases & Collocations",
+    "phrasesCard": true,
+    "phrases": [
+      {
+        "p": "earn money",
+        "cn": "賺錢",
+        "ex": "Some students earn money by tutoring.",
+        "exCn": "有些學生靠家教賺錢。",
+        "ex2": "It is hard to earn money from a hobby.",
+        "ex2Cn": "要靠興趣賺錢很難。"
+      },
+      {
+        "p": "earn a salary",
+        "cn": "領取薪水",
+        "ex": "He started to earn a salary at eighteen.",
+        "exCn": "他十八歲開始領薪水。",
+        "ex2": "Volunteers do not earn a salary.",
+        "ex2Cn": "志工不支薪。"
+      },
+      {
+        "p": "earn a high salary",
+        "cn": "賺取高薪",
+        "ex": "Good engineers can earn a high salary.",
+        "exCn": "優秀的工程師能賺高薪。",
+        "ex2": "You need experience to earn a high salary.",
+        "ex2Cn": "要有經驗才能賺高薪。"
+      },
+      {
+        "p": "earn a living",
+        "cn": "維持生計",
+        "ex": "My uncle earns a living as a driver.",
+        "exCn": "我叔叔靠開車謀生。",
+        "ex2": "Can you earn a living by writing?",
+        "ex2Cn": "寫作能讓你養活自己嗎？"
+      },
+      {
+        "p": "earn extra money",
+        "cn": "賺取額外收入",
+        "ex": "I sell handmade soap to earn extra money.",
+        "exCn": "我賣手工皂賺外快。",
+        "ex2": "He drives on weekends to earn extra money.",
+        "ex2Cn": "他週末開車賺額外收入。"
+      },
+      {
+        "p": "earn a steady income",
+        "cn": "賺取穩定收入",
+        "ex": "A factory job helps her earn a steady income.",
+        "exCn": "工廠的工作讓她有穩定收入。",
+        "ex2": "Freelancers may not earn a steady income.",
+        "ex2Cn": "自由工作者的收入未必穩定。"
+      },
+      {
+        "p": "earn a decent income",
+        "cn": "賺取不錯的收入",
+        "ex": "With two jobs, they earn a decent income.",
+        "exCn": "靠兩份工作，他們收入還不錯。",
+        "ex2": "Now he can earn a decent income from repairs.",
+        "ex2Cn": "現在他靠維修就能有不錯的收入。"
+      },
+      {
+        "p": "earn minimum wage",
+        "cn": "領取最低工資",
+        "ex": "Many part-time workers earn minimum wage.",
+        "exCn": "很多兼職人員領最低工資。",
+        "ex2": "I earned minimum wage at my first job.",
+        "ex2Cn": "我第一份工作領最低工資。"
+      },
+      {
+        "p": "earn commission",
+        "cn": "賺取佣金",
+        "ex": "Real estate agents earn commission on houses.",
+        "exCn": "房仲賣房子賺佣金。",
+        "ex2": "You will earn commission after the trial period.",
+        "ex2Cn": "試用期過後你就能抽佣。"
+      },
+      {
+        "p": "earn a bonus",
+        "cn": "賺取獎金",
+        "ex": "The team earned a bonus for finishing early.",
+        "exCn": "團隊提早完工，拿到獎金。",
+        "ex2": "How can we earn a bonus this quarter?",
+        "ex2Cn": "這一季要怎麼拿到獎金？"
+      },
+      {
+        "p": "earn a competitive salary",
+        "cn": "領取具有競爭力的薪水",
+        "ex": "Nurses there earn a competitive salary.",
+        "exCn": "那裡的護理師薪水很有競爭力。",
+        "ex2": "She changed jobs to earn a competitive salary.",
+        "ex2Cn": "她換工作是為了拿到有競爭力的薪水。"
+      },
+      {
+        "p": "earn respect",
+        "cn": "贏得尊重",
+        "ex": "A fair manager will earn respect.",
+        "exCn": "公正的主管會贏得尊重。",
+        "ex2": "He earned respect through hard work.",
+        "ex2Cn": "他靠努力贏得尊重。"
+      },
+      {
+        "p": "earn someone's trust",
+        "cn": "贏得某人的信任",
+        "ex": "Be honest if you want to earn my trust.",
+        "exCn": "想取得我的信任就要誠實。",
+        "ex2": "The new dog slowly earned our trust.",
+        "ex2Cn": "新來的狗慢慢贏得我們的信任。"
+      },
+      {
+        "p": "earn a good reputation",
+        "cn": "建立良好的聲譽",
+        "ex": "The bakery earned a good reputation in town.",
+        "exCn": "那家麵包店在鎮上建立了好口碑。",
+        "ex2": "Fast service helped us earn a good reputation.",
+        "ex2Cn": "快速的服務讓我們建立好名聲。"
+      },
+      {
+        "p": "earn a promotion",
+        "cn": "獲得升遷",
+        "ex": "Her report helped her earn a promotion.",
+        "exCn": "那份報告幫她得到升遷。",
+        "ex2": "What should I do to earn a promotion?",
+        "ex2Cn": "我該怎麼做才能升職？"
+      },
+      {
+        "p": "a decent salary",
+        "cn": "不錯的薪水",
+        "ex": "The job pays a decent salary.",
+        "exCn": "這份工作薪水不錯。",
+        "ex2": "Everyone deserves a decent salary.",
+        "ex2Cn": "每個人都應該有像樣的薪水。"
+      },
+      {
+        "p": "a decent income",
+        "cn": "不錯的收入",
+        "ex": "The small shop gives them a decent income.",
+        "exCn": "那間小店讓他們有不錯的收入。",
+        "ex2": "Without a decent income, saving is hard.",
+        "ex2Cn": "沒有像樣的收入就很難存錢。"
+      },
+      {
+        "p": "a decent job",
+        "cn": "不錯的工作",
+        "ex": "He finally found a decent job.",
+        "exCn": "他終於找到一份像樣的工作。",
+        "ex2": "A degree may help you get a decent job.",
+        "ex2Cn": "學歷也許能幫你找到好一點的工作。"
+      },
+      {
+        "p": "a decent living",
+        "cn": "不錯的生活",
+        "ex": "They make a decent living from farming.",
+        "exCn": "他們務農也能過得不錯。",
+        "ex2": "It is possible to earn a decent living online.",
+        "ex2Cn": "上網工作也能過上不錯的生活。"
+      },
+      {
+        "p": "a decent restaurant",
+        "cn": "不錯的餐廳",
+        "ex": "Is there a decent restaurant near the station?",
+        "exCn": "車站附近有不錯的餐廳嗎？",
+        "ex2": "We could not find a decent restaurant at midnight.",
+        "ex2Cn": "半夜找不到像樣的餐廳。"
+      },
+      {
+        "p": "a decent meal",
+        "cn": "一頓不錯的飯",
+        "ex": "I just want a decent meal after work.",
+        "exCn": "下班後我只想好好吃頓飯。",
+        "ex2": "Fifty dollars is not enough for a decent meal.",
+        "ex2Cn": "五十元吃不到一頓像樣的飯。"
+      },
+      {
+        "p": "a decent place to live",
+        "cn": "不錯的居住環境",
+        "ex": "It is a decent place to live for families.",
+        "exCn": "這裡很適合家庭居住。",
+        "ex2": "We are looking for a decent place to live.",
+        "ex2Cn": "我們在找一個像樣的住處。"
+      },
+      {
+        "p": "decent working conditions",
+        "cn": "不錯的工作條件",
+        "ex": "Workers asked for decent working conditions.",
+        "exCn": "員工要求像樣的工作條件。",
+        "ex2": "Decent working conditions keep people from leaving.",
+        "ex2Cn": "好的工作條件能留住人。"
+      },
+      {
+        "p": "a decent opportunity",
+        "cn": "不錯的機會",
+        "ex": "This training is a decent opportunity.",
+        "exCn": "這次培訓是個不錯的機會。",
+        "ex2": "He missed a decent opportunity last year.",
+        "ex2Cn": "他去年錯過一個好機會。"
+      },
+      {
+        "p": "decent quality",
+        "cn": "品質不錯",
+        "ex": "These shoes are cheap but decent quality.",
+        "exCn": "這雙鞋便宜但品質不錯。",
+        "ex2": "The photos are of decent quality.",
+        "ex2Cn": "這些照片畫質還不錯。"
+      },
+      {
+        "p": "rather than",
+        "cn": "而不是",
+        "ex": "I would walk rather than take the bus.",
+        "exCn": "我寧願走路也不搭公車。",
+        "ex2": "Email me rather than call me.",
+        "ex2Cn": "寄信給我，不要打電話。"
+      },
+      {
+        "p": "order takeout",
+        "cn": "點外帶",
+        "ex": "Let's order takeout tonight.",
+        "exCn": "今晚叫外帶吧。",
+        "ex2": "They order takeout when they work late.",
+        "ex2Cn": "他們加班時會點外帶。"
+      },
+      {
+        "p": "dine in",
+        "cn": "內用",
+        "ex": "Will you dine in or take it to go?",
+        "exCn": "內用還是外帶？",
+        "ex2": "Students get a discount when they dine in.",
+        "ex2Cn": "學生內用有折扣。"
+      },
+      {
+        "p": "agree to do something",
+        "cn": "同意做某事",
+        "ex": "She agreed to help with the audit.",
+        "exCn": "她同意幫忙稽核。",
+        "ex2": "The supplier agreed to replace the parts.",
+        "ex2Cn": "供應商同意更換零件。"
+      },
+      {
+        "p": "provide opportunities",
+        "cn": "提供機會",
+        "ex": "The course provides opportunities to practice speaking.",
+        "exCn": "這門課提供練口說的機會。",
+        "ex2": "Big firms often provide opportunities to travel.",
+        "ex2Cn": "大公司常提供出差的機會。"
+      },
+      {
+        "p": "prevent / detect defects",
+        "cn": "預防／偵測缺陷",
+        "ex": "Training operators helps prevent defects.",
+        "exCn": "訓練作業員有助於預防缺陷。",
+        "ex2": "Cameras detect defects on the line.",
+        "ex2Cn": "產線上的鏡頭負責偵測缺陷。"
+      },
+      {
+        "p": "like a pro",
+        "cn": "像專家一樣",
+        "ex": "She cooks like a pro.",
+        "exCn": "她做菜像大廚一樣。",
+        "ex2": "After one week, he used the software like a pro.",
+        "ex2Cn": "才一週，他用這套軟體就很熟練了。"
+      },
+      {
+        "p": "earning opportunities",
+        "cn": "賺錢的機會",
+        "ex": "The night market creates earning opportunities.",
+        "exCn": "夜市創造了賺錢的機會。",
+        "ex2": "Sales jobs have good earning opportunities.",
+        "ex2Cn": "業務工作的賺錢機會不錯。"
+      },
+      {
+        "p": "for here / to go",
+        "cn": "內用／外帶",
+        "ex": "Two coffees to go, please.",
+        "exCn": "兩杯咖啡外帶，謝謝。",
+        "ex2": "Is that for here or to go?",
+        "ex2Cn": "請問內用還是外帶？"
+      },
+      {
+        "p": "eat out",
+        "cn": "外食、上館子",
+        "ex": "We eat out on Fridays.",
+        "exCn": "我們週五會外食。",
+        "ex2": "Do you often eat out?",
+        "ex2Cn": "你常外食嗎？"
+      },
+      {
+        "p": "cost of living",
+        "cn": "生活成本",
+        "ex": "The cost of living keeps rising.",
+        "exCn": "生活成本持續上升。",
+        "ex2": "They moved because of the cost of living.",
+        "ex2Cn": "他們因為生活成本而搬家。"
+      },
+      {
+        "p": "go up",
+        "cn": "上漲",
+        "ex": "Gas prices are going up.",
+        "exCn": "油價正在上漲。",
+        "ex2": "Is your rent going up this year?",
+        "ex2Cn": "你今年房租會漲嗎？"
+      },
+      {
+        "p": "manage daily expenses",
+        "cn": "控管日常開銷",
+        "ex": "An app helps me manage daily expenses.",
+        "exCn": "一個 App 幫我控管日常開銷。",
+        "ex2": "Students must learn to manage daily expenses.",
+        "ex2Cn": "學生必須學會控管日常開銷。"
+      },
+      {
+        "p": "electricity / water / phone / internet bill",
+        "cn": "電費／水費／電話費／網路費",
+        "ex": "The electricity bill is higher in summer.",
+        "exCn": "夏天電費比較高。",
+        "ex2": "I pay the internet bill online.",
+        "ex2Cn": "我在線上繳網路費。"
+      },
+      {
+        "p": "organize / host a contest",
+        "cn": "舉辦比賽",
+        "ex": "The school will host a contest in June.",
+        "exCn": "學校六月要辦比賽。",
+        "ex2": "Who can help organize a contest?",
+        "ex2Cn": "誰可以幫忙籌辦比賽？"
+      },
+      {
+        "p": "join a contest",
+        "cn": "參加比賽",
+        "ex": "You should join a contest for practice.",
+        "exCn": "你應該參加比賽練習看看。",
+        "ex2": "I was too shy to join a contest.",
+        "ex2Cn": "我以前太害羞，不敢參賽。"
+      },
+      {
+        "p": "a heavy accent",
+        "cn": "很重的口音",
+        "ex": "The driver has a heavy accent.",
+        "exCn": "那位司機口音很重。",
+        "ex2": "Even native speakers may have a heavy accent.",
+        "ex2Cn": "母語人士也可能口音很重。"
+      }
+    ],
+    "grammarTitle": "IV. 句型與文法解說 Grammar（含 VII-C 課堂補充句型）",
+    "grammar": [
+      {
+        "k": "IV-A",
+        "title": "A rather than B（要 A，不要 B）",
+        "pat": "to + V1 ... rather than + V1",
+        "pts": [
+          "rather than 前後的形式要一致：原形對原形、V-ing 對 V-ing、名詞對名詞。",
+          "想表達「寧願」用 I'd rather + V1 + than + V1。"
+        ],
+        "exs": []
+      },
+      {
+        "k": "IV-B",
+        "title": "詞性家族：defect 與 detect",
+        "patLabel": "defect（n.）／defective（adj.）／detect（v.）／detective（n.）",
+        "pts": [
+          "defect：名詞｜缺陷本身",
+          "defective：形容詞｜放在名詞前或 be 動詞後",
+          "detect：動詞｜發現、偵測",
+          "detective：名詞｜指人（偵探）",
+          "defect 和 detect 差在 f／t 和重音，唸的時候要分清楚。",
+          "⚠ 不要寫成 a defect part，要說 a defective part。"
+        ],
+        "exs": []
+      },
+      {
+        "k": "IV-C",
+        "title": "程度比較：decent、good、excellent",
+        "patLabel": "decent ★★ → good ★★★ → excellent ★★★★",
+        "pts": [
+          "decent：還不錯、像樣（達到合格水準）★★",
+          "good：好的 ★★★",
+          "excellent：非常優秀的 ★★★★"
+        ],
+        "exs": []
+      },
+      {
+        "k": "IV-D",
+        "title": "so that 與 that's why",
+        "patLabel": "A, so that + 子句 ／ A, so that's why + 子句",
+        "pts": [
+          "A, so that + 子句：為了、好讓｜後面是目的，常配 can",
+          "A, so that's why + 子句：這就是為什麼｜後面是結果，that 後要有 be 動詞"
+        ],
+        "exs": []
+      },
+      {
+        "k": "VII-C1",
+        "title": "課堂補充｜by + V-ing（藉由……方法）",
+        "pat": "by + V-ing",
+        "pts": [
+          "可放句首（後面加逗號）或句尾，兩種語序都正確。"
+        ],
+        "exs": [
+          {
+            "tag": "例",
+            "en": "I have improved my pronunciation by practicing every day.",
+            "cn": "我靠每天練習改善了發音。"
+          }
+        ]
+      },
+      {
+        "k": "VII-C2",
+        "title": "課堂補充｜prevent 與 avoid",
+        "patLabel": "prevent ／ avoid",
+        "pts": [
+          "prevent：阻止不好的事發生（prevent defects）。",
+          "avoid：自己選擇不去做（avoid + V-ing）。"
+        ],
+        "exs": []
+      },
+      {
+        "k": "VII-C3",
+        "title": "課堂補充｜rather than 更多例句",
+        "pat": "rather than",
+        "pts": [
+          "decided to 後面的動作用原形，walk 比 walking 自然。"
+        ],
+        "exs": [
+          {
+            "tag": "1",
+            "en": "I would like to order dessert rather than a drink.",
+            "cn": "我想點甜點，不要飲料。"
+          },
+          {
+            "tag": "2",
+            "en": "We decided to take a taxi rather than walk.",
+            "cn": "我們決定搭計程車，不走路。"
+          }
+        ]
+      },
+      {
+        "k": "VII-C4",
+        "title": "課堂好句",
+        "pts": [],
+        "exs": [
+          {
+            "tag": "好句",
+            "en": "I work overtime to earn extra money.",
+            "cn": "我加班賺額外收入。"
+          }
+        ]
+      }
+    ],
+    "extraTitle": "V. 課堂句子與中翻英 Class Sentences",
+    "extra": [
+      {
+        "title": "V. 課堂句子與中翻英 Class Sentences",
+        "exs": [
+          {
+            "tag": "1",
+            "en": "I'd like to order takeout rather than dine in.",
+            "cn": "我想點外帶，而不是在餐廳內用。"
+          },
+          {
+            "tag": "2",
+            "en": "We decided to eat at a local restaurant rather than go to a fast-food restaurant.",
+            "cn": "我們決定去當地餐廳吃飯，而不是去速食店。"
+          },
+          {
+            "tag": "3",
+            "en": "Working overseas may offer better earning opportunities, and that's why I agreed to take the opportunity.",
+            "cn": "海外工作可能提供更好的賺錢機會，所以我同意把握這個機會。（重點：兩個完整句子不能只用逗號連接，所以 that's why 前面加上 and。）"
+          },
+          {
+            "tag": "4",
+            "en": "The restaurant serves decent meals.",
+            "cn": "這家餐廳供應的餐點還不錯。（重點：meal 是可數名詞，泛指餐點用複數 meals。）"
+          }
+        ]
+      },
+      {
+        "title": "填空練習 Fill in the Blanks",
+        "exs": [
+          {
+            "tag": "1",
+            "en": "He works hard to ______ a good reputation.",
+            "cn": "答案：earn｜他努力建立良好的聲譽。"
+          },
+          {
+            "tag": "2",
+            "en": "She teaches English online to ______ extra money.",
+            "cn": "答案：earn｜她在線上教英文賺外快。"
+          },
+          {
+            "tag": "3",
+            "en": "It takes time to ______ customers' trust.",
+            "cn": "答案：earn｜贏得客戶的信任需要時間。"
+          }
+        ]
+      },
+      {
+        "title": "VII-D. 課堂訂正 Corrections",
+        "exs": [
+          {
+            "tag": "1",
+            "en": "❌ prices are growing up ✅ prices are going up",
+            "cn": "物價上漲"
+          },
+          {
+            "tag": "2",
+            "en": "❌ high, like food and rent ✅ high, including food and rent",
+            "cn": "列舉包含項目用 including 較精準"
+          },
+          {
+            "tag": "3",
+            "en": "⚠ I try not to eat outside ✅ I try not to eat out",
+            "cn": "eat outside 是「在戶外吃」，外食要說 eat out"
+          }
+        ]
+      }
+    ],
+    "discussionTitle": "VI／VII-E. 口說問答 Speaking Questions",
+    "discussion": [
+      {
+        "q": "What does a decent working environment mean to you?",
+        "qCn": "對你來說，像樣的工作環境是什麼？",
+        "a": "To me, a decent working environment means having facilities such as air conditioning, good lighting, and comfortable chairs. I also think having supportive colleagues and a reasonable workload is important.",
+        "aCn": "對我而言，是要有冷氣、良好照明、舒適椅子這類設備；我也認為互相支持的同事和合理的工作量很重要。"
+      },
+      {
+        "q": "How have you improved your pronunciation?",
+        "qCn": "你怎麼改善發音的？",
+        "a": "I have improved my pronunciation by listening to podcasts every day.",
+        "aCn": "我每天聽 podcast 改善發音。"
+      },
+      {
+        "q": "What is your current strategy in your life?",
+        "qCn": "你目前的人生策略是什麼？",
+        "a": "Right now, my plan is to practice speaking every day so that I can answer with confidence.",
+        "aCn": "我打算每天練口說，好讓自己能有自信地回答。"
+      },
+      {
+        "q": "Is the cost of living high in Taiwan?",
+        "qCn": "台灣生活成本高嗎？",
+        "a": "The cost of living in Taiwan is high, including food, transportation, utilities, and rent. However, if someone is single and does not have children, they can definitely live comfortably on a monthly salary of forty thousand NTD.",
+        "aCn": "很高，包括飲食、交通、水電和房租。不過單身又沒有小孩的人，月薪四萬元一定能過得舒適。"
+      },
+      {
+        "q": "How do you manage to keep your daily expenses low?",
+        "qCn": "你怎麼壓低日常開銷？",
+        "a": "I try to manage my daily expenses by cooking at home and not eating out too often. This helps me keep my food costs lower.",
+        "aCn": "我盡量在家煮、少外食，這樣伙食費比較低。"
+      }
+    ]
   }
   ]
 };

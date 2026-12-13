@@ -7,9 +7,20 @@
 // VOCABULARY DATA  ← 由 /sync-notes 指令自動維護
 // ═══════════════════════════════════════════════
 // 已處理的課程筆記日期（跨批次累計，避免重複處理）
-// ===SYNC:PROCESSED_LESSONS=== 20250709, 20250717, 20250722, 20250724, 20250729, 20250805, 20250807, 20251016, 20251202, 20251209, 20251216, 20251218, 20251226, 20260106, 20260108, 20260113, 20260120, 20260122, 20260127, 20260129, 20260203, 20260210, 20260212, 20260224, 20260226, 20260305, 20260310, 20260312, 20260317, 20260319, 20260324, 20260326, 20260331, 20260402, 20260407, 20260409, 20260421, 20260423, 20260507, 20260512, 20260514, 20260519, 20260521, 20260526, 20260528, 20260602, 20260604, 20260609, 20260611, 20260618, 20260624, 20260625, 20260701, 20260708, 20260709, 20260716, 20260721, 20260731, 20260804, 20260811, 20260813, 20260818, 20260821, 20260825, 20260827, 20260903, 20260910, 20260915, 20260917, 20260922, 20261001, 20261006, 20261008, 20261013, 20261015, 20261021, 20261023, 20261027, 20261029, 20261103, 20261105, 20261110, 20261112, 20261119, 20261120, 20261124, 20261126, 20261202, 20261208
+// ===SYNC:PROCESSED_LESSONS=== 20250709, 20250717, 20250722, 20250724, 20250729, 20250805, 20250807, 20251016, 20251202, 20251209, 20251216, 20251218, 20251226, 20260106, 20260108, 20260113, 20260120, 20260122, 20260127, 20260129, 20260203, 20260210, 20260212, 20260224, 20260226, 20260305, 20260310, 20260312, 20260317, 20260319, 20260324, 20260326, 20260331, 20260402, 20260407, 20260409, 20260421, 20260423, 20260507, 20260512, 20260514, 20260519, 20260521, 20260526, 20260528, 20260602, 20260604, 20260609, 20260611, 20260618, 20260624, 20260625, 20260701, 20260708, 20260709, 20260716, 20260721, 20260731, 20260804, 20260811, 20260813, 20260818, 20260821, 20260825, 20260827, 20260903, 20260910, 20260915, 20260917, 20260922, 20261001, 20261006, 20261008, 20261013, 20261015, 20261021, 20261023, 20261027, 20261029, 20261103, 20261105, 20261110, 20261112, 20261119, 20261120, 20261124, 20261126, 20261202, 20261208, 20261210
 const vocab = [
-// ===SYNC:VOCAB_START=== sync_date:2026-12-09 count:952
+// ===SYNC:VOCAB_START=== sync_date:2026-12-13 count:962
+  // --- 20261210 賺錢用語、像樣的工作環境與AI策略 ---
+  {w:"detect",ipa:"/dɪˈtekt/",pos:"v.",cn:"偵測、察覺",def:"To notice or find something.",exEn:"The sensor can detect small cracks.",exCn:"這個感測器能偵測細小裂痕。",cat:"workplace"},
+  {w:"decent",ipa:"/ˈdiːsnt/",pos:"adj.",cn:"還不錯、像樣的",def:"Good enough; of an acceptable standard.",exEn:"The hotel was decent and clean.",exCn:"那家旅館還不錯，也很乾淨。",cat:"daily"},
+  {w:"facilities",ipa:"/fəˈsɪl.ə.t̬iz/",pos:"n.",cn:"設施、設備",def:"Buildings, rooms, or equipment for a special use.",exEn:"The gym has modern facilities.",exCn:"這間健身房有現代化的設施。",cat:"workplace"},
+  {w:"supportive",ipa:"/səˈpɔːr.t̬ɪv/",pos:"adj.",cn:"支持的、願意幫忙的",def:"Helpful and kind to someone who needs help.",exEn:"My family is very supportive.",exCn:"我的家人非常支持我。",cat:"workplace"},
+  {w:"competitive",ipa:"/kəmˈpet̬.ə.t̬ɪv/",pos:"adj.",cn:"有競爭力的",def:"As good as or better than others.",exEn:"They offer competitive prices.",exCn:"他們的價格很有競爭力。",cat:"workplace"},
+  {w:"commission",ipa:"/kəˈmɪʃ.ən/",pos:"n.",cn:"佣金",def:"Money you get for each thing you sell.",exEn:"She gets a 5% commission on each sale.",exCn:"她每筆銷售抽 5% 佣金。",cat:"workplace"},
+  {w:"ultimate",ipa:"/ˈʌl.tə.mət/",pos:"adj.",cn:"最終的",def:"Final; the most important at the end.",exEn:"Our ultimate goal is zero complaints.",exCn:"我們的最終目標是零客訴。",cat:"workplace"},
+  {w:"overseas",ipa:"/ˌoʊvɚˈsiːz/",pos:"adv. / adj.",cn:"在海外",def:"In or to another country across the sea.",exEn:"My cousin lives overseas.",exCn:"我表親住在國外。",cat:"workplace"},
+  {w:"workload",ipa:"/ˈwɝːkloʊd/",pos:"n.",cn:"工作量",def:"The amount of work a person has to do.",exEn:"Her workload doubled last month.",exCn:"她上個月的工作量加倍了。",cat:"workplace"},
+  {w:"shadowing",ipa:"/ˈʃæd.oʊ.ɪŋ/",pos:"n.",cn:"跟讀法",def:"Repeating what a speaker says right after hearing it.",exEn:"Shadowing helps my rhythm.",exCn:"跟讀法幫助我掌握節奏。",cat:"learning"},
   // --- 20261208 生活成本、鄰居關係與如魚得水 ---
   {w:"utilities",ipa:"/juːˈtɪl.ə.tiz/",pos:"n.",cn:"公用事業費用（水電瓦斯等）",def:"Bills for water, electricity, and gas.",exEn:"The rent doesn't include utilities.",exCn:"房租不含水電瓦斯。",cat:"daily"},
   {w:"salary",ipa:"/ˈsæləri/",pos:"n.",cn:"薪水",def:"Money you get from your job every month.",exEn:"She got a higher salary this year.",exCn:"她今年加薪了。",cat:"workplace"},
@@ -1053,8 +1064,10 @@ const vocab = [
 ];
 
 // 每個單字的筆記來源 (key = word, value = note title)
-// ===SYNC:SOURCES_START=== sync_date:2026-12-09
+// ===SYNC:SOURCES_START=== sync_date:2026-12-13
 const vocabSources = {
+  // --- 20261210 賺錢用語、像樣的工作環境與AI策略 ---
+  "detect":"20261210 賺錢用語、像樣的工作環境與AI策略","decent":"20261210 賺錢用語、像樣的工作環境與AI策略","facilities":"20261210 賺錢用語、像樣的工作環境與AI策略","supportive":"20261210 賺錢用語、像樣的工作環境與AI策略","competitive":"20261210 賺錢用語、像樣的工作環境與AI策略","commission":"20261210 賺錢用語、像樣的工作環境與AI策略","ultimate":"20261210 賺錢用語、像樣的工作環境與AI策略","overseas":"20261210 賺錢用語、像樣的工作環境與AI策略","workload":"20261210 賺錢用語、像樣的工作環境與AI策略","shadowing":"20261210 賺錢用語、像樣的工作環境與AI策略",
   // --- 20261208 生活成本、鄰居關係與如魚得水 ---
   "utilities":"20261208 生活成本、鄰居關係與如魚得水","salary":"20261208 生活成本、鄰居關係與如魚得水","contest":"20261208 生活成本、鄰居關係與如魚得水","prize":"20261208 生活成本、鄰居關係與如魚得水","race":"20261208 生活成本、鄰居關係與如魚得水","handle":"20261208 生活成本、鄰居關係與如魚得水","acceptable":"20261208 生活成本、鄰居關係與如魚得水","analyze":"20261208 生活成本、鄰居關係與如魚得水","element":"20261208 生活成本、鄰居關係與如魚得水","strategy":"20261208 生活成本、鄰居關係與如魚得水",
   // --- 20261202 企業訪廠、風景描寫與鄰居噪音 ---
@@ -1599,8 +1612,19 @@ const vocabSources = {
 };
 // ===SYNC:SOURCES_END===
 
-// ===SYNC:TRANS_START=== sync_date:2026-12-09 count:555
+// ===SYNC:TRANS_START=== sync_date:2026-12-13 count:565
 const allTrans = [
+  // --- 20261210 賺錢用語、像樣的工作環境與AI策略 cn-en ---
+  {p:"我想點外帶，而不是在餐廳內用。",a:"I'd like to order takeout rather than dine in.",h:"order takeout；rather than 前後同形式；dine in",kw:["order takeout","rather than","dine in"],src:"20261210 賺錢用語、像樣的工作環境與AI策略"},
+  {p:"我們決定去當地餐廳吃飯，而不是去速食店。",a:"We decided to eat at a local restaurant rather than go to a fast-food restaurant.",h:"decide to + V；rather than + 原形",kw:["decided to","rather than"],src:"20261210 賺錢用語、像樣的工作環境與AI策略"},
+  {p:"海外工作可能提供更好的賺錢機會，所以我同意把握這個機會。",a:"Working overseas may offer better earning opportunities, and that's why I agreed to take the opportunity.",h:"兩個完整句用 and 連接；that's why；agreed 過去式",kw:["earning opportunities","that's why","agreed"],src:"20261210 賺錢用語、像樣的工作環境與AI策略"},
+  {p:"這家餐廳供應的餐點還不錯。",a:"The restaurant serves decent meals.",h:"serve 供應；meal 可數，泛指用複數 meals",kw:["serve","decent meals"],src:"20261210 賺錢用語、像樣的工作環境與AI策略"},
+  {p:"透過導入 AI 工具，員工可以工作得更舒適、更有效率。",a:"By implementing AI tools, employees can work more comfortably and efficiently.",h:"By + V-ing（implementing 要有 g）",kw:["by implementing","comfortably","efficiently"],src:"20261210 賺錢用語、像樣的工作環境與AI策略"},
+  {p:"我們的最終策略是預防缺陷，而不是等到生產後才偵測缺陷。",a:"Our ultimate strategy is to prevent defects rather than detect them after production.",h:"strategy is to + V；prevent ... rather than detect",kw:["ultimate strategy","prevent","rather than","detect"],src:"20261210 賺錢用語、像樣的工作環境與AI策略"},
+  {p:"到海外工作可能有機會賺到更高的薪水，所以我同意這麼做。",a:"Working overseas may provide opportunities to earn a higher salary, so that's why I agreed to do this.",h:"V-ing 當主詞；that's why（不是 that why）；agreed",kw:["provide opportunities","earn a higher salary","that's why"],src:"20261210 賺錢用語、像樣的工作環境與AI策略"},
+  {p:"我目前的策略是提升英文和 AI 能力，好讓我能像專家一樣分析品質資料。",a:"My current strategy is to improve my English and AI skills so that I can analyze quality data like a pro.",h:"strategy is to + V；so that + 子句；like a pro",kw:["strategy is to","so that","like a pro"],src:"20261210 賺錢用語、像樣的工作環境與AI策略"},
+  {p:"我每天聽 podcast 改善發音。",a:"I have improved my pronunciation by listening to podcasts every day.",h:"現在完成式；by + V-ing",kw:["improved","by listening"],src:"20261210 賺錢用語、像樣的工作環境與AI策略"},
+  {p:"我加班賺額外收入。",a:"I work overtime to earn extra money.",h:"work overtime；to + V 表目的；earn extra money",kw:["work overtime","earn extra money"],src:"20261210 賺錢用語、像樣的工作環境與AI策略"},
   // --- 20261208 生活成本、鄰居關係與如魚得水 cn-en ---
   {p:"我的日常開銷很低，因為我都在家煮飯。",a:"My daily expenses are quite low because I cook at home.",h:"daily expenses；quite = 相當",kw:["daily expenses","quite"],src:"20261208 生活成本、鄰居關係與如魚得水"},
   {p:"住在鄉下可以幫助你減少日常開銷。",a:"Living in the countryside can help you reduce your daily expenses.",h:"V-ing 當主詞；help + 人 + 原形動詞",kw:["countryside","help","reduce"],src:"20261208 生活成本、鄰居關係與如魚得水"},
@@ -2224,7 +2248,26 @@ const allTrans = [
 ];
 
 const allKW = [
-// ===SYNC:KW_START=== sync_date:2026-12-09 count:120
+// ===SYNC:KW_START=== sync_date:2026-12-13 count:123
+  // --- 20261210 賺錢用語、像樣的工作環境與AI策略（例句全部取自筆記）---
+  {w:"earn",ipa:"/ɝːn/",tag:"賺得、贏得 · v.（earn + 錢；也能 earn + 尊重、信任、聲譽）",exs:[
+    {en:"Some students earn money by tutoring.",cn:"有些學生靠家教賺錢。"},
+    {en:"My uncle earns a living as a driver.",cn:"我叔叔靠開車謀生。"},
+    {en:"A fair manager will earn respect.",cn:"公正的主管會贏得尊重。"},
+    {en:"I work overtime to earn extra money.",cn:"我加班賺額外收入。"},
+  ]},
+  {w:"decent",ipa:"/ˈdiːsnt/",tag:"還不錯、像樣的 · adj.（decent ★★ ＜ good ★★★ ＜ excellent ★★★★）",exs:[
+    {en:"The job pays a decent salary.",cn:"這份工作薪水不錯。"},
+    {en:"He finally found a decent job.",cn:"他終於找到一份像樣的工作。"},
+    {en:"The restaurant serves decent meals.",cn:"這家餐廳供應的餐點還不錯。"},
+    {en:"Workers asked for decent working conditions.",cn:"員工要求像樣的工作條件。"},
+  ]},
+  {w:"rather than",ipa:"/ˈræð.ɚ ðæn/",tag:"而不是 · conj.（前後形式一致：原形對原形、V-ing 對 V-ing）",exs:[
+    {en:"I'd like to order takeout rather than dine in.",cn:"我想點外帶，而不是在餐廳內用。"},
+    {en:"We decided to take a taxi rather than walk.",cn:"我們決定搭計程車，不走路。"},
+    {en:"Our ultimate strategy is to prevent defects rather than detect them after production.",cn:"我們的最終策略是預防缺陷，而不是等到生產後才偵測缺陷。"},
+    {en:"Email me rather than call me.",cn:"寄信給我，不要打電話。"},
+  ]},
   // --- 20261208 生活成本、鄰居關係與如魚得水（例句全部取自筆記）---
   {w:"cost of living",ipa:"/kɑːst əv ˈlɪv.ɪŋ/",tag:"生活成本 · n. phr.（某地的整體花費：房租、飲食、交通、水電；每天的小花費是 daily expenses）",exs:[
     {en:"The cost of living in Tokyo is high.",cn:"東京的生活成本很高。"},
@@ -4064,7 +4107,28 @@ const articles = [
 // 題型：mc（answer 為 0-based 索引）、fill（answer 為可接受答案陣列）。請勿手動更動 SYNC 標記行。
 // ═══════════════════════════════════════════════
 const DAYQUIZ = {
-// ===SYNC:DAYQUIZ_START=== sync_date:2026-12-09 count:52
+// ===SYNC:DAYQUIZ_START=== sync_date:2026-12-13 count:53
+  "20261210": {
+    title: "賺錢用語、像樣的工作環境與AI策略",
+    subtitle: "Earn, Decent & Strategy",
+    questions: [
+      {type:"mc",tag:"改錯",q:"哪一句正確？",options:["By implementin AI tools, employees can work more comfortably and efficiently.","By implementing AI tools, employees can work more comfortably and efficiently."],answer:1,explain:"by 是介系詞，後面接 V-ing；implementing 字尾的 g 不能少。"},
+      {type:"fill",tag:"by + V-ing",q:"I have improved my pronunciation by ___ to podcasts every day. (listen)",cn:"我每天聽 podcast 改善發音。",answer:["listening"],explain:"by + V-ing 表示方法：by listening。"},
+      {type:"mc",tag:"rather than",q:"Our ultimate strategy is to prevent defects rather than ___ them after production.",options:["detecting","detect"],answer:1,explain:"rather than 前後形式一致：prevent 和 detect 都是原形。"},
+      {type:"mc",tag:"改錯",q:"Working overseas may provide opportunities to earn a higher salary, so ___ I agreed to do this.",options:["that why","that's why"],answer:1,explain:"why 前面要有 be 動詞：that is why → that's why。"},
+      {type:"mc",tag:"句型",q:"講「目標、打算要做的事」，哪個比較自然？ My current strategy is ___ my English and AI skills.",options:["improving","to improve"],answer:1,explain:"improving 不算錯，但講目標時 is to improve 更自然。"},
+      {type:"mc",tag:"詞性",q:"Please return the ___ parts.",options:["defect","defective"],answer:1,explain:"名詞前用形容詞 defective；不說 a defect part。"},
+      {type:"mc",tag:"用字",q:"The sensor can ___ small cracks.",options:["defect","detect"],answer:1,explain:"detect 是動詞「偵測」；defect 是名詞「缺陷」。"},
+      {type:"mc",tag:"程度",q:"哪一個字程度最高？",options:["decent","good","excellent"],answer:2,explain:"decent ★★ ＜ good ★★★ ＜ excellent ★★★★。"},
+      {type:"fill",tag:"搭配詞",q:"He works hard to ___ a good reputation.",cn:"他努力建立良好的聲譽。",answer:["earn"],explain:"earn a good reputation ＝ 建立好名聲。"},
+      {type:"fill",tag:"搭配詞",q:"It takes time to ___ customers' trust.",cn:"贏得客戶的信任需要時間。",answer:["earn"],explain:"earn someone's trust ＝ 贏得信任。"},
+      {type:"mc",tag:"片語",q:"Will you ___ or take it to go?",options:["dine in","order takeout"],answer:0,explain:"dine in ＝ 內用；to go ＝ 外帶。"},
+      {type:"mc",tag:"改錯",q:"Prices are ___.",options:["growing up","going up"],answer:1,explain:"物價上漲用 go up，不說 grow up。"},
+      {type:"mc",tag:"用字",q:"「我盡量少外食」：I try not to ___.",options:["eat outside","eat out"],answer:1,explain:"eat outside 是「在戶外吃」；外食要說 eat out。"},
+      {type:"mc",tag:"連接詞",q:"My plan is to practice speaking every day ___ I can answer with confidence.",options:["so that","that's why"],answer:0,explain:"so that 後面接目的（好讓）；that's why 後面接結果。"},
+      {type:"trans",tag:"翻譯",q:"我想點外帶，而不是在餐廳內用。",answer:"I'd like to order takeout rather than dine in.",explain:"order takeout rather than dine in：前後都用原形動詞。"},
+    ]
+  },
   "20261208": {
     title: "生活成本、鄰居關係與如魚得水",
     subtitle: "Cost of Living, Implement & In One's Element",
@@ -6327,7 +6391,23 @@ const DAYQUIZ = {
 // 沒有腳本的日期會自動退回「教練只說引導語」的模式。
 // ═══════════════════════════════════════════════
 const DAYTALK = {
-// ===SYNC:DAYTALK_START=== sync_date:2026-12-09 count:26
+// ===SYNC:DAYTALK_START=== sync_date:2026-12-13 count:27
+  "20261210": {
+    title: "賺錢用語、像樣的工作環境與AI策略",
+    turns: [
+      {q:"A coworker asks what a decent working environment means to you. What do you say?",qCn:"同事問你，像樣的工作環境是什麼。你怎麼說？",en:"To me, a decent working environment means having facilities such as air conditioning, good lighting, and comfortable chairs.",cn:"對我而言，像樣的工作環境要有冷氣、良好照明、舒適椅子這類設備。",hint:"facilities such as ..."},
+      {q:"Your friend asks what else matters to you at work. What do you say?",qCn:"朋友問你工作上還有什麼很重要。你怎麼說？",en:"I also think having supportive colleagues and a reasonable workload is important.",cn:"我也認為互相支持的同事和合理的工作量很重要。",hint:"supportive colleagues；a reasonable workload"},
+      {q:"Your teacher asks how you have improved your pronunciation. What do you say?",qCn:"老師問你怎麼改善發音的。你怎麼說？",en:"I have improved my pronunciation by listening to podcasts every day.",cn:"我每天聽 podcast 改善發音。",hint:"by + V-ing"},
+      {q:"A friend asks about your current strategy in life. What do you say?",qCn:"朋友問你目前的人生策略。你怎麼說？",en:"Right now, my plan is to practice speaking every day so that I can answer with confidence.",cn:"我打算每天練口說，好讓自己能有自信地回答。",hint:"so that + 子句"},
+      {q:"A visitor asks if the cost of living is high in Taiwan. What do you say?",qCn:"訪客問台灣的生活成本高不高。你怎麼說？",en:"The cost of living in Taiwan is high, including food, transportation, utilities, and rent.",cn:"台灣的生活成本很高，包括飲食、交通、水電和房租。",hint:"including（不用 like）"},
+      {q:"Your coworker asks how you keep your daily expenses low. What do you say?",qCn:"同事問你怎麼壓低日常開銷。你怎麼說？",en:"I try to manage my daily expenses by cooking at home and not eating out too often.",cn:"我盡量在家煮、少外食來控管日常開銷。",hint:"eat out（不說 eat outside）"},
+      {q:"A friend asks why you agreed to work overseas. What do you say?",qCn:"朋友問你為什麼答應去海外工作。你怎麼說？",en:"Working overseas may provide opportunities to earn a higher salary, so that's why I agreed to do this.",cn:"到海外工作可能有機會賺到更高的薪水，所以我同意這麼做。",hint:"that's why（不是 that why）"},
+      {q:"Your manager asks about the quality team's strategy. What do you say?",qCn:"主管問品保團隊的策略。你怎麼說？",en:"Our ultimate strategy is to prevent defects rather than detect them after production.",cn:"我們的最終策略是預防缺陷，而不是等到生產後才偵測缺陷。",hint:"prevent ... rather than detect"},
+      {q:"A visitor asks how AI tools help your employees. What do you say?",qCn:"訪客問 AI 工具怎麼幫助員工。你怎麼說？",en:"By implementing AI tools, employees can work more comfortably and efficiently.",cn:"透過導入 AI 工具，員工可以工作得更舒適、更有效率。",hint:"By + V-ing"},
+      {q:"Your friend asks if you want to eat at the restaurant tonight. What do you say?",qCn:"朋友問你今晚要不要在餐廳吃。你怎麼說？",en:"I'd like to order takeout rather than dine in.",cn:"我想點外帶，而不是在餐廳內用。",hint:"order takeout rather than dine in"},
+      {q:"Someone asks how the food is at the new restaurant. What do you say?",qCn:"有人問新餐廳的東西好不好吃。你怎麼說？",en:"The restaurant serves decent meals.",cn:"這家餐廳供應的餐點還不錯。",hint:"serves decent meals"},
+    ]
+  },
   "20261208": {
     title: "生活成本、鄰居關係與如魚得水",
     turns: [
