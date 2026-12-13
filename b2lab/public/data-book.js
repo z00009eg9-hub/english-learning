@@ -14036,7 +14036,7 @@ window.BOOK = {
         {
           "u": "talk things out",
           "sc": "把問題或計畫完整討論清楚，以找到解決方案或共識",
-          "ex": "If you two don't talk out the differences between you, it'll be hard for you to continue working together.",
+          "ex": "If you two don't talk things out and resolve the differences between you, it'll be hard for you to continue working together.",
           "exCn": "如果你們兩個不把彼此的分歧說開，之後要繼續合作會很困難。",
           "cn": "把事情說開"
         },
@@ -32591,7 +32591,7 @@ window.BOOK = {
           {
             "tag": "說明",
             "en": "prevent defects / reduce production costs / avoid production delays / save time and money / protect customer satisfaction",
-            "cn": "問題沒解決，產線就無法順暢生產；而找出問題的真正目的是避免大規模損失。如果量產後才發現瑕疵，很多產品都會受影響、客戶可能退貨，公司會浪費時間與金錢。"
+            "cn": "預防缺陷／降低生產成本／避免生產延誤／節省時間和金錢／維護客戶滿意度"
           },
           {
             "tag": "A",
@@ -40182,7 +40182,7 @@ window.BOOK = {
         "n": 3,
         "wrong": "Working overseas may provide opportunities to earn a higher salary, so that why I agree to do this.",
         "fix": "Working overseas may provide opportunities to earn a higher salary, so that's why I agreed to do this.",
-        "cn": "到海外工作可能有機會賺到更高的薪水，所以我同意這麼做。",
+        "cn": "到海外工作可能有機會賺到更高的薪水，所以我當時同意這麼做。",
         "pat": "V-ing 當主詞 + may + V ..., so that's why + 子句",
         "note": "why 前面要有 be 動詞：that is why，不能寫成 that why。決定已經做了，agree 用過去式 agreed。"
       },
@@ -40711,7 +40711,7 @@ window.BOOK = {
         "ex": "They make a decent living from farming.",
         "exCn": "他們務農也能過得不錯。",
         "ex2": "It is possible to earn a decent living online.",
-        "ex2Cn": "上網工作也能過上不錯的生活。"
+        "ex2Cn": "在網路上工作也能過不錯的生活。"
       },
       {
         "p": "a decent restaurant",
@@ -40732,7 +40732,7 @@ window.BOOK = {
       {
         "p": "a decent place to live",
         "cn": "不錯的居住環境",
-        "ex": "It is a decent place to live for families.",
+        "ex": "It is a decent place for families to live.",
         "exCn": "這裡很適合家庭居住。",
         "ex2": "We are looking for a decent place to live.",
         "ex2Cn": "我們在找一個像樣的住處。"
@@ -40749,14 +40749,14 @@ window.BOOK = {
         "p": "a decent opportunity",
         "cn": "不錯的機會",
         "ex": "This training is a decent opportunity.",
-        "exCn": "這次培訓是個不錯的機會。",
+        "exCn": "這次訓練是個不錯的機會。",
         "ex2": "He missed a decent opportunity last year.",
         "ex2Cn": "他去年錯過一個好機會。"
       },
       {
         "p": "decent quality",
         "cn": "品質不錯",
-        "ex": "These shoes are cheap but decent quality.",
+        "ex": "These shoes are cheap but of decent quality.",
         "exCn": "這雙鞋便宜但品質不錯。",
         "ex2": "The photos are of decent quality.",
         "ex2Cn": "這些照片畫質還不錯。"
@@ -41086,7 +41086,7 @@ window.BOOK = {
         "aCn": "我每天聽 podcast 改善發音。"
       },
       {
-        "q": "What is your current strategy in your life?",
+        "q": "What is your current strategy for your life?",
         "qCn": "你目前的人生策略是什麼？",
         "a": "Right now, my plan is to practice speaking every day so that I can answer with confidence.",
         "aCn": "我打算每天練口說，好讓自己能有自信地回答。"

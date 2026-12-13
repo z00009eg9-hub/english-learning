@@ -273,7 +273,9 @@ function fromCmp(lessons, idx) {
       // 「Tricky Pairs」這種多對混一表：先用詞庫的近義／反義組切，剩下的依表格順序兩兩一組
       const left = rows.slice(); const sets = LEX.SYN.map(s => s.m.map(norm)).concat(LEX.ANT.map(p => p.map(norm)));
       sets.forEach(set => { const g = left.filter(r => set.includes(r.key)); if (g.length >= 2) { groups.push({ rows: g, label: g.map(r => r.u).join(' vs. ') }); g.forEach(r => left.splice(left.indexOf(r), 1)); } });
-      for (let i = 0; i + 1 < left.length; i += 2) groups.push({ rows: [left[i], left[i + 1]], label: left[i].u + ' vs. ' + left[i + 1].u });
+      // 剩下的依表格順序兩兩一組，但兩個字要看得出關係（單字共用字首，或一個包含另一個），否則不硬湊（colleague 不能配 talk things out）
+      const near = (a, c) => { const x = a.key, y = c.key; if (x.includes(y) || y.includes(x)) return true; if (/\s/.test(x) || /\s/.test(y)) return false; let k = 0; while (k < x.length && x[k] === y[k]) k++; return k >= 3; };
+      for (let i = 0; i + 1 < left.length; ) { if (near(left[i], left[i + 1])) { groups.push({ rows: [left[i], left[i + 1]], label: left[i].u + ' vs. ' + left[i + 1].u }); i += 2; } else i += 1; }
     }
     if (!groups.length && rows.length >= 2) groups = [{ rows, label: rawTitle }];
     groups = groups.concat(vsGroups);

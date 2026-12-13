@@ -61847,7 +61847,7 @@ window.VIDEO["bk20261210"] = {
    ],
    "note": "that's why 後面接結果；that 後要有 be 動詞，不能寫 that why。",
    "ex": "Working overseas may provide opportunities to earn a higher salary, so that's why I agreed to do this.",
-   "exCn": "到海外工作可能有機會賺到更高的薪水，所以我同意這麼做。"
+   "exCn": "到海外工作可能有機會賺到更高的薪水，所以我當時同意這麼做。"
   },
   "earnDecent": {
    "t": "earn a decent income",
@@ -62680,7 +62680,7 @@ window.VIDEO["bk20261210"] = {
     "whyCn": "why 前面要有 be 動詞：that's why；決定已經做了，用過去式 agreed。"
    },
    "en": "Working overseas may provide opportunities to earn a higher salary, so that's why I agreed to do this.",
-   "cn": "到海外工作可能有機會賺到更高的薪水，所以我同意這麼做。",
+   "cn": "到海外工作可能有機會賺到更高的薪水，所以我當時同意這麼做。",
    "hi": [
     {
      "t": "that's why",
