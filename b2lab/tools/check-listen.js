@@ -18,6 +18,7 @@ global.window = {};
 function expectMinutes(sc) {
   const w = sc.map(s => s.en || "").join(" ").split(/\s+/).filter(Boolean).length;
   const m = w / 110, lo = Math.floor(m), hi = Math.ceil(m);
+  if (hi <= 1) return { w, v: "1" };
   if (hi - m < 0.25) return { w, v: String(Math.max(1, hi)) };
   if (m - lo < 0.25) return { w, v: String(Math.max(1, lo)) };
   return { w, v: Math.max(1, lo) + "–" + hi };
