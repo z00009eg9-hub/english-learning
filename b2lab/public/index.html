@@ -7911,7 +7911,11 @@ function bookHTML(b){
    +'<div class="cn">'+esc(b.titleCn)+'</div>'
    /* Topics 改膠囊標籤：點一下查字義＋發音 */
    +(function(){
-      const ts=String(b.topics||'').split(/[,，、｜|]/).map(t=>t.trim()).filter(Boolean);
+      /* 括號內的「、」是同一個標籤的細項，不能在括號裡切開（否則「信任」會單獨成一顆） */
+      const ts=[]; { let cur='', dp=0; for(const ch of String(b.topics||'')){
+        if('(（'.includes(ch)) dp++; else if(')）'.includes(ch)) dp=Math.max(0,dp-1);
+        if(!dp && /[,，、｜|]/.test(ch)){ ts.push(cur); cur=''; } else cur+=ch; } ts.push(cur); }
+      for(let i=ts.length-1;i>=0;i--){ ts[i]=ts[i].trim(); if(!ts[i]) ts.splice(i,1); }
       /* 核心動詞用綠色系與一般詞彙區分，標籤多的時候比較有層次 */
       const pill=t=>{ const g=lookup(t), isV=g&&/^(v|phr)/.test(String(g.pos||''));
         return '<span class="topicpill'+(isV?' vb':'')+'" onclick="showGloss(this.textContent)">'+esc(t)+'</span>'; };
@@ -8084,10 +8088,13 @@ function bookHTML(b){
     h+='<div class="bkbar">'+bkTitle(b.extraVocabTitle||'補充字彙與句型 Additional Vocabulary & Expressions')+'</div>'
      +'<div class="card" style="padding:10px"><div class="tw" style="margin:0"><table class="bkxv">'
      +'<tr><th>補充內容</th><th>英文</th><th class="cnx">中文</th></tr>'
-     + b.extraVocab.map(x=>{
+     + b.extraVocab.map((x,i,arr)=>{
+         /* 連續相同的分類標題只顯示一次（rowspan），避免整欄重複 */
+         const same=i>0&&arr[i-1].k===x.k; let span=1;
+         if(!same) while(i+span<arr.length&&arr[i+span].k===x.k) span++;
          const fb=bkFillBlanks(x.en,x.cn);
          const enHtml=fb!==null ? fb : bkForms(bkMark(x.en));
-         return '<tr><td style="font-weight:700">'+esc(x.k)+'</td>'
+         return '<tr>'+(same?'':'<td style="font-weight:700;vertical-align:top"'+(span>1?' rowspan="'+span+'"':'')+'>'+esc(x.k)+'</td>')
            +'<td><span class="sent" data-t="'+esc(x.en)+'" onclick="saySent(this)">'+enHtml+'</span> '+spk(x.en)+'</td>'
            +'<td class="cnx">'+esc(x.cn)+'</td></tr>';
        }).join('')
