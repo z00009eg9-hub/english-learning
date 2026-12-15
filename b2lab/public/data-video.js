@@ -62834,3 +62834,1081 @@ window.VIDEO["bk20261210"] = {
   }
  ]
 };
+
+/* ---- bk20261215 新插圖：numerousTests（打勾清單＋燒瓶：多次測試）、nightCamera（夜間攝影機框住移動的箱子：光線不足也能偵測）、feeBill（會員卡＋硬幣＋帳單：fee／expenses／bill） ---- */
+window.VIDEO_ART.numerousTests = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#fdf6ec" stroke="#2b2118" stroke-width="3"/><rect x="28" y="30" width="76" height="98" rx="6" fill="#fff" stroke="#2b2118" stroke-width="3.5"/><rect x="50" y="22" width="32" height="16" rx="4" fill="#e8813a" stroke="#2b2118" stroke-width="3"/><path d="M38 54l5 5 9-10M38 74l5 5 9-10M38 94l5 5 9-10M38 114l5 5 9-10" fill="none" stroke="#e8813a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M62 56h32M62 76h32M62 96h32M62 116h24" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/><path d="M138 40v28L120 112q-4 12 8 12h36q12 0 8-12L154 68V40" fill="#fff" stroke="#2b2118" stroke-width="3.5" stroke-linejoin="round"/><path d="M130 94h32l8 19q2 7-5 7h-38q-7 0-5-7z" fill="#e8813a"/><path d="M132 40h28" stroke="#2b2118" stroke-width="4" stroke-linecap="round"/><circle cx="141" cy="84" r="4" fill="#f7e3c9" stroke="#2b2118" stroke-width="2"/><circle cx="151" cy="75" r="3" fill="#f7e3c9" stroke="#2b2118" stroke-width="2"/></svg>';
+window.VIDEO_ART.nightCamera = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#f7e3c9" stroke="#2b2118" stroke-width="3"/><path d="M164 22a17 17 0 1 0 14 28a15 15 0 0 1-14-28z" fill="#fff" stroke="#2b2118" stroke-width="3" stroke-linejoin="round"/><path d="M84 66L104 124H176L92 50Z" fill="#3b82c4" opacity=".22"/><path d="M22 24v30M22 40h16" stroke="#2b2118" stroke-width="4" stroke-linecap="round"/><g transform="rotate(24 58 46)"><rect x="32" y="32" width="50" height="26" rx="5" fill="#e8813a" stroke="#2b2118" stroke-width="3.5"/><rect x="80" y="37" width="10" height="16" rx="2" fill="#fff" stroke="#2b2118" stroke-width="3"/></g><path d="M20 126h160" stroke="#2b2118" stroke-width="3.5" stroke-linecap="round"/><rect x="126" y="94" width="34" height="30" rx="3" fill="#fff" stroke="#2b2118" stroke-width="3.5"/><path d="M143 94v12" stroke="#2b2118" stroke-width="3"/><path d="M114 102H98M114 112H92" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/><path d="M119 96v-9h9M167 96v-9h-9" fill="none" stroke="#d9534f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+window.VIDEO_ART.feeBill = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#fdf6ec" stroke="#2b2118" stroke-width="3"/><rect x="22" y="34" width="76" height="52" rx="6" fill="#fff" stroke="#2b2118" stroke-width="3.5"/><path d="M24 49h72" stroke="#e8813a" stroke-width="7"/><circle cx="39" cy="69" r="7" fill="#f7e3c9" stroke="#2b2118" stroke-width="3"/><path d="M54 65h32M54 75h20" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/><g fill="#e8813a" stroke="#2b2118" stroke-width="3"><ellipse cx="58" cy="124" rx="19" ry="7"/><ellipse cx="58" cy="115" rx="19" ry="7"/><ellipse cx="58" cy="106" rx="19" ry="7"/></g><path d="M118 24h54v102l-9-7-9 7-9-7-9 7-9-7-9 7z" fill="#fff" stroke="#2b2118" stroke-width="3.5" stroke-linejoin="round"/><path d="M128 42h34M128 56h20M128 70h20M128 84h20" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/><path d="M157 56h5M157 70h5M157 84h5" stroke="#3b82c4" stroke-width="3" stroke-linecap="round"/><path d="M128 101h34" stroke="#d9534f" stroke-width="4" stroke-linecap="round"/></svg>';
+window.VIDEO["bk20261215"] = {
+ "title": "Numerous, Rather Than & Fees",
+ "titleCn": "numerous、rather than 與費用說法",
+ "date": "2026-12-15",
+ "level": "B1",
+ "scene": "The Vibration Problem",
+ "sceneCn": "振動問題與午餐預算",
+ "sceneArt": "numerousTests",
+ "titleArt": [
+  "numerousTests",
+  "nightCamera",
+  "feeBill"
+ ],
+ "cast": {
+  "N": {
+   "name": "Narrator",
+   "cn": "旁白",
+   "voice": "n"
+  },
+  "A": {
+   "name": "Anita",
+   "cn": "Anita・品保工程師",
+   "voice": "f"
+  },
+  "T": {
+   "name": "Tom",
+   "cn": "Tom・資深工程師",
+   "voice": "m"
+  }
+ },
+ "chapters": [
+  {
+   "en": "Intro",
+   "cn": "開場"
+  },
+  {
+   "en": "The Vibration Problem",
+   "cn": "情境：振動問題與午餐預算"
+  },
+  {
+   "en": "Key Expressions",
+   "cn": "重點表達"
+  },
+  {
+   "en": "Phrases & Collocations",
+   "cn": "片語搭配"
+  },
+  {
+   "en": "Grammar",
+   "cn": "文法"
+  },
+  {
+   "en": "Homework Fixes",
+   "cn": "作業訂正"
+  },
+  {
+   "en": "Quick Quiz",
+   "cn": "小測驗"
+  }
+ ],
+ "expr": {
+  "numerous": {
+   "t": "numerous",
+   "cn": "許多的",
+   "tag": [
+    "形容詞",
+    "數量"
+   ],
+   "note": "比 a lot of 正式；只接複數可數名詞。",
+   "ex": "Numerous visitors came to the factory open day.",
+   "exCn": "許多訪客來參加工廠開放日。"
+  },
+  "conduct": {
+   "t": "conduct",
+   "cn": "進行、執行",
+   "tag": [
+    "動詞",
+    "職場"
+   ],
+   "note": "conduct a test 比 do a test 專業；動詞重音在後面。",
+   "ex": "The manager will conduct three interviews today.",
+   "exCn": "經理今天要進行三場面試。"
+  },
+  "ultimate": {
+   "t": "ultimate solution",
+   "cn": "最終方案",
+   "tag": [
+    "搭配詞",
+    "工作"
+   ],
+   "note": "解決某個問題：solution to + 問題。",
+   "ex": "Our ultimate aim is zero defects.",
+   "exCn": "我們的最終目標是零缺陷。"
+  },
+  "detect": {
+   "t": "detect",
+   "cn": "偵測、察覺",
+   "tag": [
+    "動詞",
+    "品質"
+   ],
+   "note": "感測器、攝影機「偵測到」用 detect。",
+   "ex": "This sensor can detect small changes in heat.",
+   "exCn": "這個感測器能偵測到細微的溫度變化。"
+  },
+  "evenWhen": {
+   "t": "even when",
+   "cn": "即使在…的情況下",
+   "tag": [
+    "連接詞",
+    "句型"
+   ],
+   "note": "even 後面要加 when + 主詞 + 動詞，不能只寫 even。",
+   "ex": "He stays calm even when customers are angry.",
+   "exCn": "即使客戶生氣，他仍保持冷靜。"
+  },
+  "ratherThan": {
+   "t": "rather than",
+   "cn": "而不是",
+   "tag": [
+    "連接詞",
+    "句型"
+   ],
+   "note": "rather than 後接原形動詞或名詞。",
+   "ex": "We should cooperate rather than compete.",
+   "exCn": "我們應該合作，而不是競爭。"
+  },
+  "insteadOf": {
+   "t": "instead of",
+   "cn": "而不是",
+   "tag": [
+    "介系詞",
+    "句型"
+   ],
+   "note": "instead of 後接 V-ing 或名詞。",
+   "ex": "She chose tea instead of coffee.",
+   "exCn": "她選了茶，不是咖啡。"
+  },
+  "wouldRather": {
+   "t": "would rather",
+   "cn": "寧願",
+   "tag": [
+    "句型",
+    "選擇"
+   ],
+   "note": "would rather + 原形 + than + 原形，不加 to。",
+   "ex": "I would rather invest in improving my skills than spend money on unnecessary things.",
+   "exCn": "我寧願投資在提升自己的技能上，也不願意把錢花在不必要的東西上。"
+  },
+  "dining": {
+   "t": "dining expenses",
+   "cn": "餐飲費用",
+   "tag": [
+    "搭配詞",
+    "費用"
+   ],
+   "note": "不說 dine out fees；expenses 常用複數。",
+   "ex": "Business dining expenses can be reimbursed.",
+   "exCn": "業務餐飲費用可以報銷。"
+  },
+  "eatOut": {
+   "t": "eating out",
+   "cn": "外出用餐",
+   "tag": [
+    "片語",
+    "生活"
+   ],
+   "note": "eating out 當主詞時，動詞用單數。",
+   "ex": "They enjoy eating out on weekends.",
+   "exCn": "他們週末喜歡外出用餐。"
+  },
+  "regFee": {
+   "t": "registration fee",
+   "cn": "報名費",
+   "tag": [
+    "搭配詞",
+    "費用"
+   ],
+   "note": "fee 是某項服務或事項的費用。",
+   "ex": "Registration for the class closes on Friday.",
+   "exCn": "課程報名週五截止。"
+  },
+  "personalDev": {
+   "t": "personal development",
+   "cn": "個人成長",
+   "tag": [
+    "搭配詞",
+    "成長"
+   ],
+   "note": "development 不可數，一般不加 s。",
+   "ex": "She spends an hour a day on personal development.",
+   "exCn": "她每天花一小時在個人成長上。"
+  },
+  "expenses": {
+   "t": "expenses",
+   "cn": "開銷",
+   "tag": [
+    "名詞",
+    "費用"
+   ],
+   "note": "fee 是單項費用；expenses 是生活或業務開銷；bill 是帳單。",
+   "ex": "Our dining expenses went up last month.",
+   "exCn": "我們上個月的餐飲開銷增加了。"
+  },
+  "attempts": {
+   "t": "numerous attempts",
+   "cn": "多次嘗試",
+   "tag": [
+    "搭配詞",
+    "數量"
+   ],
+   "note": "numerous 後面用複數 attempts。",
+   "ex": "He made numerous attempts to fix the printer.",
+   "exCn": "他多次嘗試修好印表機。"
+  },
+  "experiment": {
+   "t": "conduct an experiment",
+   "cn": "進行實驗",
+   "tag": [
+    "搭配詞",
+    "測試"
+   ],
+   "note": "experiment 用 conduct；on 後面接實驗對象。",
+   "ex": "We will conduct an experiment on the new glue.",
+   "exCn": "我們會用新膠水做一個實驗。"
+  },
+  "improvements": {
+   "t": "numerous improvements",
+   "cn": "許多改善",
+   "tag": [
+    "搭配詞",
+    "成長"
+   ],
+   "note": "progress 不可數，不能寫 numerous progress。",
+   "ex": "The company has made numerous improvements in its products.",
+   "exCn": "公司對產品做出了許多改進。"
+  }
+ },
+ "lines": [
+  {
+   "ch": 0,
+   "sp": "N",
+   "vis": {
+    "type": "title"
+   },
+   "en": "Welcome back. Today, Tom asks Anita about a vibration problem, and then they talk about lunch and money.",
+   "cn": "歡迎回來。今天 Tom 問 Anita 振動問題，接著兩人聊到午餐和花費。"
+  },
+  {
+   "ch": 0,
+   "sp": "N",
+   "vis": {
+    "type": "title"
+   },
+   "en": "Listen for numerous, conduct, even when, rather than, and dining expenses.",
+   "cn": "注意聽 numerous、conduct、even when、rather than 和 dining expenses。"
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "treadmill"
+   },
+   "en": "Hey Anita, did you fix that vibration problem?",
+   "cn": "嘿 Anita，那個振動問題解決了嗎？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "numerousTests"
+   },
+   "en": "Finally! It took numerous tests, though.",
+   "cn": "終於！不過做了好多次測試。",
+   "hi": [
+    {
+     "t": "numerous",
+     "cn": "許多的",
+     "k": "numerous",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "curiousMark"
+   },
+   "en": "Like how many?",
+   "cn": "大概幾次？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "labExperiment"
+   },
+   "en": "About thirty. We conducted the last one yesterday.",
+   "cn": "三十次左右，最後一次是昨天做的。",
+   "hi": [
+    {
+     "t": "conducted",
+     "cn": "進行",
+     "k": "conduct",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "puzzleFit"
+   },
+   "en": "So what's the ultimate solution?",
+   "cn": "那最終的解決方案是什麼？",
+   "hi": [
+    {
+     "t": "ultimate solution",
+     "cn": "最終方案",
+     "k": "ultimate",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "aiCamera"
+   },
+   "en": "Tighter screws, plus a camera that can detect loose ones.",
+   "cn": "螺絲鎖緊一點，再加一台能偵測鬆動螺絲的攝影機。",
+   "hi": [
+    {
+     "t": "detect",
+     "cn": "偵測",
+     "k": "detect",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "nightCamera"
+   },
+   "en": "Does it work even when the light is low?",
+   "cn": "光線很暗的時候也能用嗎？",
+   "hi": [
+    {
+     "t": "even when",
+     "cn": "即使在…的情況下",
+     "k": "evenWhen",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "screwTighten"
+   },
+   "en": "Yep. It caught two loose screws last night.",
+   "cn": "可以，昨晚就抓到兩顆鬆的螺絲。"
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "defectUp"
+   },
+   "en": "Nice. So you prevent problems rather than fix them later.",
+   "cn": "不錯，等於是預防問題，而不是事後補救。",
+   "hi": [
+    {
+     "t": "rather than",
+     "cn": "而不是",
+     "k": "ratherThan",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "restaurantCheck"
+   },
+   "en": "Exactly. Hey, want to grab lunch at the new place?",
+   "cn": "沒錯。欸，要不要去那家新開的店吃午餐？"
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "bigBill"
+   },
+   "en": "Not today. I'm watching my dining expenses.",
+   "cn": "今天不行，我在控制餐飲開銷。",
+   "hi": [
+    {
+     "t": "dining expenses",
+     "cn": "餐飲費用",
+     "k": "dining",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "hotSoupBowl"
+   },
+   "en": "I get it. Eating out every day costs a lot.",
+   "cn": "我懂，每天外食很花錢。",
+   "hi": [
+    {
+     "t": "Eating out",
+     "cn": "外出用餐",
+     "k": "eatOut",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "fillOutForm"
+   },
+   "en": "Plus, I just paid the registration fee for an English class.",
+   "cn": "而且我剛繳了英文課的報名費。",
+   "hi": [
+    {
+     "t": "registration fee",
+     "cn": "報名費",
+     "k": "regFee",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "careerSteps"
+   },
+   "en": "Good for you! That's real personal development.",
+   "cn": "很棒耶！這才是真正的個人成長。",
+   "hi": [
+    {
+     "t": "personal development",
+     "cn": "個人成長",
+     "k": "personalDev",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "leftoverBento"
+   },
+   "en": "Thanks. So, lunch boxes in the break room?",
+   "cn": "謝啦。那在休息室吃便當？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "coffeeBreak"
+   },
+   "en": "Deal. Coffee's on me.",
+   "cn": "成交，咖啡我請。"
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "slide",
+    "w": "numerous",
+    "ipa": "/ˈnuː.mɚ.əs/",
+    "pos": "adj.",
+    "art": "numerousTests",
+    "def": "Many. It is more formal than a lot of.",
+    "cn": "許多的、為數眾多的。",
+    "note": "只接複數可數名詞：numerous tests，不能寫 numerous progress。"
+   },
+   "en": "Numerous means many. It sounds more formal than a lot of.",
+   "cn": "numerous 是「許多的」，比 a lot of 正式。",
+   "hi": [
+    {
+     "t": "Numerous",
+     "cn": "許多的",
+     "k": "numerous",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "slide",
+    "w": "conduct",
+    "ipa": "/kənˈdʌkt/",
+    "pos": "v.",
+    "art": "labExperiment",
+    "def": "To plan and do something, like a test or a study.",
+    "cn": "進行、執行；主持。",
+    "note": "conduct a test 比 do a test 專業。"
+   },
+   "en": "Do a test is everyday English. Conduct a test sounds more professional.",
+   "cn": "do a test 是日常說法，conduct a test 比較專業。",
+   "hi": [
+    {
+     "t": "Conduct",
+     "cn": "進行、執行",
+     "k": "conduct",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "vs",
+    "a": {
+     "w": "fee",
+     "ipa": "/fiː/",
+     "cn": "（單項）費用",
+     "def": "Money you pay for one service.",
+     "art": "fillOutForm"
+    },
+    "b": {
+     "w": "expense",
+     "ipa": "/ɪkˈspens/",
+     "cn": "開銷、支出",
+     "def": "Money you spend on life or work.",
+     "art": "feeBill"
+    }
+   },
+   "en": "A fee is for one service, like a class. Expenses are what you spend on life or work.",
+   "cn": "fee 是單項服務的費用，例如課程；expenses 是生活或工作上的開銷。",
+   "hi": [
+    {
+     "t": "Expenses",
+     "cn": "開銷",
+     "k": "expenses",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "slide",
+    "w": "even when",
+    "ipa": "/ˈiː.vən wen/",
+    "pos": "conj.",
+    "art": "nightCamera",
+    "def": "Also true in a difficult situation.",
+    "cn": "即使在…的情況下。",
+    "note": "even when + 主詞 + 動詞；不能只寫 even。"
+   },
+   "en": "After even when, use a full clause: even when customers are angry.",
+   "cn": "even when 後面接完整子句：even when customers are angry。",
+   "hi": [
+    {
+     "t": "even when",
+     "cn": "即使在…的情況下",
+     "k": "evenWhen",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "numerous ~",
+    "coreCn": "許多……",
+    "art": "numerousTests",
+    "items": [
+     {
+      "t": "~ tests",
+      "cn": "多次測試"
+     },
+     {
+      "t": "~ attempts",
+      "cn": "多次嘗試"
+     },
+     {
+      "t": "~ complaints",
+      "cn": "許多投訴"
+     },
+     {
+      "t": "~ benefits",
+      "cn": "許多好處"
+     }
+    ]
+   },
+   "en": "Numerous tests, numerous attempts, numerous complaints, numerous benefits.",
+   "cn": "多次測試、多次嘗試、許多投訴、許多好處。",
+   "hi": [
+    {
+     "t": "numerous attempts",
+     "cn": "多次嘗試",
+     "k": "attempts",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "conduct ~",
+    "coreCn": "進行……",
+    "art": "labExperiment",
+    "items": [
+     {
+      "t": "~ a test",
+      "cn": "進行測試"
+     },
+     {
+      "t": "~ an experiment",
+      "cn": "進行實驗"
+     },
+     {
+      "t": "~ an interview",
+      "cn": "進行面試／訪談"
+     },
+     {
+      "t": "~ a meeting",
+      "cn": "主持會議"
+     }
+    ]
+   },
+   "en": "Conduct a test, conduct an experiment, conduct an interview, conduct a meeting.",
+   "cn": "進行測試、進行實驗、進行面試、主持會議。",
+   "hi": [
+    {
+     "t": "conduct an experiment",
+     "cn": "進行實驗",
+     "k": "experiment",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "~ fee",
+    "coreCn": "……費",
+    "art": "feeBill",
+    "items": [
+     {
+      "t": "registration ~",
+      "cn": "報名費"
+     },
+     {
+      "t": "membership ~",
+      "cn": "會員費"
+     },
+     {
+      "t": "delivery ~",
+      "cn": "運費／外送費"
+     },
+     {
+      "t": "tuition ~",
+      "cn": "學費"
+     }
+    ]
+   },
+   "en": "Registration fee, membership fee, delivery fee, tuition fee.",
+   "cn": "報名費、會員費、外送費、學費。",
+   "hi": [
+    {
+     "t": "Registration fee",
+     "cn": "報名費",
+     "k": "regFee",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "rather than ／ instead of",
+    "art": "frustratedFace",
+    "rows": [
+     {
+      "lab": "rather than + 原形",
+      "blocks": [
+       {
+        "t": "Rather than",
+        "k": "n"
+       },
+       {
+        "t": "complain,",
+        "k": "v",
+        "add": true
+       },
+       {
+        "t": "I",
+        "k": "s"
+       },
+       {
+        "t": "took",
+        "k": "v"
+       },
+       {
+        "t": "action",
+        "k": "o"
+       }
+      ]
+     },
+     {
+      "lab": "instead of + V-ing",
+      "blocks": [
+       {
+        "t": "Instead of",
+        "k": "n"
+       },
+       {
+        "t": "complaining,",
+        "k": "v",
+        "add": true
+       },
+       {
+        "t": "I",
+        "k": "s"
+       },
+       {
+        "t": "took",
+        "k": "v"
+       },
+       {
+        "t": "action",
+        "k": "o"
+       }
+      ]
+     }
+    ],
+    "note": "rather than 接原形；instead of 接 V-ing。"
+   },
+   "en": "Rather than complain, I took action. Instead of complaining, I took action.",
+   "cn": "我沒有抱怨，而是採取行動。（兩種說法）",
+   "hi": [
+    {
+     "t": "Rather than",
+     "cn": "而不是",
+     "k": "ratherThan",
+     "c": 2
+    },
+    {
+     "t": "Instead of",
+     "cn": "而不是",
+     "k": "insteadOf",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "would rather A than B",
+    "art": "marathonRunner",
+    "rows": [
+     {
+      "lab": "兩邊都用原形，不加 to",
+      "blocks": [
+       {
+        "t": "I",
+        "k": "s"
+       },
+       {
+        "t": "would rather",
+        "k": "n",
+        "add": true
+       },
+       {
+        "t": "invest",
+        "k": "v"
+       },
+       {
+        "t": "in my health",
+        "k": "o"
+       },
+       {
+        "t": "than",
+        "k": "n",
+        "add": true
+       },
+       {
+        "t": "spend",
+        "k": "v"
+       },
+       {
+        "t": "money on things I don't need",
+        "k": "o"
+       }
+      ]
+     }
+    ],
+    "note": "寧願 A，也不願 B。"
+   },
+   "en": "I would rather invest in my health than spend money on things I don't need.",
+   "cn": "我寧願把錢投資在健康上，也不願花在不需要的東西上。",
+   "hi": [
+    {
+     "t": "would rather",
+     "cn": "寧願",
+     "k": "wouldRather",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "even when + 子句",
+    "art": "nightCamera",
+    "rows": [
+     {
+      "lab": "even when 後面接主詞 + 動詞",
+      "blocks": [
+       {
+        "t": "The machine",
+        "k": "s"
+       },
+       {
+        "t": "works properly",
+        "k": "v"
+       },
+       {
+        "t": "even when",
+        "k": "n",
+        "add": true
+       },
+       {
+        "t": "the temperature",
+        "k": "s"
+       },
+       {
+        "t": "is high",
+        "k": "v"
+       }
+      ]
+     }
+    ],
+    "note": "不能寫 even the temperature is high。"
+   },
+   "en": "The machine works properly even when the temperature is high.",
+   "cn": "即使溫度很高，這台機器仍然能正常運作。",
+   "hi": [
+    {
+     "t": "even when",
+     "cn": "即使在…的情況下",
+     "k": "evenWhen",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 5,
+   "sp": "N",
+   "vis": {
+    "type": "fix",
+    "n": 3,
+    "wrong": "The camera can detect the moving object even the light is not enough.",
+    "bad": [
+     "the moving object",
+     "even the light is not enough"
+    ],
+    "fix": "The camera can detect moving objects even when there isn't enough light.",
+    "good": [
+     "moving objects",
+     "even when there isn't enough light"
+    ],
+    "why": "Add when after even, and put enough before the noun.",
+    "whyCn": "even 後面要加 when + 子句；enough 放名詞前；泛指用複數 moving objects。"
+   },
+   "en": "The camera can detect moving objects even when there isn't enough light.",
+   "cn": "即使光線不足，這台攝影機仍能偵測移動中的物體。",
+   "hi": [
+    {
+     "t": "even when",
+     "cn": "即使在…的情況下",
+     "k": "evenWhen",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 5,
+   "sp": "N",
+   "vis": {
+    "type": "fix",
+    "n": 5,
+    "wrong": "My ultimate goal is enjoying a comfortable life after retirement without worrying any dine out fees.",
+    "bad": [
+     "worrying any dine out fees"
+    ],
+    "fix": "My ultimate goal is enjoying a comfortable life after retirement without worrying about dining expenses.",
+    "good": [
+     "worrying about dining expenses"
+    ],
+    "why": "Say worry about something, and use dining expenses for food costs.",
+    "whyCn": "worry about + 事情；餐飲開銷用 dining expenses，不用 fee。"
+   },
+   "en": "My ultimate goal is enjoying a comfortable life after retirement without worrying about dining expenses.",
+   "cn": "我的終極目標是退休後過舒適的生活，不用擔心餐飲開銷。",
+   "hi": [
+    {
+     "t": "dining expenses",
+     "cn": "餐飲費用",
+     "k": "dining",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "She decided to walk ___ take a taxi.",
+    "a": "rather than",
+    "n": 1
+   },
+   "en": "She decided to walk ___ take a taxi.",
+   "cn": "填空：她決定走路，而不是搭計程車。",
+   "say": "She decided to walk, blank, take a taxi.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "She decided to walk ___ take a taxi.",
+    "a": "rather than",
+    "n": 1,
+    "show": true
+   },
+   "en": "She decided to walk rather than take a taxi.",
+   "cn": "她決定走路，而不是搭計程車。",
+   "hi": [
+    {
+     "t": "rather than",
+     "cn": "而不是",
+     "k": "ratherThan",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "He keeps working ___ he feels tired.",
+    "a": "even when",
+    "n": 2
+   },
+   "en": "He keeps working ___ he feels tired.",
+   "cn": "填空：即使累了，他還是繼續工作。",
+   "say": "He keeps working, blank, he feels tired.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "He keeps working ___ he feels tired.",
+    "a": "even when",
+    "n": 2,
+    "show": true
+   },
+   "en": "He keeps working even when he feels tired.",
+   "cn": "即使累了，他還是繼續工作。",
+   "hi": [
+    {
+     "t": "even when",
+     "cn": "即使在…的情況下",
+     "k": "evenWhen",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "She has made numerous ___ in her English.",
+    "a": "improvements",
+    "n": 3
+   },
+   "en": "She has made numerous ___ in her English.",
+   "cn": "填空：她的英文進步了很多。",
+   "say": "She has made numerous, blank, in her English.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "She has made numerous ___ in her English.",
+    "a": "improvements",
+    "n": 3,
+    "show": true
+   },
+   "en": "She has made numerous improvements in her English.",
+   "cn": "她的英文進步了很多。",
+   "hi": [
+    {
+     "t": "numerous improvements",
+     "cn": "許多改善",
+     "k": "improvements",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "end"
+   },
+   "en": "Great job! Tap any line to hear it again, or turn on shadowing to practice speaking.",
+   "cn": "做得好！點任何一句可以再聽一次，或打開跟讀模式練習開口說。"
+  }
+ ]
+};

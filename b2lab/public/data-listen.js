@@ -16253,7 +16253,7 @@ notes:[
     {"w": "uncomfortable", "ipa": "/ʌnˈkʌm.fɚ.t̬ə.bəl/", "pos": "adj.", "cn": "不自在的、不舒服的", "def": "Feeling slightly worried, embarrassed or not relaxed."},
     {"w": "impressive", "ipa": "/ɪmˈpresɪv/", "pos": "adj.", "cn": "令人印象深刻的", "def": "Causing admiration because of quality or skill."},
     {"w": "worth", "ipa": "/wɝːθ/", "pos": "adj.", "cn": "值得的", "def": "Deserving the time or effort spent."},
-    {"w": "registration", "ipa": "/ˌredʒɪˈstreɪʃn/", "pos": "n.", "cn": "報名、註冊", "def": "The process of signing up for something."}
+    {"w": "registration", "ipa": "/ˌredʒ.əˈstreɪ.ʃən/", "pos": "n.", "cn": "報名、註冊", "def": "The process of signing up for something."}
   ],
   "script": [
     {"sp": "Mark", "en": "Anita, I heard you've been enrolled in a new statistics course. How is it going?", "cn": "Anita，我聽說你被安排去上新的統計課程了，上得怎麼樣？"},

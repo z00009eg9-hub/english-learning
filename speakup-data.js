@@ -7,9 +7,20 @@
 // VOCABULARY DATA  ← 由 /sync-notes 指令自動維護
 // ═══════════════════════════════════════════════
 // 已處理的課程筆記日期（跨批次累計，避免重複處理）
-// ===SYNC:PROCESSED_LESSONS=== 20250709, 20250717, 20250722, 20250724, 20250729, 20250805, 20250807, 20251016, 20251202, 20251209, 20251216, 20251218, 20251226, 20260106, 20260108, 20260113, 20260120, 20260122, 20260127, 20260129, 20260203, 20260210, 20260212, 20260224, 20260226, 20260305, 20260310, 20260312, 20260317, 20260319, 20260324, 20260326, 20260331, 20260402, 20260407, 20260409, 20260421, 20260423, 20260507, 20260512, 20260514, 20260519, 20260521, 20260526, 20260528, 20260602, 20260604, 20260609, 20260611, 20260618, 20260624, 20260625, 20260701, 20260708, 20260709, 20260716, 20260721, 20260731, 20260804, 20260811, 20260813, 20260818, 20260821, 20260825, 20260827, 20260903, 20260910, 20260915, 20260917, 20260922, 20261001, 20261006, 20261008, 20261013, 20261015, 20261021, 20261023, 20261027, 20261029, 20261103, 20261105, 20261110, 20261112, 20261119, 20261120, 20261124, 20261126, 20261202, 20261208, 20261210
+// ===SYNC:PROCESSED_LESSONS=== 20250709, 20250717, 20250722, 20250724, 20250729, 20250805, 20250807, 20251016, 20251202, 20251209, 20251216, 20251218, 20251226, 20260106, 20260108, 20260113, 20260120, 20260122, 20260127, 20260129, 20260203, 20260210, 20260212, 20260224, 20260226, 20260305, 20260310, 20260312, 20260317, 20260319, 20260324, 20260326, 20260331, 20260402, 20260407, 20260409, 20260421, 20260423, 20260507, 20260512, 20260514, 20260519, 20260521, 20260526, 20260528, 20260602, 20260604, 20260609, 20260611, 20260618, 20260624, 20260625, 20260701, 20260708, 20260709, 20260716, 20260721, 20260731, 20260804, 20260811, 20260813, 20260818, 20260821, 20260825, 20260827, 20260903, 20260910, 20260915, 20260917, 20260922, 20261001, 20261006, 20261008, 20261013, 20261015, 20261021, 20261023, 20261027, 20261029, 20261103, 20261105, 20261110, 20261112, 20261119, 20261120, 20261124, 20261126, 20261202, 20261208, 20261210, 20261215
 const vocab = [
-// ===SYNC:VOCAB_START=== sync_date:2026-12-13 count:962
+// ===SYNC:VOCAB_START=== sync_date:2026-12-15 count:972
+  // --- 20261215 numerous、rather than 與費用說法 ---
+  {w:"numerous",ipa:"/ˈnuː.mɚ.əs/",pos:"adj.",cn:"許多的、為數眾多的",def:"Many; more formal than 'a lot of'.",exEn:"Numerous visitors came to the factory open day.",exCn:"許多訪客來參加工廠開放日。",cat:"workplace"},
+  {w:"steady",ipa:"/ˈstedi/",pos:"adj.",cn:"穩定的、持續的",def:"Not changing much; regular.",exEn:"He has a steady job at a bank.",exCn:"他在銀行有一份穩定的工作。",cat:"workplace"},
+  {w:"assessment",ipa:"/əˈsesmənt/",pos:"n.",cn:"評估",def:"The act of checking how good or safe something is.",exEn:"The safety assessment took two days.",exCn:"安全評估花了兩天。",cat:"workplace"},
+  {w:"evaluation",ipa:"/ɪˌvæl.juˈeɪ.ʃən/",pos:"n.",cn:"評價、評核",def:"The act of deciding how good something is.",exEn:"Each supplier gets a yearly evaluation.",exCn:"每家供應商每年都會被評核。",cat:"workplace"},
+  {w:"invest",ipa:"/ɪnˈvest/",pos:"v.",cn:"投資",def:"To use money or time to get something good later.",exEn:"She likes to invest in online courses.",exCn:"她喜歡把錢投資在線上課程。",cat:"daily"},
+  {w:"unnecessary",ipa:"/ʌnˈnes.ə.ser.i/",pos:"adj.",cn:"不必要的",def:"Not needed.",exEn:"Please avoid unnecessary overtime.",exCn:"請避免不必要的加班。",cat:"workplace"},
+  {w:"personal",ipa:"/ˈpɝː.sən.əl/",pos:"adj.",cn:"個人的",def:"Belonging to or about one person.",exEn:"Reading is a good personal habit.",exCn:"閱讀是個好的個人習慣。",cat:"daily"},
+  {w:"registration",ipa:"/ˌredʒ.əˈstreɪ.ʃən/",pos:"n.",cn:"報名、註冊",def:"The act of putting your name on an official list.",exEn:"Registration for the class closes on Friday.",exCn:"課程報名週五截止。",cat:"learning"},
+  {w:"membership",ipa:"/ˈmem.bɚ.ʃɪp/",pos:"n.",cn:"會員資格",def:"Being a member of a group or club.",exEn:"A gym membership is not cheap.",exCn:"健身房會員資格不便宜。",cat:"daily"},
+  {w:"transaction",ipa:"/trænˈzæk.ʃən/",pos:"n.",cn:"交易",def:"One act of buying, selling, or moving money.",exEn:"Each transaction is recorded by the system.",exCn:"每筆交易都由系統記錄。",cat:"workplace"},
   // --- 20261210 賺錢用語、像樣的工作環境與AI策略 ---
   {w:"detect",ipa:"/dɪˈtekt/",pos:"v.",cn:"偵測、察覺",def:"To notice or find something.",exEn:"The sensor can detect small cracks.",exCn:"這個感測器能偵測細小裂痕。",cat:"workplace"},
   {w:"decent",ipa:"/ˈdiːsnt/",pos:"adj.",cn:"還不錯、像樣的",def:"Good enough; of an acceptable standard.",exEn:"The hotel was decent and clean.",exCn:"那家旅館還不錯，也很乾淨。",cat:"daily"},
@@ -1064,8 +1075,10 @@ const vocab = [
 ];
 
 // 每個單字的筆記來源 (key = word, value = note title)
-// ===SYNC:SOURCES_START=== sync_date:2026-12-13
+// ===SYNC:SOURCES_START=== sync_date:2026-12-15
 const vocabSources = {
+  // --- 20261215 numerous、rather than 與費用說法 ---
+  "numerous":"20261215 numerous、rather than 與費用說法","steady":"20261215 numerous、rather than 與費用說法","assessment":"20261215 numerous、rather than 與費用說法","evaluation":"20261215 numerous、rather than 與費用說法","invest":"20261215 numerous、rather than 與費用說法","unnecessary":"20261215 numerous、rather than 與費用說法","personal":"20261215 numerous、rather than 與費用說法","registration":"20261215 numerous、rather than 與費用說法","membership":"20261215 numerous、rather than 與費用說法","transaction":"20261215 numerous、rather than 與費用說法",
   // --- 20261210 賺錢用語、像樣的工作環境與AI策略 ---
   "detect":"20261210 賺錢用語、像樣的工作環境與AI策略","decent":"20261210 賺錢用語、像樣的工作環境與AI策略","facilities":"20261210 賺錢用語、像樣的工作環境與AI策略","supportive":"20261210 賺錢用語、像樣的工作環境與AI策略","competitive":"20261210 賺錢用語、像樣的工作環境與AI策略","commission":"20261210 賺錢用語、像樣的工作環境與AI策略","ultimate":"20261210 賺錢用語、像樣的工作環境與AI策略","overseas":"20261210 賺錢用語、像樣的工作環境與AI策略","workload":"20261210 賺錢用語、像樣的工作環境與AI策略","shadowing":"20261210 賺錢用語、像樣的工作環境與AI策略",
   // --- 20261208 生活成本、鄰居關係與如魚得水 ---
@@ -1612,8 +1625,19 @@ const vocabSources = {
 };
 // ===SYNC:SOURCES_END===
 
-// ===SYNC:TRANS_START=== sync_date:2026-12-13 count:565
+// ===SYNC:TRANS_START=== sync_date:2026-12-15 count:575
 const allTrans = [
+  // --- 20261215 numerous、rather than 與費用說法 cn-en ---
+  {p:"經過許多次測試，工程團隊終於找到了解決振動問題的最終方案。",a:"After conducting numerous tests, the engineering team finally found the ultimate solution to the vibration problem.",h:"After + V-ing；conduct tests；solution to + 問題",kw:["conducting","numerous tests","ultimate solution"],src:"20261215 numerous、rather than 與費用說法"},
+  {p:"我試著解決問題，而不是抱怨這個狀況。",a:"I tried to solve problems rather than complain about the situation.",h:"rather than + 原形動詞",kw:["rather than","complain about"],src:"20261215 numerous、rather than 與費用說法"},
+  {p:"即使光線不足，這台攝影機仍能偵測移動中的物體。",a:"The camera can detect moving objects even when there isn't enough light.",h:"even when + 完整子句；enough + 名詞",kw:["detect","even when","enough light"],src:"20261215 numerous、rather than 與費用說法"},
+  {p:"賺取穩定的收入很重要，但維持健康的習慣也同樣重要。",a:"Earning a steady income is important, but maintaining healthy habits is important too.",h:"動名詞當主詞 + is",kw:["steady income","maintaining","healthy habits"],src:"20261215 numerous、rather than 與費用說法"},
+  {p:"我的終極目標是退休後過舒適的生活，不用擔心餐飲開銷。",a:"My ultimate goal is enjoying a comfortable life after retirement without worrying about dining expenses.",h:"without + V-ing；worry about；dining expenses",kw:["ultimate goal","without worrying about","dining expenses"],src:"20261215 numerous、rather than 與費用說法"},
+  {p:"公司收到許多客戶的投訴。",a:"The company has received numerous complaints from customers.",h:"numerous + 複數可數名詞",kw:["numerous complaints"],src:"20261215 numerous、rather than 與費用說法"},
+  {p:"她決定走路，而不是搭計程車。",a:"She decided to walk rather than take a taxi.",h:"decide to + V；rather than + 原形",kw:["decided to","rather than"],src:"20261215 numerous、rather than 與費用說法"},
+  {p:"即使溫度很高，這台機器仍然能正常運作。",a:"The machine works properly even when the temperature is high.",h:"work properly；even when + 主詞 + 動詞",kw:["works properly","even when"],src:"20261215 numerous、rather than 與費用說法"},
+  {p:"賺穩定的收入跟維持健康的習慣一樣重要。",a:"Earning a steady income is as important as maintaining healthy habits.",h:"as + 形容詞原級 + as",kw:["as important as"],src:"20261215 numerous、rather than 與費用說法"},
+  {p:"我寧願把錢投資在健康上，也不願花在不需要的東西上。",a:"I would rather invest in my health than spend money on things I don't need.",h:"would rather + 原形 + than + 原形",kw:["would rather","invest in","than spend"],src:"20261215 numerous、rather than 與費用說法"},
   // --- 20261210 賺錢用語、像樣的工作環境與AI策略 cn-en ---
   {p:"我想點外帶，而不是在餐廳內用。",a:"I'd like to order takeout rather than dine in.",h:"order takeout；rather than 前後同形式；dine in",kw:["order takeout","rather than","dine in"],src:"20261210 賺錢用語、像樣的工作環境與AI策略"},
   {p:"我們決定去當地餐廳吃飯，而不是去速食店。",a:"We decided to eat at a local restaurant rather than go to a fast-food restaurant.",h:"decide to + V；rather than + 原形",kw:["decided to","rather than"],src:"20261210 賺錢用語、像樣的工作環境與AI策略"},
@@ -2248,7 +2272,26 @@ const allTrans = [
 ];
 
 const allKW = [
-// ===SYNC:KW_START=== sync_date:2026-12-13 count:123
+// ===SYNC:KW_START=== sync_date:2026-12-15 count:126
+  // --- 20261215 numerous、rather than 與費用說法（例句全部取自筆記）---
+  {w:"numerous",ipa:"/ˈnuː.mɚ.əs/",tag:"許多的 · adj.（比 a lot of 正式；只接複數可數名詞）",exs:[
+    {en:"I have numerous things to do today.",cn:"我今天有很多事情要做。"},
+    {en:"There are numerous restaurants in this area.",cn:"這個地區有很多餐廳。"},
+    {en:"She has made numerous improvements in her English.",cn:"她的英文進步了很多。"},
+    {en:"After numerous attempts, she finally got the job.",cn:"經過多次嘗試，她終於得到那份工作。"},
+  ]},
+  {w:"conduct",ipa:"/kənˈdʌkt/",tag:"進行、執行；主持 · v.（+ test／experiment／interview／meeting）",exs:[
+    {en:"The lab will conduct a drop test next week.",cn:"實驗室下週會進行跌落測試。"},
+    {en:"The manager will conduct three interviews today.",cn:"經理今天要進行三場面試。"},
+    {en:"We will conduct an experiment on the new glue.",cn:"我們會用新膠水做一個實驗。"},
+    {en:"She conducts the weekly meeting in English.",cn:"她用英文主持每週會議。"},
+  ]},
+  {w:"even when",ipa:"/ˈiː.vən wen/",tag:"即使在…的情況下 · conj.（+ 主詞 + 動詞；不能只寫 even）",exs:[
+    {en:"I try to exercise even when I'm busy.",cn:"即使很忙，我還是盡量運動。"},
+    {en:"She remains positive even when things go wrong.",cn:"即使事情不順利，她仍保持正面。"},
+    {en:"He stays calm even when customers are angry.",cn:"即使客戶生氣，他仍保持冷靜。"},
+    {en:"The device works even when the power is low.",cn:"即使電力不足，這個裝置仍可運作。"},
+  ]},
   // --- 20261210 賺錢用語、像樣的工作環境與AI策略（例句全部取自筆記）---
   {w:"earn",ipa:"/ɝːn/",tag:"賺得、贏得 · v.（earn + 錢；也能 earn + 尊重、信任、聲譽）",exs:[
     {en:"Some students earn money by tutoring.",cn:"有些學生靠家教賺錢。"},
@@ -4107,7 +4150,28 @@ const articles = [
 // 題型：mc（answer 為 0-based 索引）、fill（answer 為可接受答案陣列）。請勿手動更動 SYNC 標記行。
 // ═══════════════════════════════════════════════
 const DAYQUIZ = {
-// ===SYNC:DAYQUIZ_START=== sync_date:2026-12-13 count:53
+// ===SYNC:DAYQUIZ_START=== sync_date:2026-12-15 count:54
+  "20261215": {
+    title: "numerous、rather than 與費用說法",
+    subtitle: "Numerous, Rather Than & Fees",
+    questions: [
+      {type:"mc",tag:"改錯",q:"哪一句正確？",options:["I tried to solve problems rather than complaining about the situation.","I tried to solve problems rather than complain about the situation."],answer:1,explain:"rather than 後接原形動詞：rather than complain。"},
+      {type:"mc",tag:"改錯",q:"The camera can detect moving objects ___ there isn't enough light.",options:["even when","even"],answer:0,explain:"even 後面要加 when + 完整子句。"},
+      {type:"mc",tag:"用字",q:"哪個說法比較專業？ After ___, the engineering team finally found the ultimate solution.",options:["doing lots of tests","conducting numerous tests"],answer:1,explain:"do tests 太口語，改 conduct tests；lots of 改 numerous。"},
+      {type:"mc",tag:"改錯",q:"My goal is enjoying a comfortable life after retirement without worrying about ___.",options:["dine out fees","dining expenses"],answer:1,explain:"餐飲開銷用 dining expenses；dine out 是動詞片語，不能放在 fees 前面。"},
+      {type:"fill",tag:"介系詞",q:"I would rather invest ___ my health than spend money on things I don't need.",cn:"我寧願把錢投資在健康上，也不願花在不需要的東西上。",answer:["in"],explain:"invest in + 名詞或 V-ing。"},
+      {type:"mc",tag:"文法",q:"哪個正確？",options:["numerous progress","numerous improvements"],answer:1,explain:"progress 不可數；numerous 只接複數可數名詞。"},
+      {type:"fill",tag:"instead of",q:"I walked instead of ___. (drive)",cn:"我走路，沒有開車。",answer:["driving"],explain:"instead of + V-ing。"},
+      {type:"fill",tag:"rather than",q:"She decided to walk rather than ___ a taxi. (take)",cn:"她決定走路，而不是搭計程車。",answer:["take"],explain:"rather than + 原形動詞。"},
+      {type:"mc",tag:"would rather",q:"I would rather invest in improving my skills than ___ money on unnecessary things.",options:["to spend","spend"],answer:1,explain:"would rather + 原形 + than + 原形，不加 to。"},
+      {type:"fill",tag:"as…as",q:"Earning a steady income is as ___ as maintaining healthy habits. (important)",cn:"賺穩定的收入跟維持健康的習慣一樣重要。",answer:["important"],explain:"兩個 as 中間放形容詞原級，不加 more。"},
+      {type:"mc",tag:"費用",q:"「報名費」怎麼說？",options:["registration fee","registration bill"],answer:0,explain:"服務或事項的費用用 fee；bill 是帳單，例如 electricity bill。"},
+      {type:"mc",tag:"費用",q:"「生活開銷」怎麼說？",options:["living bill","living expenses"],answer:1,explain:"生活或業務的開銷用 expenses，常用複數。"},
+      {type:"mc",tag:"搭配詞",q:"conduct a meeting 是什麼意思？",options:["主持會議","取消會議"],answer:0,explain:"conduct + test／interview／meeting：進行、主持。"},
+      {type:"mc",tag:"詞性",q:"assess 的名詞是？",options:["assessment","evaluation"],answer:0,explain:"assess → assessment；evaluate → evaluation。"},
+      {type:"trans",tag:"翻譯",q:"即使溫度很高，這台機器仍然能正常運作。",answer:"The machine works properly even when the temperature is high.",explain:"even when + 主詞 + 動詞。"},
+    ]
+  },
   "20261210": {
     title: "賺錢用語、像樣的工作環境與AI策略",
     subtitle: "Earn, Decent & Strategy",
@@ -6391,7 +6455,23 @@ const DAYQUIZ = {
 // 沒有腳本的日期會自動退回「教練只說引導語」的模式。
 // ═══════════════════════════════════════════════
 const DAYTALK = {
-// ===SYNC:DAYTALK_START=== sync_date:2026-12-13 count:27
+// ===SYNC:DAYTALK_START=== sync_date:2026-12-15 count:28
+  "20261215": {
+    title: "numerous、rather than 與費用說法",
+    turns: [
+      {q:"Your manager asks how the team solved the vibration problem. What do you say?",qCn:"主管問團隊怎麼解決振動問題。你怎麼說？",en:"After conducting numerous tests, the engineering team finally found the ultimate solution to the vibration problem.",cn:"經過許多次測試，工程團隊終於找到了解決振動問題的最終方案。",hint:"After + V-ing；conduct numerous tests"},
+      {q:"A coworker asks how you handled a hard week at work. What do you say?",qCn:"同事問你怎麼度過辛苦的一週。你怎麼說？",en:"I tried to solve problems rather than complain about the situation.",cn:"我試著解決問題，而不是抱怨這個狀況。",hint:"rather than + 原形"},
+      {q:"A visitor asks if your camera works in a dark room. What do you say?",qCn:"訪客問你們的攝影機在暗的房間能不能用。你怎麼說？",en:"The camera can detect moving objects even when there isn't enough light.",cn:"即使光線不足，這台攝影機仍能偵測移動中的物體。",hint:"even when + 子句"},
+      {q:"A friend asks what matters more, money or health. What do you say?",qCn:"朋友問錢和健康哪個重要。你怎麼說？",en:"Earning a steady income is as important as maintaining healthy habits.",cn:"賺穩定的收入跟維持健康的習慣一樣重要。",hint:"as important as"},
+      {q:"Someone asks about your ultimate goal in life. What do you say?",qCn:"有人問你人生的終極目標。你怎麼說？",en:"My ultimate goal is enjoying a comfortable life after retirement without worrying about dining expenses.",cn:"我的終極目標是退休後過舒適的生活，不用擔心餐飲開銷。",hint:"without worrying about"},
+      {q:"Your boss asks why the team is having an urgent meeting. What do you say?",qCn:"老闆問團隊為什麼要開緊急會議。你怎麼說？",en:"The company has received numerous complaints from customers.",cn:"公司收到許多客戶的投訴。",hint:"numerous complaints"},
+      {q:"A customer asks if the machine can run in a hot factory. What do you say?",qCn:"客戶問機器能不能在很熱的工廠運轉。你怎麼說？",en:"The machine works properly even when the temperature is high.",cn:"即使溫度很高，這台機器仍然能正常運作。",hint:"works properly even when"},
+      {q:"A friend asks why you don't buy many things. What do you say?",qCn:"朋友問你為什麼不太買東西。你怎麼說？",en:"I would rather invest in my health than spend money on things I don't need.",cn:"我寧願把錢投資在健康上，也不願花在不需要的東西上。",hint:"would rather A than B"},
+      {q:"A coworker asks how you stay healthy with such a busy job. What do you say?",qCn:"同事問你工作這麼忙怎麼保持健康。你怎麼說？",en:"I try to maintain a healthy lifestyle even when I'm busy at work.",cn:"即使工作很忙，我還是盡量維持健康的生活方式。",hint:"maintain a healthy lifestyle"},
+      {q:"Your teacher asks how you feel when a plan fails. What do you say?",qCn:"老師問計畫失敗時你怎麼面對。你怎麼說？",en:"I prefer to stay positive even when things don't go as planned.",cn:"即使事情不如預期，我還是比較想保持正面。",hint:"prefer to + V；go as planned"},
+      {q:"A friend asks why you cook at home so often. What do you say?",qCn:"朋友問你為什麼常在家煮飯。你怎麼說？",en:"Eating out every day costs a lot.",cn:"每天外食花費很多。",hint:"動名詞當主詞 + costs"},
+    ]
+  },
   "20261210": {
     title: "賺錢用語、像樣的工作環境與AI策略",
     turns: [

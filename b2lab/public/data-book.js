@@ -41104,6 +41104,994 @@ window.BOOK = {
         "aCn": "我盡量在家煮、少外食，這樣伙食費比較低。"
       }
     ]
+  },
+  /* ---- bk20261215 Numerous, Rather Than & Fees ---- */
+  {
+    "id": "bk20261215",
+    "video": true,
+    "icon": "🧾",
+    "date": "2026-12-15",
+    "doc": "https://docs.google.com/document/d/1H5q-fzz-0enWR9mi4a9UVgrbviSlANadN7rbBD8iXJQ/edit",
+    "title": "Numerous, Rather Than & Fees",
+    "titleCn": "numerous、rather than 與費用說法",
+    "topics": "作業複習(After + V-ing／rather than + 原形／even when + 子句／without + V-ing)・單字(核心單字／成長與金錢)・片語與搭配詞・numerous + 複數名詞・conduct・rather than／instead of／would rather・even when・as + 形容詞 + as・fee／expenses／bill・development 搭配・日常口說",
+    "iconSvg": "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"48\" cy=\"48\" r=\"45\" fill=\"#fff\" stroke=\"#f0c9a0\" stroke-width=\"3\"/><path d=\"M19 22h30v50l-5-4-5 4-5-4-5 4-5-4-5 4z\" fill=\"#fdf6ec\" stroke=\"#2b2118\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M26 32h16M26 41h16M26 50h9\" stroke=\"#2b2118\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M64 33v15L55 66q-2 6 4 6h18q6 0 4-6L72 48V33\" fill=\"#fff\" stroke=\"#2b2118\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M61 58h14l4 9q1 3-2 3H59q-3 0-2-3z\" fill=\"#e8813a\"/><path d=\"M60 33h16\" stroke=\"#2b2118\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>",
+    "hwTitle": "I. ★ 12/15 作業複習 Homework Review",
+    "hw": [
+      {
+        "n": 1,
+        "wrong": "After doing lots of tests, the engineering team finally found the ultimate solution to the vibration.",
+        "fix": "After conducting numerous tests, the engineering team finally found the ultimate solution to the vibration problem.",
+        "cn": "經過許多次測試，工程團隊終於找到了解決振動問題的最終方案。",
+        "pat": "After + V-ing, 主詞 + 動詞",
+        "note": "After 後接 V-ing：After conducting。do tests 太口語，改 conduct tests；lots of 改 numerous。solution to the vibration problem：補上 problem 語意才完整。"
+      },
+      {
+        "n": 2,
+        "wrong": "I tried to solve problems rather than complaining about the situation.",
+        "fix": "I tried to solve problems rather than complain about the situation.",
+        "cn": "我試著解決問題，而不是抱怨這個狀況。",
+        "pat": "rather than + 原形動詞",
+        "note": "rather than 後接原形動詞：rather than complain。"
+      },
+      {
+        "n": 3,
+        "wrong": "The camera can detect the moving object even the light is not enough.",
+        "fix": "The camera can detect moving objects even when there isn't enough light.",
+        "cn": "即使光線不足，這台攝影機仍能偵測移動中的物體。",
+        "pat": "even when + 子句",
+        "note": "even 後面要加 when + 完整子句。enough 放名詞前：enough light。泛指用複數：moving objects。"
+      },
+      {
+        "n": 4,
+        "wrong": "Earning a steady income is important, but maintaining a good health habbit is important, too.",
+        "fix": "Earning a steady income is important, but maintaining healthy habits is important too.",
+        "cn": "賺取穩定的收入很重要，但維持健康的習慣也同樣重要。",
+        "pat": "動名詞當主詞 + is important",
+        "note": "habbit 拼錯；老師改成 maintaining healthy habits。動名詞當主詞，動詞用單數 is。"
+      },
+      {
+        "n": 5,
+        "wrong": "My ultimate goal is enjoying a comfortable life after retirement without worrying any dine out fees.",
+        "fix": "My ultimate goal is enjoying a comfortable life after retirement without worrying about dining expenses.",
+        "cn": "我的終極目標是退休後過舒適的生活，不用擔心餐飲開銷。",
+        "pat": "without + V-ing",
+        "note": "worry about + 事情。餐飲開銷用 dining expenses，不用 fee。"
+      }
+    ],
+    "vocabTitle": "II-A. 核心單字 Core Vocabulary",
+    "vocab": [
+      {
+        "w": "numerous",
+        "ipa": "/ˈnuː.mɚ.əs/",
+        "pos": "adj.",
+        "cn": "許多的、為數眾多的",
+        "ex": "Numerous visitors came to the factory open day.",
+        "exCn": "許多訪客來參加工廠開放日。",
+        "star": true
+      },
+      {
+        "w": "ultimate",
+        "ipa": "/ˈʌl.tə.mət/",
+        "pos": "adj.",
+        "cn": "最終的、終極的",
+        "ex": "Our ultimate aim is zero defects.",
+        "exCn": "我們的最終目標是零缺陷。",
+        "star": true
+      },
+      {
+        "w": "conduct",
+        "ipa": "/kənˈdʌkt/",
+        "pos": "v.",
+        "cn": "進行、執行；主持",
+        "ex": "The lab will conduct a drop test next week.",
+        "exCn": "實驗室下週會進行跌落測試。",
+        "star": true
+      },
+      {
+        "w": "detect",
+        "ipa": "/dɪˈtekt/",
+        "pos": "v.",
+        "cn": "偵測、察覺",
+        "ex": "This sensor can detect small changes in heat.",
+        "exCn": "這個感測器能偵測到細微的溫度變化。"
+      },
+      {
+        "w": "vibration",
+        "ipa": "/vaɪˈbreɪ.ʃən/",
+        "pos": "n.",
+        "cn": "振動、震動",
+        "ex": "The vibration of the motor made a loud noise.",
+        "exCn": "馬達的振動發出很大的噪音。"
+      },
+      {
+        "w": "solution",
+        "ipa": "/səˈluː.ʃən/",
+        "pos": "n.",
+        "cn": "解決方案",
+        "ex": "We need a quick solution to this delay.",
+        "exCn": "我們需要盡快解決這個延誤。"
+      },
+      {
+        "w": "steady",
+        "ipa": "/ˈstedi/",
+        "pos": "adj.",
+        "cn": "穩定的、持續的",
+        "ex": "He has a steady job at a bank.",
+        "exCn": "他在銀行有一份穩定的工作。"
+      },
+      {
+        "w": "income",
+        "ipa": "/ˈɪn.kʌm/",
+        "pos": "n.",
+        "cn": "收入",
+        "ex": "Her monthly income went up this year.",
+        "exCn": "她今年的月收入增加了。"
+      },
+      {
+        "w": "retirement",
+        "ipa": "/rɪˈtaɪr.mənt/",
+        "pos": "n.",
+        "cn": "退休",
+        "ex": "He plans to travel after retirement.",
+        "exCn": "他打算退休後去旅行。"
+      },
+      {
+        "w": "assessment",
+        "ipa": "/əˈsesmənt/",
+        "pos": "n.",
+        "cn": "評估",
+        "ex": "The safety assessment took two days.",
+        "exCn": "安全評估花了兩天。"
+      },
+      {
+        "w": "evaluation",
+        "ipa": "/ɪˌvæl.juˈeɪ.ʃən/",
+        "pos": "n.",
+        "cn": "評價、評核",
+        "ex": "Each supplier gets a yearly evaluation.",
+        "exCn": "每家供應商每年都會被評核。"
+      },
+      {
+        "w": "investigation",
+        "ipa": "/ɪnˌves.təˈɡeɪ.ʃən/",
+        "pos": "n.",
+        "cn": "調查",
+        "ex": "The investigation found a loose screw.",
+        "exCn": "調查發現一顆螺絲鬆了。"
+      },
+      {
+        "w": "comfortable",
+        "ipa": "/ˈkʌm.fɚ.t̬ə.bəl/",
+        "pos": "adj.",
+        "cn": "舒適的",
+        "ex": "This chair is very comfortable.",
+        "exCn": "這張椅子非常舒服。"
+      }
+    ],
+    "vocab2Title": "II-B. 成長與金錢 Growth & Money",
+    "vocab2": [
+      {
+        "w": "invest",
+        "ipa": "/ɪnˈvest/",
+        "pos": "v.",
+        "cn": "投資",
+        "ex": "She likes to invest in online courses.",
+        "exCn": "她喜歡把錢投資在線上課程。"
+      },
+      {
+        "w": "unnecessary",
+        "ipa": "/ʌnˈnes.ə.ser.i/",
+        "pos": "adj.",
+        "cn": "不必要的",
+        "ex": "Please avoid unnecessary overtime.",
+        "exCn": "請避免不必要的加班。"
+      },
+      {
+        "w": "development",
+        "ipa": "/dɪˈveləpmənt/",
+        "pos": "n.",
+        "cn": "發展、開發",
+        "ex": "The development of a new model takes months.",
+        "exCn": "新機種的開發需要好幾個月。"
+      },
+      {
+        "w": "personal",
+        "ipa": "/ˈpɝː.sən.əl/",
+        "pos": "adj.",
+        "cn": "個人的",
+        "ex": "Reading is a good personal habit.",
+        "exCn": "閱讀是個好的個人習慣。"
+      },
+      {
+        "w": "registration",
+        "ipa": "/ˌredʒ.əˈstreɪ.ʃən/",
+        "pos": "n.",
+        "cn": "報名、註冊",
+        "ex": "Registration for the class closes on Friday.",
+        "exCn": "課程報名週五截止。"
+      },
+      {
+        "w": "membership",
+        "ipa": "/ˈmem.bɚ.ʃɪp/",
+        "pos": "n.",
+        "cn": "會員資格",
+        "ex": "A gym membership is not cheap.",
+        "exCn": "健身房會員資格不便宜。"
+      },
+      {
+        "w": "consultation",
+        "ipa": "/ˌkɑːn.səlˈteɪ.ʃən/",
+        "pos": "n.",
+        "cn": "諮詢、會診",
+        "ex": "The first consultation is free.",
+        "exCn": "第一次諮詢是免費的。"
+      },
+      {
+        "w": "transaction",
+        "ipa": "/trænˈzæk.ʃən/",
+        "pos": "n.",
+        "cn": "交易",
+        "ex": "Each transaction is recorded by the system.",
+        "exCn": "每筆交易都由系統記錄。"
+      },
+      {
+        "w": "expense",
+        "ipa": "/ɪkˈspens/",
+        "pos": "n.",
+        "cn": "開銷、支出",
+        "ex": "Rent is our biggest monthly expense.",
+        "exCn": "房租是我們每月最大的開銷。"
+      },
+      {
+        "w": "utility",
+        "ipa": "/juːˈtɪləti/",
+        "pos": "n.",
+        "cn": "公用事業（水電瓦斯）",
+        "ex": "Utility bills are due on the 10th.",
+        "exCn": "水電瓦斯費十號到期。"
+      }
+    ],
+    "phrasesTitle": "III. 片語與搭配詞 Phrases & Collocations",
+    "phrasesCard": true,
+    "phrases": [
+      {
+        "p": "numerous tests",
+        "cn": "多次測試",
+        "ex": "The new battery passed numerous tests before launch.",
+        "exCn": "新電池在上市前通過了多次測試。",
+        "ex2": "We ran numerous tests on the cooling fan.",
+        "ex2Cn": "我們對散熱風扇做了多次測試。"
+      },
+      {
+        "p": "numerous attempts",
+        "cn": "多次嘗試",
+        "ex": "After numerous attempts, she finally got the job.",
+        "exCn": "經過多次嘗試，她終於得到那份工作。",
+        "ex2": "He made numerous attempts to fix the printer.",
+        "ex2Cn": "他多次嘗試修好印表機。"
+      },
+      {
+        "p": "conduct an experiment",
+        "cn": "進行實驗",
+        "ex": "Students conduct an experiment in science class.",
+        "exCn": "學生在自然課上做實驗。",
+        "ex2": "We will conduct an experiment on the new glue.",
+        "ex2Cn": "我們會用新膠水做一個實驗。"
+      },
+      {
+        "p": "conduct an interview",
+        "cn": "進行面試／訪談",
+        "ex": "The manager will conduct three interviews today.",
+        "exCn": "經理今天要進行三場面試。",
+        "ex2": "A reporter conducted an interview with the founder.",
+        "ex2Cn": "一位記者訪問了創辦人。"
+      },
+      {
+        "p": "conduct a meeting",
+        "cn": "主持會議",
+        "ex": "Who will conduct the meeting this afternoon?",
+        "exCn": "今天下午誰來主持會議？",
+        "ex2": "She conducts the weekly meeting in English.",
+        "ex2Cn": "她用英文主持每週會議。"
+      },
+      {
+        "p": "rather than + 原形動詞",
+        "cn": "而不是…",
+        "ex": "Prevent problems rather than fix them later.",
+        "exCn": "預防問題，而不是事後再補救。",
+        "ex2": "We should cooperate rather than compete.",
+        "ex2Cn": "我們應該合作，而不是競爭。"
+      },
+      {
+        "p": "make improvements",
+        "cn": "做出改善",
+        "ex": "The team made improvements to the packaging.",
+        "exCn": "團隊改善了包裝。",
+        "ex2": "We need to make improvements in our process.",
+        "ex2Cn": "我們需要改善我們的流程。"
+      },
+      {
+        "p": "make progress",
+        "cn": "取得進步",
+        "ex": "He is making progress in his speaking.",
+        "exCn": "他的口說有進步。",
+        "ex2": "The project made good progress this month.",
+        "ex2Cn": "這個專案這個月進展良好。"
+      },
+      {
+        "p": "even when",
+        "cn": "即使在…的情況下",
+        "ex": "He stays calm even when customers are angry.",
+        "exCn": "即使客戶生氣，他仍保持冷靜。",
+        "ex2": "The device works even when the power is low.",
+        "ex2Cn": "即使電力不足，這個裝置仍可運作。"
+      },
+      {
+        "p": "personal development",
+        "cn": "個人成長",
+        "ex": "She spends an hour a day on personal development.",
+        "exCn": "她每天花一小時在個人成長上。",
+        "ex2": "Good books help your personal development.",
+        "ex2Cn": "好書有助於你的個人成長。"
+      },
+      {
+        "p": "dining expenses",
+        "cn": "餐飲費用",
+        "ex": "Our dining expenses went up last month.",
+        "exCn": "我們上個月的餐飲開銷增加了。",
+        "ex2": "Business dining expenses can be reimbursed.",
+        "ex2Cn": "業務餐飲費用可以報銷。"
+      },
+      {
+        "p": "eating out",
+        "cn": "外出用餐",
+        "ex": "Eating out every day costs a lot.",
+        "exCn": "每天外食花費很多。",
+        "ex2": "They enjoy eating out on weekends.",
+        "ex2Cn": "他們週末喜歡外出用餐。"
+      }
+    ],
+    "grammarTitle": "IV. 句型與文法解說 Sentence Patterns & Grammar",
+    "grammar": [
+      {
+        "k": "IV-A",
+        "title": "numerous + 複數名詞",
+        "pat": "numerous + 複數可數名詞",
+        "pts": [
+          "numerous ＝ 許多的，比 a lot of 正式；只接複數可數名詞。",
+          "progress 不可數，不能寫 numerous progress；改用 numerous improvements。",
+          "進步：make progress／make improvements／improve your skills。"
+        ],
+        "exs": [
+          {
+            "tag": "練習",
+            "en": "I have numerous things to do today.",
+            "cn": "我今天有很多事情要做。"
+          },
+          {
+            "tag": "練習",
+            "en": "The company has received numerous complaints from customers.",
+            "cn": "公司收到許多客戶的投訴。"
+          },
+          {
+            "tag": "練習",
+            "en": "There are numerous restaurants in this area.",
+            "cn": "這個地區有很多餐廳。"
+          },
+          {
+            "tag": "練習",
+            "en": "She has made numerous improvements in her English.",
+            "cn": "她的英文進步了很多。"
+          },
+          {
+            "tag": "練習",
+            "en": "The company has made numerous improvements in its products.",
+            "cn": "公司對產品做出了許多改進。"
+          },
+          {
+            "tag": "填空",
+            "en": "Since we changed the production process, we have noticed numerous ______ in product quality.",
+            "cn": "答案：improvements｜自從改了生產流程，我們發現產品品質有許多改善。"
+          }
+        ]
+      },
+      {
+        "k": "IV-B",
+        "title": "conduct",
+        "pat": "conduct + 研究／實驗／測試／調查／面試／會議",
+        "pts": [
+          "do a test 是日常說法；conduct a test 較專業（B2）。",
+          "conduct a meeting ＝ 主持會議。",
+          "重音：名詞 /ˈkɑːn.dʌkt/（行為）；動詞 /kənˈdʌkt/。"
+        ],
+        "exs": []
+      },
+      {
+        "k": "IV-C",
+        "title": "rather than 與 instead of",
+        "patLabel": "rather than + 原形動詞／名詞 ｜ instead of + V-ing／名詞",
+        "pts": [],
+        "exs": [
+          {
+            "tag": "練習",
+            "en": "She decided to walk rather than take a taxi.",
+            "cn": "她決定走路，而不是搭計程車。"
+          },
+          {
+            "tag": "練習",
+            "en": "communicate rather than argue",
+            "cn": "溝通而不是爭吵"
+          },
+          {
+            "tag": "對照 1",
+            "en": "I walked rather than drive.",
+            "cn": "我走路，沒有開車。（rather than + 原形）"
+          },
+          {
+            "tag": "對照 1",
+            "en": "I walked instead of driving.",
+            "cn": "我走路，沒有開車。（instead of + V-ing）"
+          },
+          {
+            "tag": "對照 2",
+            "en": "Rather than complain, I took action.",
+            "cn": "我沒有抱怨，而是採取行動。（rather than + 原形）"
+          },
+          {
+            "tag": "對照 2",
+            "en": "Instead of complaining, I took action.",
+            "cn": "我沒有抱怨，而是採取行動。（instead of + V-ing）"
+          },
+          {
+            "tag": "對照 3",
+            "en": "She chose tea rather than coffee.",
+            "cn": "她選了茶，不是咖啡。（後面接名詞）"
+          },
+          {
+            "tag": "對照 3",
+            "en": "She chose tea instead of coffee.",
+            "cn": "她選了茶，不是咖啡。（後面接名詞）"
+          }
+        ]
+      },
+      {
+        "k": "IV-C2",
+        "title": "would rather（寧願…也不願…）",
+        "pat": "would rather + 原形動詞 + than + 原形動詞",
+        "pts": [
+          "would rather 後面接原形，不加 to；invest in 後面接名詞或 V-ing。"
+        ],
+        "exs": [
+          {
+            "tag": "練習",
+            "en": "I would rather invest in improving my skills than spend money on unnecessary things because I believe personal development is important.",
+            "cn": "我寧願投資在提升自己的技能上，也不願意把錢花在不必要的東西上，因為我相信個人成長很重要。"
+          }
+        ]
+      },
+      {
+        "k": "IV-D",
+        "title": "even when",
+        "pat": "even when + 主詞 + 動詞",
+        "pts": [
+          "even when 後面要接完整子句。"
+        ],
+        "exs": [
+          {
+            "tag": "練習",
+            "en": "The camera can detect moving objects even when there isn't enough light.",
+            "cn": "攝影機在光線不足時也能偵測移動中的物體。"
+          },
+          {
+            "tag": "例句",
+            "en": "My parents love me even when I don't talk to them.",
+            "cn": "即使我不跟他們說話，爸媽還是愛我。"
+          },
+          {
+            "tag": "例句",
+            "en": "I try to exercise even when I'm busy.",
+            "cn": "即使很忙，我還是盡量運動。"
+          },
+          {
+            "tag": "例句",
+            "en": "She remains positive even when things go wrong.",
+            "cn": "即使事情不順利，她仍保持正面。"
+          },
+          {
+            "tag": "例句",
+            "en": "He keeps working even when he feels tired.",
+            "cn": "即使累了，他還是繼續工作。"
+          },
+          {
+            "tag": "練習",
+            "en": "The machine works properly even when the temperature is high.",
+            "cn": "即使溫度很高，這台機器仍然能正常運作。"
+          }
+        ]
+      },
+      {
+        "k": "IV-E",
+        "title": "as + 形容詞 + as（一樣…）",
+        "pat": "A + be + as + 形容詞 + as + B",
+        "pts": [
+          "兩個 as 中間放形容詞原級，不加 s、不加 more。"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "I am as professional as Tom.",
+            "cn": "我跟 Tom 一樣專業。"
+          },
+          {
+            "tag": "例句",
+            "en": "She is as tall as me.",
+            "cn": "她跟我一樣高。"
+          },
+          {
+            "tag": "練習",
+            "en": "Earning a steady income is as important as maintaining healthy habits.",
+            "cn": "賺穩定的收入跟維持健康的習慣一樣重要。"
+          }
+        ]
+      },
+      {
+        "k": "IV-F",
+        "title": "fee、expenses 與 bill",
+        "patLabel": "fee（費用）／expenses（開銷）／bill（帳單）",
+        "pts": [
+          "fee：服務或事項的費用：registration fee、tuition fee。",
+          "expenses：生活或業務的開銷：living expenses、dining expenses；常用複數。",
+          "bill：帳單：electricity bill、restaurant bill、utility bills。",
+          "dine out fees 改成 dining expenses；dine out 是動詞片語，不能放在 fees 前面當形容詞。"
+        ],
+        "exs": []
+      },
+      {
+        "k": "IV-G",
+        "title": "development 的搭配",
+        "pat": "形容詞／名詞 + development",
+        "pts": [
+          "個人：personal development／self-development／personal growth／personal improvement。",
+          "職場：professional、career、skill、leadership、employee。",
+          "業務：product、market、strategy、technology、software、hardware、economic。",
+          "動詞 develop → 名詞 development；development 不可數，一般不加 s。"
+        ],
+        "exs": [
+          {
+            "tag": "練習",
+            "en": "team development",
+            "cn": "團隊發展"
+          }
+        ]
+      }
+    ],
+    "extraTitle": "V. 日常口說 Daily Talk",
+    "extra": [
+      {
+        "title": "口說開頭",
+        "exs": [
+          {
+            "tag": "1",
+            "en": "I try to maintain a healthy lifestyle even when I'm busy at work.",
+            "cn": "即使工作很忙，我還是盡量維持健康的生活方式。"
+          },
+          {
+            "tag": "2",
+            "en": "I prefer to stay positive even when things don't go as planned.",
+            "cn": "即使事情不如預期，我還是比較想保持正面。"
+          },
+          {
+            "tag": "3",
+            "en": "I would rather invest in my health than spend money on things I don't need.",
+            "cn": "我寧願把錢投資在健康上，也不願花在不需要的東西上。"
+          }
+        ]
+      }
+    ],
+    "extraVocabTitle": "III. 老師列出的搭配詞清單（索引）",
+    "extraVocab": [
+      {
+        "k": "A. numerous + 名詞",
+        "en": "numerous complaints",
+        "cn": "許多投訴"
+      },
+      {
+        "k": "A. numerous + 名詞",
+        "en": "numerous attempts",
+        "cn": "多次嘗試"
+      },
+      {
+        "k": "A. numerous + 名詞",
+        "en": "numerous tests",
+        "cn": "多次測試"
+      },
+      {
+        "k": "A. numerous + 名詞",
+        "en": "numerous benefits",
+        "cn": "許多好處"
+      },
+      {
+        "k": "A. numerous + 名詞",
+        "en": "numerous reasons",
+        "cn": "許多原因"
+      },
+      {
+        "k": "A. numerous + 名詞",
+        "en": "numerous factors",
+        "cn": "許多因素"
+      },
+      {
+        "k": "A. numerous + 名詞",
+        "en": "numerous difficulties",
+        "cn": "許多困難"
+      },
+      {
+        "k": "A. numerous + 名詞",
+        "en": "numerous questions",
+        "cn": "許多問題"
+      },
+      {
+        "k": "A. numerous + 名詞",
+        "en": "numerous changes",
+        "cn": "許多改變"
+      },
+      {
+        "k": "A. numerous + 名詞",
+        "en": "numerous problems",
+        "cn": "許多問題"
+      },
+      {
+        "k": "A. numerous + 名詞",
+        "en": "numerous customers",
+        "cn": "許多客戶"
+      },
+      {
+        "k": "A. numerous + 名詞",
+        "en": "numerous occasions",
+        "cn": "許多場合"
+      },
+      {
+        "k": "A. numerous + 名詞",
+        "en": "numerous responsibilities",
+        "cn": "許多責任"
+      },
+      {
+        "k": "A. numerous + 名詞",
+        "en": "numerous advantages",
+        "cn": "許多優點"
+      },
+      {
+        "k": "B. conduct + 名詞",
+        "en": "conduct research",
+        "cn": "進行研究"
+      },
+      {
+        "k": "B. conduct + 名詞",
+        "en": "conduct an experiment",
+        "cn": "進行實驗"
+      },
+      {
+        "k": "B. conduct + 名詞",
+        "en": "conduct a test",
+        "cn": "進行測試"
+      },
+      {
+        "k": "B. conduct + 名詞",
+        "en": "conduct numerous tests",
+        "cn": "進行多次測試"
+      },
+      {
+        "k": "B. conduct + 名詞",
+        "en": "conduct an investigation",
+        "cn": "進行調查"
+      },
+      {
+        "k": "B. conduct + 名詞",
+        "en": "conduct an interview",
+        "cn": "進行面試／訪談"
+      },
+      {
+        "k": "B. conduct + 名詞",
+        "en": "conduct a meeting",
+        "cn": "主持會議"
+      },
+      {
+        "k": "B2. 動詞與名詞對照",
+        "en": "develop → development",
+        "cn": "發展→發展、開發"
+      },
+      {
+        "k": "B2. 動詞與名詞對照",
+        "en": "assess → assessment",
+        "cn": "評估"
+      },
+      {
+        "k": "B2. 動詞與名詞對照",
+        "en": "evaluate → evaluation",
+        "cn": "評價、評核"
+      },
+      {
+        "k": "B2. 動詞與名詞對照",
+        "en": "investigate → investigation",
+        "cn": "調查"
+      },
+      {
+        "k": "C. rather than 對照用法",
+        "en": "take action rather than complain",
+        "cn": "採取行動而不是抱怨"
+      },
+      {
+        "k": "C. rather than 對照用法",
+        "en": "cooperate rather than compete",
+        "cn": "合作而不是競爭"
+      },
+      {
+        "k": "C. rather than 對照用法",
+        "en": "prevent problems rather than fix them",
+        "cn": "預防問題而不是事後補救"
+      },
+      {
+        "k": "C. rather than 對照用法",
+        "en": "save money rather than waste it",
+        "cn": "存錢而不是浪費錢"
+      },
+      {
+        "k": "D. development 搭配",
+        "en": "personal development",
+        "cn": "個人成長"
+      },
+      {
+        "k": "D. development 搭配",
+        "en": "professional development",
+        "cn": "專業發展"
+      },
+      {
+        "k": "D. development 搭配",
+        "en": "career development",
+        "cn": "職涯發展"
+      },
+      {
+        "k": "D. development 搭配",
+        "en": "skill development",
+        "cn": "技能培養"
+      },
+      {
+        "k": "D. development 搭配",
+        "en": "self-development",
+        "cn": "自我提升"
+      },
+      {
+        "k": "D. development 搭配",
+        "en": "personal growth",
+        "cn": "個人成長"
+      },
+      {
+        "k": "D. development 搭配",
+        "en": "leadership development",
+        "cn": "領導力發展"
+      },
+      {
+        "k": "D. development 搭配",
+        "en": "employee development",
+        "cn": "員工發展"
+      },
+      {
+        "k": "D. development 搭配",
+        "en": "product development",
+        "cn": "產品開發"
+      },
+      {
+        "k": "D. development 搭配",
+        "en": "market development",
+        "cn": "市場開發"
+      },
+      {
+        "k": "D. development 搭配",
+        "en": "strategy development",
+        "cn": "策略制定"
+      },
+      {
+        "k": "D. development 搭配",
+        "en": "technology development",
+        "cn": "技術發展"
+      },
+      {
+        "k": "D. development 搭配",
+        "en": "software development",
+        "cn": "軟體開發"
+      },
+      {
+        "k": "D. development 搭配",
+        "en": "hardware development",
+        "cn": "硬體開發"
+      },
+      {
+        "k": "D. development 搭配",
+        "en": "economic development",
+        "cn": "經濟發展"
+      },
+      {
+        "k": "D. development 搭配",
+        "en": "personal improvement",
+        "cn": "個人進步"
+      },
+      {
+        "k": "E. 進步與提升",
+        "en": "make progress",
+        "cn": "取得進步"
+      },
+      {
+        "k": "E. 進步與提升",
+        "en": "make improvements",
+        "cn": "做出改善"
+      },
+      {
+        "k": "E. 進步與提升",
+        "en": "improve your skills",
+        "cn": "提升技能"
+      },
+      {
+        "k": "F. fee 費用",
+        "en": "registration fee",
+        "cn": "報名費／註冊費"
+      },
+      {
+        "k": "F. fee 費用",
+        "en": "membership fee",
+        "cn": "會員費"
+      },
+      {
+        "k": "F. fee 費用",
+        "en": "service fee",
+        "cn": "服務費"
+      },
+      {
+        "k": "F. fee 費用",
+        "en": "delivery fee",
+        "cn": "運費／外送費"
+      },
+      {
+        "k": "F. fee 費用",
+        "en": "cancellation fee",
+        "cn": "取消費"
+      },
+      {
+        "k": "F. fee 費用",
+        "en": "consultation fee",
+        "cn": "諮詢費"
+      },
+      {
+        "k": "F. fee 費用",
+        "en": "legal fee",
+        "cn": "法律服務費"
+      },
+      {
+        "k": "F. fee 費用",
+        "en": "management fee",
+        "cn": "管理費"
+      },
+      {
+        "k": "F. fee 費用",
+        "en": "bank fee",
+        "cn": "銀行手續費"
+      },
+      {
+        "k": "F. fee 費用",
+        "en": "transaction fee",
+        "cn": "交易手續費"
+      },
+      {
+        "k": "F. fee 費用",
+        "en": "tuition fee",
+        "cn": "學費"
+      },
+      {
+        "k": "G. expenses 開銷",
+        "en": "living expenses",
+        "cn": "生活開銷"
+      },
+      {
+        "k": "G. expenses 開銷",
+        "en": "daily expenses",
+        "cn": "日常開銷"
+      },
+      {
+        "k": "G. expenses 開銷",
+        "en": "household expenses",
+        "cn": "家庭開銷"
+      },
+      {
+        "k": "G. expenses 開銷",
+        "en": "medical expenses",
+        "cn": "醫療費用"
+      },
+      {
+        "k": "G. expenses 開銷",
+        "en": "travel expenses",
+        "cn": "旅費"
+      },
+      {
+        "k": "G. expenses 開銷",
+        "en": "business expenses",
+        "cn": "業務支出"
+      },
+      {
+        "k": "G. expenses 開銷",
+        "en": "operating expenses",
+        "cn": "營運費用"
+      },
+      {
+        "k": "G. expenses 開銷",
+        "en": "monthly expenses",
+        "cn": "每月開銷"
+      },
+      {
+        "k": "G. expenses 開銷",
+        "en": "additional expenses",
+        "cn": "額外支出"
+      },
+      {
+        "k": "G. expenses 開銷",
+        "en": "dining expenses",
+        "cn": "餐飲費用"
+      },
+      {
+        "k": "G. expenses 開銷",
+        "en": "unexpected expenses",
+        "cn": "意外支出"
+      },
+      {
+        "k": "H. bill 帳單",
+        "en": "electricity bill",
+        "cn": "電費帳單"
+      },
+      {
+        "k": "H. bill 帳單",
+        "en": "water bill",
+        "cn": "水費帳單"
+      },
+      {
+        "k": "H. bill 帳單",
+        "en": "gas bill",
+        "cn": "瓦斯費帳單"
+      },
+      {
+        "k": "H. bill 帳單",
+        "en": "phone bill",
+        "cn": "電話費帳單"
+      },
+      {
+        "k": "H. bill 帳單",
+        "en": "internet bill",
+        "cn": "網路費帳單"
+      },
+      {
+        "k": "H. bill 帳單",
+        "en": "medical bill",
+        "cn": "醫療帳單"
+      },
+      {
+        "k": "H. bill 帳單",
+        "en": "restaurant bill",
+        "cn": "餐廳帳單"
+      },
+      {
+        "k": "H. bill 帳單",
+        "en": "credit card bill",
+        "cn": "信用卡帳單"
+      },
+      {
+        "k": "H. bill 帳單",
+        "en": "monthly bill",
+        "cn": "每月帳單"
+      },
+      {
+        "k": "H. bill 帳單",
+        "en": "utility bills",
+        "cn": "水電瓦斯等公用事業帳單"
+      }
+    ]
   }
   ]
 };
