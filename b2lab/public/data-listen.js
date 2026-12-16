@@ -14,6 +14,933 @@ window.LISTEN = {
 
 /* ========== 依課堂筆記自製（每週三更新） ========== */
 notes:[
+/* ---------- 2026-12-16 本站自製聽力（學習與心理：短影片與每天一小時的閱讀） ---------- */
+{
+  "id": "dl20261216a2",
+  "date": "2026-12-16",
+  "level": "A2",
+  "minutes": "1–2",
+  "kind": "note",
+  "title": "Nine O'Clock in the Kitchen",
+  "titleCn": "九點鐘的廚房",
+  "series": "本站自製聽力 · 學習與心理主題",
+  "topic": "📚 Tom跟姊姊聊他為什麼晚上把手機放到廚房",
+  "focus": "must be 和 can't be 講有把握的推測：一定是、不可能是；後面接的都是原形的 be",
+  "intro": "Tom的姊姊Hui發現他最近上班比較有精神，開始猜原因。這段對話很短，但數字不少：Tom幾點回家、他以前滑多久、他現在看幾分鐘的書。請數一數兩個人一共用了幾次 must be 和 can't be——每一次後面那個字都是 be，不會變成 is。注意Hui先刪掉一個原因，才指出剩下的那一個。",
+  "tip": "第一次聽只抓三件事：Tom幾點把手機放進廚房、他讀多久、他以前一個晚上滑多久。第二次聽專心聽 must be 和 can't be，聽到以後馬上在心裡想一下：說話的人是看到了什麼才敢這樣說？那個線索通常就在前一句或後一句。",
+  "pre": [
+    {
+      "w": "video",
+      "ipa": "/ˈvɪd.i.oʊ/",
+      "pos": "n.",
+      "cn": "影片",
+      "def": "A short film you watch on a screen."
+    },
+    {
+      "w": "evening",
+      "ipa": "/ˈiːv.nɪŋ/",
+      "pos": "n.",
+      "cn": "傍晚、晚上",
+      "def": "The time after work and before you go to bed."
+    },
+    {
+      "w": "sleepy",
+      "ipa": "/ˈsliː.pi/",
+      "pos": "adj.",
+      "cn": "想睡的",
+      "def": "You want to close your eyes and sleep."
+    },
+    {
+      "w": "lamp",
+      "ipa": "/læmp/",
+      "pos": "n.",
+      "cn": "檯燈、燈",
+      "def": "A small light you put on a table."
+    },
+    {
+      "w": "kitchen",
+      "ipa": "/ˈkɪtʃɪn/",
+      "pos": "n.",
+      "cn": "廚房",
+      "def": "The room where you cook food."
+    },
+    {
+      "w": "smile",
+      "ipa": "/smaɪl/",
+      "pos": "n. / v.",
+      "cn": "微笑",
+      "def": "A happy look on your mouth."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Hui",
+      "en": "Your phone is on the kitchen table again. Is it broken?",
+      "cn": "你的手機又放在廚房桌上。壞掉了嗎？"
+    },
+    {
+      "sp": "Tom",
+      "en": "No. I put it there at nine every evening.",
+      "cn": "沒有。我每天晚上九點就把它放在那裡。"
+    },
+    {
+      "sp": "Hui",
+      "en": "Every evening? Then it can't be a game you are playing.",
+      "cn": "每天晚上？那就不可能是你在玩什麼遊戲。"
+    },
+    {
+      "sp": "Tom",
+      "en": "It is not a game. I read a book under the lamp.",
+      "cn": "不是遊戲。我在檯燈下看書。"
+    },
+    {
+      "sp": "Hui",
+      "en": "For how long?",
+      "cn": "看多久？"
+    },
+    {
+      "sp": "Tom",
+      "en": "Twenty minutes. Some nights it is thirty.",
+      "cn": "二十分鐘。有些晚上是三十分鐘。"
+    },
+    {
+      "sp": "Hui",
+      "en": "You looked tired last month. That must be the reason.",
+      "cn": "你上個月看起來很累。一定是因為這個。"
+    },
+    {
+      "sp": "Tom",
+      "en": "What do you mean?",
+      "cn": "你是什麼意思？"
+    },
+    {
+      "sp": "Hui",
+      "en": "You sleep eight hours, so it can't be your sleep.",
+      "cn": "你睡八個小時，所以不可能是睡眠的問題。"
+    },
+    {
+      "sp": "Tom",
+      "en": "True. Before, I watched videos for one hour on the bed.",
+      "cn": "沒錯。以前我在床上看一個小時的影片。"
+    },
+    {
+      "sp": "Hui",
+      "en": "One hour! Then the videos must be the problem.",
+      "cn": "一個小時！那一定是影片的問題。"
+    },
+    {
+      "sp": "Tom",
+      "en": "My eyes were hot, and I was sleepy in class.",
+      "cn": "我的眼睛很熱，上課也想睡。"
+    },
+    {
+      "sp": "Hui",
+      "en": "And now? You look fine today.",
+      "cn": "那現在呢？你今天看起來不錯。"
+    },
+    {
+      "sp": "Tom",
+      "en": "I am. The kitchen is far from my bed.",
+      "cn": "我很好。廚房離我的床很遠。"
+    },
+    {
+      "sp": "Hui",
+      "en": "Clever. I must be the next one, then.",
+      "cn": "聰明。那下一個一定就是我了。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Put your phone here at nine. I will wait for you.",
+      "cn": "九點把你的手機放這裡。我等你。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "What time does Tom put his phone in the kitchen?",
+      "qCn": "Tom幾點把手機放到廚房？",
+      "opts": [
+        "A. At seven",
+        "B. At eight",
+        "C. At nine",
+        "D. At ten"
+      ],
+      "optsCn": [
+        "A. 七點",
+        "B. 八點",
+        "C. 九點",
+        "D. 十點"
+      ],
+      "ans": 2,
+      "expl": "I put it there at nine every evening.——Tom的第一句回答就說了時間。八小時是他的睡眠時間，不要看錯。"
+    },
+    {
+      "q": "How long did Tom watch videos before?",
+      "qCn": "Tom以前看多久的影片？",
+      "opts": [
+        "A. Twenty minutes",
+        "B. Thirty minutes",
+        "C. One hour",
+        "D. Two hours"
+      ],
+      "optsCn": [
+        "A. 二十分鐘",
+        "B. 三十分鐘",
+        "C. 一個小時",
+        "D. 兩個小時"
+      ],
+      "ans": 2,
+      "expl": "Before, I watched videos for one hour on the bed.——二十分鐘和三十分鐘是他現在讀書的時間，兩組數字不要混在一起。"
+    },
+    {
+      "q": "Why does Tom say the kitchen works for him?",
+      "qCn": "Tom為什麼覺得廚房這個做法有用？",
+      "opts": [
+        "A. His sister keeps the phone there",
+        "B. The kitchen is far from his bed",
+        "C. There is no signal in the kitchen",
+        "D. He reads in the kitchen"
+      ],
+      "optsCn": [
+        "A. 他姊姊幫他保管手機",
+        "B. 廚房離他的床很遠",
+        "C. 廚房沒有訊號",
+        "D. 他在廚房看書"
+      ],
+      "ans": 1,
+      "expl": "The kitchen is far from my bed.——倒數第三句。他看書是在檯燈下，不是在廚房；對話裡也沒有提到訊號。"
+    },
+    {
+      "q": "\"You sleep eight hours, so it ___ your sleep.\"",
+      "qCn": "「你睡八個小時，所以不可能是睡眠的問題。」",
+      "opts": [
+        "A. can't be",
+        "B. must be",
+        "C. mustn't be",
+        "D. can't is"
+      ],
+      "ans": 0,
+      "expl": "Hui先把「睡眠不夠」這個原因刪掉，用 can't be「不可能是」。must be 意思相反；mustn't be 是「不准」；can't 後面要接原形 be。"
+    }
+  ]
+},
+{
+  "id": "dl20261216b1",
+  "date": "2026-12-16",
+  "level": "B1",
+  "minutes": "1–2",
+  "kind": "note",
+  "title": "The Drawer and the Thirty Minutes",
+  "titleCn": "抽屜和那三十分鐘",
+  "series": "本站自製聽力 · 學習與心理主題",
+  "topic": "⏱️ Anita跟同事Mai聊自己設計時器讀小說的三個星期",
+  "focus": "must be 加 V-ing 猜此刻正在發生的事；推測的否定用 can't，規定的否定才用 mustn't",
+  "intro": "Anita跟越南同事Mai在茶水間聊天。Mai很會猜，一下就從幾個線索推出Anita在做什麼。請注意兩個地方：一是 must be 後面接 V-ing，猜的是「現在正在發生」；二是Mai用 can't be 把不對的原因刪掉。對話後半兩個人還提到一條工廠的規定，那個 mustn't 跟推測完全不同。",
+  "tip": "第一次聽抓三個數字：Anita一天花多少時間在短影片上、她設幾分鐘的計時器、她花了幾個星期看完小說。第二次聽把注意力放在 must 上——每次聽到，先看後面接的是 be 還是一般動詞，再判斷她是在猜還是在講規定。",
+  "pre": [
+    {
+      "w": "novel",
+      "ipa": "/ˈnɑː.vəl/",
+      "pos": "n.",
+      "cn": "小說",
+      "def": "A long story printed as a book."
+    },
+    {
+      "w": "timer",
+      "ipa": "/ˈtaɪ.mɚ/",
+      "pos": "n.",
+      "cn": "計時器",
+      "def": "A small clock that rings when the time is up."
+    },
+    {
+      "w": "drawer",
+      "ipa": "/drɔːr/",
+      "pos": "n.",
+      "cn": "抽屜",
+      "def": "A box inside a desk that you pull out."
+    },
+    {
+      "w": "screen",
+      "ipa": "/skriːn/",
+      "pos": "n.",
+      "cn": "螢幕",
+      "def": "The flat part of a phone or computer that shows pictures."
+    },
+    {
+      "w": "habit",
+      "ipa": "/ˈhæbɪt/",
+      "pos": "n.",
+      "cn": "習慣",
+      "def": "Something you do often without thinking about it."
+    },
+    {
+      "w": "colleague",
+      "ipa": "/ˈkɑː.liːɡ/",
+      "pos": "n.",
+      "cn": "同事",
+      "def": "A person who works with you."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Mai",
+      "en": "Your phone has been in that drawer all morning. Are you hiding from someone?",
+      "cn": "你的手機整個早上都在抽屜裡。你在躲誰嗎？"
+    },
+    {
+      "sp": "Anita",
+      "en": "No. It stays there for thirty minutes at a time.",
+      "cn": "沒有。它一次待在裡面三十分鐘。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Thirty minutes? Then you must be timing something.",
+      "cn": "三十分鐘？那你一定在計時什麼東西。"
+    },
+    {
+      "sp": "Anita",
+      "en": "I set a timer and read. It started in October.",
+      "cn": "我設一個計時器然後看書。十月開始的。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Why October? Work can't be the reason. November was busier.",
+      "cn": "為什麼是十月？不可能是工作的關係。十一月才比較忙。"
+    },
+    {
+      "sp": "Anita",
+      "en": "I opened a novel one night and read the same page three times.",
+      "cn": "有一天晚上我翻開一本小說，同一頁看了三遍。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Three times! You must have been very tired.",
+      "cn": "三遍！你那時候一定非常累。"
+    },
+    {
+      "sp": "Anita",
+      "en": "That was my first guess too. But I sleep seven hours.",
+      "cn": "我一開始也是這樣猜。可是我睡七個小時。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Then it can't be the hours. What did you check next?",
+      "cn": "那就不可能是工時的問題。你接著查了什麼？"
+    },
+    {
+      "sp": "Anita",
+      "en": "My screen time. Short videos took two hours a day.",
+      "cn": "我的螢幕使用時間。短影片一天吃掉兩個小時。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Two hours. So the videos must be eating your evenings.",
+      "cn": "兩個小時。所以影片一定正在吃掉你的晚上。"
+    },
+    {
+      "sp": "Anita",
+      "en": "They were. Now the phone goes in the drawer until the timer rings.",
+      "cn": "以前是。現在手機就放在抽屜裡，直到計時器響。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Did it work? You look calmer this week.",
+      "cn": "有用嗎？你這個星期看起來比較平靜。"
+    },
+    {
+      "sp": "Anita",
+      "en": "I finished the novel after three weeks. That never happened before.",
+      "cn": "三個星期後我把小說看完了。那是以前從來沒有過的事。"
+    },
+    {
+      "sp": "Mai",
+      "en": "So it is a habit now.",
+      "cn": "所以現在算是習慣了。"
+    },
+    {
+      "sp": "Anita",
+      "en": "It can't be a habit yet. My hand still moves to the drawer.",
+      "cn": "還不可能算是習慣。我的手還是會伸向抽屜。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Try it on the plant floor. Though you mustn't bring a book past the yellow line.",
+      "cn": "你在廠區也試試看。不過黃線後面不准帶書進去。"
+    },
+    {
+      "sp": "Anita",
+      "en": "I know. That rule is older than both of us.",
+      "cn": "我知道。那條規定比我們兩個都老。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "How much time did short videos take each day?",
+      "qCn": "短影片一天吃掉多少時間？",
+      "opts": [
+        "A. Thirty minutes",
+        "B. One hour",
+        "C. Two hours",
+        "D. Three hours"
+      ],
+      "optsCn": [
+        "A. 三十分鐘",
+        "B. 一個小時",
+        "C. 兩個小時",
+        "D. 三個小時"
+      ],
+      "ans": 2,
+      "expl": "Short videos took two hours a day.——三十分鐘是計時器的長度，三是她看同一頁的次數，三個數字都出現過，不要抓錯。"
+    },
+    {
+      "q": "Why does Mai say work can't be the reason?",
+      "qCn": "Mai為什麼說不可能是工作的關係？",
+      "opts": [
+        "A. Anita changed teams in October",
+        "B. November was busier than October",
+        "C. Anita works from home",
+        "D. The plant was closed in October"
+      ],
+      "optsCn": [
+        "A. Anita十月換了部門",
+        "B. 十一月比十月忙",
+        "C. Anita在家工作",
+        "D. 十月工廠停工"
+      ],
+      "ans": 1,
+      "expl": "Work can't be the reason. November was busier.——Mai用十一月更忙這個事實，刪掉「工作太忙」這個原因。"
+    },
+    {
+      "q": "What does Anita say about the habit at the end?",
+      "qCn": "最後Anita怎麼說這個習慣？",
+      "opts": [
+        "A. It is already a habit",
+        "B. She has given it up",
+        "C. It is not a habit yet",
+        "D. Mai taught it to her"
+      ],
+      "optsCn": [
+        "A. 已經是習慣了",
+        "B. 她已經放棄了",
+        "C. 還算不上習慣",
+        "D. 是Mai教她的"
+      ],
+      "ans": 2,
+      "expl": "It can't be a habit yet. My hand still moves to the drawer.——她用 can't be 否定「已經是習慣」這個說法，理由是手還會伸向抽屜。"
+    },
+    {
+      "q": "\"So the videos ___ your evenings.\"",
+      "qCn": "「所以影片一定正在吃掉你的晚上。」",
+      "opts": [
+        "A. must be eating",
+        "B. must eating",
+        "C. mustn't be eating",
+        "D. must be eat"
+      ],
+      "ans": 0,
+      "expl": "Mai手上有「一天兩小時」這個證據，猜的是正在發生的事，所以用 must be ＋ V-ing。B 漏了 be；C 的 mustn't 是「不准」；D 在 be 後面接了原形動詞。"
+    },
+    {
+      "q": "Which sentence in the talk is a rule, not a guess?",
+      "qCn": "對話裡哪一句講的是規定，不是推測？",
+      "opts": [
+        "A. You must be timing something",
+        "B. You mustn't bring a book past the yellow line",
+        "C. The videos must be eating your evenings",
+        "D. It can't be the hours"
+      ],
+      "optsCn": [
+        "A. 你一定在計時什麼東西",
+        "B. 黃線後面不准帶書進去",
+        "C. 影片一定正在吃掉你的晚上",
+        "D. 不可能是工時的問題"
+      ],
+      "ans": 1,
+      "expl": "B 的 mustn't 後面接一般動詞 bring，講的是工廠的禁令，而且對所有人都成立。A、C、D 都是從線索推出來的判斷。"
+    }
+  ]
+},
+{
+  "id": "dl20261216b1p",
+  "date": "2026-12-16",
+  "level": "B1+",
+  "minutes": 2,
+  "kind": "note",
+  "title": "Two Thousand Four Hundred Schools",
+  "titleCn": "兩千四百所學校",
+  "series": "本站自製聽力 · 學習與心理主題",
+  "topic": "🏫 Tom跟同事Lisa聊那則晨讀新聞，以及家長該不該一起讀",
+  "focus": "may 和 might 講「也許」；再配上被動語態（was held、were invited）和關係子句（a child who is bored）",
+  "intro": "Tom在午休時看到那則晨讀的新聞，跟同事Lisa討論起來。請注意三件事：一是 may／might 出現的位置——兩個人都不敢把話說死；二是被動語態 was held、were invited，做事的人退到句子後面；三是關係子句 a child who is bored，用 who 把兩句話接成一句。",
+  "tip": "第一次聽抓三個數字：新聞裡有多少所學校、在學校和在家各要讀幾分鐘、院長建議從幾分鐘開始。第二次聽把 may 和 might 圈出來，想一想如果把它們換成 must，整句聽起來會多強硬——這就是這一課真正要練的語感。",
+  "pre": [
+    {
+      "w": "campaign",
+      "ipa": "/kæmˈpeɪn/",
+      "pos": "n.",
+      "cn": "推廣活動、運動",
+      "def": "A plan of actions over time to reach one goal."
+    },
+    {
+      "w": "session",
+      "ipa": "/ˈseʃ.ən/",
+      "pos": "n.",
+      "cn": "一場、一節",
+      "def": "A period of time used for one activity."
+    },
+    {
+      "w": "attention",
+      "ipa": "/əˈten.ʃən/",
+      "pos": "n.",
+      "cn": "注意力",
+      "def": "The power to keep your mind on one thing."
+    },
+    {
+      "w": "bored",
+      "ipa": "/bɔːrd/",
+      "pos": "adj.",
+      "cn": "無聊的",
+      "def": "Tired because nothing interesting is happening."
+    },
+    {
+      "w": "dean",
+      "ipa": "/diːn/",
+      "pos": "n.",
+      "cn": "院長",
+      "def": "The head of one college inside a university."
+    },
+    {
+      "w": "library",
+      "ipa": "/ˈlaɪbreri/",
+      "pos": "n.",
+      "cn": "圖書館",
+      "def": "A building where books are kept for people to borrow."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Tom",
+      "en": "Did you see this? A reading event was held at a university on Monday.",
+      "cn": "你看到這則了嗎？星期一有一場閱讀活動在一所大學舉辦。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "The morning reading one? My niece's school joined it last year.",
+      "cn": "晨讀那個嗎？我姪女的學校去年參加了。"
+    },
+    {
+      "sp": "Tom",
+      "en": "The campaign reaches more than two thousand four hundred schools now.",
+      "cn": "這個計畫現在涵蓋兩千四百多所學校。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "That is most of them. What do the students actually do?",
+      "cn": "那幾乎是全部了。學生實際上做什麼？"
+    },
+    {
+      "sp": "Tom",
+      "en": "Thirty minutes of reading at school, and thirty more at home.",
+      "cn": "在學校讀三十分鐘，回家再讀三十分鐘。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "An hour a day. Some parents might say that is too much.",
+      "cn": "一天一小時。有些家長也許會說那太多了。"
+    },
+    {
+      "sp": "Tom",
+      "en": "The dean said the same thing. He suggested fifteen minutes at the start.",
+      "cn": "院長也這麼說。他建議一開始十五分鐘就好。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "That sounds easier. What is the worry behind all this?",
+      "cn": "那聽起來容易多了。這背後擔心的是什麼？"
+    },
+    {
+      "sp": "Tom",
+      "en": "Short videos. He said attention may become shorter, and sleep may get worse.",
+      "cn": "短影片。他說注意力可能會變短，睡眠可能會變差。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "May. Not will.",
+      "cn": "是可能，不是一定。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Right. Nobody has proved it, so he was careful with his words.",
+      "cn": "對。沒有人證明過，所以他用字很小心。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "And the part about parents? Something changed this year.",
+      "cn": "那家長的部分呢？今年有東西改變了。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Parents were invited to join the morning sessions for the first time.",
+      "cn": "家長第一次被邀請加入晨讀。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "Good. A phone should not be handed to a child who is bored.",
+      "cn": "很好。不該因為孩子無聊就把手機塞給他。"
+    },
+    {
+      "sp": "Tom",
+      "en": "That is almost what the dean said. Adults who read may get further.",
+      "cn": "院長講的幾乎就是這句。會讀書的大人也許走得更遠。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "Families are also encouraged to visit libraries together, I suppose.",
+      "cn": "我猜也會鼓勵全家一起上圖書館吧。"
+    },
+    {
+      "sp": "Tom",
+      "en": "It is in the report. One professor called deep reading a database in the brain.",
+      "cn": "報導裡有寫。一位教授把深度閱讀稱為腦中的資料庫。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "Then my niece might be ahead of me. I have not finished a book since June.",
+      "cn": "那我姪女也許已經走在我前面了。我從六月以後就沒看完一本書。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "How many schools does the campaign reach?",
+      "qCn": "這個推廣計畫涵蓋多少所學校？",
+      "opts": [
+        "A. More than 240",
+        "B. More than 1,400",
+        "C. More than 2,400",
+        "D. More than 4,200"
+      ],
+      "optsCn": [
+        "A. 兩百四十多所",
+        "B. 一千四百多所",
+        "C. 兩千四百多所",
+        "D. 四千兩百多所"
+      ],
+      "ans": 2,
+      "expl": "The campaign reaches more than two thousand four hundred schools now.——Tom的第三句。注意對話裡是用英文數字唸出來的。"
+    },
+    {
+      "q": "What did the dean suggest starting with?",
+      "qCn": "院長建議從什麼開始？",
+      "opts": [
+        "A. One hour a day",
+        "B. Fifteen minutes",
+        "C. Thirty minutes at home",
+        "D. A visit to the library"
+      ],
+      "optsCn": [
+        "A. 一天一小時",
+        "B. 十五分鐘",
+        "C. 在家三十分鐘",
+        "D. 上一趟圖書館"
+      ],
+      "ans": 1,
+      "expl": "He suggested fifteen minutes at the start.——三十分鐘加三十分鐘是整個計畫的目標，十五分鐘才是給起步的建議。"
+    },
+    {
+      "q": "What is new in this year's campaign, according to Tom?",
+      "qCn": "根據Tom的說法，今年的計畫新增了什麼？",
+      "opts": [
+        "A. More schools joined",
+        "B. The target rose to one hour",
+        "C. Parents were invited to join",
+        "D. Libraries opened earlier"
+      ],
+      "optsCn": [
+        "A. 更多學校加入",
+        "B. 目標提高到一小時",
+        "C. 家長被邀請加入",
+        "D. 圖書館提早開門"
+      ],
+      "ans": 2,
+      "expl": "Parents were invited to join the morning sessions for the first time.——for the first time 就是「今年才有」的訊號。"
+    },
+    {
+      "q": "Why does Lisa say \"May. Not will.\"?",
+      "qCn": "Lisa為什麼說「是可能，不是一定」？",
+      "opts": [
+        "A. She disagrees with the dean",
+        "B. She noticed the dean did not state it as proved",
+        "C. She thinks the effect is certain",
+        "D. She misheard the figure"
+      ],
+      "optsCn": [
+        "A. 她不同意院長",
+        "B. 她注意到院長沒有把話說成已證實",
+        "C. 她認為這個影響是確定的",
+        "D. 她把數字聽錯了"
+      ],
+      "ans": 1,
+      "expl": "下一句Tom就解釋了：Nobody has proved it, so he was careful with his words.——Lisa點出的正是 may 這個字的作用。"
+    },
+    {
+      "q": "Attention ___ shorter, according to the dean.",
+      "qCn": "根據院長的說法，注意力可能會變短。",
+      "opts": [
+        "A. may become",
+        "B. may becomes",
+        "C. may to become",
+        "D. may became"
+      ],
+      "ans": 0,
+      "expl": "may 後面接原形 become。B 多加了 s；C 多了 to；D 用了過去式。情態動詞已經把「不確定」講完，動詞不用再變形。"
+    }
+  ]
+},
+{
+  "id": "dl20261216b2",
+  "date": "2026-12-16",
+  "level": "B2",
+  "minutes": 2,
+  "kind": "note",
+  "title": "Careful Words About a Careless Hour",
+  "titleCn": "談一個散掉的小時，用字卻很小心",
+  "series": "本站自製聽力 · 學習與心理主題",
+  "topic": "🧠 Anita跟主管Daniel討論那則新聞該不該寫進公司的教育訓練建議",
+  "focus": "may／might 在正式場合的分寸：替推論留餘地，以及 may well 其實是在加強語氣",
+  "intro": "Anita想把那則晨讀新聞寫進部門給家長的建議信，主管Daniel提醒她用字的分寸。兩個人的意見其實很接近，差別在於願意把話說到多滿。請特別注意 may well 出現的那一句——它不是「也許很好」，而是「很有可能」，語氣比單用 may 強一階。另外聽聽看Daniel怎麼要求她把報導動詞一起降階。",
+  "tip": "第一次聽抓三個事實：Anita想寫的是什麼文件、Daniel要她改掉哪一個字、他們最後決定放幾分鐘的建議。第二次聽數 may 和 might 的次數，並注意每一次後面接的動詞都是原形；聽到 may well 的時候特別記一下前後文，那是整段語氣最強的位置。",
+  "pre": [
+    {
+      "w": "fragmented",
+      "ipa": "/ˈfræɡ.men.t̬ɪd/",
+      "pos": "adj.",
+      "cn": "破碎的、零碎的",
+      "def": "Broken into small pieces that do not join up."
+    },
+    {
+      "w": "concentration",
+      "ipa": "/ˌkɑːn.sənˈtreɪ.ʃən/",
+      "pos": "n.",
+      "cn": "專注力",
+      "def": "The ability to keep thinking about one thing."
+    },
+    {
+      "w": "comprehension",
+      "ipa": "/ˌkɑːm.prəˈhen.ʃən/",
+      "pos": "n.",
+      "cn": "理解力",
+      "def": "The ability to understand what something means."
+    },
+    {
+      "w": "addiction",
+      "ipa": "/əˈdɪk.ʃən/",
+      "pos": "n.",
+      "cn": "成癮",
+      "def": "A strong need to keep doing something you cannot stop."
+    },
+    {
+      "w": "creativity",
+      "ipa": "/ˌkriː.eɪˈtɪv.ə.t̬i/",
+      "pos": "n.",
+      "cn": "創造力",
+      "def": "The ability to think of new ideas."
+    },
+    {
+      "w": "blunt",
+      "ipa": "/blʌnt/",
+      "pos": "adj.",
+      "cn": "直白的",
+      "def": "Saying the truth plainly, without softening it."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Anita",
+      "en": "I would like to put this reading study into the letter we send to parents.",
+      "cn": "我想把這份閱讀的研究放進我們寄給家長的信裡。"
+    },
+    {
+      "sp": "Daniel",
+      "en": "The university one. I read it on the train. Which line are you quoting?",
+      "cn": "大學那份。我在火車上看了。你打算引用哪一句？"
+    },
+    {
+      "sp": "Anita",
+      "en": "The one about fragmented video and concentration.",
+      "cn": "關於破碎影片和專注力的那一句。"
+    },
+    {
+      "sp": "Daniel",
+      "en": "Show me how you wrote it.",
+      "cn": "給我看看你怎麼寫的。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Short videos reduce concentration and damage comprehension.",
+      "cn": "短影片會降低專注力並損害理解力。"
+    },
+    {
+      "sp": "Daniel",
+      "en": "That is blunter than the study. Nobody has proved that yet.",
+      "cn": "那比研究本身還要直白。那件事還沒有人證明。"
+    },
+    {
+      "sp": "Anita",
+      "en": "So I should write that they may reduce concentration.",
+      "cn": "所以我應該寫成它們可能會降低專注力。"
+    },
+    {
+      "sp": "Daniel",
+      "en": "Yes, and change shows to suggests while you are at it.",
+      "cn": "對，順便把 shows 改成 suggests。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Why does that matter? The reader will not notice one verb.",
+      "cn": "那有什麼差別？讀的人不會注意到一個動詞。"
+    },
+    {
+      "sp": "Daniel",
+      "en": "A parent who argues with us will. The claim must match the evidence.",
+      "cn": "會來跟我們爭的家長就會。主張必須跟證據對得上。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Fair. There is one line I do want to keep strong.",
+      "cn": "有道理。不過有一句我確實想保持強一點。"
+    },
+    {
+      "sp": "Daniel",
+      "en": "Which one?",
+      "cn": "哪一句？"
+    },
+    {
+      "sp": "Anita",
+      "en": "Parents may well underestimate how fast an evening disappears.",
+      "cn": "家長很有可能低估了一個晚上消失得多快。"
+    },
+    {
+      "sp": "Daniel",
+      "en": "May well. That is stronger than may, and I think it is earned.",
+      "cn": "很有可能。那比單用 may 強，而且我覺得站得住腳。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Most of us lose an hour and call it ten minutes.",
+      "cn": "我們大多數人掉了一個小時，還以為只有十分鐘。"
+    },
+    {
+      "sp": "Daniel",
+      "en": "Then end with something they can do, not something they may fear.",
+      "cn": "那就用他們做得到的事收尾，不要用他們可能害怕的事。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Fifteen minutes a night, with the adult reading too.",
+      "cn": "一個晚上十五分鐘，而且大人也要一起讀。"
+    },
+    {
+      "sp": "Daniel",
+      "en": "Put that in the first paragraph. The risk of addiction can go at the end.",
+      "cn": "把那個放第一段。成癮的風險放最後面。"
+    },
+    {
+      "sp": "Anita",
+      "en": "And the line about creativity?",
+      "cn": "那關於創造力的那一句呢？"
+    },
+    {
+      "sp": "Daniel",
+      "en": "Keep it, but keep the may. We are reporting, not deciding.",
+      "cn": "留著，但 may 要留著。我們是在轉述，不是在下定論。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "What is Anita writing?",
+      "qCn": "Anita在寫什麼？",
+      "opts": [
+        "A. A report for the university",
+        "B. A letter the department sends to parents",
+        "C. A training slide for new staff",
+        "D. A summary of a news programme"
+      ],
+      "optsCn": [
+        "A. 給大學的報告",
+        "B. 部門寄給家長的信",
+        "C. 給新人的教育訓練投影片",
+        "D. 一則新聞節目的摘要"
+      ],
+      "ans": 1,
+      "expl": "the letter we send to parents——第一句就說了。整段討論的都是這封信裡的用字。"
+    },
+    {
+      "q": "What two changes does Daniel ask for in that sentence?",
+      "qCn": "Daniel要求在那一句裡做哪兩個修改？",
+      "opts": [
+        "A. Add may, and change shows to suggests",
+        "B. Delete the sentence and the figure",
+        "C. Add a source and a date",
+        "D. Change parents to families"
+      ],
+      "optsCn": [
+        "A. 加上 may，並把 shows 改成 suggests",
+        "B. 刪掉句子和數字",
+        "C. 補上來源和日期",
+        "D. 把 parents 改成 families"
+      ],
+      "ans": 0,
+      "expl": "So I should write that they may reduce concentration. / change shows to suggests while you are at it.——兩個修改一前一後，都是把語氣降一階。"
+    },
+    {
+      "q": "Why does Daniel say the verb matters?",
+      "qCn": "Daniel為什麼說那個動詞有差別？",
+      "opts": [
+        "A. Parents prefer short words",
+        "B. A parent who argues will notice it",
+        "C. The study used that verb",
+        "D. The letter has a word limit"
+      ],
+      "optsCn": [
+        "A. 家長喜歡短的字",
+        "B. 會來爭論的家長會注意到",
+        "C. 研究本身用了那個動詞",
+        "D. 信有字數限制"
+      ],
+      "ans": 1,
+      "expl": "A parent who argues with us will. The claim must match the evidence.——他的理由是會被質疑的時候要站得住腳。"
+    },
+    {
+      "q": "What does Daniel want in the first paragraph?",
+      "qCn": "Daniel希望第一段放什麼？",
+      "opts": [
+        "A. The risk of addiction",
+        "B. The creativity finding",
+        "C. Fifteen minutes a night, with the adult reading too",
+        "D. The name of the university"
+      ],
+      "optsCn": [
+        "A. 成癮的風險",
+        "B. 關於創造力的發現",
+        "C. 一個晚上十五分鐘，大人也一起讀",
+        "D. 那所大學的名字"
+      ],
+      "ans": 2,
+      "expl": "Put that in the first paragraph.——指的是Anita前一句的十五分鐘建議。成癮的風險他說要放最後面（can go at the end）。"
+    },
+    {
+      "q": "Parents ___ underestimate how fast an evening disappears.",
+      "qCn": "家長很有可能低估了一個晚上消失得多快。",
+      "opts": [
+        "A. may well",
+        "B. well may",
+        "C. may well not",
+        "D. may possibly"
+      ],
+      "ans": 0,
+      "expl": "may well 是固定順序，意思是「很有可能」，比單用 may 強一階，Daniel 也說 That is stronger than may。B 語序顛倒；C 把加強接到否定上；D 疊了兩層不確定。"
+    }
+  ]
+},
 /* ---------- 2026-12-09 每日聽力（食物與生活：could／could have done ＋ must／can't 推測） ---------- */
 {
   "id": "dl20261209a2",

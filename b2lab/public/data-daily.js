@@ -7,6 +7,749 @@
 window.DAILY = {
 
 articles:[
+/* ---------- 2026-12-16 每日文章（學習與心理：短影片與每天一小時的閱讀） ---------- */
+{
+  "id": "d20261216a2",
+  "date": "2026-12-16",
+  "level": "A2",
+  "topic": "日常作息",
+  "words": 99,
+  "kind": "orig",
+  "title": "The Phone Goes in the Kitchen",
+  "titleCn": "手機放到廚房去",
+  "focus": "must be 和 can't be 講「我很確定」的推測：一定是這樣、不可能是這樣，後面都接原形動詞 be",
+  "upFrom": "A2",
+  "upTo": "B1",
+  "intro": "這一篇講Tom晚上的作息。請盯住兩個形狀：must be 是「一定是」，can't be 是「不可能是」。兩個都不是在講規定，是在猜原因——說話的人沒有親眼看到，但他很有把握。後面那個 be 永遠是 be，不會變成 is 或 are。",
+  "spoken": [
+    {
+      "en": "You must be tired.",
+      "cn": "你一定很累。"
+    },
+    {
+      "en": "Then it can't be your sleep.",
+      "cn": "那就不可能是你的睡眠問題。"
+    },
+    {
+      "en": "It must be the videos.",
+      "cn": "一定是那些影片。"
+    },
+    {
+      "en": "You must be happy with that.",
+      "cn": "你一定很滿意。"
+    }
+  ],
+  "paras": [
+    {
+      "en": "Tom gets home at seven in the evening. He lies on the bed and opens short videos. One hour goes by very fast.",
+      "cn": "Tom晚上七點到家。他躺在床上開始看短影片。一個小時過得很快。"
+    },
+    {
+      "en": "Last month his sister looked at his face. \"You look slow today. You must be tired,\" she said. Tom said, \"But I sleep eight hours.\"",
+      "cn": "上個月他姊姊看著他的臉。她說：「你今天看起來慢吞吞的。你一定很累。」Tom說：「可是我睡八個小時啊。」"
+    },
+    {
+      "en": "\"Then it can't be your sleep,\" she said. \"It must be the videos.\" Now Tom leaves his phone in the kitchen at nine.",
+      "cn": "她說：「那就不可能是你的睡眠問題。一定是那些影片。」現在Tom九點就把手機放在廚房。"
+    },
+    {
+      "en": "He reads a book under the lamp for twenty minutes. He is not sleepy in class now. His sister sees his face and gives him a small smile.",
+      "cn": "他在檯燈下看二十分鐘的書。現在他上課不會想睡了。他姊姊看著他的臉，給了他一個淺淺的微笑。"
+    }
+  ],
+  "target": [
+    {
+      "w": "video",
+      "ipa": "/ˈvɪd.i.oʊ/",
+      "pos": "n.",
+      "cn": "影片",
+      "def": "A short film you watch on a screen.",
+      "ex": "My cousin watches a cooking video every Sunday morning.",
+      "exCn": "我表弟每個星期天早上都看一支料理影片。"
+    },
+    {
+      "w": "evening",
+      "ipa": "/ˈiːv.nɪŋ/",
+      "pos": "n.",
+      "cn": "傍晚、晚上",
+      "def": "The time after work and before you go to bed.",
+      "ex": "The park is full of people on a warm evening.",
+      "exCn": "天氣暖和的晚上，公園裡都是人。"
+    },
+    {
+      "w": "sleepy",
+      "ipa": "/ˈsliː.pi/",
+      "pos": "adj.",
+      "cn": "想睡的",
+      "def": "You want to close your eyes and sleep.",
+      "ex": "The long bus ride made the children sleepy.",
+      "exCn": "坐了很久的公車，孩子們都想睡了。"
+    },
+    {
+      "w": "lamp",
+      "ipa": "/læmp/",
+      "pos": "n.",
+      "cn": "檯燈、燈",
+      "def": "A small light you put on a table.",
+      "ex": "She turned on the lamp and started her homework.",
+      "exCn": "她打開檯燈，開始寫作業。"
+    },
+    {
+      "w": "kitchen",
+      "ipa": "/ˈkɪtʃɪn/",
+      "pos": "n.",
+      "cn": "廚房",
+      "def": "The room where you cook food.",
+      "ex": "There is a small window in our kitchen.",
+      "exCn": "我們廚房裡有一扇小窗戶。"
+    },
+    {
+      "w": "smile",
+      "ipa": "/smaɪl/",
+      "pos": "n. / v.",
+      "cn": "微笑",
+      "def": "A happy look on your mouth.",
+      "ex": "The shop owner greeted us with a warm smile.",
+      "exCn": "店主用溫暖的微笑招呼我們。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "What did Tom do on the bed after work?",
+      "qCn": "Tom下班後在床上做什麼？",
+      "opts": [
+        "A. He read a book",
+        "B. He watched short videos",
+        "C. He called his sister",
+        "D. He slept for one hour"
+      ],
+      "optsCn": [
+        "A. 他看書",
+        "B. 他看短影片",
+        "C. 他打電話給姊姊",
+        "D. 他睡了一個小時"
+      ],
+      "ans": 1,
+      "expl": "He lies on the bed and opens short videos.——第一段寫得很清楚。看書是第四段才發生的事，而且是在檯燈下，不是在床上。"
+    },
+    {
+      "q": "Why does Tom put his phone in the kitchen?",
+      "qCn": "Tom為什麼把手機放在廚房？",
+      "opts": [
+        "A. The kitchen is quiet",
+        "B. His sister takes it",
+        "C. He does not want it near the bed",
+        "D. He charges it there"
+      ],
+      "optsCn": [
+        "A. 廚房很安靜",
+        "B. 他姊姊把手機拿走",
+        "C. 他不想讓手機放在床邊",
+        "D. 他在那裡充電"
+      ],
+      "ans": 2,
+      "expl": "第三段他姊姊說 It must be the videos.，下一句他就把手機放到廚房——手機離開床邊，他才看得下書。文章沒有說廚房安靜，也沒有說充電。"
+    },
+    {
+      "q": "\"You sleep eight hours, so it ___ your sleep.\"",
+      "qCn": "「你睡八個小時，所以不可能是你的睡眠問題。」",
+      "opts": [
+        "A. can't be",
+        "B. must be",
+        "C. can't is",
+        "D. must to be"
+      ],
+      "ans": 0,
+      "expl": "八小時夠多了，所以說話的人要否定這個原因，用 can't be「不可能是」。B 意思剛好相反；C 的 can't 後面要接原形 be，不能用 is；D 的 must 後面不加 to。"
+    }
+  ],
+  "upgrade": [
+    {
+      "b1": "You must be tired.",
+      "b2": "You look like you have not slept much.",
+      "note": "must be 是直接下判斷，換成 look like 加一個子句，語氣軟一點，也練到 B1 常用的 that 子句結構。"
+    },
+    {
+      "b1": "It must be the videos.",
+      "b2": "The videos are probably the reason.",
+      "note": "把 must be 換成 probably 加名詞，意思一樣，但句子從「猜」變成「說明」，寫作時更好接下一句。"
+    }
+  ]
+},
+{
+  "id": "d20261216b1",
+  "date": "2026-12-16",
+  "level": "B1",
+  "topic": "日常作息",
+  "words": 145,
+  "kind": "orig",
+  "title": "The Timer Anita Set for Herself",
+  "titleCn": "Anita為自己設的計時器",
+  "focus": "must 和 can't 的推測用法，包括 must be doing（一定正在…）；並分清楚 must 當「必須」和當「一定是」的差別",
+  "upFrom": "B1",
+  "upTo": "B1+",
+  "intro": "這一篇換成Anita。請注意 must 在文章裡出現了兩種意思：一種是「一定是」的推測（You must be reading），一種是「必須」的規定。判斷的方法是看說話的人有沒有證據——有證據在推理，就是推測。另外 can't 在這裡不是「不會」，是「不可能」。",
+  "spoken": [
+    {
+      "en": "You must be reading the same page again.",
+      "cn": "你一定又在讀同一頁了。"
+    },
+    {
+      "en": "It can't be the hours.",
+      "cn": "不可能是工時的問題。"
+    },
+    {
+      "en": "Then your phone must be the problem.",
+      "cn": "那你的手機一定就是問題所在。"
+    },
+    {
+      "en": "I must put it in the drawer first.",
+      "cn": "我得先把它放進抽屜。"
+    }
+  ],
+  "paras": [
+    {
+      "en": "Anita reads reports all day, so she thought reading was easy for her. In October she found out that it was not. She opened a novel at night and went over the same page three times.",
+      "cn": "Anita整天都在看報告，所以她以為閱讀對她來說很簡單。十月的時候她發現並不是。她晚上翻開一本小說，同一頁看了三遍。"
+    },
+    {
+      "en": "\"You must be very tired,\" her colleague Mai said. Anita was not sure. She slept seven hours and she did not stay late at the plant. \"Then it can't be the hours,\" Mai said. \"Your phone must be the problem.\"",
+      "cn": "她的同事Mai說：「你一定很累。」Anita不太確定。她睡七個小時，也沒有在廠裡待到很晚。Mai說：「那就不可能是工時的問題。你的手機一定就是問題所在。」"
+    },
+    {
+      "en": "That week Anita checked her screen time. Short videos took two hours a day. She set a timer for thirty minutes every evening and left the phone in a drawer until it rang.",
+      "cn": "那個星期Anita查了自己的螢幕使用時間。短影片一天吃掉兩個小時。她每天晚上設三十分鐘的計時器，把手機放進抽屜，直到計時器響為止。"
+    },
+    {
+      "en": "After three weeks the novel was finished. Her hand still moves to the drawer sometimes, but now she knows what that feeling is. \"It can't be a habit yet,\" she says, \"but it is a start.\"",
+      "cn": "三個星期後，那本小說看完了。她的手有時候還是會伸向抽屜，但現在她知道那種感覺是什麼了。她說：「這還不可能算是習慣，但總算是個開始。」"
+    }
+  ],
+  "target": [
+    {
+      "w": "novel",
+      "ipa": "/ˈnɑː.vəl/",
+      "pos": "n.",
+      "cn": "小說",
+      "def": "A long story printed as a book.",
+      "ex": "He borrowed a detective novel before the train left.",
+      "exCn": "火車開走前他借了一本偵探小說。"
+    },
+    {
+      "w": "colleague",
+      "ipa": "/ˈkɑː.liːɡ/",
+      "pos": "n.",
+      "cn": "同事",
+      "def": "A person who works with you.",
+      "ex": "A colleague from the design team joined our lunch table.",
+      "exCn": "設計部門的一位同事來跟我們一起吃午餐。"
+    },
+    {
+      "w": "screen",
+      "ipa": "/skriːn/",
+      "pos": "n.",
+      "cn": "螢幕",
+      "def": "The flat part of a phone or computer that shows pictures.",
+      "ex": "The bank put a bigger screen above the counter.",
+      "exCn": "銀行在櫃台上方裝了一個比較大的螢幕。"
+    },
+    {
+      "w": "timer",
+      "ipa": "/ˈtaɪ.mɚ/",
+      "pos": "n.",
+      "cn": "計時器",
+      "def": "A small clock that rings when the time is up.",
+      "ex": "My mother uses a timer when she boils eggs.",
+      "exCn": "我媽媽煮蛋的時候會用計時器。"
+    },
+    {
+      "w": "drawer",
+      "ipa": "/drɔːr/",
+      "pos": "n.",
+      "cn": "抽屜",
+      "def": "A box inside a desk that you pull out.",
+      "ex": "The spare keys are kept in the top drawer.",
+      "exCn": "備用鑰匙放在最上面那個抽屜。"
+    },
+    {
+      "w": "habit",
+      "ipa": "/ˈhæbɪt/",
+      "pos": "n.",
+      "cn": "習慣",
+      "def": "Something you do often without thinking about it.",
+      "ex": "Walking after dinner became a habit for my father.",
+      "exCn": "晚餐後散步變成了我爸爸的習慣。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "What made Anita realise she had a problem?",
+      "qCn": "是什麼讓Anita發現自己有問題？",
+      "opts": [
+        "A. Mai complained about her work",
+        "B. She read the same page three times",
+        "C. Her reports came back with errors",
+        "D. She could not sleep at night"
+      ],
+      "optsCn": [
+        "A. Mai抱怨她的工作",
+        "B. 她同一頁看了三遍",
+        "C. 她的報告被退回來改",
+        "D. 她晚上睡不著"
+      ],
+      "ans": 1,
+      "expl": "She opened a novel at night and went over the same page three times.——第一段的最後一句。文章說她睡七個小時，所以 D 不對。"
+    },
+    {
+      "q": "How did Anita change her evenings?",
+      "qCn": "Anita怎麼改變她的晚上？",
+      "opts": [
+        "A. She stopped reading reports at work",
+        "B. She went to bed one hour earlier",
+        "C. She set a timer and put the phone away",
+        "D. She asked Mai to keep her phone"
+      ],
+      "optsCn": [
+        "A. 她上班不再看報告",
+        "B. 她提早一小時上床",
+        "C. 她設計時器，把手機收起來",
+        "D. 她請Mai幫她保管手機"
+      ],
+      "ans": 2,
+      "expl": "She set a timer for thirty minutes every evening and left the phone in a drawer until it rang.——第三段。手機是放進自己的抽屜，不是交給Mai。"
+    },
+    {
+      "q": "\"She sleeps seven hours, so it ___ the hours.\"",
+      "qCn": "「她睡七個小時，所以不可能是工時的問題。」",
+      "opts": [
+        "A. can't be",
+        "B. must be",
+        "C. mustn't be",
+        "D. can't to be"
+      ],
+      "ans": 0,
+      "expl": "前面給了證據（睡七小時），說話的人要把這個原因刪掉，用 can't be「不可能是」。must be 意思相反；mustn't be 是「不准是」，講規定不是推測；can't 後面不加 to。"
+    }
+  ],
+  "upgrade": [
+    {
+      "b1": "Your phone must be the problem.",
+      "b2": "Your phone must be what is keeping you awake.",
+      "note": "把 the problem 換成 what 子句，說出的不只是「有問題」，還包括問題怎麼發生，資訊密度高一階。"
+    },
+    {
+      "b1": "It can't be a habit yet.",
+      "b2": "I would not call it a habit yet.",
+      "note": "同樣是否定，換成 I would not call it… 把判斷放在說話者身上，語氣比 can't be 謙虛，也更常出現在B1+的口語裡。"
+    }
+  ]
+},
+{
+  "id": "d20261216b1p",
+  "date": "2026-12-16",
+  "level": "B1+",
+  "topic": "新聞·學習與心理",
+  "words": 177,
+  "kind": "news",
+  "source": "改寫自 Focus Taiwan／中央社報導（2026/12/14）— 事實取自原文，英文由本站重寫",
+  "sourceUrl": "https://focustaiwan.tw/sci-tech/202612140022",
+  "focus": "may 和 might 講「也許、有可能」，以及被動語態（was held、are asked）和關係子句（a campaign that reaches…）",
+  "upFrom": "B1+",
+  "upTo": "B2",
+  "intro": "這是一則閱讀推廣新聞的改寫。請注意三種結構：一是 may／might，講的是「有可能、說不定」，語氣比 must 弱很多；二是被動語態 was held、are asked、were invited，做事的人退到後面或根本不出現；三是關係子句 a campaign that reaches…、a child who is bored，用一個 that 或 who 把兩句話接成一句。",
+  "spoken": [
+    {
+      "en": "Children might lose something they cannot get back.",
+      "cn": "孩子可能會失去一些拿不回來的東西。"
+    },
+    {
+      "en": "Attention may become shorter.",
+      "cn": "注意力可能會變短。"
+    },
+    {
+      "en": "A reading event was held at a university on Monday.",
+      "cn": "星期一有一場閱讀活動在一所大學舉辦。"
+    },
+    {
+      "en": "Parents were invited to join the morning sessions.",
+      "cn": "家長被邀請加入晨讀。"
+    }
+  ],
+  "paras": [
+    {
+      "en": "A reading event was held at National Central University on Monday. It is part of a campaign that now reaches more than 2,400 schools across Taiwan. The target has stayed simple for years: thirty minutes of reading at school, and thirty more at home.",
+      "cn": "星期一有一場閱讀活動在中央大學舉辦。它屬於一個目前涵蓋全台兩千四百多所學校的推廣計畫。這個目標多年來都很簡單：在學校讀三十分鐘，回家再讀三十分鐘。"
+    },
+    {
+      "en": "Experts at the event warned that children who only watch short videos might lose something they cannot get back. Attention may become shorter. Sleep may get worse. School results might fall too, because deep reading is never practised.",
+      "cn": "活動上的專家警告，只看短影片的孩子可能會失去一些拿不回來的東西。注意力可能會變短。睡眠可能會變差。成績也可能下滑，因為深度閱讀從來沒有被練習到。"
+    },
+    {
+      "en": "Chang Li-chieh, who is the dean of the College of Liberal Arts, said a phone should not be handed to a child who is bored. He suggested fifteen minutes a day at the start. Adults who read in front of their children may get further than adults who only give orders.",
+      "cn": "文學院院長張立杰說，不該因為孩子無聊就把手機塞給他。他建議一開始一天十五分鐘就好。在孩子面前讀書的大人，可能會比只會下命令的大人走得更遠。"
+    },
+    {
+      "en": "This year parents were invited to join the morning sessions, and families are encouraged to visit libraries together. One professor said that a child who reads deeply may build a kind of database in the brain, which no AI tool can build for him.",
+      "cn": "今年家長也被邀請加入晨讀，學校也鼓勵全家一起上圖書館。一位教授說，深度閱讀的孩子可能會在腦中建立一種資料庫，那是任何AI工具都沒辦法替他建立的。"
+    }
+  ],
+  "target": [
+    {
+      "w": "campaign",
+      "ipa": "/kæmˈpeɪn/",
+      "pos": "n.",
+      "cn": "推廣活動、運動",
+      "def": "A plan of actions over time to reach one goal.",
+      "ex": "The city ran a campaign to cut plastic bags in markets.",
+      "exCn": "市政府推動了一波減少市場塑膠袋的活動。"
+    },
+    {
+      "w": "session",
+      "ipa": "/ˈseʃ.ən/",
+      "pos": "n.",
+      "cn": "一場、一節",
+      "def": "A period of time used for one activity.",
+      "ex": "The swimming club added an early session on Saturdays.",
+      "exCn": "游泳社星期六加開了一節早上的課。"
+    },
+    {
+      "w": "attention",
+      "ipa": "/əˈten.ʃən/",
+      "pos": "n.",
+      "cn": "注意力",
+      "def": "The power to keep your mind on one thing.",
+      "ex": "Loud music in the office takes my attention away.",
+      "exCn": "辦公室裡大聲的音樂會分走我的注意力。"
+    },
+    {
+      "w": "deeply",
+      "ipa": "/ˈdiːp.li/",
+      "pos": "adv.",
+      "cn": "深入地",
+      "def": "In a way that goes far below the surface.",
+      "ex": "She thought deeply before she answered the auditor.",
+      "exCn": "她想了很久才回答稽核員。"
+    },
+    {
+      "w": "bored",
+      "ipa": "/bɔːrd/",
+      "pos": "adj.",
+      "cn": "無聊的",
+      "def": "Tired because nothing interesting is happening.",
+      "ex": "The twins got bored on the long drive to Hualien.",
+      "exCn": "開車去花蓮的路上，那對雙胞胎覺得很無聊。"
+    },
+    {
+      "w": "dean",
+      "ipa": "/diːn/",
+      "pos": "n.",
+      "cn": "院長",
+      "def": "The head of one college inside a university.",
+      "ex": "The dean opened the ceremony with a two-minute speech.",
+      "exCn": "院長用兩分鐘的致詞為典禮開場。"
+    },
+    {
+      "w": "library",
+      "ipa": "/ˈlaɪbreri/",
+      "pos": "n.",
+      "cn": "圖書館",
+      "def": "A building where books are kept for people to borrow.",
+      "ex": "Our town library stays open until nine on Fridays.",
+      "exCn": "我們鎮上的圖書館星期五開到九點。"
+    },
+    {
+      "w": "database",
+      "ipa": "/ˈdeɪ.t̬ə.beɪs/",
+      "pos": "n.",
+      "cn": "資料庫",
+      "def": "A store of information that is kept in order.",
+      "ex": "Every repair we finish is logged in the factory database.",
+      "exCn": "我們修好的每一件東西都會記進工廠的資料庫。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "How many schools does the campaign now reach?",
+      "qCn": "這個推廣計畫目前涵蓋多少所學校？",
+      "opts": [
+        "A. More than 240",
+        "B. More than 1,400",
+        "C. More than 2,400",
+        "D. More than 24,000"
+      ],
+      "optsCn": [
+        "A. 兩百四十多所",
+        "B. 一千四百多所",
+        "C. 兩千四百多所",
+        "D. 兩萬四千多所"
+      ],
+      "ans": 2,
+      "expl": "a campaign that now reaches more than 2,400 schools across Taiwan.——第一段的關係子句裡就寫了這個數字。"
+    },
+    {
+      "q": "What does the dean suggest parents start with?",
+      "qCn": "院長建議家長從什麼開始做起？",
+      "opts": [
+        "A. One hour of reading a day",
+        "B. Fifteen minutes a day",
+        "C. Taking the phone away completely",
+        "D. A trip to the library every week"
+      ],
+      "optsCn": [
+        "A. 一天讀一個小時",
+        "B. 一天十五分鐘",
+        "C. 完全沒收手機",
+        "D. 每週上一次圖書館"
+      ],
+      "ans": 1,
+      "expl": "He suggested fifteen minutes a day at the start.——第三段。三十分鐘加三十分鐘是整個計畫的目標，十五分鐘是給家長的起步建議，兩個數字不要混在一起。"
+    },
+    {
+      "q": "Attention ___ shorter if children only watch short videos.",
+      "qCn": "如果孩子只看短影片，注意力可能會變短。",
+      "opts": [
+        "A. may become",
+        "B. may becomes",
+        "C. may to become",
+        "D. may became"
+      ],
+      "ans": 0,
+      "expl": "may 是情態動詞，後面一定接原形 become。B 多加了 s；C 多了 to；D 用了過去式。may 本身已經把「不確定」講完了，動詞不用再變。"
+    },
+    {
+      "q": "Which sentence is in the passive voice?",
+      "qCn": "哪一句是被動語態？",
+      "opts": [
+        "A. Experts at the event warned parents",
+        "B. Parents were invited to join the morning sessions",
+        "C. He suggested fifteen minutes a day",
+        "D. Families visit libraries together"
+      ],
+      "optsCn": [
+        "A. 活動上的專家警告家長",
+        "B. 家長被邀請加入晨讀",
+        "C. 他建議一天十五分鐘",
+        "D. 全家一起上圖書館"
+      ],
+      "ans": 1,
+      "expl": "were invited 是 be 動詞加過去分詞，主詞 parents 是「被邀請」的那一方，所以是被動。A、C、D 的主詞都是自己在做事，是主動語態。"
+    }
+  ],
+  "upgrade": [
+    {
+      "b1": "Maybe their attention gets shorter.",
+      "b2": "Their attention may become shorter.",
+      "note": "maybe 是副詞，只能掛在句子外面；may 是情態動詞，直接長在動詞上，整句看起來緊很多，也是新聞的標準寫法。"
+    },
+    {
+      "b1": "The university held a reading event on Monday.",
+      "b2": "A reading event was held at the university on Monday.",
+      "note": "被動語態把「閱讀活動」推到句首，重點就從辦活動的人變成活動本身——讀者先看到的是事情，不是單位。"
+    }
+  ]
+},
+{
+  "id": "d20261216b2",
+  "date": "2026-12-16",
+  "level": "B2",
+  "topic": "新聞·學習與心理",
+  "words": 278,
+  "kind": "news",
+  "source": "改寫自 Focus Taiwan／中央社報導（2026/12/14）— 事實取自原文，英文由本站重寫",
+  "sourceUrl": "https://focustaiwan.tw/sci-tech/202612140022",
+  "focus": "may 和 might 在正式書寫裡的分寸：用來留餘地、不把話說死，以及 may well 這種加強語氣的寫法",
+  "intro": "同一則新聞的深度版。這一篇請專心看 may／might 出現的位置：它們幾乎都落在「研究顯示」「專家認為」這種句子裡，作用是替作者留餘地——事情有可能這樣，但還沒有被證實。另外注意 may well 不是「也許很好」，而是「很有可能」，語氣比單用 may 強。",
+  "spoken": [
+    {
+      "en": "Concentration may weaken and grades may slide.",
+      "cn": "專注力可能變弱，成績可能下滑。"
+    },
+    {
+      "en": "Parents may well want to start with fifteen minutes.",
+      "cn": "家長很有可能會想從十五分鐘開始。"
+    },
+    {
+      "en": "A rule that the adult breaks may be worth very little.",
+      "cn": "一條大人自己都在破的規定，可能沒什麼價值。"
+    },
+    {
+      "en": "Younger students may need to build judgement first.",
+      "cn": "年紀小的學生可能需要先建立判斷力。"
+    }
+  ],
+  "paras": [
+    {
+      "en": "On Monday, National Central University opened this year's Morning Reading Movement with an event it calls Tomorrow Reading Day. The campaign itself is not new. Reading promotion of this kind now runs in more than 2,400 schools around Taiwan, and the target has stayed modest and specific: thirty minutes of reading at school, and thirty minutes at home. What has changed is who the organisers are talking to.",
+      "cn": "星期一，中央大學以一場他們稱為「明日閱讀日」的活動，揭開今年晨讀運動的序幕。這個計畫本身並不新。類似的閱讀推廣目前在全台兩千四百多所學校進行，目標一直都很節制也很具體：在學校讀三十分鐘，在家裡讀三十分鐘。改變的是主辦單位這次在對誰說話。"
+    },
+    {
+      "en": "The reason given was blunt. Chang Li-chieh, dean of the College of Liberal Arts, said that long hours of fragmented short video may cost a child more than one wasted evening. Concentration may weaken and grades may slide. The social skills that only come from reading a face across a table may never develop at all. Sleep quality may drop, and the risk of screen addiction may rise with it.",
+      "cn": "理由說得很直白。文學院院長張立杰說，長時間看破碎的短影片，孩子付出的代價可能不只是浪費掉一個晚上。專注力可能變弱，成績可能下滑。那種只能從面對面看懂一張臉學到的社交能力，可能根本發展不出來。睡眠品質可能下降，螢幕成癮的風險也可能跟著上升。"
+    },
+    {
+      "en": "His advice, by contrast, was small. Parents may well want to start with fifteen minutes a day rather than a full hour, and to cut their own phone and television time while they are at it. Children copy what adults actually do, he said, and a rule that the adult breaks every night may be worth very little.",
+      "cn": "相對地，他的建議很小。家長很有可能會想從一天十五分鐘開始，而不是整整一小時，並且順手減少自己滑手機和看電視的時間。他說，孩子複製的是大人真正做的事；一條大人每天晚上自己都在破的規定，可能沒什麼價值。"
+    },
+    {
+      "en": "The university's president, Shiau Shu-san, framed the argument around AI. Research suggests that leaning on phones and AI tools too early may weaken creativity and comprehension, so younger students may need to build judgement through reading before such tools can help them. Chan Tak-wai, a chair professor at the university, described deep reading as a way of filling a database in the brain. Talking about books, he argued, may be what teaches a child to question an answer instead of accepting it.",
+      "cn": "校長蕭述三則把這個論點放到AI上談。研究顯示，太早依賴手機和AI工具，可能會削弱創造力與理解力，所以年紀小的學生可能需要先透過閱讀建立判斷力，那些工具才幫得上忙。該校講座教授陳德懷把深度閱讀形容成在腦中填進一個資料庫。他認為，討論書本可能才是讓孩子學會質疑答案、而不是照單全收的關鍵。"
+    }
+  ],
+  "target": [
+    {
+      "w": "fragmented",
+      "ipa": "/ˈfræɡ.men.t̬ɪd/",
+      "pos": "adj.",
+      "cn": "破碎的、零碎的",
+      "def": "Broken into small pieces that do not join up.",
+      "ex": "His notes were so fragmented that nobody could follow them.",
+      "exCn": "他的筆記零碎到沒有人看得懂。"
+    },
+    {
+      "w": "concentration",
+      "ipa": "/ˌkɑːn.sənˈtreɪ.ʃən/",
+      "pos": "n.",
+      "cn": "專注力",
+      "def": "The ability to keep thinking about one thing.",
+      "ex": "Night shifts slowly wore down her concentration.",
+      "exCn": "夜班慢慢磨掉了她的專注力。"
+    },
+    {
+      "w": "comprehension",
+      "ipa": "/ˌkɑːm.prəˈhen.ʃən/",
+      "pos": "n.",
+      "cn": "理解力",
+      "def": "The ability to understand what something means.",
+      "ex": "The test measures listening comprehension, not speed.",
+      "exCn": "這個測驗量的是聽力理解，不是速度。"
+    },
+    {
+      "w": "creativity",
+      "ipa": "/ˌkriː.eɪˈtɪv.ə.t̬i/",
+      "pos": "n.",
+      "cn": "創造力",
+      "def": "The ability to think of new ideas.",
+      "ex": "Tight rules can squeeze the creativity out of a team.",
+      "exCn": "太緊的規定會把一個團隊的創造力擠掉。"
+    },
+    {
+      "w": "addiction",
+      "ipa": "/əˈdɪk.ʃən/",
+      "pos": "n.",
+      "cn": "成癮",
+      "def": "A strong need to keep doing something you cannot stop.",
+      "ex": "The clinic treats gambling addiction as a medical problem.",
+      "exCn": "那家診所把賭博成癮當成醫療問題來處理。"
+    },
+    {
+      "w": "modest",
+      "ipa": "/ˈmɑːdɪst/",
+      "pos": "adj.",
+      "cn": "不誇大的、適度的",
+      "def": "Not large, and not claiming too much.",
+      "ex": "They set a modest goal and met it in six weeks.",
+      "exCn": "他們訂了一個不誇大的目標，六週就達成了。"
+    },
+    {
+      "w": "blunt",
+      "ipa": "/blʌnt/",
+      "pos": "adj.",
+      "cn": "直白的",
+      "def": "Saying the truth plainly, without softening it.",
+      "ex": "Her feedback was blunt, but the team trusted it.",
+      "exCn": "她的意見很直白，但團隊很信任那些話。"
+    },
+    {
+      "w": "quality",
+      "ipa": "/ˈkwɑːləti/",
+      "pos": "n.",
+      "cn": "品質",
+      "def": "How good or bad something is.",
+      "ex": "Air quality in the valley improves after a long rain.",
+      "exCn": "下過一場長雨之後，那個山谷的空氣品質會變好。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "What is new about this year's campaign?",
+      "qCn": "今年的推廣計畫有什麼新的地方？",
+      "opts": [
+        "A. The reading target was raised to one hour",
+        "B. Who the organisers are addressing",
+        "C. The number of schools taking part",
+        "D. The university running the event"
+      ],
+      "optsCn": [
+        "A. 閱讀目標提高到一小時",
+        "B. 主辦單位這次對誰說話",
+        "C. 參加的學校數量",
+        "D. 辦活動的大學"
+      ],
+      "ans": 1,
+      "expl": "What has changed is who the organisers are talking to.——第一段最後一句。同一段還說 The campaign itself is not new，目標也 has stayed modest and specific，所以 A、C 都被原文否定了。"
+    },
+    {
+      "q": "Why does the dean think a household rule can fail?",
+      "qCn": "院長為什麼認為家裡的規定可能會失效？",
+      "opts": [
+        "A. Children forget rules quickly",
+        "B. Fifteen minutes is too short to matter",
+        "C. Adults break the rule themselves",
+        "D. Schools do not support parents"
+      ],
+      "optsCn": [
+        "A. 孩子很快就忘記規定",
+        "B. 十五分鐘太短沒有用",
+        "C. 大人自己在破壞規定",
+        "D. 學校不支持家長"
+      ],
+      "ans": 2,
+      "expl": "a rule that the adult breaks every night may be worth very little.——第三段。前一句 Children copy what adults actually do 就是理由：孩子看的是行為，不是規定。"
+    },
+    {
+      "q": "According to the president, what should younger students do before they use AI tools?",
+      "qCn": "校長認為年紀小的學生在使用AI工具之前應該先做什麼？",
+      "opts": [
+        "A. Learn to type and search",
+        "B. Build judgement through reading",
+        "C. Take a course on AI safety",
+        "D. Finish thirty minutes of homework"
+      ],
+      "optsCn": [
+        "A. 學會打字和搜尋",
+        "B. 透過閱讀建立判斷力",
+        "C. 上一堂AI安全課",
+        "D. 先寫完三十分鐘的作業"
+      ],
+      "ans": 1,
+      "expl": "younger students may need to build judgement through reading before such tools can help them.——第四段。原文沒有提到打字、課程或作業。"
+    },
+    {
+      "q": "Parents ___ want to start with fifteen minutes rather than a full hour.",
+      "qCn": "家長很有可能會想從十五分鐘、而不是整整一小時開始。",
+      "opts": [
+        "A. may well",
+        "B. well may",
+        "C. may to well",
+        "D. must well"
+      ],
+      "ans": 0,
+      "expl": "may well 是固定順序，意思是「很有可能」，語氣比單用 may 強一階。B 把兩個字顛倒了；C 多了 to；must well 不是英文的說法。"
+    }
+  ],
+  "upgrade": [
+    {
+      "b1": "Short videos make children lose concentration.",
+      "b2": "Long hours of fragmented short video may cost a child more than one wasted evening.",
+      "note": "把斷定句改成 may，作者就不必為一個還沒證實的因果負全責；再把 make lose 換成 cost，說出的是代價而不只是結果。"
+    },
+    {
+      "b1": "Reading teaches a child to question an answer.",
+      "b2": "Talking about books may be what teaches a child to question an answer.",
+      "note": "may be what… 這個結構一邊留餘地，一邊把焦點鎖在「討論」這個動作上，是學術與評論文章常用的強調句。"
+    }
+  ]
+},
 /* ---------- 2026-12-09 每日文章（食物與生活：吃飯這件事變貴了） ---------- */
 {
   "id": "d20261209a2",
@@ -18604,6 +19347,875 @@ articles:[
 ],
 
 grammar:[
+/* ---------- 2026-12-16 每日文法（must／can not 推測 ＋ may／might 可能性） ---------- */
+{
+  "id": "dg20261216a2",
+  "date": "2026-12-16",
+  "unitNo": 28,
+  "level": "A2",
+  "title": "must be and can't be",
+  "titleCn": "must be 和 can't be：一定是、不可能是",
+  "srcDays": [],
+  "summary": "看到證據、自己推理出一個答案的時候，英文用 must be 說「一定是」，用 can't be 說「不可能是」。兩個都是在猜，不是在講規定，後面那個字永遠是原形的 be。",
+  "sections": [
+    {
+      "h": "must be ＝ 我很確定，但我沒看到",
+      "body": "中文說「他一定在家」，英文是 He must be at home。重點是：說話的人沒有親眼看到，他是從證據推出來的——燈亮著、鞋子在門口。所以 must 在這裡跟「必須」沒有關係。中文母語者最常把它翻成「必須」，於是 He must be tired 就變成了「他必須累」，整句意思全歪。記住一句話：must 後面接 be，通常就是在猜。",
+      "table": {
+        "head": [
+          "你看到的證據",
+          "你推出來的話",
+          "英文"
+        ],
+        "rows": [
+          [
+            "燈亮著",
+            "他一定在家",
+            "He must be at home."
+          ],
+          [
+            "她打了三個呵欠",
+            "她一定很累",
+            "She must be tired."
+          ],
+          [
+            "桌上有兩個空碗",
+            "他們一定吃過了",
+            "They must be full."
+          ],
+          [
+            "門口有雨傘在滴水",
+            "外面一定在下雨",
+            "It must be raining."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The lights are on, so someone must be inside.",
+          "cn": "燈亮著，所以裡面一定有人。",
+          "note": "先給證據，再給推測"
+        },
+        {
+          "en": "Your bag is heavy. The books must be in it.",
+          "cn": "你的包包很重。書一定在裡面。",
+          "note": "must 後面接原形 be"
+        },
+        {
+          "en": "He runs every day, so he must be strong.",
+          "cn": "他每天跑步，所以他一定很壯。",
+          "note": "主詞是 he，must 也不加 s"
+        }
+      ]
+    },
+    {
+      "h": "can't be ＝ 我很確定不是",
+      "body": "推測的反面不是 mustn't，是 can't。這是這一課最重要的一句話。mustn't 的意思是「不准」，是規定；can't be 才是「不可能是」。所以「他不可能在睡覺」要說 He can't be sleeping，不能說 He mustn't be sleeping——後面那句聽起來像是「不准他睡」。英文把「確定是」和「確定不是」分給了兩個不同的字，這一點跟中文很不一樣，要特別記。",
+      "bullets": [
+        "確定是 → must be；確定不是 → can't be",
+        "mustn't 是「不准」，不能拿來猜事情",
+        "can't 後面接原形 be，不是 is、不是 to be",
+        "兩個都可以加形容詞、地點或 V-ing"
+      ],
+      "examples": [
+        {
+          "en": "She just ate lunch. She can't be hungry.",
+          "cn": "她剛吃完午餐。她不可能餓。",
+          "note": "有證據才敢這樣說"
+        },
+        {
+          "en": "That can't be my bus. Mine is number nine.",
+          "cn": "那不可能是我的公車。我的是九號。",
+          "note": "用數字當證據"
+        },
+        {
+          "en": "The shop can't be open at six in the morning.",
+          "cn": "那家店早上六點不可能開門。",
+          "note": "後面接形容詞 open"
+        }
+      ]
+    },
+    {
+      "h": "兩個一起用：先刪掉一個，再留下一個",
+      "body": "真正的對話裡，這兩個常常接在一起出現：先用 can't be 把不對的原因刪掉，再用 must be 指出剩下的那個。這是英文很常見的推理節奏，也是這一課最好用的地方。你不需要很多字，只要兩句話就能把一個判斷講清楚。寫的時候可以用 so 或 then 把兩句接起來，聽起來就很自然。",
+      "table": {
+        "head": [
+          "步驟",
+          "說法",
+          "例句"
+        ],
+        "rows": [
+          [
+            "刪掉不對的",
+            "can't be ＋ 原因",
+            "It can't be the weather."
+          ],
+          [
+            "留下剩下的",
+            "must be ＋ 原因",
+            "Then it must be the road."
+          ],
+          [
+            "反問對方",
+            "Can it be…?",
+            "Can that be her brother?"
+          ],
+          [
+            "短答案",
+            "It must be. / It can't be.",
+            "\"Is that Tom?\" \"It must be.\""
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "It can't be the weather. It must be the road.",
+          "cn": "不可能是天氣。一定是路的問題。",
+          "note": "一刪一留，兩句接起來"
+        },
+        {
+          "en": "The door is locked, so they can't be here yet.",
+          "cn": "門鎖著，所以他們一定還沒到。",
+          "note": "鎖著的門就是證據"
+        },
+        {
+          "en": "\"Is that your brother?\" \"It must be.\"",
+          "cn": "「那是你哥哥嗎？」「一定是。」",
+          "note": "短答案不用再接 be 後面的字"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "bad": "He must be tired, so he must rest.",
+      "good": "He must be tired, so he should rest.",
+      "why": "同一個 must 在這句裡被用了兩個意思，讀的人會打結。前面那個 must be 是推測（我猜他累了），後面那個 must 是規定（他必須休息）。兩個混在一起，對方會不確定你到底是在關心他還是在命令他。建議別人休息用 should 就好，語氣也剛好。"
+    },
+    {
+      "bad": "She mustn't be hungry. She just ate.",
+      "good": "She can't be hungry. She just ate.",
+      "why": "mustn't 是「不准」，mustn't be hungry 字面上變成「不准她餓」，母語者聽了會覺得很奇怪。推測的否定一律用 can't be。這是整課最容易錯的一點，因為中文的「不可能」和「不可以」長得很像，英文卻分得很清楚。"
+    },
+    {
+      "bad": "It must is very cold outside.",
+      "good": "It must be very cold outside.",
+      "why": "must 是助動詞，後面接的是原形動詞，be 的原形就是 be。寫成 must is，等於把兩個動詞疊在一起。主詞是 it、he、she 也一樣，be 不會變成 is——該加變化的位置已經被 must 佔走了。"
+    },
+    {
+      "bad": "Your phone must to be in the kitchen.",
+      "good": "Your phone must be in the kitchen.",
+      "why": "must 後面不加 to。會多寫一個 to，通常是把 must 跟 have to 記混了——have to 才需要 to，因為它本來就是 have 加 to 的組合。記法很簡單：must 後面乾乾淨淨，一個字都不加。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "The lights are on. Someone ___ at home.",
+      "qCn": "燈亮著。一定有人在家。",
+      "opts": [
+        "A. must be",
+        "B. must is",
+        "C. must to be",
+        "D. mustn't be"
+      ],
+      "ans": 0,
+      "expl": "燈亮著是證據，說話的人在猜，用 must be「一定是」。B 把 is 疊在 must 後面；C 多了 to；D 的 mustn't 是「不准」，不能用來猜。"
+    },
+    {
+      "q": "She finished a big bowl of noodles. She ___ hungry.",
+      "qCn": "她吃完了一大碗麵。她不可能餓。",
+      "opts": [
+        "A. can't be",
+        "B. mustn't be",
+        "C. must be",
+        "D. can't is"
+      ],
+      "ans": 0,
+      "expl": "推測的否定用 can't be「不可能是」。B 的 mustn't 是規定；C 意思剛好相反；D 的 can't 後面要接原形 be。"
+    },
+    {
+      "q": "\"Is that Tom at the door?\" \"It ___ . He said he would come at six.\"",
+      "qCn": "「門口那個是Tom嗎？」「一定是。他說他六點會來。」",
+      "opts": [
+        "A. must be",
+        "B. must",
+        "C. can't be",
+        "D. must been"
+      ],
+      "ans": 0,
+      "expl": "短答案要留住 must be 兩個字，不能只留 must。C 的意思相反；D 的 been 要配 have 才成立。"
+    },
+    {
+      "q": "Which sentence is a guess, not a rule?",
+      "qCn": "哪一句是在猜，不是在講規定？",
+      "opts": [
+        "A. You must wear a helmet here.",
+        "B. The box must be heavy.",
+        "C. We must leave at eight.",
+        "D. Students must bring a pen."
+      ],
+      "optsCn": [
+        "A. 在這裡你必須戴安全帽。",
+        "B. 那個箱子一定很重。",
+        "C. 我們必須八點出發。",
+        "D. 學生必須帶一支筆。"
+      ],
+      "ans": 1,
+      "expl": "B 的 must 後面接 be，而且說話的人沒有搬過那個箱子，是從外觀在猜，所以是推測。A、C、D 後面接的都是一般動詞（wear、leave、bring），講的是規定或安排。"
+    }
+  ]
+},
+{
+  "id": "dg20261216b1",
+  "date": "2026-12-16",
+  "unitNo": 28,
+  "level": "B1",
+  "title": "must be doing and the other must",
+  "titleCn": "must be doing：一定正在…；順便分清楚兩個 must",
+  "srcDays": [],
+  "summary": "must 有兩份完全不同的工作：接 be 的時候多半是推測（一定是、一定正在），接一般動詞的時候多半是規定（必須）。要猜「現在正在發生」的事，用 must be ＋ V-ing；要猜「不可能」，記得換成 can't。",
+  "sections": [
+    {
+      "h": "must be ＋ V-ing：猜現在正在發生的事",
+      "body": "推測不只能猜狀態，也能猜動作。把 must be 後面換成 V-ing，就變成「一定正在…」。這個結構在辦公室特別常用，因為你常常要隔著一道門判斷裡面在幹嘛：The light is on, so she must be working late。要注意的是 be 不能省略——must working 不是英文。另外，這個結構講的一定是說話的當下，不是昨天也不是明天；要猜過去的事，形狀要改成 must have been，那是更後面的單元。",
+      "table": {
+        "head": [
+          "你猜的是什麼",
+          "形狀",
+          "例句"
+        ],
+        "rows": [
+          [
+            "現在的狀態",
+            "must be ＋ 形容詞／名詞",
+            "He must be the new auditor."
+          ],
+          [
+            "現在正在做的事",
+            "must be ＋ V-ing",
+            "They must be waiting outside."
+          ],
+          [
+            "現在不可能的狀態",
+            "can't be ＋ 形容詞／名詞",
+            "She can't be the manager."
+          ],
+          [
+            "現在不可能在做的事",
+            "can't be ＋ V-ing",
+            "He can't be sleeping at noon."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Her bag is still here, so she must be waiting for someone.",
+          "cn": "她的包包還在，所以她一定在等人。",
+          "note": "包包是證據"
+        },
+        {
+          "en": "Nobody answers the line. They must be having a meeting.",
+          "cn": "沒有人接電話。他們一定在開會。",
+          "note": "be 不能省略"
+        },
+        {
+          "en": "The machine is quiet, so they can't be running the test.",
+          "cn": "機器是安靜的，所以他們不可能在跑測試。",
+          "note": "否定換成 can't"
+        }
+      ]
+    },
+    {
+      "h": "兩個 must 怎麼分？看後面接什麼字",
+      "body": "同一個 must，一個是推測，一個是規定，判斷方法其實很機械：後面接 be 就先往推測想，後面接一般動詞就先往規定想。再補一個檢查——問自己「說話的人有證據嗎」。有證據、在推理，就是推測；在講公司或法律要求的事，就是規定。這一步很重要，因為兩個意思的否定完全不同：推測的否定是 can't，規定的否定是 mustn't（不准）或 don't have to（不必）。寫錯會變成完全另一件事。",
+      "bullets": [
+        "must ＋ be → 多半在推測：He must be new here.",
+        "must ＋ 一般動詞 → 多半是規定：Visitors must sign in.",
+        "推測的否定：can't（不可能）",
+        "規定的否定：mustn't（不准）或 don't have to（不必）"
+      ],
+      "examples": [
+        {
+          "en": "You must be joking. That price is too low.",
+          "cn": "你一定在開玩笑。那個價錢太低了。",
+          "note": "推測，證據是價錢"
+        },
+        {
+          "en": "All drivers must stop at the gate.",
+          "cn": "所有司機都必須在大門口停下來。",
+          "note": "規定，後面接一般動詞"
+        },
+        {
+          "en": "You don't have to come in on Saturday.",
+          "cn": "你星期六不必進公司。",
+          "note": "不必，不是不准"
+        }
+      ]
+    },
+    {
+      "h": "推測有輕重：must、can't 是最有把握的那一端",
+      "body": "英文的推測是一條線，從「完全不可能」到「幾乎確定」。must 和 can't 站在兩個最極端的位置，中間還有 may、might、could 這些比較客氣的字。這一點在工作上很實用：你對同事說 It must be the power supply，等於你已經下了結論，別人要反駁就得拿出證據；你說 It may be the power supply，就留了空間給對方。講話的分寸常常不是看你多禮貌，而是看你挑了哪一個情態動詞。",
+      "table": {
+        "head": [
+          "把握程度",
+          "用字",
+          "例句"
+        ],
+        "rows": [
+          [
+            "幾乎確定是",
+            "must be",
+            "It must be the power supply."
+          ],
+          [
+            "也許是",
+            "may be / might be",
+            "It may be the power supply."
+          ],
+          [
+            "幾乎確定不是",
+            "can't be",
+            "It can't be the power supply."
+          ],
+          [
+            "問對方的看法",
+            "Could it be…?",
+            "Could it be the cable?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The fan stopped first, so it must be the motor.",
+          "cn": "風扇先停的，所以一定是馬達。",
+          "note": "有順序當證據，敢用 must"
+        },
+        {
+          "en": "We changed that part last week, so it can't be the motor.",
+          "cn": "那個零件上星期才換過，所以不可能是馬達。",
+          "note": "也是靠證據"
+        },
+        {
+          "en": "Could it be the cable instead?",
+          "cn": "會不會其實是線的問題？",
+          "note": "把判斷權交回給對方"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "bad": "She must working late tonight.",
+      "good": "She must be working late tonight.",
+      "why": "少了 be。must 後面接的是原形動詞，而「正在做」這件事的原形是 be doing，所以 be 一定要留著。中文的「一定在加班」只有一個動詞，英文卻需要 be 加 V-ing 兩塊，這是漏字最常發生的地方。寫完檢查一下：must 後面第一個字是不是 be。"
+    },
+    {
+      "bad": "He mustn't be at his desk. His coat is gone.",
+      "good": "He can't be at his desk. His coat is gone.",
+      "why": "外套不見了是證據，說話的人在推理，所以否定要用 can't be。mustn't be 的意思是「不准他在位子上」，變成了一條規定，跟前後文完全接不起來。推測的否定永遠不是 mustn't，這一點值得單獨記起來。"
+    },
+    {
+      "bad": "You mustn't come to the meeting if you are busy.",
+      "good": "You don't have to come to the meeting if you are busy.",
+      "why": "這一句想講的是「不必」，但 mustn't 的意思是「不准」。把兩個混在一起，對方可能以為自己被排除在會議之外。英文把「沒有義務」和「禁止」分給了兩個不同的說法：don't have to 是不必，mustn't 是不准，中間沒有模糊地帶。"
+    },
+    {
+      "bad": "It must be rain outside. I can hear it.",
+      "good": "It must be raining outside. I can hear it.",
+      "why": "聽得到聲音，表示這件事「正在發生」，所以要用 V-ing 的 raining。must be rain 把 rain 當成名詞，整句變成「外面一定是雨」，文法上勉強說得通，但聽起來不像在描述當下。要猜正在進行的動作，形狀就一定是 must be ＋ V-ing。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Nobody picks up the phone. They ___ a meeting.",
+      "qCn": "沒有人接電話。他們一定在開會。",
+      "opts": [
+        "A. must be having",
+        "B. must having",
+        "C. must be have",
+        "D. mustn't be having"
+      ],
+      "ans": 0,
+      "expl": "沒人接電話是證據，而且猜的是「正在發生」，所以用 must be ＋ V-ing。B 漏了 be；C 把原形動詞接在 be 後面；D 的 mustn't 是「不准」，不能用來猜。"
+    },
+    {
+      "q": "His coat is gone, so he ___ at his desk.",
+      "qCn": "他的外套不見了，所以他不可能在位子上。",
+      "opts": [
+        "A. can't be",
+        "B. mustn't be",
+        "C. must be",
+        "D. doesn't have to be"
+      ],
+      "ans": 0,
+      "expl": "推測的否定用 can't be。B 是「不准」；C 意思相反；D 是「不必」，講的是義務不是可能性。"
+    },
+    {
+      "q": "Which sentence is a rule, not a guess?",
+      "qCn": "哪一句講的是規定，不是推測？",
+      "opts": [
+        "A. You must be very proud of her.",
+        "B. That must be the new supplier.",
+        "C. All visitors must sign in at the gate.",
+        "D. He must be working from home today."
+      ],
+      "optsCn": [
+        "A. 你一定很以她為榮。",
+        "B. 那一定是新的供應商。",
+        "C. 所有訪客都必須在大門口登記。",
+        "D. 他今天一定是在家工作。"
+      ],
+      "ans": 2,
+      "expl": "C 的 must 後面接一般動詞 sign，講的是公司的要求。A、B、D 的 must 後面都接 be，而且說話的人都是從外部線索在推理。"
+    },
+    {
+      "q": "\"You ___ come in on Saturday.\" \"Good, I will stay home then.\"",
+      "qCn": "「你星期六不必進公司。」「太好了，那我待在家裡。」",
+      "opts": [
+        "A. don't have to",
+        "B. mustn't",
+        "C. can't be",
+        "D. must not be"
+      ],
+      "ans": 0,
+      "expl": "對方回答 Good，表示聽到的是「不必」這種好消息，用 don't have to。mustn't 是「不准」，語氣是禁止，接不上 Good；C 和 D 是推測或禁止的形狀，都不合。"
+    }
+  ]
+},
+{
+  "id": "dg20261216b1p",
+  "date": "2026-12-16",
+  "unitNo": 29,
+  "level": "B1+",
+  "title": "may and might",
+  "titleCn": "may 和 might：也許是、也許會",
+  "srcDays": [],
+  "summary": "may 和 might 都是「也許」，把一件事說成有可能、但沒把握。形狀跟 must 一樣後面接原形動詞；否定直接加 not，不要借 don't；而且這個 might 跟過去式沒有關係。",
+  "sections": [
+    {
+      "h": "一半一半的把握：may / might ＋ 原形動詞",
+      "body": "must 是「一定」，can't 是「不可能」，兩個都把話說死了。真實世界裡大部分的判斷都在中間，這時候就用 may 或 might：事情有可能這樣，也有可能不是。兩個字在現代英文裡幾乎可以互換，硬要分的話，might 聽起來比 may 再不確定一點點，而 may 在正式文件裡比較常見。形狀很單純，後面一律接原形動詞，主詞是誰都不變。",
+      "table": {
+        "head": [
+          "把握",
+          "用字",
+          "例句"
+        ],
+        "rows": [
+          [
+            "幾乎確定是",
+            "must",
+            "The line must be down."
+          ],
+          [
+            "也許是（五五波）",
+            "may / might",
+            "The line may be down."
+          ],
+          [
+            "也許不是",
+            "may not / might not",
+            "The line might not be down."
+          ],
+          [
+            "幾乎確定不是",
+            "can't",
+            "The line can't be down."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The supplier may send the samples this week.",
+          "cn": "供應商也許這個星期會寄樣品來。",
+          "note": "後面是原形 send"
+        },
+        {
+          "en": "She might know the password for that folder.",
+          "cn": "那個資料夾的密碼她也許知道。",
+          "note": "主詞是 she，might 不加 s"
+        },
+        {
+          "en": "Prices may rise again before the new year.",
+          "cn": "過年前價格也許會再漲一次。",
+          "note": "may 也能講未來"
+        }
+      ]
+    },
+    {
+      "h": "否定：加 not 就好，不要借 don't",
+      "body": "情態動詞自己就能變否定，所以 may not、might not 直接寫，不需要 doesn't 或 don't。這裡有一個中文母語者常跌倒的地方：may not 的意思是「也許不會」，不是「不可以」。雖然 You may not park here 這種告示確實存在，但那是正式告示的用法，日常對話裡的 may not 幾乎都是在講可能性。要表達「不可以」，用 can't 或 are not allowed to 會清楚得多。另外 might not 可以縮寫成 mightn't，但在美式英文裡很少見，寫出來反而不自然。",
+      "bullets": [
+        "may not / might not ＝ 也許不會（不是「不可以」）",
+        "不要寫 don't may、doesn't might",
+        "問可能性不用 May…?，改用 Do you think… 或 Could…?",
+        "mightn't 在美式英文裡很少用，直接寫 might not"
+      ],
+      "examples": [
+        {
+          "en": "The parts may not arrive before Friday.",
+          "cn": "零件也許星期五之前到不了。",
+          "note": "也許不會，不是不准"
+        },
+        {
+          "en": "He might not remember the exact figure.",
+          "cn": "確切的數字他也許記不得了。",
+          "note": "直接加 not"
+        },
+        {
+          "en": "Do you think the test could fail again?",
+          "cn": "你覺得測試有可能又失敗嗎？",
+          "note": "問可能性不用 May"
+        }
+      ]
+    },
+    {
+      "h": "may be ＋ V-ing：也許正在，也許到時候正在",
+      "body": "跟 must 一樣，may 和 might 後面也能接 be ＋ V-ing，用來猜「此刻正在發生」或「某個時間點會正在發生」。這在跨時區工作的時候很好用：Mai may be sleeping now 是在猜現在；When you land, they might still be testing 是在猜你落地那一刻的狀態。另外要分清楚兩個長得很像的東西：maybe 是一個副詞，掛在句首；may be 是兩個字，情態動詞加原形 be。寫成一個字還是兩個字，意思完全不同。",
+      "table": {
+        "head": [
+          "你要猜什麼",
+          "形狀",
+          "例句"
+        ],
+        "rows": [
+          [
+            "現在正在發生",
+            "may / might be ＋ V-ing",
+            "Mai may be sleeping now."
+          ],
+          [
+            "未來某刻正在發生",
+            "might still be ＋ V-ing",
+            "They might still be testing."
+          ],
+          [
+            "也許是某個狀態",
+            "may be ＋ 形容詞",
+            "The file may be corrupt."
+          ],
+          [
+            "句首的「也許」",
+            "Maybe ＋ 完整句子",
+            "Maybe the file is corrupt."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Mai may be sleeping now. It is almost midnight there.",
+          "cn": "Mai現在也許在睡覺。那邊快半夜了。",
+          "note": "猜當下"
+        },
+        {
+          "en": "When you land, they might still be testing the line.",
+          "cn": "你落地的時候，他們也許還在測試那條線。",
+          "note": "猜未來某一刻"
+        },
+        {
+          "en": "Maybe the file is corrupt. That would explain the error.",
+          "cn": "也許檔案壞了。那就能解釋這個錯誤。",
+          "note": "Maybe 一個字，放句首"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "bad": "The parts may not to arrive before Friday.",
+      "good": "The parts may not arrive before Friday.",
+      "why": "may 是情態動詞，後面直接接原形動詞，中間不放 to。這個錯通常是從 be likely to、be going to 這些帶 to 的說法帶過來的。檢查方法很簡單：看 may、might、must、can 後面第一個字，如果是 to，就刪掉它。"
+    },
+    {
+      "bad": "She doesn't may know the password.",
+      "good": "She may not know the password.",
+      "why": "情態動詞不借助動詞變否定，也不借助動詞變問句。doesn't may 等於在一個句子裡放了兩個助動詞，英文不允許。記住：may、might、must、can 這一家人自己就有否定形，直接在後面加 not。"
+    },
+    {
+      "bad": "Maybe be the file is corrupt.",
+      "good": "The file may be corrupt.",
+      "why": "maybe 和 may be 長得像，用法完全不同。maybe 是一個副詞，後面要接一個完整的句子（Maybe the file is corrupt）；may be 是情態動詞加原形 be，要放在主詞後面。把兩個疊在一起，句子就沒有主要動詞了。寫完唸一次，聽得出哪裡卡住。"
+    },
+    {
+      "bad": "I might went to the Taipei office last week.",
+      "good": "I might go to the Taipei office next week.",
+      "why": "might 雖然長得像 may 的過去式，但它講的不是過去。單獨用的 might 指的是現在或未來的可能性，後面接原形動詞。要講「過去也許發生過」，形狀是 might have ＋ 過去分詞，那是另一個單元的事。看到 last week 就配 might have been，看到 next week 才配 might go。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "The samples ___ before Friday. The courier is on strike.",
+      "qCn": "樣品也許星期五之前到不了。快遞正在罷工。",
+      "opts": [
+        "A. may not arrive",
+        "B. may not to arrive",
+        "C. doesn't may arrive",
+        "D. may not arriving"
+      ],
+      "ans": 0,
+      "expl": "may 後面直接接原形 arrive，否定就在 may 後面加 not。B 多了 to；C 疊了兩個助動詞；D 把原形換成了 V-ing。"
+    },
+    {
+      "q": "It is almost midnight in Hanoi, so Mai ___ now.",
+      "qCn": "河內快半夜了，所以Mai現在也許在睡覺。",
+      "opts": [
+        "A. may be sleeping",
+        "B. may sleeping",
+        "C. maybe sleeping",
+        "D. may be sleep"
+      ],
+      "ans": 0,
+      "expl": "猜「現在正在發生」要用 may be ＋ V-ing。B 漏了 be；C 把 maybe 當成情態動詞用；D 在 be 後面接了原形動詞。"
+    },
+    {
+      "q": "Which sentence talks about a possibility, not permission?",
+      "qCn": "哪一句講的是可能性，不是許可？",
+      "opts": [
+        "A. You may not park in this lane.",
+        "B. Visitors may not use the back stairs.",
+        "C. The line may not be down after all.",
+        "D. Staff may not enter without a badge."
+      ],
+      "optsCn": [
+        "A. 這條車道不可以停車。",
+        "B. 訪客不可以走後樓梯。",
+        "C. 那條線路也許其實沒斷。",
+        "D. 沒有識別證的員工不可以進入。"
+      ],
+      "ans": 2,
+      "expl": "C 有 after all，表示說話的人在修正自己的猜測，講的是可能性。A、B、D 都是告示語氣，主詞是人，講的是不准做某件事。"
+    },
+    {
+      "q": "\"___ the file is corrupt.\" \"That would explain it.\"",
+      "qCn": "「也許檔案壞了。」「那就說得通了。」",
+      "opts": [
+        "A. Maybe",
+        "B. May be",
+        "C. May",
+        "D. Might be"
+      ],
+      "ans": 0,
+      "expl": "空格後面是一個完整的句子 the file is corrupt，前面要放副詞 Maybe。May be 是情態動詞加原形 be，要放在主詞後面；C 和 D 同樣沒辦法直接接一個完整句子。"
+    }
+  ]
+},
+{
+  "id": "dg20261216b2",
+  "date": "2026-12-16",
+  "unitNo": 29,
+  "level": "B2",
+  "title": "hedging with may and might",
+  "titleCn": "may／might 的分寸：正式書寫怎麼留餘地",
+  "srcDays": [],
+  "summary": "在報告、論文和新聞裡，may 和 might 的主要工作不是「猜」，而是替作者留餘地：事情看起來是這樣，但還沒被證實。選錯情態動詞，責任歸屬就跟著改變。另外 may well 是加強，不是削弱。",
+  "sections": [
+    {
+      "h": "為什麼正式文件裡到處都是 may",
+      "body": "讀一份研究報告或一則科學新聞，你會發現 may 的密度高得驚人。原因不是作者不確定，而是學術與新聞寫作有一條規矩：還沒被證實的因果關係，不能寫成斷定句。寫 Short videos weaken concentration，作者就要為這個因果負全責；寫 Short videos may weaken concentration，責任就縮小成「現有證據指向這個方向」。這種留餘地的寫法叫 hedging，是B2以上寫作最明顯的分水嶺——不是語氣客氣，而是把話說到剛好等於你手上的證據。",
+      "table": {
+        "head": [
+          "你手上的東西",
+          "該怎麼寫",
+          "讀者會怎麼讀"
+        ],
+        "rows": [
+          [
+            "完整的實驗證據",
+            "Screen time reduces sleep.",
+            "作者為這個因果負責"
+          ],
+          [
+            "幾份研究指向同一方向",
+            "Screen time may reduce sleep.",
+            "證據支持，但尚未定論"
+          ],
+          [
+            "一份小規模研究",
+            "Screen time might reduce sleep.",
+            "初步跡象，不宜推論太遠"
+          ],
+          [
+            "推論加上判斷",
+            "Screen time is likely to reduce sleep.",
+            "作者願意下一個偏向性的判斷"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Early exposure to such tools may weaken independent judgement.",
+          "cn": "太早接觸這類工具，可能會削弱獨立判斷力。",
+          "note": "典型的研究句"
+        },
+        {
+          "en": "The effect might be smaller in older students.",
+          "cn": "這個效果在年紀較大的學生身上也許比較小。",
+          "note": "might 把範圍縮得更小"
+        },
+        {
+          "en": "These findings may not apply outside urban schools.",
+          "cn": "這些發現也許不適用於都會以外的學校。",
+          "note": "先替自己標出限制"
+        }
+      ]
+    },
+    {
+      "h": "may well、may or may not、it may be that：三個好用的句型",
+      "body": "may 不是只有一種用法。may well 看起來像「也許很好」，其實是加強語氣的固定搭配，意思接近「很有可能」，把把握從五成拉到七八成。may or may not 是刻意把兩邊都攤開，常用來點出資料不足。it may be that 則把整個子句往後推，讓句子不必急著指出主詞是誰——在還不確定誰該負責的時候特別好用。這三個都是書面語，口語裡用多了會顯得拘謹。",
+      "bullets": [
+        "may well ＋ 原形：很有可能（比單用 may 強）",
+        "may or may not：兩種結果都還開著，資料不足",
+        "it may be that ＋ 子句：把判斷往後擺，不急著點名",
+        "三個都偏書面，口語用 probably、perhaps 就好"
+      ],
+      "examples": [
+        {
+          "en": "Parents may well underestimate how long an evening disappears.",
+          "cn": "家長很有可能低估了一個晚上消失得多快。",
+          "note": "may well 是加強"
+        },
+        {
+          "en": "The habit may or may not survive the exam season.",
+          "cn": "這個習慣在考季之後能不能留下來還很難說。",
+          "note": "兩邊都攤開"
+        },
+        {
+          "en": "It may be that the timing, not the total, matters most.",
+          "cn": "真正重要的也許是時機，而不是總量。",
+          "note": "把判斷往後擺"
+        }
+      ]
+    },
+    {
+      "h": "寫作上的副作用：留太多餘地會變成沒有立場",
+      "body": "hedging 用得好是嚴謹，用得太多就變成空話。一段裡如果每一句都掛著 may、might、possibly、it seems，讀者會覺得作者根本沒有結論。B2的寫作目標是分層：事實用斷定句寫，推論用 may／might 寫，立場用 I would argue 或 the evidence points to 寫清楚。另外要避免疊字——may possibly、might perhaps 這種把兩個不確定的字疊在一起，語氣並不會更謹慎，只會顯得囉唆，正式審稿時常被劃掉。",
+      "table": {
+        "head": [
+          "問題",
+          "原句",
+          "改法"
+        ],
+        "rows": [
+          [
+            "疊了兩層不確定",
+            "This may possibly explain the gap.",
+            "This may explain the gap."
+          ],
+          [
+            "整段都在留餘地",
+            "每一句都是 may、seems、perhaps",
+            "事實句用斷定式，推論句才用 may"
+          ],
+          [
+            "該表態卻不表態",
+            "It might be useful to act.",
+            "The evidence points to acting now."
+          ],
+          [
+            "把限制寫成藉口",
+            "Results may not be reliable.",
+            "Results from one term may not generalise."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The evidence points to an earlier start, not a longer session.",
+          "cn": "證據指向的是提早開始，而不是拉長時間。",
+          "note": "該表態的時候就表態"
+        },
+        {
+          "en": "One term of data may not generalise to a whole cohort.",
+          "cn": "一個學期的資料也許無法推論到整個世代。",
+          "note": "限制寫得具體"
+        },
+        {
+          "en": "I would argue that the parental habit is the real variable.",
+          "cn": "我會主張真正的變項是家長的習慣。",
+          "note": "立場句不要掛 may"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "bad": "Short videos may possibly weaken concentration.",
+      "good": "Short videos may weaken concentration.",
+      "why": "may 和 possibly 做的是同一件事，疊在一起不會更謹慎，只會讓句子鬆掉。英文的 hedging 講究一句話只留一層餘地；審稿的人看到兩層，第一個動作就是刪掉其中一個。同類的組合還有 might perhaps、may potentially，都要避開。"
+    },
+    {
+      "bad": "The report may well not be accurate.",
+      "good": "The report may not be accurate.",
+      "why": "may well 是加強語氣的固定搭配，它只跟肯定句走。要否定就回到單純的 may not，否則兩個方向的語氣會打架——一邊在加強把握，一邊又在否定。想同時表達「很可能不是」，英文會寫成 is likely to be inaccurate，用另一個結構處理。"
+    },
+    {
+      "bad": "Maybe that the timing matters most.",
+      "good": "It may be that the timing matters most.",
+      "why": "maybe 後面不能接 that 子句。要用這種「把判斷往後擺」的結構，固定寫法是 it may be that ＋ 完整子句，其中 it 是形式主詞。這個句型在正式書寫裡很常見，但要留意別連續用兩次，否則整段讀起來會非常拖。"
+    },
+    {
+      "bad": "The data shows that reading might improves grades.",
+      "good": "The data suggests that reading may improve grades.",
+      "why": "這一句有兩個問題。第一，might 後面要接原形 improve，不能加 s。第二，shows 是斷定動詞，配上 might 之後語氣自相矛盾——既然要留餘地，報導動詞也要跟著降一階，改用 suggests 或 indicates。情態動詞和報導動詞要站在同一個高度，這是B2寫作常被扣分的地方。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Parents ___ underestimate how fast an evening disappears.",
+      "qCn": "家長很有可能低估了一個晚上消失得多快。",
+      "opts": [
+        "A. may well",
+        "B. well may",
+        "C. may well not",
+        "D. may possibly"
+      ],
+      "ans": 0,
+      "expl": "may well 是固定順序，意思是「很有可能」。B 顛倒了；C 把加強語氣接到否定上，方向打架；D 把兩層不確定疊在一起，正式寫作會被刪掉一個。"
+    },
+    {
+      "q": "The data ___ that reading improves comprehension.",
+      "qCn": "資料顯示閱讀能改善理解力。",
+      "opts": [
+        "A. suggests",
+        "B. may shows",
+        "C. might proves",
+        "D. shows might"
+      ],
+      "ans": 0,
+      "expl": "要留餘地就從報導動詞下手，suggests 比 shows 低一階。B 和 C 都把情態動詞接在加了 s 的動詞前面，形狀就錯了；D 的語序不成立。"
+    },
+    {
+      "q": "___ the timing, not the total amount, matters most.",
+      "qCn": "真正重要的也許是時機，而不是總量。",
+      "opts": [
+        "A. It may be that",
+        "B. Maybe that",
+        "C. May be that",
+        "D. It maybe that"
+      ],
+      "ans": 0,
+      "expl": "後面接的是完整子句，要用形式主詞的 it may be that。B 的 maybe 不能接 that 子句；C 少了主詞；D 把 maybe 誤當 may be。"
+    },
+    {
+      "q": "Which sentence states a position rather than hedging?",
+      "qCn": "哪一句是在表明立場，而不是在留餘地？",
+      "opts": [
+        "A. The effect might be smaller in older students.",
+        "B. The evidence points to an earlier start.",
+        "C. These findings may not apply everywhere.",
+        "D. It may be that the habit fades."
+      ],
+      "optsCn": [
+        "A. 這個效果在年紀較大的學生身上也許比較小。",
+        "B. 證據指向的是提早開始。",
+        "C. 這些發現也許不是到處都適用。",
+        "D. 這個習慣也許會淡掉。"
+      ],
+      "ans": 1,
+      "expl": "B 用 points to 直接下判斷，沒有掛任何情態動詞，是立場句。A、C、D 都帶著 may 或 might，作用是替作者保留空間。"
+    }
+  ]
+},
 /* ---------- 2026-12-09 每日文法（could／could have done ＋ must／can't 推測） ---------- */
 {
   "id": "dg20261209a2",

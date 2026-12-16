@@ -32,6 +32,694 @@
    ⚠ 文字欄位一律寫純文字，不要寫 HTML 標籤（渲染時會被轉義顯示出來）。
    ============================================================ */
 window.GVPLUS = {
+/* ---------- 2026-12-16 每日文法（must be and can not be／may and might） ---------- */
+"dg20261216a2": {
+  "vis": true,
+  "oneLine": "must be 是「我沒看到，但我敢說一定是」；can't be 是同一句話的反面——不是不准，是不可能。",
+  "map": {
+    "when": "你手上有線索，想把推出來的結論講給別人聽",
+    "why": "英文把「確定是」和「確定不是」交給兩個不同的字，不像中文都用一個「一定」帶過",
+    "form": "肯定 must be + 形容詞／地點　|　否定 can't be + 形容詞／地點"
+  },
+  "visual": {
+    "type": "cols",
+    "cap": "左欄是你看到的線索，中欄是「一定是」，右欄是「不可能是」。兩欄的句子形狀一模一樣，差別只在最前面那個字；中欄配 must、右欄配 can't，絕對不會配 mustn't。語法重點：must 和 can't 後面那個字永遠是原形的 be，不會變成 is。",
+    "cols": [
+      {
+        "tag": "CLUE",
+        "tagCn": "線索",
+        "tone": 1,
+        "items": [
+          {
+            "en": "Her coat is still on the chair.",
+            "cn": "她的外套還掛在椅子上。",
+            "nt": "你只看到這個"
+          },
+          {
+            "en": "The kettle is warm.",
+            "cn": "水壺是溫的。",
+            "nt": "摸得到的證據"
+          }
+        ]
+      },
+      {
+        "tag": "MUST BE",
+        "tagCn": "一定是",
+        "tone": 2,
+        "items": [
+          {
+            "en": "She must be somewhere in the building.",
+            "cn": "她一定還在這棟樓裡。",
+            "nt": "從外套推出來"
+          },
+          {
+            "en": "Someone must be here already.",
+            "cn": "一定已經有人來了。",
+            "nt": "從水壺推出來"
+          }
+        ]
+      },
+      {
+        "tag": "CAN'T BE",
+        "tagCn": "不可能是",
+        "tone": 3,
+        "items": [
+          {
+            "en": "She can't be on the train yet.",
+            "cn": "她不可能已經在火車上了。",
+            "nt": "刪掉一個可能"
+          },
+          {
+            "en": "The office can't be empty.",
+            "cn": "辦公室不可能是空的。",
+            "nt": "否定用 can't"
+          }
+        ]
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "clue",
+      "icon": "check",
+      "title": "Start from the clue",
+      "titleCn": "從線索開始",
+      "ask": "為什麼 must 在這裡不是「必須」？",
+      "en": "The rice is still hot, so he must be close by.",
+      "cn": "飯還是熱的，所以他一定就在附近。",
+      "why": "因為說話的人根本沒有看到那個人。他摸到的是熱飯，然後自己推出一個結論。must 接 be 的時候，幾乎都在做這件事——報告一個推理的結果，而不是下一道命令。把它翻成「必須」，整句就會變成「他必須在附近」，聽起來像在規定別人站哪裡。"
+    },
+    {
+      "key": "no",
+      "icon": "cross",
+      "title": "The opposite is can't",
+      "titleCn": "反面是 can't",
+      "ask": "為什麼不能用 mustn't 來猜？",
+      "en": "He left ten minutes ago. He can't be home.",
+      "cn": "他十分鐘前才走。他不可能到家了。",
+      "why": "mustn't 的意思是「不准」。如果你說 He mustn't be home，對方聽到的是「不准他在家」，那是一條規定，不是一個判斷。英文把這兩件事分得很開：要猜「確定不是」，一律用 can't be。這是這一課最常被扣分的地方，值得單獨背起來。"
+    },
+    {
+      "key": "who",
+      "icon": "person",
+      "title": "Guessing who",
+      "titleCn": "猜人是誰",
+      "ask": "猜人的時候後面要接什麼？",
+      "en": "That woman with the red bag must be his teacher.",
+      "cn": "那個拿紅包包的女生一定是他的老師。",
+      "why": "後面接名詞就好，形狀完全不用改：must be ＋ 名詞。要注意的是主詞再長也不影響 must——that woman with the red bag 整串都是主詞，must 還是 must，be 還是 be，不會因為主詞是第三人稱就變成 is。這是情態動詞最省事的地方。"
+    },
+    {
+      "key": "where",
+      "icon": "house",
+      "title": "Guessing where",
+      "titleCn": "猜在哪裡",
+      "ask": "地點要怎麼接在 be 後面？",
+      "en": "The keys can't be in my bag. I checked twice.",
+      "cn": "鑰匙不可能在我包包裡。我找過兩次了。",
+      "why": "地點用介系詞片語接在 be 後面就好，in my bag、at the gate、on the table 都一樣。這一句還示範了推測的標準節奏：先講判斷，再補上證據（I checked twice）。英文聽的人會期待你給理由，只丟一句 can't be 而不說為什麼，會顯得很武斷。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "你回到辦公室，發現同事的外套還在，但人不在位子上。"
+    },
+    {
+      "label": "先找線索",
+      "text": "問自己「我實際看到的是什麼」：外套在、包包在、電腦還開著。"
+    },
+    {
+      "label": "決定是肯定還是否定",
+      "text": "要說「一定是」就用 must be；要說「不可能是」就換成 can't be，不要用 mustn't。"
+    },
+    {
+      "label": "檢查 be 有沒有變形",
+      "text": "主詞是 she、he 也不會變成 is；must 後面永遠是原形的 be。"
+    },
+    {
+      "label": "補上理由",
+      "text": "判斷後面接一句證據：She must be in a meeting. Her laptop is open."
+    }
+  ],
+  "comparison": {
+    "title": "must be（在猜）　vs　must ＋ 一般動詞（在講規定）",
+    "left": {
+      "tag": "GUESS",
+      "tagCn": "推測",
+      "icon": "eye",
+      "head": "must be",
+      "headCn": "一定是",
+      "en": "Your bag must be very heavy.",
+      "cn": "你的包包一定很重。",
+      "pts": [
+        "後面接 be",
+        "說話的人沒親自確認",
+        "否定是 can't be"
+      ]
+    },
+    "right": {
+      "tag": "RULE",
+      "tagCn": "規定",
+      "icon": "flag",
+      "head": "must + 動詞",
+      "headCn": "必須",
+      "en": "You must leave the bag at the counter.",
+      "cn": "你必須把包包放在櫃台。",
+      "pts": [
+        "後面接一般動詞",
+        "講的是要求",
+        "否定是 mustn't（不准）"
+      ]
+    },
+    "note": "判斷口訣：must 後面是 be 就往「猜」想，是一般動詞就往「規定」想。"
+  },
+  "quizMore": [
+    {
+      "q": "The kettle is still warm. Someone ___ here already.",
+      "opts": [
+        "must be",
+        "must is",
+        "mustn't be",
+        "must to be"
+      ],
+      "ans": 0,
+      "expl": "溫熱的水壺是證據，說話的人在猜，用 must be。must is 把兩個動詞疊在一起；mustn't be 是「不准」；must to be 多了 to。"
+    },
+    {
+      "q": "He left ten minutes ago, so he ___ home yet.",
+      "opts": [
+        "can't be",
+        "mustn't be",
+        "must be",
+        "can't is"
+      ],
+      "ans": 0,
+      "expl": "十分鐘不夠走到家，所以要否定這個可能，用 can't be。mustn't be 是規定；must be 意思相反；can't 後面要接原形 be。"
+    }
+  ]
+},
+"dg20261216b1": {
+  "vis": true,
+  "oneLine": "同一個 must，後面接 be 多半在猜，接一般動詞多半在要求——而這兩種意思的否定完全不是同一個字。",
+  "map": {
+    "when": "隔著一道門判斷裡面在做什麼，或要分清楚自己講的是推測還是規定",
+    "why": "英文把「推測」和「義務」擠進同一個 must，所以要靠後面接什麼字來分辨",
+    "form": "猜正在發生 must be + V-ing　|　講規定 must + 原形動詞"
+  },
+  "visual": {
+    "type": "matrix",
+    "cap": "直欄是兩種意思：左邊在猜、右邊在要求。橫列是肯定與否定。看右下角那一格——規定的否定有兩個不同的字，mustn't 是「不准」、don't have to 是「不必」，選錯會變成完全相反的指令。語法重點：推測的否定永遠是 can't，不是 mustn't。",
+    "cols": [
+      "推測（後面接 be）",
+      "規定（後面接一般動詞）"
+    ],
+    "rows": [
+      {
+        "h": "肯定",
+        "cells": [
+          {
+            "en": "He must be checking the line.",
+            "cn": "他一定在檢查那條線。",
+            "hi": true
+          },
+          {
+            "en": "He must check the line twice.",
+            "cn": "他必須檢查那條線兩次。"
+          }
+        ]
+      },
+      {
+        "h": "否定",
+        "cells": [
+          {
+            "en": "He can't be checking the line.",
+            "cn": "他不可能在檢查那條線。",
+            "hi": true
+          },
+          {
+            "en": "He mustn't check the line alone.",
+            "cn": "他不准一個人去檢查那條線。"
+          }
+        ]
+      },
+      {
+        "h": "沒有義務",
+        "cells": [
+          {
+            "en": "（推測沒有這一格）",
+            "cn": "推測只分「是」與「不是」"
+          },
+          {
+            "en": "He doesn't have to check it today.",
+            "cn": "他今天不必檢查。",
+            "hi": true
+          }
+        ]
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "ing",
+      "icon": "clock",
+      "title": "Guessing right now",
+      "titleCn": "猜此刻正在做的事",
+      "ask": "為什麼 be 不能省略？",
+      "en": "The line is quiet, so they must be changing the mould.",
+      "cn": "線上很安靜，所以他們一定在換模具。",
+      "why": "因為「正在做」這件事在英文裡本來就是兩塊：be ＋ V-ing。must 只負責把「我在猜」這個訊息加上去，它不會取代 be。寫成 must changing，句子就少了一個動詞，母語者會聽成沒講完。檢查方法：must 後面第一個字應該是 be。"
+    },
+    {
+      "key": "rule",
+      "icon": "flag",
+      "title": "Rules take a plain verb",
+      "titleCn": "規定後面接原形動詞",
+      "ask": "怎麼一眼看出這是規定不是推測？",
+      "en": "Every operator must log the first run of the day.",
+      "cn": "每位操作員都必須登記當天的第一次試車。",
+      "why": "看兩件事：後面接的是一般動詞 log，不是 be；而且主詞是一整類人（every operator），不是某個當下的狀況。推測一定連著證據，規定則是對所有人、所有時間都成立。只要句子能加上「公司規定」四個字還說得通，那就是義務。"
+    },
+    {
+      "key": "neg",
+      "icon": "balance",
+      "title": "Two different negatives",
+      "titleCn": "兩種否定",
+      "ask": "mustn't 和 don't have to 差在哪裡？",
+      "en": "You don't have to stay, but you mustn't take the samples out.",
+      "cn": "你不必留下來，但是你不准把樣品帶出去。",
+      "why": "這一句把兩個否定擺在一起，差別就很清楚了：don't have to 是把義務拿掉，你想走就走；mustn't 是加上禁止，做了會出事。中文的「不用」和「不行」也是兩回事，只是我們講話時常常混著用，寫英文就必須挑一個。"
+    },
+    {
+      "key": "tool",
+      "icon": "tool",
+      "title": "Degrees of certainty",
+      "titleCn": "把握有輕重",
+      "ask": "為什麼挑哪個字會影響對話？",
+      "en": "It may be the sensor, but I would check the cable first.",
+      "cn": "也許是感測器，不過我會先檢查線。",
+      "why": "用 must 等於宣布結論，對方要反駁就得推翻你；用 may 等於提出一個選項，對方可以接著補充。在工作場合，這個差別常常比用字禮不禮貌更重要。手上證據不夠就先用 may 或 might，留一條路給後面的討論。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "你走到產線旁邊，機台是安靜的，但燈還亮著。"
+    },
+    {
+      "label": "確認你在做哪件事",
+      "text": "問自己：我是在猜裡面發生什麼，還是在講一條規定？"
+    },
+    {
+      "label": "選形狀",
+      "text": "猜正在發生的事用 must be ＋ V-ing；講規定用 must ＋ 原形動詞。"
+    },
+    {
+      "label": "挑對否定",
+      "text": "推測的否定是 can't；規定的否定要分 mustn't（不准）和 don't have to（不必）。"
+    },
+    {
+      "label": "再想一次把握夠不夠",
+      "text": "證據只有一半就把 must 換成 may 或 might，別把話說死。"
+    }
+  ],
+  "comparison": {
+    "title": "must be doing（猜此刻）　vs　must do（規定）",
+    "left": {
+      "tag": "GUESS",
+      "tagCn": "推測此刻",
+      "icon": "eye",
+      "head": "must be + V-ing",
+      "headCn": "一定正在…",
+      "en": "Her light is on, so she must be working late.",
+      "cn": "她的燈亮著，所以她一定在加班。",
+      "pts": [
+        "句子裡一定有證據",
+        "be 不能省略",
+        "否定換成 can't be"
+      ]
+    },
+    "right": {
+      "tag": "RULE",
+      "tagCn": "規定",
+      "icon": "balance",
+      "head": "must + 原形",
+      "headCn": "必須…",
+      "en": "Staff must report any broken tool.",
+      "cn": "員工必須通報任何損壞的工具。",
+      "pts": [
+        "對所有人成立",
+        "後面接一般動詞",
+        "否定是 mustn't 或 don't have to"
+      ]
+    },
+    "note": "判斷口訣：先看 must 後面第一個字，再問自己「有沒有證據」。"
+  },
+  "quizMore": [
+    {
+      "q": "The machine is silent, so they ___ the mould.",
+      "opts": [
+        "must be changing",
+        "must changing",
+        "must be change",
+        "mustn't be changing"
+      ],
+      "ans": 0,
+      "expl": "安靜的機台是證據，猜的是正在發生的事，用 must be ＋ V-ing。B 漏了 be；C 在 be 後面接原形；D 的 mustn't 是「不准」。"
+    },
+    {
+      "q": "\"You ___ take the samples out of the building.\" \"Understood, I will leave them here.\"",
+      "opts": [
+        "mustn't",
+        "don't have to",
+        "can't be",
+        "may not be"
+      ],
+      "ans": 0,
+      "expl": "對方回答自己會把樣品留下，表示聽到的是禁止，用 mustn't。don't have to 是「不必」，語氣完全不同；C 和 D 是推測的形狀。"
+    }
+  ]
+},
+"dg20261216b1p": {
+  "vis": true,
+  "oneLine": "may 和 might 把一句話從結論降成選項：事情有可能這樣，但你還沒打算替它背書。",
+  "map": {
+    "when": "證據只有一半、或你想把判斷權留給對方的時候",
+    "why": "英文用情態動詞標示把握程度，不是靠語氣，所以挑哪個字就等於挑了多少責任",
+    "form": "may / might + 原形動詞　|　否定 may not / might not + 原形動詞"
+  },
+  "visual": {
+    "type": "scale",
+    "cap": "這條線從左到右是把握由低到高：can't 在最左邊，must 在最右邊，may 和 might 落在中間偏中。同一件事只要換掉那個字，整句的責任就跟著移動。語法重點：四個字後面接的都是原形動詞，變的只有把握，不是形狀。",
+    "lo": "幾乎確定不是",
+    "hi": "幾乎確定是",
+    "stops": [
+      {
+        "at": 5,
+        "label": "can't",
+        "labelCn": "不可能",
+        "en": "The line can't be down. I just used it.",
+        "cn": "那條線不可能斷了。我剛剛才用過。"
+      },
+      {
+        "at": 35,
+        "label": "might",
+        "labelCn": "也許（更不確定）",
+        "en": "The line might be down again.",
+        "cn": "那條線也許又斷了。"
+      },
+      {
+        "at": 55,
+        "label": "may",
+        "labelCn": "也許",
+        "en": "The line may be down at that building.",
+        "cn": "那棟樓的線路也許斷了。"
+      },
+      {
+        "at": 95,
+        "label": "must",
+        "labelCn": "一定是",
+        "en": "The line must be down. Nothing is loading.",
+        "cn": "線路一定是斷了。什麼都載不出來。"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "half",
+      "icon": "fork",
+      "title": "Half the evidence",
+      "titleCn": "證據只有一半",
+      "ask": "為什麼不直接用 must 就好？",
+      "en": "The courier may deliver the parts tomorrow.",
+      "cn": "快遞也許明天會把零件送來。",
+      "why": "因為 must 等於替這件事背書。你說 must，對方就會照這個結論去安排下一步；真的沒到，責任在你。may 把句子降成一個選項，對方自然會多留一手。這不是客氣，是把話說到剛好等於你手上的資訊。"
+    },
+    {
+      "key": "neg",
+      "icon": "arrow",
+      "title": "Just add not",
+      "titleCn": "直接加 not",
+      "ask": "為什麼不能寫 doesn't may？",
+      "en": "He might not remember which batch it was.",
+      "cn": "是哪一批他也許記不得了。",
+      "why": "may、might、must、can 這一家人自己就有否定形，也自己就能倒裝成問句，所以不需要 do、does、did 來幫忙。寫 doesn't may，等於在一個句子裡放了兩個助動詞，英文不允許。否定就把 not 放在 may 或 might 後面，動詞保持原形。"
+    },
+    {
+      "key": "ing",
+      "icon": "eye",
+      "title": "Guessing what is happening",
+      "titleCn": "猜現在正在發生",
+      "ask": "也許正在做某件事要怎麼說？",
+      "en": "They may still be running the second test.",
+      "cn": "他們也許還在跑第二輪測試。",
+      "why": "形狀跟 must 那一套一樣：may / might ＋ be ＋ V-ing。這個句型在跨時區工作時特別好用，因為你猜的是對方那邊此刻的狀態。still 放在 be 前面，表示「到現在還沒結束」，是這個句型常見的搭配。"
+    },
+    {
+      "key": "word",
+      "icon": "bubble",
+      "title": "Maybe is one word",
+      "titleCn": "maybe 是一個字",
+      "ask": "maybe 和 may be 怎麼分？",
+      "en": "Maybe the batch number was typed wrong.",
+      "cn": "也許是批號打錯了。",
+      "why": "maybe 是副詞，站在句首，後面接一個完整的句子（有主詞有動詞）。may be 是情態動詞加原形 be，必須站在主詞後面。兩個唸起來幾乎一樣，寫錯卻會讓句子少掉主要動詞。簡單的檢查法：如果拿掉那兩個字，剩下的還是一個完整的句子，那就該寫 maybe。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "客戶問你零件什麼時候到，而你手上只有快遞的一則通知。"
+    },
+    {
+      "label": "先秤證據",
+      "text": "問自己：我有多確定？有單號但還沒出貨，大概就是五五波。"
+    },
+    {
+      "label": "挑字",
+      "text": "五五波用 may 或 might；幾乎確定才用 must；要排除可能才用 can't。"
+    },
+    {
+      "label": "否定直接加 not",
+      "text": "may not、might not，動詞保持原形，不要借 don't 或 doesn't。"
+    },
+    {
+      "label": "最後看一眼 maybe",
+      "text": "句首的「也許」寫成一個字 maybe；主詞後面的寫成兩個字 may be。"
+    }
+  ],
+  "comparison": {
+    "title": "may / might（留餘地）　vs　must / can't（下結論）",
+    "left": {
+      "tag": "OPEN",
+      "tagCn": "留餘地",
+      "icon": "fork",
+      "head": "may / might",
+      "headCn": "也許",
+      "en": "The delay may come from customs.",
+      "cn": "延誤也許是海關造成的。",
+      "pts": [
+        "證據只有一半",
+        "對方可以補充別的可能",
+        "否定是 may not / might not"
+      ]
+    },
+    "right": {
+      "tag": "CLOSED",
+      "tagCn": "下結論",
+      "icon": "check",
+      "head": "must / can't",
+      "headCn": "一定／不可能",
+      "en": "The delay must come from customs.",
+      "cn": "延誤一定是海關造成的。",
+      "pts": [
+        "你願意替結論負責",
+        "對方要反駁得拿證據",
+        "否定是 can't"
+      ]
+    },
+    "note": "判斷口訣：你敢不敢讓別人照這句話去做決定？不敢就用 may。"
+  },
+  "quizMore": [
+    {
+      "q": "The courier is on strike, so the parts ___ on time.",
+      "opts": [
+        "might not arrive",
+        "might not to arrive",
+        "doesn't might arrive",
+        "might not arriving"
+      ],
+      "ans": 0,
+      "expl": "罷工只是讓事情變得不確定，所以用 might not ＋ 原形 arrive。B 多了 to；C 疊了兩個助動詞；D 把原形換成 V-ing。"
+    },
+    {
+      "q": "___ the batch number was typed wrong.",
+      "opts": [
+        "Maybe",
+        "May be",
+        "May",
+        "Might be"
+      ],
+      "ans": 0,
+      "expl": "後面是一個完整句子 the batch number was typed wrong，句首要用副詞 Maybe。其餘三個都是情態動詞的形狀，必須放在主詞後面。"
+    }
+  ]
+},
+"dg20261216b2": {
+  "vis": true,
+  "oneLine": "正式書寫裡的 may 不是在猶豫，而是在標價：它告訴讀者這句話值多少證據，作者願意扛多少責任。",
+  "map": {
+    "when": "寫報告、評論或轉述研究，要把推論和事實分開的時候",
+    "why": "英文學術與新聞寫作要求「結論的強度不能超過證據」，情態動詞就是那把尺",
+    "form": "降一階 may / might + 原形　|　加強 may well + 原形　|　往後擺 it may be that + 子句"
+  },
+  "visual": {
+    "type": "shift",
+    "cap": "左欄是把話說死的寫法，右欄是加上 may 之後的版本。注意每一列往右挪的不只是語氣，還有責任歸屬：右欄的句子讀起來像是在報告證據的方向，而不是在宣布結果。語法重點：降一階的時候，報導動詞也要跟著降（shows 改成 suggests），不然兩邊的高度會打架。",
+    "rows": [
+      {
+        "a": "Screen time reduces sleep quality.",
+        "b": "Screen time may reduce sleep quality.",
+        "nt": "從因果宣告降成證據方向"
+      },
+      {
+        "a": "The data shows that habits last.",
+        "b": "The data suggests that habits may last.",
+        "nt": "報導動詞跟著降一階"
+      },
+      {
+        "a": "Parents underestimate the hour.",
+        "b": "Parents may well underestimate the hour.",
+        "nt": "may well 是加強，不是削弱"
+      },
+      {
+        "a": "The timing matters most.",
+        "b": "It may be that the timing matters most.",
+        "nt": "把判斷往後擺，不急著點名"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "price",
+      "icon": "book",
+      "title": "Modals price your claim",
+      "titleCn": "情態動詞替你的主張標價",
+      "ask": "為什麼研究報告裡到處都是 may？",
+      "en": "Fragmented viewing may shorten the span a reader can hold.",
+      "cn": "零碎的觀看可能會縮短讀者維持專注的長度。",
+      "why": "因為學術寫作有一條不成文的規矩：還沒被證實的因果，不能寫成斷定句。加上 may，作者就只為「現有證據指向這個方向」負責，而不是為整個因果負責。這不是語氣問題，是責任問題——審稿的人看的正是這一點。"
+    },
+    {
+      "key": "well",
+      "icon": "pin",
+      "title": "may well goes up, not down",
+      "titleCn": "may well 是往上加",
+      "ask": "為什麼 may well 不能接否定？",
+      "en": "Schools may well see the effect within one term.",
+      "cn": "學校很有可能在一個學期內就看到效果。",
+      "why": "may well 是固定搭配，作用是把把握從五成拉到七八成，它只跟肯定句走。接上 not 之後，一邊在加強、一邊在否定，語氣就自相矛盾了。真的要講「很可能不是」，英文會換一個結構，寫成 is unlikely to 或 is likely to be inaccurate。"
+    },
+    {
+      "key": "that",
+      "icon": "link",
+      "title": "Pushing the claim back",
+      "titleCn": "把判斷往後擺",
+      "ask": "什麼時候該用 it may be that？",
+      "en": "It may be that the parental habit, not the rule, does the work.",
+      "cn": "真正起作用的也許是家長的習慣，而不是那條規定。",
+      "why": "當你還不想點名誰該負責、或主詞本身就是整個子句的時候，這個句型最好用：it 是形式主詞，真正的內容整塊擺在 that 後面。代價是句子變長，所以一段裡最多用一次，連用兩次讀起來會非常拖。"
+    },
+    {
+      "key": "stance",
+      "icon": "star",
+      "title": "Hedging is not a habit",
+      "titleCn": "留餘地不能變成習慣",
+      "ask": "整段都在留餘地會怎樣？",
+      "en": "The evidence points to an earlier start rather than a longer one.",
+      "cn": "證據指向的是提早開始，而不是拉長時間。",
+      "why": "每一句都掛著 may、seems、perhaps，讀者會覺得作者沒有結論，整段變成空話。B2 的寫作目標是分層：事實用斷定句、推論用 may、立場用 points to 或 I would argue 講清楚。該表態的那一句，反而不該有情態動詞。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "你要把一份只有一個學期資料的研究寫進報告的結論段。"
+    },
+    {
+      "label": "先分類每一句",
+      "text": "問自己：這一句是事實、推論，還是我的立場？三種要用三種寫法。"
+    },
+    {
+      "label": "推論句降一階",
+      "text": "加上 may 或 might，並且把 shows 這類報導動詞一起降成 suggests。"
+    },
+    {
+      "label": "檢查有沒有疊字",
+      "text": "may possibly、might perhaps 這種兩層不確定要刪掉一層。"
+    },
+    {
+      "label": "最後補一句立場",
+      "text": "結尾用 the evidence points to 或 I would argue，把自己的判斷寫清楚。"
+    }
+  ],
+  "comparison": {
+    "title": "hedge（替推論留餘地）　vs　stance（表明立場）",
+    "left": {
+      "tag": "HEDGE",
+      "tagCn": "留餘地",
+      "icon": "balance",
+      "head": "may / might",
+      "headCn": "證據指向這個方向",
+      "en": "One term of data may not generalise.",
+      "cn": "一個學期的資料也許無法推論到別處。",
+      "pts": [
+        "用在推論與限制",
+        "報導動詞一起降階",
+        "一句只留一層餘地"
+      ]
+    },
+    "right": {
+      "tag": "STANCE",
+      "tagCn": "表立場",
+      "icon": "flag",
+      "head": "points to / I would argue",
+      "headCn": "我的判斷是",
+      "en": "I would argue that the habit outlives the rule.",
+      "cn": "我會主張習慣比規定活得久。",
+      "pts": [
+        "用在結論與建議",
+        "不要掛情態動詞",
+        "一段至少要有一句"
+      ]
+    },
+    "note": "判斷口訣：這一句是在報告證據，還是在下判斷？報告就降階，判斷就講白。"
+  },
+  "quizMore": [
+    {
+      "q": "Schools ___ see the effect within one term.",
+      "opts": [
+        "may well",
+        "may well not",
+        "well may",
+        "may possibly"
+      ],
+      "ans": 0,
+      "expl": "may well 是加強語氣的固定搭配，意思接近「很有可能」。B 把加強接到否定上，方向打架；C 語序顛倒；D 疊了兩層不確定。"
+    },
+    {
+      "q": "Which sentence keeps the claim and the evidence at the same height?",
+      "opts": [
+        "The data suggests that habits may last.",
+        "The data shows that habits might last.",
+        "The data proves that habits may last.",
+        "The data may shows that habits last."
+      ],
+      "ans": 0,
+      "expl": "suggests 和 may 都是降一階的寫法，高度一致。B 和 C 的 shows、proves 是斷定動詞，配上 might、may 會自相矛盾；D 的 may 後面接了加 s 的動詞，形狀就錯了。"
+    }
+  ]
+},
 /* ---------- 2026-12-09 每日文法（could (do) and could have (done)／must and can't） ---------- */
 "dg20261209a2": {
   "vis": true,
