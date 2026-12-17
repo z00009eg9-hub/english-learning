@@ -63912,3 +63912,1090 @@ window.VIDEO["bk20261215"] = {
   }
  ]
 };
+
+/* ---- bk20261217 新插圖：adviceTalk（兩人＋燈泡對話框：給建議）、overseasPlane（地球＋飛機：海外工作）、aiReport（電腦機器人產出報告：用 AI 加快流程）、rainHike（雨中爬山：even though） ---- */
+window.VIDEO_ART.adviceTalk = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#fdf6ec" stroke="#2b2118" stroke-width="3"/><g stroke="#2b2118" stroke-width="3.5" stroke-linejoin="round"><circle cx="46" cy="86" r="14" fill="#fff"/><path d="M20 134q0-30 26-30t26 30z" fill="#e8813a"/><circle cx="154" cy="86" r="14" fill="#fff"/><path d="M128 134q0-30 26-30t26 30z" fill="#f7e3c9"/><path d="M72 18h56q8 0 8 8v36q0 8-8 8H86l-16 12 4-12h-2q-8 0-8-8V26q0-8 8-8z" fill="#fff"/><path d="M100 24a12 12 0 0 1 6 22v8H94v-8a12 12 0 0 1 6-22z" fill="#e8813a" stroke-width="3"/></g><path d="M96 61h8" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/><path d="M76 37h6M118 37h6" stroke="#e8813a" stroke-width="3" stroke-linecap="round"/></svg>';
+window.VIDEO_ART.overseasPlane = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#fdf6ec" stroke="#2b2118" stroke-width="3"/><circle cx="82" cy="86" r="44" fill="#fff" stroke="#2b2118" stroke-width="3.5"/><path d="M82 42q-26 44 0 88M82 42q26 44 0 88M38 86h88M45 64h74M45 108h74" fill="none" stroke="#3b82c4" stroke-width="2.5"/><circle cx="58" cy="100" r="5" fill="#d9534f" stroke="#2b2118" stroke-width="2.5"/><path d="M62 94Q80 42 132 42" fill="none" stroke="#e8813a" stroke-width="3.5" stroke-dasharray="6 6" stroke-linecap="round"/><g transform="translate(158 42) rotate(84)"><path d="M0-22q5 0 5 10v6l17 12v6L5 7v10l6 5v4L0 23l-11 3v-4l6-5V7l-17 5V6L-5-6v-6q0-10 5-10z" fill="#e8813a" stroke="#2b2118" stroke-width="3" stroke-linejoin="round"/></g></svg>';
+window.VIDEO_ART.aiReport = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#fdf6ec" stroke="#2b2118" stroke-width="3"/><rect x="22" y="44" width="92" height="62" rx="6" fill="#fff" stroke="#2b2118" stroke-width="3.5"/><path d="M14 116h108l-8-10H22z" fill="#f7e3c9" stroke="#2b2118" stroke-width="3.5" stroke-linejoin="round"/><rect x="49" y="62" width="38" height="30" rx="7" fill="#e8813a" stroke="#2b2118" stroke-width="3"/><circle cx="61" cy="77" r="4" fill="#fff"/><circle cx="75" cy="77" r="4" fill="#fff"/><path d="M68 62v-8" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/><path d="M121 74h14M129 67l8 7-8 7" fill="none" stroke="#e8813a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M144 34h36v86h-36z" fill="#fff" stroke="#2b2118" stroke-width="3.5" stroke-linejoin="round"/><path d="M151 48h22M151 58h16" stroke="#2b2118" stroke-width="3" stroke-linecap="round"/><path d="M153 108V94M162 108V82M171 108V70" stroke="#e8813a" stroke-width="6"/></svg>';
+window.VIDEO_ART.rainHike = '<svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="8" width="184" height="134" rx="8" fill="#fdf6ec" stroke="#2b2118" stroke-width="3"/><path d="M14 130L62 66l26 34 36-52 62 82z" fill="#f7e3c9" stroke="#2b2118" stroke-width="3.5" stroke-linejoin="round"/><path d="M44 44q-14 0-14-11t14-11q5-9 17-7 11-3 15 7 13 0 13 11t-13 11z" fill="#fff" stroke="#2b2118" stroke-width="3" stroke-linejoin="round"/><path d="M42 52l-4 9M60 52l-4 9M78 52l-4 9M146 22l-4 9M164 32l-4 9M180 22l-4 9M174 54l-4 9" stroke="#3b82c4" stroke-width="3" stroke-linecap="round"/><path d="M100 112l-5 18M108 112l7 18" stroke="#2b2118" stroke-width="3.5" stroke-linecap="round" fill="none"/><rect x="84" y="90" width="13" height="20" rx="4" fill="#fff" stroke="#2b2118" stroke-width="3"/><path d="M97 90h14l4 24H94z" fill="#e8813a" stroke="#2b2118" stroke-width="3" stroke-linejoin="round"/><circle cx="104" cy="79" r="9" fill="#fff" stroke="#2b2118" stroke-width="3"/><path d="M94 78q0-12 10-12t10 12z" fill="#e8813a" stroke="#2b2118" stroke-width="3" stroke-linejoin="round"/><path d="M111 96l15 7M127 92v38" stroke="#2b2118" stroke-width="3.5" stroke-linecap="round" fill="none"/></svg>';
+window.VIDEO["bk20261217"] = {
+ "title": "Rather Than, Advice & Management",
+ "titleCn": "rather than、建議與管理用語",
+ "date": "2026-12-17",
+ "level": "B1",
+ "scene": "A Job Offer Overseas",
+ "sceneCn": "海外工作的機會",
+ "sceneArt": "adviceTalk",
+ "titleArt": [
+  "adviceTalk",
+  "overseasPlane",
+  "aiReport"
+ ],
+ "cast": {
+  "N": {
+   "name": "Narrator",
+   "cn": "旁白",
+   "voice": "n"
+  },
+  "A": {
+   "name": "Anita",
+   "cn": "Anita・品保工程師",
+   "voice": "f"
+  },
+  "T": {
+   "name": "Tom",
+   "cn": "Tom・資深工程師",
+   "voice": "m"
+  }
+ },
+ "chapters": [
+  {
+   "en": "Intro",
+   "cn": "開場"
+  },
+  {
+   "en": "A Job Offer Overseas",
+   "cn": "情境：海外工作的機會"
+  },
+  {
+   "en": "Key Expressions",
+   "cn": "重點表達"
+  },
+  {
+   "en": "Phrases & Collocations",
+   "cn": "片語搭配"
+  },
+  {
+   "en": "Grammar",
+   "cn": "文法"
+  },
+  {
+   "en": "Homework Fixes",
+   "cn": "作業訂正"
+  },
+  {
+   "en": "Quick Quiz",
+   "cn": "小測驗"
+  }
+ ],
+ "expr": {
+  "advice": {
+   "t": "advice",
+   "cn": "建議",
+   "tag": [
+    "名詞",
+    "不可數"
+   ],
+   "note": "不可數，不能說 an advice 或 advices。",
+   "ex": "Can I ask you for some advice?",
+   "exCn": "我可以請你給些建議嗎？"
+  },
+  "overseas": {
+   "t": "work overseas",
+   "cn": "到海外工作",
+   "tag": [
+    "搭配詞",
+    "職涯"
+   ],
+   "note": "overseas 是副詞，前面不加 to。",
+   "ex": "Many engineers are sent overseas.",
+   "exCn": "許多工程師被外派到海外。"
+  },
+  "opportunity": {
+   "t": "opportunity",
+   "cn": "機會",
+   "tag": [
+    "名詞",
+    "職涯"
+   ],
+   "note": "可數：a great opportunity；後面可接 to + 原形。",
+   "ex": "The trip was an opportunity to meet new clients.",
+   "exCn": "那趟出差是認識新客戶的機會。"
+  },
+  "evenThough": {
+   "t": "even though",
+   "cn": "儘管",
+   "tag": [
+    "連接詞",
+    "句型"
+   ],
+   "note": "講已經存在的事實；後面接完整子句，不能再加 but。",
+   "ex": "Even though the test was difficult, she passed it.",
+   "exCn": "儘管考試很難，她還是通過了。"
+  },
+  "evenWhen": {
+   "t": "even when",
+   "cn": "即使在…的時候",
+   "tag": [
+    "連接詞",
+    "句型"
+   ],
+   "note": "講某個時間或情況；後面接主詞 + 動詞。",
+   "ex": "He stays calm even when he is in a stressful situation.",
+   "exCn": "即使身處壓力大的情況，他仍保持冷靜。"
+  },
+  "advise": {
+   "t": "advise",
+   "cn": "建議、勸告",
+   "tag": [
+    "動詞",
+    "句型"
+   ],
+   "note": "advise + 人 + to + 原形動詞；字尾唸 /z/。",
+   "ex": "The doctor will advise you to rest.",
+   "exCn": "醫生會建議你休息。"
+  },
+  "horizons": {
+   "t": "broaden your horizons",
+   "cn": "開拓視野",
+   "tag": [
+    "片語",
+    "成長"
+   ],
+   "note": "「視野」用複數 horizons；your 可換成 my、her。",
+   "ex": "She joined the program to broaden her horizons.",
+   "exCn": "她參加這個計畫來開拓視野。"
+  },
+  "ratherThan": {
+   "t": "rather than",
+   "cn": "而不是",
+   "tag": [
+    "句型",
+    "選擇"
+   ],
+   "note": "放句首最常接 V-ing；放句中，前後動詞要平行。",
+   "ex": "He decided to save money rather than buy a new phone.",
+   "exCn": "他決定存錢，不買新手機。"
+  },
+  "speedUp": {
+   "t": "speed up the process",
+   "cn": "加快流程",
+   "tag": [
+    "片語",
+    "工作"
+   ],
+   "note": "speed up = 加快，後面直接接受詞。",
+   "ex": "A second printer will speed up the process.",
+   "exCn": "第二台印表機會加快流程。"
+  },
+  "piece": {
+   "t": "piece of advice",
+   "cn": "一個建議",
+   "tag": [
+    "搭配詞",
+    "數量"
+   ],
+   "note": "advice 不可數，要數的時候用 a piece of、two pieces of。",
+   "ex": "That was a piece of advice I never forgot.",
+   "exCn": "那是一個我從沒忘記的建議。"
+  },
+  "makeTime": {
+   "t": "make time to",
+   "cn": "抽時間做…",
+   "tag": [
+    "片語",
+    "習慣"
+   ],
+   "note": "make time to + 原形動詞。",
+   "ex": "Please make time to check the samples.",
+   "exCn": "請抽時間檢查樣品。"
+  },
+  "touch": {
+   "t": "keep in touch",
+   "cn": "保持聯絡",
+   "tag": [
+    "片語",
+    "人際"
+   ],
+   "note": "後面接人要加 with：keep in touch with my family。",
+   "ex": "I still keep in touch with my old classmates.",
+   "exCn": "我仍和老同學保持聯絡。"
+  },
+  "management": {
+   "t": "management",
+   "cn": "管理；管理階層",
+   "tag": [
+    "名詞",
+    "職場"
+   ],
+   "note": "manage（動詞）→ management（名詞）→ managerial（形容詞）。",
+   "ex": "Management approved the new plan.",
+   "exCn": "管理階層核准了新計畫。"
+  },
+  "extensive": {
+   "t": "extensive experience",
+   "cn": "豐富的經驗",
+   "tag": [
+    "搭配詞",
+    "工作"
+   ],
+   "note": "experience 指「經驗」時不可數，不加 s。",
+   "ex": "The storm caused extensive damage.",
+   "exCn": "暴風雨造成大範圍的損害。"
+  },
+  "finAdvisor": {
+   "t": "financial advisor",
+   "cn": "財務顧問",
+   "tag": [
+    "搭配詞",
+    "職稱"
+   ],
+   "note": "advisor 是人，可數；也可以拼成 adviser。",
+   "ex": "She works as an advisor at a bank.",
+   "exCn": "她在銀行擔任顧問。"
+  },
+  "wasteTime": {
+   "t": "waste time on",
+   "cn": "把時間浪費在…",
+   "tag": [
+    "片語",
+    "習慣"
+   ],
+   "note": "waste time on + 名詞。",
+   "ex": "We wasted time on the wrong data.",
+   "exCn": "我們把時間浪費在錯誤的數據上。"
+  },
+  "using": {
+   "t": "using actual data",
+   "cn": "使用實際數據",
+   "tag": [
+    "句型",
+    "工作"
+   ],
+   "note": "一個子句只能有一個主要動詞，第二個動作改成 V-ing。",
+   "ex": "She made a chart using sales numbers.",
+   "exCn": "她用銷售數字做了一張圖表。"
+  }
+ },
+ "lines": [
+  {
+   "ch": 0,
+   "sp": "N",
+   "vis": {
+    "type": "title"
+   },
+   "en": "Welcome back. Today, Tom has a job offer overseas, and he asks Anita for advice.",
+   "cn": "歡迎回來。今天 Tom 拿到一個海外工作的機會，他來請 Anita 給點建議。"
+  },
+  {
+   "ch": 0,
+   "sp": "N",
+   "vis": {
+    "type": "title"
+   },
+   "en": "Listen for advice, advise, rather than, even though, and even when.",
+   "cn": "注意聽 advice、advise、rather than、even though 和 even when。"
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "adviceTalk"
+   },
+   "en": "Hey Anita, got a minute? I need some advice.",
+   "cn": "嘿 Anita，有空嗎？我需要一點建議。",
+   "hi": [
+    {
+     "t": "advice",
+     "cn": "建議",
+     "k": "advice",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "curiousMark"
+   },
+   "en": "Sure. What's up?",
+   "cn": "好啊，怎麼了？"
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "overseasPlane"
+   },
+   "en": "I got an offer to work overseas.",
+   "cn": "有人找我去海外工作。",
+   "hi": [
+    {
+     "t": "work overseas",
+     "cn": "到海外工作",
+     "k": "overseas",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "openDoorChance"
+   },
+   "en": "Wow, that's a great opportunity!",
+   "cn": "哇，很棒的機會耶！",
+   "hi": [
+    {
+     "t": "opportunity",
+     "cn": "機會",
+     "k": "opportunity",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "worriedFace"
+   },
+   "en": "I know. But I'm nervous, even though I know the job well.",
+   "cn": "我知道。不過儘管這份工作我很熟，還是會緊張。",
+   "hi": [
+    {
+     "t": "even though",
+     "cn": "儘管",
+     "k": "evenThough",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "interviewDesk"
+   },
+   "en": "That makes sense. What did your manager say?",
+   "cn": "這很正常。你主管怎麼說？"
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "careerSteps"
+   },
+   "en": "He advised me to go.",
+   "cn": "他建議我去。",
+   "hi": [
+    {
+     "t": "advised",
+     "cn": "建議",
+     "k": "advise",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "italyScenery"
+   },
+   "en": "Same here. It'll broaden your horizons.",
+   "cn": "我也這麼覺得，能讓你開拓視野。",
+   "hi": [
+    {
+     "t": "broaden your horizons",
+     "cn": "開拓視野",
+     "k": "horizons",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "clipboard"
+   },
+   "en": "But my test reports take hours. Who has time to pack?",
+   "cn": "可是我的測試報告要花好幾個小時，哪有時間打包？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "aiReport"
+   },
+   "en": "Use AI tools rather than do it all by hand.",
+   "cn": "用 AI 工具，不要全部自己手動做。",
+   "hi": [
+    {
+     "t": "rather than",
+     "cn": "而不是",
+     "k": "ratherThan",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "onTrackRail"
+   },
+   "en": "Good call. That'll speed up the process.",
+   "cn": "好主意，這樣流程會快很多。",
+   "hi": [
+    {
+     "t": "speed up the process",
+     "cn": "加快流程",
+     "k": "speedUp",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "speakWave"
+   },
+   "en": "One more piece of advice: learn the local language.",
+   "cn": "再給你一個建議：學當地語言。",
+   "hi": [
+    {
+     "t": "piece of advice",
+     "cn": "一個建議",
+     "k": "piece",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "tightDeadline"
+   },
+   "en": "Even when I'm this busy?",
+   "cn": "就算我這麼忙也要？",
+   "hi": [
+    {
+     "t": "Even when",
+     "cn": "即使在…的時候",
+     "k": "evenWhen",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "readAloudMouth"
+   },
+   "en": "Yep. Just make time to practice a little every day.",
+   "cn": "對，每天抽一點時間練習就好。",
+   "hi": [
+    {
+     "t": "make time to",
+     "cn": "抽時間做…",
+     "k": "makeTime",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "videoMeeting"
+   },
+   "en": "Got it. Let's keep in touch, okay?",
+   "cn": "知道了。我們保持聯絡，好嗎？",
+   "hi": [
+    {
+     "t": "keep in touch",
+     "cn": "保持聯絡",
+     "k": "touch",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "messageBubbles"
+   },
+   "en": "Of course. Send me lots of photos!",
+   "cn": "當然，多傳點照片給我！"
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "vs",
+    "a": {
+     "w": "advice",
+     "ipa": "/ədˈvaɪs/",
+     "cn": "建議（名詞，不可數）",
+     "def": "An idea about what someone should do.",
+     "art": "adviceTalk"
+    },
+    "b": {
+     "w": "advise",
+     "ipa": "/ədˈvaɪz/",
+     "cn": "建議（動詞）",
+     "def": "To tell someone what you think they should do.",
+     "art": "interviewDesk"
+    }
+   },
+   "en": "Advice is the noun. Advise is the verb. Advice, advise.",
+   "cn": "advice 是名詞，advise 是動詞。字尾一個唸 /s/，一個唸 /z/。",
+   "hi": [
+    {
+     "t": "Advise",
+     "cn": "建議、勸告",
+     "k": "advise",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "slide",
+    "w": "management",
+    "ipa": "/ˈmænɪdʒmənt/",
+    "pos": "n.",
+    "art": "roundTable",
+    "def": "The people who run a company, or the work of running it.",
+    "cn": "管理；管理階層。",
+    "note": "manage（動詞）→ manager（人）→ managerial（形容詞）。"
+   },
+   "en": "Management can mean the work, or the people who run a company.",
+   "cn": "management 可以指管理這件事，也可以指管理階層。",
+   "hi": [
+    {
+     "t": "Management",
+     "cn": "管理；管理階層",
+     "k": "management",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "slide",
+    "w": "extensive",
+    "ipa": "/ɪkˈsten.sɪv/",
+    "pos": "adj.",
+    "art": "careerSteps",
+    "def": "Large in amount or area.",
+    "cn": "廣泛的、豐富的。",
+    "note": "extensive experience ＝ 豐富的經驗；experience 這裡不加 s。"
+   },
+   "en": "If you know a lot about a job, you have extensive experience.",
+   "cn": "對一份工作很熟，就是有豐富的經驗。",
+   "hi": [
+    {
+     "t": "extensive experience",
+     "cn": "豐富的經驗",
+     "k": "extensive",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "vs",
+    "a": {
+     "w": "even though",
+     "ipa": "/ˈiː.vən ðoʊ/",
+     "cn": "儘管（事實如此）",
+     "def": "Used for a fact that is true.",
+     "art": "rainHike"
+    },
+    "b": {
+     "w": "even when",
+     "ipa": "/ˈiː.vən wen/",
+     "cn": "即使在…的時候",
+     "def": "Used for a time or a situation.",
+     "art": "tightDeadline"
+    }
+   },
+   "en": "Use even though for a fact. Use even when for a time or a situation.",
+   "cn": "even though 講事實；even when 講某個時間或情況。",
+   "hi": [
+    {
+     "t": "even though",
+     "cn": "儘管",
+     "k": "evenThough",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "~ advice",
+    "coreCn": "……建議",
+    "art": "adviceTalk",
+    "items": [
+     {
+      "t": "some ~",
+      "cn": "一些建議"
+     },
+     {
+      "t": "a lot of ~",
+      "cn": "很多建議"
+     },
+     {
+      "t": "a piece of ~",
+      "cn": "一個建議"
+     },
+     {
+      "t": "two pieces of ~",
+      "cn": "兩個建議"
+     }
+    ]
+   },
+   "en": "Some advice, a lot of advice, a piece of advice, two pieces of advice.",
+   "cn": "一些建議、很多建議、一個建議、兩個建議。",
+   "hi": [
+    {
+     "t": "a piece of advice",
+     "cn": "一個建議",
+     "k": "piece",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "~ advisor",
+    "coreCn": "……顧問",
+    "art": "interviewDesk",
+    "items": [
+     {
+      "t": "financial ~",
+      "cn": "財務顧問"
+     },
+     {
+      "t": "career ~",
+      "cn": "職涯顧問"
+     },
+     {
+      "t": "legal ~",
+      "cn": "法律顧問"
+     },
+     {
+      "t": "management ~",
+      "cn": "管理顧問"
+     }
+    ]
+   },
+   "en": "Financial advisor, career advisor, legal advisor, management advisor.",
+   "cn": "財務顧問、職涯顧問、法律顧問、管理顧問。",
+   "hi": [
+    {
+     "t": "Financial advisor",
+     "cn": "財務顧問",
+     "k": "finAdvisor",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "~ time",
+    "coreCn": "時間的用法",
+    "art": "tightDeadline",
+    "items": [
+     {
+      "t": "make ~ to exercise",
+      "cn": "抽時間運動"
+     },
+     {
+      "t": "waste ~ on small details",
+      "cn": "把時間浪費在小細節上"
+     },
+     {
+      "t": "spend ~ preparing reports",
+      "cn": "花時間準備報告"
+     }
+    ]
+   },
+   "en": "Make time to exercise, waste time on small details, spend time preparing reports.",
+   "cn": "抽時間運動、把時間浪費在小細節上、花時間準備報告。",
+   "hi": [
+    {
+     "t": "waste time on",
+     "cn": "把時間浪費在…",
+     "k": "wasteTime",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "rather than 句首 ／ 句中",
+    "art": "aiReport",
+    "rows": [
+     {
+      "lab": "放句首 + V-ing",
+      "blocks": [
+       {
+        "t": "Rather than",
+        "k": "n"
+       },
+       {
+        "t": "driving,",
+        "k": "v",
+        "add": true
+       },
+       {
+        "t": "I",
+        "k": "s"
+       },
+       {
+        "t": "walk",
+        "k": "v"
+       }
+      ]
+     },
+     {
+      "lab": "放句中 + 原形",
+      "blocks": [
+       {
+        "t": "I",
+        "k": "s"
+       },
+       {
+        "t": "prefer to walk",
+        "k": "v"
+       },
+       {
+        "t": "rather than",
+        "k": "n"
+       },
+       {
+        "t": "drive",
+        "k": "v",
+        "add": true
+       }
+      ]
+     }
+    ],
+    "note": "放句首最常接 V-ing；放句中，前後動詞要平行。"
+   },
+   "en": "Rather than driving, I walk. I prefer to walk rather than drive.",
+   "cn": "我寧可走路，不開車。（兩種說法）",
+   "hi": [
+    {
+     "t": "Rather than",
+     "cn": "而不是",
+     "k": "ratherThan",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "advise + 人 + to + 原形",
+    "art": "adviceTalk",
+    "rows": [
+     {
+      "lab": "建議某人做某事",
+      "blocks": [
+       {
+        "t": "My manager",
+        "k": "s"
+       },
+       {
+        "t": "advised",
+        "k": "v",
+        "add": true
+       },
+       {
+        "t": "me",
+        "k": "o"
+       },
+       {
+        "t": "to use",
+        "k": "v",
+        "add": true
+       },
+       {
+        "t": "AI tools",
+        "k": "o"
+       }
+      ]
+     }
+    ],
+    "note": "advise 後面先接人，再接 to + 原形動詞。"
+   },
+   "en": "My manager advised me to use AI tools.",
+   "cn": "我主管建議我使用 AI 工具。",
+   "hi": [
+    {
+     "t": "advised",
+     "cn": "建議",
+     "k": "advise",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "Even though + 子句, 主要子句",
+    "art": "rainHike",
+    "rows": [
+     {
+      "lab": "後半句不能再加 but",
+      "blocks": [
+       {
+        "t": "Even though",
+        "k": "n",
+        "add": true
+       },
+       {
+        "t": "it",
+        "k": "s"
+       },
+       {
+        "t": "was raining,",
+        "k": "v"
+       },
+       {
+        "t": "we",
+        "k": "s"
+       },
+       {
+        "t": "went hiking",
+        "k": "v"
+       }
+      ]
+     }
+    ],
+    "note": "even though 後面要接主詞 + 動詞。"
+   },
+   "en": "Even though it was raining, we went hiking.",
+   "cn": "儘管當時正在下雨，我們還是去爬山了。",
+   "hi": [
+    {
+     "t": "Even though",
+     "cn": "儘管",
+     "k": "evenThough",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 5,
+   "sp": "N",
+   "vis": {
+    "type": "fix",
+    "n": 2,
+    "wrong": "I prefer to conduct an assessment use actual data instead of making decisions based on personal experience.",
+    "bad": [
+     "use actual data"
+    ],
+    "fix": "I prefer to conduct an assessment using actual data instead of making decisions based on personal experience.",
+    "good": [
+     "using actual data"
+    ],
+    "why": "One clause needs only one main verb, so change use to using.",
+    "whyCn": "一個子句只能有一個主要動詞 conduct，所以 use 改成 using。"
+   },
+   "en": "I prefer to conduct an assessment using actual data instead of making decisions based on personal experience.",
+   "cn": "我比較想用實際數據做評估，而不是憑個人經驗做決定。",
+   "hi": [
+    {
+     "t": "using actual data",
+     "cn": "使用實際數據",
+     "k": "using",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 5,
+   "sp": "N",
+   "vis": {
+    "type": "fix",
+    "n": 4,
+    "wrong": "Even when Tom has extensive experience when he is still learning new skills.",
+    "bad": [
+     "Even when",
+     "when he is"
+    ],
+    "fix": "Even though Tom has extensive experience, he is still learning new skills.",
+    "good": [
+     "Even though",
+     "he is"
+    ],
+    "why": "This is a fact, so use even though. Then add a main clause.",
+    "whyCn": "講的是事實，用 even though；後半句拿掉 when，才有主要子句。"
+   },
+   "en": "Even though Tom has extensive experience, he is still learning new skills.",
+   "cn": "儘管 Tom 經驗豐富，他仍在學習新技能。",
+   "hi": [
+    {
+     "t": "Even though",
+     "cn": "儘管",
+     "k": "evenThough",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "Rather than ___ to work, he takes the bus. (drive)",
+    "a": "driving",
+    "n": 1
+   },
+   "en": "Rather than ___ to work, he takes the bus. (drive)",
+   "cn": "填空：他不開車上班，而是搭公車。",
+   "say": "Rather than, blank, to work, he takes the bus.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "Rather than ___ to work, he takes the bus. (drive)",
+    "a": "driving",
+    "n": 1,
+    "show": true
+   },
+   "en": "Rather than driving to work, he takes the bus.",
+   "cn": "他不開車上班，而是搭公車。",
+   "hi": [
+    {
+     "t": "Rather than",
+     "cn": "而不是",
+     "k": "ratherThan",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "She gave me three ___ of advice on improving my English.",
+    "a": "pieces",
+    "n": 2
+   },
+   "en": "She gave me three ___ of advice on improving my English.",
+   "cn": "填空：她給了我三個改善英文的建議。",
+   "say": "She gave me three, blank, of advice on improving my English.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "She gave me three ___ of advice on improving my English.",
+    "a": "pieces",
+    "n": 2,
+    "show": true
+   },
+   "en": "She gave me three pieces of advice on improving my English.",
+   "cn": "她給了我三個改善英文的建議。",
+   "hi": [
+    {
+     "t": "pieces of advice",
+     "cn": "…個建議",
+     "k": "piece",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "___ Tom is busy, he makes time to exercise.",
+    "a": "Even when",
+    "n": 3
+   },
+   "en": "___ Tom is busy, he makes time to exercise.",
+   "cn": "填空：即使 Tom 很忙，他還是會抽時間運動。",
+   "say": "Blank, Tom is busy, he makes time to exercise.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "___ Tom is busy, he makes time to exercise.",
+    "a": "Even when",
+    "n": 3,
+    "show": true
+   },
+   "en": "Even when Tom is busy, he makes time to exercise.",
+   "cn": "即使 Tom 很忙，他還是會抽時間運動。",
+   "hi": [
+    {
+     "t": "Even when",
+     "cn": "即使在…的時候",
+     "k": "evenWhen",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "end"
+   },
+   "en": "Great job! Tap any line to hear it again, or turn on shadowing to practice speaking.",
+   "cn": "做得好！點任何一句可以再聽一次，或打開跟讀模式練習開口說。"
+  }
+ ]
+};

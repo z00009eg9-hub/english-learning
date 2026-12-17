@@ -7,9 +7,18 @@
 // VOCABULARY DATA  ← 由 /sync-notes 指令自動維護
 // ═══════════════════════════════════════════════
 // 已處理的課程筆記日期（跨批次累計，避免重複處理）
-// ===SYNC:PROCESSED_LESSONS=== 20250709, 20250717, 20250722, 20250724, 20250729, 20250805, 20250807, 20251016, 20251202, 20251209, 20251216, 20251218, 20251226, 20260106, 20260108, 20260113, 20260120, 20260122, 20260127, 20260129, 20260203, 20260210, 20260212, 20260224, 20260226, 20260305, 20260310, 20260312, 20260317, 20260319, 20260324, 20260326, 20260331, 20260402, 20260407, 20260409, 20260421, 20260423, 20260507, 20260512, 20260514, 20260519, 20260521, 20260526, 20260528, 20260602, 20260604, 20260609, 20260611, 20260618, 20260624, 20260625, 20260701, 20260708, 20260709, 20260716, 20260721, 20260731, 20260804, 20260811, 20260813, 20260818, 20260821, 20260825, 20260827, 20260903, 20260910, 20260915, 20260917, 20260922, 20261001, 20261006, 20261008, 20261013, 20261015, 20261021, 20261023, 20261027, 20261029, 20261103, 20261105, 20261110, 20261112, 20261119, 20261120, 20261124, 20261126, 20261202, 20261208, 20261210, 20261215
+// ===SYNC:PROCESSED_LESSONS=== 20250709, 20250717, 20250722, 20250724, 20250729, 20250805, 20250807, 20251016, 20251202, 20251209, 20251216, 20251218, 20251226, 20260106, 20260108, 20260113, 20260120, 20260122, 20260127, 20260129, 20260203, 20260210, 20260212, 20260224, 20260226, 20260305, 20260310, 20260312, 20260317, 20260319, 20260324, 20260326, 20260331, 20260402, 20260407, 20260409, 20260421, 20260423, 20260507, 20260512, 20260514, 20260519, 20260521, 20260526, 20260528, 20260602, 20260604, 20260609, 20260611, 20260618, 20260624, 20260625, 20260701, 20260708, 20260709, 20260716, 20260721, 20260731, 20260804, 20260811, 20260813, 20260818, 20260821, 20260825, 20260827, 20260903, 20260910, 20260915, 20260917, 20260922, 20261001, 20261006, 20261008, 20261013, 20261015, 20261021, 20261023, 20261027, 20261029, 20261103, 20261105, 20261110, 20261112, 20261119, 20261120, 20261124, 20261126, 20261202, 20261208, 20261210, 20261215, 20261217
 const vocab = [
-// ===SYNC:VOCAB_START=== sync_date:2026-12-15 count:972
+// ===SYNC:VOCAB_START=== sync_date:2026-12-17 count:980
+  // --- 20261217 rather than、建議與管理用語 ---
+  {w:"advisor",ipa:"/ədˈvaɪ.zɚ/",pos:"n.",cn:"顧問、指導者（也拼 adviser）",def:"A person whose job is to give advice.",exEn:"She works as an advisor at a bank.",exCn:"她在銀行擔任顧問。",cat:"workplace"},
+  {w:"management",ipa:"/ˈmænɪdʒmənt/",pos:"n.",cn:"管理、經營、管理階層",def:"The people who run a company, or the work of running it.",exEn:"Management approved the new plan.",exCn:"管理階層核准了新計畫。",cat:"workplace"},
+  {w:"manager",ipa:"/ˈmæn.ə.dʒɚ/",pos:"n.",cn:"經理、主管",def:"A person who is in charge of a team or a business.",exEn:"Our manager is on leave today.",exCn:"我們經理今天請假。",cat:"workplace"},
+  {w:"managerial",ipa:"/ˌmæn.əˈdʒɪr.i.əl/",pos:"adj.",cn:"管理的、管理階層的",def:"About the work of a manager.",exEn:"He was promoted to a managerial position.",exCn:"他升上了管理職。",cat:"workplace"},
+  {w:"consultation",ipa:"/ˌkɑːn.səlˈteɪ.ʃən/",pos:"n.",cn:"諮詢",def:"A meeting to get advice from an expert.",exEn:"The consultation lasted thirty minutes.",exCn:"諮詢進行了三十分鐘。",cat:"workplace"},
+  {w:"financial",ipa:"/faɪˈnæn.ʃəl/",pos:"adj.",cn:"財務的",def:"About money.",exEn:"The company is in good financial shape.",exCn:"公司財務狀況良好。",cat:"workplace"},
+  {w:"independent",ipa:"/ˌɪn.dɪˈpen.dənt/",pos:"adj.",cn:"獨立的",def:"Able to do things without help from other people.",exEn:"Living alone made her more independent.",exCn:"獨自生活讓她更獨立。",cat:"daily"},
+  {w:"horizon",ipa:"/həˈraɪ.zən/",pos:"n.",cn:"地平線；（複數）視野",def:"The line where the sky meets the land or sea; (plural) what you know and experience.",exEn:"The sun sank below the horizon.",exCn:"太陽沉到地平線下。",cat:"daily"},
   // --- 20261215 numerous、rather than 與費用說法 ---
   {w:"numerous",ipa:"/ˈnuː.mɚ.əs/",pos:"adj.",cn:"許多的、為數眾多的",def:"Many; more formal than 'a lot of'.",exEn:"Numerous visitors came to the factory open day.",exCn:"許多訪客來參加工廠開放日。",cat:"workplace"},
   {w:"steady",ipa:"/ˈstedi/",pos:"adj.",cn:"穩定的、持續的",def:"Not changing much; regular.",exEn:"He has a steady job at a bank.",exCn:"他在銀行有一份穩定的工作。",cat:"workplace"},
@@ -1075,8 +1084,10 @@ const vocab = [
 ];
 
 // 每個單字的筆記來源 (key = word, value = note title)
-// ===SYNC:SOURCES_START=== sync_date:2026-12-15
+// ===SYNC:SOURCES_START=== sync_date:2026-12-17
 const vocabSources = {
+  // --- 20261217 rather than、建議與管理用語 ---
+  "advisor":"20261217 rather than、建議與管理用語","management":"20261217 rather than、建議與管理用語","manager":"20261217 rather than、建議與管理用語","managerial":"20261217 rather than、建議與管理用語","consultation":"20261217 rather than、建議與管理用語","financial":"20261217 rather than、建議與管理用語","independent":"20261217 rather than、建議與管理用語","horizon":"20261217 rather than、建議與管理用語",
   // --- 20261215 numerous、rather than 與費用說法 ---
   "numerous":"20261215 numerous、rather than 與費用說法","steady":"20261215 numerous、rather than 與費用說法","assessment":"20261215 numerous、rather than 與費用說法","evaluation":"20261215 numerous、rather than 與費用說法","invest":"20261215 numerous、rather than 與費用說法","unnecessary":"20261215 numerous、rather than 與費用說法","personal":"20261215 numerous、rather than 與費用說法","registration":"20261215 numerous、rather than 與費用說法","membership":"20261215 numerous、rather than 與費用說法","transaction":"20261215 numerous、rather than 與費用說法",
   // --- 20261210 賺錢用語、像樣的工作環境與AI策略 ---
@@ -1625,8 +1636,19 @@ const vocabSources = {
 };
 // ===SYNC:SOURCES_END===
 
-// ===SYNC:TRANS_START=== sync_date:2026-12-15 count:575
+// ===SYNC:TRANS_START=== sync_date:2026-12-17 count:585
 const allTrans = [
+  // --- 20261217 rather than、建議與管理用語 cn-en ---
+  {p:"與其花很多小時準備測試報告，我比較想用 AI 工具加快流程。",a:"Rather than spending numerous hours preparing test reports, I prefer to use AI tools to speed up the process.",h:"Rather than + V-ing；spend hours + V-ing；speed up",kw:["Rather than spending","prefer to use","speed up the process"],src:"20261217 rather than、建議與管理用語"},
+  {p:"我比較想用實際數據做評估，而不是憑個人經驗做決定。",a:"I prefer to conduct an assessment using actual data instead of making decisions based on personal experience.",h:"一個子句一個主要動詞 → using；instead of + V-ing",kw:["conduct an assessment","using actual data","instead of making"],src:"20261217 rather than、建議與管理用語"},
+  {p:"我跟我的理財經理約了諮詢，因為我想提早退休。",a:"I scheduled a consultation with my financial manager because I want to retire early.",h:"schedule a consultation with + 人",kw:["scheduled a consultation with","retire early"],src:"20261217 rather than、建議與管理用語"},
+  {p:"儘管 Tom 經驗豐富，他仍在學習新技能。",a:"Even though Tom has extensive experience, he is still learning new skills.",h:"Even though + 子句, 主要子句",kw:["Even though","extensive experience"],src:"20261217 rather than、建議與管理用語"},
+  {p:"在越南生活沒有在台灣那麼貴，所以到海外工作能幫我存更多錢。",a:"Life in Vietnam is not as expensive as life in Taiwan, so working overseas can help me to save more money.",h:"not as + 形容詞 + as；動名詞當主詞",kw:["not as expensive as","working overseas"],src:"20261217 rather than、建議與管理用語"},
+  {p:"我主管建議我使用 AI 工具。",a:"My manager advised me to use AI tools.",h:"advise + 人 + to + 原形",kw:["advised me to"],src:"20261217 rather than、建議與管理用語"},
+  {p:"她給了我三個改善英文的建議。",a:"She gave me three pieces of advice on improving my English.",h:"advice 不可數 → pieces of advice；on + V-ing",kw:["pieces of advice","on improving"],src:"20261217 rather than、建議與管理用語"},
+  {p:"管理顧問提出幾個降低營運成本的方法。",a:"The management advisor suggested several ways to reduce operating costs.",h:"several ways to + V；operating costs",kw:["management advisor","operating costs"],src:"20261217 rather than、建議與管理用語"},
+  {p:"儘管網路不穩，我們還是照常上課。",a:"Even though the internet connection was unstable, we still held the class.",h:"Even though + 主詞 + 動詞，不加 but",kw:["Even though","unstable","held the class"],src:"20261217 rather than、建議與管理用語"},
+  {p:"即使出國，他也和家人保持聯絡。",a:"Even when he travels overseas, he keeps in touch with his family.",h:"even when + 子句；keep in touch with",kw:["Even when","keeps in touch with"],src:"20261217 rather than、建議與管理用語"},
   // --- 20261215 numerous、rather than 與費用說法 cn-en ---
   {p:"經過許多次測試，工程團隊終於找到了解決振動問題的最終方案。",a:"After conducting numerous tests, the engineering team finally found the ultimate solution to the vibration problem.",h:"After + V-ing；conduct tests；solution to + 問題",kw:["conducting","numerous tests","ultimate solution"],src:"20261215 numerous、rather than 與費用說法"},
   {p:"我試著解決問題，而不是抱怨這個狀況。",a:"I tried to solve problems rather than complain about the situation.",h:"rather than + 原形動詞",kw:["rather than","complain about"],src:"20261215 numerous、rather than 與費用說法"},
@@ -2272,7 +2294,25 @@ const allTrans = [
 ];
 
 const allKW = [
-// ===SYNC:KW_START=== sync_date:2026-12-15 count:126
+// ===SYNC:KW_START=== sync_date:2026-12-17 count:129
+  // --- 20261217 rather than、建議與管理用語（例句全部取自筆記）---
+  {w:"even though",ipa:"/ˈiː.vən ðoʊ/",tag:"儘管（事實如此）· conj.（+ 主詞 + 動詞；不能再加 but）",exs:[
+    {en:"Even though it was raining, we went hiking.",cn:"儘管當時正在下雨，我們還是去爬山了。"},
+    {en:"Even though she was tired, she kept working.",cn:"儘管她很累，她還是繼續工作。"},
+    {en:"Even though the test was difficult, she passed it.",cn:"儘管考試很難，她還是通過了。"},
+    {en:"Even though the internet connection was unstable, we still held the class.",cn:"儘管網路不穩，我們還是照常上課。"},
+  ]},
+  {w:"advice",ipa:"/ədˈvaɪs/",tag:"建議 · n.（不可數；a piece of advice）",exs:[
+    {en:"Can I ask you for some advice?",cn:"我可以請你給些建議嗎？"},
+    {en:"Let me give you a piece of advice.",cn:"讓我給你一個建議。"},
+    {en:"That was a piece of advice I never forgot.",cn:"那是一個我從沒忘記的建議。"},
+    {en:"She gave me three pieces of advice on improving my English.",cn:"她給了我三個改善英文的建議。"},
+  ]},
+  {w:"make time to",ipa:"/meɪk taɪm tuː/",tag:"抽時間做… · phr.（+ 原形動詞）",exs:[
+    {en:"I make time to read every night.",cn:"我每晚抽時間閱讀。"},
+    {en:"Please make time to check the samples.",cn:"請抽時間檢查樣品。"},
+    {en:"Even when Tom is busy, he makes time to exercise.",cn:"即使 Tom 很忙，他還是會抽時間運動。"},
+  ]},
   // --- 20261215 numerous、rather than 與費用說法（例句全部取自筆記）---
   {w:"numerous",ipa:"/ˈnuː.mɚ.əs/",tag:"許多的 · adj.（比 a lot of 正式；只接複數可數名詞）",exs:[
     {en:"I have numerous things to do today.",cn:"我今天有很多事情要做。"},
@@ -4150,7 +4190,28 @@ const articles = [
 // 題型：mc（answer 為 0-based 索引）、fill（answer 為可接受答案陣列）。請勿手動更動 SYNC 標記行。
 // ═══════════════════════════════════════════════
 const DAYQUIZ = {
-// ===SYNC:DAYQUIZ_START=== sync_date:2026-12-15 count:54
+// ===SYNC:DAYQUIZ_START=== sync_date:2026-12-17 count:55
+  "20261217": {
+    title: "rather than、建議與管理用語",
+    subtitle: "Rather Than, Advice & Management",
+    questions: [
+      {type:"mc",tag:"改錯",q:"哪一句正確？",options:["I prefer to conduct an assessment use actual data instead of making decisions based on personal experience.","I prefer to conduct an assessment using actual data instead of making decisions based on personal experience."],answer:1,explain:"一個子句只能有一個主要動詞 conduct，所以 use 改成 using。"},
+      {type:"mc",tag:"改錯",q:"哪一句正確？",options:["Even though Tom has extensive experience, he is still learning new skills.","Even when Tom has extensive experience when he is still learning new skills."],answer:0,explain:"「儘管事實如此」用 even though；後半句不能再加 when，才有主要子句。"},
+      {type:"fill",tag:"rather than",q:"Rather than ___ to work, he takes the bus. (drive)",cn:"他不開車上班，而是搭公車。",answer:["driving"],explain:"rather than 放句首，最常接 V-ing。"},
+      {type:"fill",tag:"rather than",q:"He decided to save money rather than ___ a new phone. (buy)",cn:"他決定存錢，不買新手機。",answer:["buy"],explain:"放句中，前後動詞平行：to save … rather than buy。"},
+      {type:"mc",tag:"would rather",q:"I would rather leave early than ___ late at work.",options:["to stay","stay"],answer:1,explain:"would rather + 原形 + than + 原形，不加 to。"},
+      {type:"mc",tag:"不可數",q:"哪一句正確？",options:["My teacher gave me many advices.","My teacher gave me a lot of advice.","My teacher gave me an advice."],answer:1,explain:"advice 不可數，不加 s，也不能用 an。"},
+      {type:"fill",tag:"不可數",q:"She gave me three ___ of advice on improving my English.",cn:"她給了我三個改善英文的建議。",answer:["pieces"],explain:"advice 不可數，要數的時候用 pieces of advice。"},
+      {type:"mc",tag:"詞性",q:"My manager ___ me to use AI tools.",options:["adviced","advised"],answer:1,explain:"動詞是 advise（唸 /z/）：advise + 人 + to + 原形；advice 是名詞。"},
+      {type:"fill",tag:"介系詞",q:"I scheduled a consultation ___ my financial manager.",cn:"我跟我的理財經理約了諮詢。",answer:["with"],explain:"schedule a consultation with + 人。"},
+      {type:"mc",tag:"連接詞",q:"___ it was raining, we went hiking.",options:["Even though","Even when"],answer:0,explain:"下雨是已經發生的事實，用 even though。"},
+      {type:"mc",tag:"連接詞",q:"___ Tom is busy, he makes time to exercise.",options:["Even when","But when"],answer:0,explain:"講「忙的時候」這種情況，用 even when + 子句。"},
+      {type:"fill",tag:"比較",q:"Life in Vietnam is not as expensive ___ life in Taiwan.",cn:"在越南生活沒有在台灣那麼貴。",answer:["as"],explain:"not as + 形容詞 + as。"},
+      {type:"fill",tag:"prefer",q:"I prefer coffee ___ tea.",cn:"我喜歡咖啡勝過茶。",answer:["to"],explain:"兩個名詞做比較用 prefer A to B，不用 than。"},
+      {type:"mc",tag:"單字",q:"「營運成本」怎麼說？",options:["operating costs","business operations"],answer:0,explain:"operating costs 營運成本；business operations 企業營運。"},
+      {type:"trans",tag:"翻譯",q:"良好的管理對企業成功至關重要。",answer:"Good management is essential for business success.",explain:"be essential for + 名詞：對…至關重要。"},
+    ]
+  },
   "20261215": {
     title: "numerous、rather than 與費用說法",
     subtitle: "Numerous, Rather Than & Fees",
@@ -6455,7 +6516,23 @@ const DAYQUIZ = {
 // 沒有腳本的日期會自動退回「教練只說引導語」的模式。
 // ═══════════════════════════════════════════════
 const DAYTALK = {
-// ===SYNC:DAYTALK_START=== sync_date:2026-12-15 count:28
+// ===SYNC:DAYTALK_START=== sync_date:2026-12-17 count:29
+  "20261217": {
+    title: "rather than、建議與管理用語",
+    turns: [
+      {q:"A coworker asks how you get your test reports done. What do you say?",qCn:"同事問你怎麼完成測試報告。你怎麼說？",en:"Rather than spending numerous hours preparing test reports, I prefer to use AI tools to speed up the process.",cn:"與其花很多小時準備測試報告，我比較想用 AI 工具加快流程。",hint:"Rather than + V-ing；speed up the process"},
+      {q:"Your boss asks how you like to make decisions at work. What do you say?",qCn:"老闆問你工作上喜歡怎麼做決定。你怎麼說？",en:"I prefer to conduct an assessment using actual data instead of making decisions based on personal experience.",cn:"我比較想用實際數據做評估，而不是憑個人經驗做決定。",hint:"using actual data；instead of making"},
+      {q:"A friend asks why you met with your financial manager. What do you say?",qCn:"朋友問你為什麼約理財經理。你怎麼說？",en:"I scheduled a consultation with my financial manager because I want to retire early.",cn:"我跟我的理財經理約了諮詢，因為我想提早退休。",hint:"schedule a consultation with"},
+      {q:"A new coworker asks if Tom still takes training classes. What do you say?",qCn:"新同事問 Tom 還有沒有在上課進修。你怎麼說？",en:"Even though Tom has extensive experience, he is still learning new skills.",cn:"儘管 Tom 經驗豐富，他仍在學習新技能。",hint:"Even though + 子句"},
+      {q:"A friend asks why you want to work in Vietnam. What do you say?",qCn:"朋友問你為什麼想去越南工作。你怎麼說？",en:"Life in Vietnam is not as expensive as life in Taiwan, so working overseas can help me to save more money.",cn:"在越南生活沒有在台灣那麼貴，所以到海外工作能幫我存更多錢。",hint:"not as expensive as"},
+      {q:"Someone asks why you started using AI at work. What do you say?",qCn:"有人問你為什麼開始在工作上用 AI。你怎麼說？",en:"My manager advised me to use AI tools.",cn:"我主管建議我使用 AI 工具。",hint:"advise + 人 + to + V"},
+      {q:"A classmate asks how your teacher helped you. What do you say?",qCn:"同學問老師怎麼幫你。你怎麼說？",en:"She gave me three pieces of advice on improving my English.",cn:"她給了我三個改善英文的建議。",hint:"pieces of advice"},
+      {q:"A visitor asks what the management advisor did for your company. What do you say?",qCn:"訪客問管理顧問幫了公司什麼。你怎麼說？",en:"The management advisor suggested several ways to reduce operating costs.",cn:"管理顧問提出幾個降低營運成本的方法。",hint:"several ways to + V"},
+      {q:"A friend asks if you canceled the hike because of the rain. What do you say?",qCn:"朋友問你們是不是因為下雨取消爬山。你怎麼說？",en:"Even though it was raining, we went hiking.",cn:"儘管當時正在下雨，我們還是去爬山了。",hint:"Even though + 子句"},
+      {q:"A customer asks if the shipment will be ready on Friday. What do you say?",qCn:"客戶問週五能不能準備好出貨。你怎麼說？",en:"Don't worry, everything is on track for Friday.",cn:"別擔心，週五的事一切按計畫進行。",hint:"on track"},
+      {q:"Your teacher asks if you miss class when work is busy. What do you say?",qCn:"老師問你工作忙的時候會不會缺課。你怎麼說？",en:"I don't skip classes even when I am very busy.",cn:"即使很忙，我也不蹺課。",hint:"even when + 子句"},
+    ]
+  },
   "20261215": {
     title: "numerous、rather than 與費用說法",
     turns: [

@@ -42092,6 +42092,586 @@ window.BOOK = {
         "cn": "水電瓦斯等公用事業帳單"
       }
     ]
+  },
+  /* ---- bk20261217 Rather Than, Advice & Management ---- */
+  {
+    "id": "bk20261217",
+    "video": true,
+    "icon": "💡",
+    "date": "2026-12-17",
+    "doc": "https://docs.google.com/document/d/149q-wcbAvquce8AEwUtoFYG9tbEJzE0WcWG6RVxRmVs/edit",
+    "title": "Rather Than, Advice & Management",
+    "titleCn": "rather than、建議與管理用語",
+    "topics": "作業複習(Rather than + V-ing／using／schedule a consultation／Even though／not as…as)・單字(advice 字族／manage 字族／其他單字)・片語與搭配詞・rather than 句首與句中・advice／advise／advisor・advice 不可數・management advisor・even though 與 even when・口說練習",
+    "iconSvg": "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"48\" cy=\"48\" r=\"45\" fill=\"#fff\" stroke=\"#f0c9a0\" stroke-width=\"3\"/><circle cx=\"29\" cy=\"50\" r=\"9\" fill=\"#f7e3c9\" stroke=\"#2b2118\" stroke-width=\"3.5\"/><path d=\"M14 78q0-15 15-15t15 15z\" fill=\"#e8813a\" stroke=\"#2b2118\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M46 18h28q7 0 7 7v25q0 7-7 7H58l-10 9v-9h-2q-7 0-7-7V25q0-7 7-7z\" fill=\"#fff\" stroke=\"#2b2118\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M60 24a9 9 0 0 1 5 16v5h-10v-5a9 9 0 0 1 5-16z\" fill=\"#e8813a\" stroke=\"#2b2118\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M56 50h8\" stroke=\"#2b2118\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+    "hwTitle": "I. ★ 12/17 作業複習 Homework Review",
+    "hw": [
+      {
+        "n": 1,
+        "ok": "Rather than spending numerous hours preparing test reports, I prefer to use AI tools to speed up the process.",
+        "cn": "與其花很多小時準備測試報告，我比較想用 AI 工具加快流程。",
+        "pat": "Rather than + V-ing, 主詞 + prefer to + 原形動詞",
+        "note": "spend + 時間 + V-ing：spending hours preparing。hours 可數，numerous hours 文法正確；只說 hours 更自然。speed up = 加快。"
+      },
+      {
+        "n": 2,
+        "wrong": "I prefer to conduct an assessment use actual data instead of making decisions based on personal experience.",
+        "fix": "I prefer to conduct an assessment using actual data instead of making decisions based on personal experience.",
+        "cn": "我比較想用實際數據做評估，而不是憑個人經驗做決定。",
+        "pat": "prefer to + 原形動詞 … instead of + V-ing",
+        "note": "一個子句只能有一個主要動詞 conduct，「使用數據」改成 using。instead of 後接 V-ing：instead of making。based on = 以…為根據。"
+      },
+      {
+        "n": 3,
+        "ok": "I scheduled a consultation with my financial manager because I want to retire early.",
+        "cn": "我跟我的理財經理約了諮詢，因為我想提早退休。",
+        "pat": "schedule a consultation with + 人",
+        "note": "職稱上「財務顧問」常用 financial advisor。"
+      },
+      {
+        "n": 4,
+        "wrong": "Even when Tom has extensive experience when he is still learning new skills.",
+        "fix": "Even though Tom has extensive experience, he is still learning new skills.",
+        "cn": "儘管 Tom 經驗豐富，他仍在學習新技能。",
+        "pat": "Even though + 子句, 主要子句",
+        "note": "原句用了兩個 when，兩邊都是附屬子句，沒有主要子句。這裡是「儘管事實如此」的對比，用 even though。"
+      },
+      {
+        "n": 5,
+        "ok": "Life in Vietnam is not as expensive as life in Taiwan, so working overseas can help me to save more money.",
+        "cn": "在越南生活沒有在台灣那麼貴，所以到海外工作能幫我存更多錢。",
+        "pat": "A is not as + 形容詞 + as B",
+        "note": "help me to save 與 help me save 都可以。working overseas 是動名詞當主詞。開頭也可以用 Living in Vietnam。"
+      }
+    ],
+    "vocabTitle": "II-A／II-B. advice 字族與 manage 字族",
+    "vocab": [
+      {
+        "w": "advice",
+        "ipa": "/ədˈvaɪs/",
+        "pos": "n.",
+        "cn": "建議（不可數）",
+        "ex": "Can I ask you for some advice?",
+        "exCn": "我可以請你給些建議嗎？",
+        "star": true
+      },
+      {
+        "w": "advise",
+        "ipa": "/ədˈvaɪz/",
+        "pos": "v.",
+        "cn": "建議、勸告",
+        "ex": "The doctor will advise you to rest.",
+        "exCn": "醫生會建議你休息。",
+        "star": true
+      },
+      {
+        "w": "advisor",
+        "ipa": "/ədˈvaɪ.zɚ/",
+        "pos": "n.",
+        "cn": "顧問、指導者（也拼 adviser）",
+        "ex": "She works as an advisor at a bank.",
+        "exCn": "她在銀行擔任顧問。",
+        "star": true
+      },
+      {
+        "w": "manage",
+        "ipa": "/ˈmænɪdʒ/",
+        "pos": "v.",
+        "cn": "管理、處理、掌控",
+        "ex": "He can manage a large team.",
+        "exCn": "他能管理一個大團隊。"
+      },
+      {
+        "w": "management",
+        "ipa": "/ˈmænɪdʒmənt/",
+        "pos": "n.",
+        "cn": "管理、經營、管理階層",
+        "ex": "Management approved the new plan.",
+        "exCn": "管理階層核准了新計畫。",
+        "star": true
+      },
+      {
+        "w": "manager",
+        "ipa": "/ˈmæn.ə.dʒɚ/",
+        "pos": "n.",
+        "cn": "經理、主管",
+        "ex": "Our manager is on leave today.",
+        "exCn": "我們經理今天請假。"
+      },
+      {
+        "w": "managerial",
+        "ipa": "/ˌmæn.əˈdʒɪr.i.əl/",
+        "pos": "adj.",
+        "cn": "管理的、管理階層的",
+        "ex": "He was promoted to a managerial position.",
+        "exCn": "他升上了管理職。",
+        "star": true
+      }
+    ],
+    "vocab2Title": "II-C. 其他單字",
+    "vocab2": [
+      {
+        "w": "essential",
+        "ipa": "/ɪˈsen.ʃəl/",
+        "pos": "adj.",
+        "cn": "必要的、至關重要的",
+        "ex": "Clean water is essential for health.",
+        "exCn": "乾淨的水對健康不可或缺。",
+        "star": true
+      },
+      {
+        "w": "extensive",
+        "ipa": "/ɪkˈsten.sɪv/",
+        "pos": "adj.",
+        "cn": "廣泛的、豐富的",
+        "ex": "The storm caused extensive damage.",
+        "exCn": "暴風雨造成大範圍的損害。",
+        "star": true
+      },
+      {
+        "w": "assessment",
+        "ipa": "/əˈsesmənt/",
+        "pos": "n.",
+        "cn": "評估",
+        "ex": "We finished the risk assessment.",
+        "exCn": "我們完成了風險評估。",
+        "star": true
+      },
+      {
+        "w": "consultation",
+        "ipa": "/ˌkɑːn.səlˈteɪ.ʃən/",
+        "pos": "n.",
+        "cn": "諮詢",
+        "ex": "The consultation lasted thirty minutes.",
+        "exCn": "諮詢進行了三十分鐘。"
+      },
+      {
+        "w": "consult",
+        "ipa": "/kənˈsʌlt/",
+        "pos": "v.",
+        "cn": "諮詢、請教",
+        "ex": "You should consult a lawyer first.",
+        "exCn": "你應該先諮詢律師。",
+        "star": true
+      },
+      {
+        "w": "financial",
+        "ipa": "/faɪˈnæn.ʃəl/",
+        "pos": "adj.",
+        "cn": "財務的",
+        "ex": "The company is in good financial shape.",
+        "exCn": "公司財務狀況良好。"
+      },
+      {
+        "w": "operation",
+        "ipa": "/ˌɑːpəˈreɪʃən/",
+        "pos": "n.",
+        "cn": "營運、運作",
+        "ex": "The factory operation runs smoothly.",
+        "exCn": "工廠營運順暢。"
+      },
+      {
+        "w": "opportunity",
+        "ipa": "/ˌɑːpɚˈtuːnəti/",
+        "pos": "n.",
+        "cn": "機會",
+        "ex": "This job is a great opportunity.",
+        "exCn": "這份工作是個好機會。"
+      },
+      {
+        "w": "independent",
+        "ipa": "/ˌɪn.dɪˈpen.dənt/",
+        "pos": "adj.",
+        "cn": "獨立的",
+        "ex": "Living alone made her more independent.",
+        "exCn": "獨自生活讓她更獨立。",
+        "star": true
+      },
+      {
+        "w": "horizon",
+        "ipa": "/həˈraɪ.zən/",
+        "pos": "n.",
+        "cn": "地平線；（複數）視野",
+        "ex": "The sun sank below the horizon.",
+        "exCn": "太陽沉到地平線下。",
+        "star": true
+      },
+      {
+        "w": "overseas",
+        "ipa": "/ˌoʊvɚˈsiːz/",
+        "pos": "adv.",
+        "cn": "在海外、到國外",
+        "ex": "Many engineers are sent overseas.",
+        "exCn": "許多工程師被外派到海外。"
+      }
+    ],
+    "phrasesTitle": "III. 片語與搭配詞 Phrases & Collocations",
+    "phrasesCard": true,
+    "phrases": [
+      {
+        "p": "everything is on track",
+        "cn": "一切按計畫進行",
+        "ex": "Don't worry, everything is on track for Friday.",
+        "exCn": "別擔心，週五的事一切按計畫進行。",
+        "ex2": "The manager confirmed that everything is on track.",
+        "ex2Cn": "經理確認一切都在進度上。"
+      },
+      {
+        "p": "speed up the process",
+        "cn": "加快流程",
+        "ex": "A second printer will speed up the process.",
+        "exCn": "第二台印表機會加快流程。",
+        "ex2": "How can we speed up the process of hiring?",
+        "ex2Cn": "我們要怎麼加快招募流程？"
+      },
+      {
+        "p": "a piece of advice",
+        "cn": "一個建議",
+        "ex": "Let me give you a piece of advice.",
+        "exCn": "讓我給你一個建議。",
+        "ex2": "That was a piece of advice I never forgot.",
+        "ex2Cn": "那是一個我從沒忘記的建議。"
+      },
+      {
+        "p": "business operations",
+        "cn": "企業營運",
+        "ex": "The fire stopped our business operations.",
+        "exCn": "火災讓我們的營運停擺。",
+        "ex2": "He oversees daily business operations.",
+        "ex2Cn": "他督導日常營運。"
+      },
+      {
+        "p": "operating costs",
+        "cn": "營運成本",
+        "ex": "Solar panels can lower operating costs.",
+        "exCn": "太陽能板能降低營運成本。",
+        "ex2": "Rent is part of our operating costs.",
+        "ex2Cn": "租金是我們營運成本的一部分。"
+      },
+      {
+        "p": "managerial skills",
+        "cn": "管理能力",
+        "ex": "The course helps you build managerial skills.",
+        "exCn": "這門課幫你培養管理能力。",
+        "ex2": "Good managerial skills take time to learn.",
+        "ex2Cn": "好的管理能力需要時間學習。"
+      },
+      {
+        "p": "make time to + V",
+        "cn": "抽時間做…",
+        "ex": "I make time to read every night.",
+        "exCn": "我每晚抽時間閱讀。",
+        "ex2": "Please make time to check the samples.",
+        "ex2Cn": "請抽時間檢查樣品。"
+      },
+      {
+        "p": "broaden one's horizons",
+        "cn": "開拓視野",
+        "ex": "Travel can broaden your horizons.",
+        "exCn": "旅行能開拓你的視野。",
+        "ex2": "She joined the program to broaden her horizons.",
+        "ex2Cn": "她參加這個計畫來開拓視野。"
+      },
+      {
+        "p": "waste time on",
+        "cn": "把時間浪費在…",
+        "ex": "Don't waste time on small details.",
+        "exCn": "別把時間浪費在小細節上。",
+        "ex2": "We wasted time on the wrong data.",
+        "ex2Cn": "我們把時間浪費在錯誤的數據上。"
+      },
+      {
+        "p": "keep in touch with",
+        "cn": "和…保持聯絡",
+        "ex": "I still keep in touch with my old classmates.",
+        "exCn": "我仍和老同學保持聯絡。",
+        "ex2": "Please keep in touch with the supplier.",
+        "ex2Cn": "請和供應商保持聯絡。"
+      },
+      {
+        "p": "prefer … to …",
+        "cn": "喜歡 A 勝過 B（prefer A to B）",
+        "ex": "I prefer coffee to tea.",
+        "exCn": "我喜歡咖啡勝過茶。",
+        "ex2": "She prefers trains to buses.",
+        "ex2Cn": "比起公車，她更喜歡火車。"
+      }
+    ],
+    "grammarTitle": "IV. 句型與文法解說 Sentence Patterns & Grammar",
+    "grammar": [
+      {
+        "k": "IV-A",
+        "title": "rather than 放句首（接 V-ing）",
+        "pat": "Rather than + V-ing, 主詞 + 動詞",
+        "pts": [
+          "介紹「被取代的動作」，放句首時最常用 V-ing。",
+          "後面的主詞要和省略的動作是同一個人。"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "Rather than spending hours preparing reports, I use AI tools.",
+            "cn": "與其花好幾個小時準備報告，我使用 AI 工具。"
+          },
+          {
+            "tag": "例句",
+            "en": "Rather than driving to work, he takes the bus.",
+            "cn": "他不開車上班，而是搭公車。"
+          },
+          {
+            "tag": "例句",
+            "en": "Rather than making decisions based on experience, we should analyze actual data.",
+            "cn": "我們應該分析實際數據，而不是憑經驗做決定。"
+          },
+          {
+            "tag": "例句",
+            "en": "Rather than working overtime, she rests.",
+            "cn": "她不加班，而是休息。"
+          }
+        ]
+      },
+      {
+        "k": "IV-B",
+        "title": "rather than 放句中（接原形）",
+        "pat": "prefer to A（原形） rather than B（原形）",
+        "pts": [
+          "前後動詞要平行：to use … rather than (to) spend。",
+          "would rather + 原形 + than + 原形，不加 to。",
+          "using actual data = 使用實際數據。",
+          "兩個名詞做比較用 prefer A to B（不用 than）。"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "I prefer to use AI rather than spend hours preparing reports.",
+            "cn": "我比較想用 AI，而不是花好幾個小時準備報告。"
+          },
+          {
+            "tag": "例句",
+            "en": "We should analyze actual data rather than rely on personal experience.",
+            "cn": "我們應該分析實際數據，而不是依賴個人經驗。"
+          },
+          {
+            "tag": "改寫 1（前）",
+            "en": "Rather than driving, I walk.",
+            "cn": "我寧可走路，不開車。"
+          },
+          {
+            "tag": "改寫 1（後）",
+            "en": "I prefer to walk rather than drive.",
+            "cn": "我寧可走路，不開車。"
+          },
+          {
+            "tag": "改寫 2（前）",
+            "en": "Rather than buying a car, he takes the bus.",
+            "cn": "他搭公車，不買車。"
+          },
+          {
+            "tag": "改寫 2（後）",
+            "en": "He decided to take the bus rather than buy a car.",
+            "cn": "他決定搭公車，不買車。"
+          },
+          {
+            "tag": "例句",
+            "en": "She prefers to rest rather than work overtime.",
+            "cn": "她寧可休息，也不要加班。"
+          },
+          {
+            "tag": "填空",
+            "en": "Rather than relying on personal opinions, we should use actual data.",
+            "cn": "我們應該使用實際數據，而不是依賴個人意見。"
+          },
+          {
+            "tag": "填空",
+            "en": "I would rather leave early than stay late at work.",
+            "cn": "我寧願早點下班，也不要留到很晚。"
+          },
+          {
+            "tag": "填空",
+            "en": "He decided to save money rather than buy a new phone.",
+            "cn": "他決定存錢，不買新手機。"
+          }
+        ]
+      },
+      {
+        "k": "IV-C",
+        "title": "advice、advise、advisor",
+        "patLabel": "advice（名詞）／advise（動詞）／advisor（人）",
+        "pts": [
+          "advice /s/、advise /z/，拼字和發音都不同。",
+          "advise + 人 + to + 原形動詞。",
+          "advisor／adviser 兩種拼法都對，是可數名詞。",
+          "consultation 是名詞（諮詢），consult 是動詞。"
+        ],
+        "exs": [
+          {
+            "tag": "advice",
+            "en": "Thanks for your advice.",
+            "cn": "謝謝你的建議。"
+          },
+          {
+            "tag": "advise",
+            "en": "My manager advised me to use AI tools.",
+            "cn": "我主管建議我使用 AI 工具。"
+          },
+          {
+            "tag": "advisor",
+            "en": "financial advisor",
+            "cn": "財務顧問"
+          },
+          {
+            "tag": "advisor",
+            "en": "career advisor",
+            "cn": "職涯顧問"
+          },
+          {
+            "tag": "advisor",
+            "en": "legal advisor",
+            "cn": "法律顧問"
+          },
+          {
+            "tag": "例句",
+            "en": "My thesis advisor helped me choose a research topic.",
+            "cn": "我的論文指導教授幫我選研究題目。"
+          }
+        ]
+      },
+      {
+        "k": "IV-C2",
+        "title": "advice 不可數",
+        "patLabel": "a piece of advice ｜ some advice ｜ a lot of advice",
+        "pts": [
+          "❌ an advice　✅ a piece of advice",
+          "❌ many advices　✅ a lot of advice",
+          "❌ two advices　✅ two pieces of advice",
+          "❌ some advices　✅ some advice",
+          "❌ a few advices　✅ a little advice",
+          "coffee 雖不可數，點餐時 one coffee = 一杯咖啡；advice 沒有這種用法。",
+          "小測驗：哪一句正確？ A. My teacher gave me many advices.　B. My teacher gave me a lot of advice.　C. My teacher gave me an advice.　（答案：B）"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "She gave me three pieces of advice on improving my English.",
+            "cn": "她給了我三個改善英文的建議。"
+          }
+        ]
+      },
+      {
+        "k": "IV-D",
+        "title": "management advisor 例句",
+        "patLabel": "suggest + 名詞／V-ing ｜ consult + 人",
+        "pts": [
+          "suggest + 名詞／V-ing；consult + 人，不加 with 也可以。",
+          "before + V-ing：before making。"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "Our company hired a management advisor to improve its business operations.",
+            "cn": "我們公司聘請管理顧問來改善營運。"
+          },
+          {
+            "tag": "例句",
+            "en": "The management advisor suggested several ways to reduce operating costs.",
+            "cn": "管理顧問提出幾個降低營運成本的方法。"
+          },
+          {
+            "tag": "例句",
+            "en": "I consulted a management advisor before making an important business decision.",
+            "cn": "做重要商業決策前，我諮詢了管理顧問。"
+          },
+          {
+            "tag": "例句",
+            "en": "She has strong managerial skills.",
+            "cn": "她的管理能力很強。"
+          },
+          {
+            "tag": "例句",
+            "en": "Good management is essential for business success.",
+            "cn": "良好的管理對企業成功至關重要。"
+          }
+        ]
+      },
+      {
+        "k": "IV-E",
+        "title": "even though 與 even when",
+        "pat": "Even though／Even when + 主詞 + 動詞, 主要子句",
+        "pts": [
+          "even though：某個事實如此，另一件事仍然發生。",
+          "even when：在某個時間或情況下，某件事仍然發生。",
+          "兩者後面都接完整子句，不能再加 but。"
+        ],
+        "exs": [
+          {
+            "tag": "even though",
+            "en": "Even though it was raining, we went hiking.",
+            "cn": "儘管當時正在下雨，我們還是去爬山了。"
+          },
+          {
+            "tag": "even though",
+            "en": "Even though she was tired, she kept working.",
+            "cn": "儘管她很累，她還是繼續工作。"
+          },
+          {
+            "tag": "even when",
+            "en": "Even when Tom is busy, he makes time to exercise.",
+            "cn": "即使 Tom 很忙，他還是會抽時間運動。"
+          },
+          {
+            "tag": "even when",
+            "en": "Even when I feel tired, I try to finish my work.",
+            "cn": "即使我覺得累，我還是會努力完成工作。"
+          },
+          {
+            "tag": "even though",
+            "en": "Even though the test was difficult, she passed it.",
+            "cn": "儘管考試很難，她還是通過了。"
+          },
+          {
+            "tag": "even though",
+            "en": "Even though the internet connection was unstable, we still held the class.",
+            "cn": "儘管網路不穩，我們還是照常上課。"
+          },
+          {
+            "tag": "even when",
+            "en": "He stays calm even when he is in a stressful situation.",
+            "cn": "即使身處壓力大的情況，他仍保持冷靜。"
+          },
+          {
+            "tag": "even when",
+            "en": "I don't skip classes even when I am very busy.",
+            "cn": "即使很忙，我也不蹺課。"
+          },
+          {
+            "tag": "even when",
+            "en": "Even when he travels overseas, he keeps in touch with his family.",
+            "cn": "即使出國，他也和家人保持聯絡。"
+          }
+        ]
+      }
+    ],
+    "discussionTitle": "V. 口說練習 Speaking",
+    "discussion": [
+      {
+        "q": "Would you rather work overseas or stay in your home country? Why?",
+        "qCn": "你寧願到海外工作，還是留在自己的國家？為什麼？",
+        "a": "I would rather work overseas because it gives me an opportunity to experience different cultures, improve my communication skills, and earn a higher salary. It also helps me become more independent. I also want to see the world and broaden my horizons.",
+        "aCn": "我寧願到海外工作，因為能體驗不同文化、提升溝通能力、賺更高的薪水，也讓我更獨立。我也想看看世界、開拓視野。"
+      },
+      {
+        "q": "What do you usually do rather than waste time on social media?",
+        "qCn": "你通常做什麼，而不是把時間浪費在社群媒體上？",
+        "a": "Rather than scrolling on my phone, I usually practice English. I listen to short podcasts after dinner. Sometimes I go for a walk to relax. These habits make me feel more productive.",
+        "aCn": "與其滑手機，我通常練英文。晚餐後我會聽短的 podcast。有時我去散步放鬆。這些習慣讓我覺得更有收穫。"
+      },
+      {
+        "q": "What advice would you give someone who wants to work abroad?",
+        "qCn": "你會給想到國外工作的人什麼建議？",
+        "a": "My first piece of advice is to learn the local language. You should also save some money before you go. It is helpful to research the culture and the cost of living. Finally, stay open-minded when you face new challenges.",
+        "aCn": "我的第一個建議是學當地語言。出發前也應該存一些錢。先了解當地文化和生活費很有幫助。最後，遇到新挑戰時保持開放的心態。"
+      }
+    ]
   }
   ]
 };
