@@ -2687,6 +2687,144 @@ window.READING = [
      b2Cn:"他本來可以在大門口再查一次天氣預報，那裡還有訊號。",
      spCn:"他其實在大門口再查一下就好了——那邊還有訊號。"}
   ]
+},
+
+/* ---------------------------------------------------------- 44 */
+{
+  id:"r44", level:"B1", topic:"剪頭髮與髮廊", words:224,
+  title:"The Haircut Anita Kept Putting Off",
+  titleCn:"Anita 一直拖著沒剪的頭髮",
+  focus:"prefer 與 would rather",
+  intro:"Anita 的頭髮從夏天就沒剪過，十二月終於進了髮廊。注意兩個句型的小零件不一樣：prefer 的比較對象用 to（prefer a small salon to a big chain），而且 to 前後要同形式（兩邊都名詞，或兩邊都動名詞）；would rather 的比較對象用 than，後面的動詞一律用原形、不加 to（would rather keep the length than cut it short）。中文都講成「比較喜歡…」「寧願…」，英文選錯 to／than，或在 would rather 後面多加一個 to，句子就壞了。",
+  spoken:[
+    {en:"She prefers a small salon to a big chain.",cn:"她喜歡小髮廊，勝過大型連鎖店。"},
+    {en:"Anita said she would rather keep the length than cut it short.",cn:"Anita 說她寧願留著長度，也不要剪短。"},
+    {en:"Anita prefers washing her hair at home to lying back in a salon basin.",cn:"Anita 喜歡在家洗頭，勝過躺在髮廊的洗髮檯上。"},
+    {en:"She would rather come every three months than do this once a year.",cn:"她寧願每三個月來一次，也不要一年才弄這麼一次。"}
+  ],
+  paras:[
+    {en:"Anita's hair had not been cut since the summer, and by December it reached past her shoulders. She prefers a small salon to a big chain, so she called the shop two streets from her office and asked for an appointment on Saturday morning.",
+     cn:"Anita 的頭髮從夏天就沒剪過，到了十二月已經長過肩膀。她喜歡小髮廊，勝過大型連鎖店，所以她打給辦公室過兩條街的那家店，約了星期六早上。"},
+    {en:"The stylist, Chia-ling, lifted the ends up to the light and said the bottom four inches were dry. She asked whether Anita wanted those four inches gone or only a trim. Anita said she would rather keep the length than cut it short, because long hair is easier to tie back at work.",
+     cn:"設計師佳玲把髮尾舉到燈光下，說最下面那四吋很乾。她問 Anita 是要把那四吋剪掉，還是只修一修。Anita 說她寧願留著長度，也不要剪短，因為長頭髮在上班的時候比較好綁起來。"},
+    {en:"They talked about bangs for a while. Chia-ling thought bangs would suit her; Anita said she would rather not, because she wears glasses and would be pushing her hair aside all day. In the end they agreed on a trim and a little shape around the face.",
+     cn:"她們聊了一下瀏海。佳玲覺得瀏海會很適合她；Anita 說她寧願不要，因為她戴眼鏡，整天都得把頭髮撥開。最後她們說好只修一修，再把臉旁邊修出一點層次。"},
+    {en:"Washing came next. Anita prefers washing her hair at home to lying back in a salon basin, but she admits nobody at home ever reaches the back of her head properly. Twenty minutes later she was in front of the mirror with wet hair and a towel on her shoulders.",
+     cn:"接下來是洗頭。Anita 喜歡在家洗頭，勝過躺在髮廊的洗髮檯上，但她承認家裡沒有人真的洗得到她後腦杓。二十分鐘後，她頭髮濕濕地坐在鏡子前面，肩膀上披著一條毛巾。"},
+    {en:"The cut took half an hour. Anita turned her head twice in the mirror, paid, and said she would rather come every three months than do this once a year.",
+     cn:"剪了半個小時。Anita 在鏡子前把頭轉了兩次，付了錢，然後說她寧願每三個月來一次，也不要一年才弄這麼一次。"}
+  ],
+  target:[
+    {w:"salon",ipa:"/səˈlɑːn/",pos:"n.",cn:"髮廊；沙龍",def:"A shop where people have their hair cut and styled.",ex:"A new salon opened above the bank last month.",exCn:"銀行樓上上個月開了一家新的髮廊。"},
+    {w:"stylist",ipa:"/ˈstaɪ.lɪst/",pos:"n.",cn:"髮型設計師",def:"A person whose job is cutting and styling hair.",ex:"The stylist at the hotel speaks three languages.",exCn:"那家飯店的設計師會講三種語言。"},
+    {w:"appointment",ipa:"/əˈpɔɪntmənt/",pos:"n.",cn:"預約；約好的時間",def:"A time you arrange to see someone, such as a doctor or a hairdresser.",ex:"My dentist moved the appointment to Friday afternoon.",exCn:"我的牙醫把預約改到星期五下午。"},
+    {w:"trim",ipa:"/trɪm/",pos:"n.",cn:"修剪（一點點）",def:"A small cut that makes hair or plants neater without changing the length much.",ex:"The gardener gave the hedge a quick trim.",exCn:"園丁把樹籬稍微修了一下。"},
+    {w:"bangs",ipa:"/bæŋz/",pos:"n.",cn:"瀏海（美式）",def:"Hair cut straight across the front so that it covers the forehead.",ex:"Her little sister cut her own bangs with kitchen scissors.",exCn:"她妹妹拿廚房的剪刀自己剪瀏海。"},
+    {w:"mirror",ipa:"/ˈmɪr.ɚ/",pos:"n.",cn:"鏡子",def:"A piece of glass that shows you what you look like.",ex:"There is a small mirror beside the elevator door.",exCn:"電梯門旁邊有一面小鏡子。"}
+  ],
+  questions:[
+    {q:"Why did Anita decide against taking off the bottom four inches?",
+     opts:["A. Long hair is easier to tie back at work","B. The stylist said short hair would not suit her","C. A short cut cost more on Saturdays","D. She had already cut it short in the summer"],
+     ans:0,
+     expl:"第二段：Anita said she would rather keep the length than cut it short, because long hair is easier to tie back at work。"},
+    {q:"文章裡有 prefers a small salon to a big chain 和 would rather keep the length than cut it short。這兩個句型怎麼分？",
+     opts:["A. prefer 的比較對象用 to；would rather 用 than，而且 rather 和 than 後面的動詞都用原形","B. 兩個完全一樣，to 和 than 可以互換","C. prefer 後面只能接動詞，would rather 後面只能接名詞","D. would rather 後面要加 to（would rather to keep）"],
+     ans:0,
+     expl:"prefer A to B 的 A、B 可以是名詞（a small salon to a big chain），也可以是動名詞（washing her hair at home to lying back in a salon basin），但兩邊要同形式；would rather 後面一定是原形動詞，比較的對象用 than ＋原形（keep the length than cut it short）。所以 ✗ prefer ... than ...、✗ would rather to keep、✗ would rather keeping 都是錯的。要說「寧願不要」就把 not 放在 rather 後面：she would rather not（第三段）。"},
+    {q:"What did Anita and Chia-ling finally agree on?",
+     opts:["A. Bangs and a short cut","B. A trim and a little shape around the face","C. A wash with no cut at all","D. Coming back again in three months"],
+     ans:1,
+     expl:"第三段：In the end they agreed on a trim and a little shape around the face。"}
+  ],
+  upgrade:[
+    {b1:"She likes small salons. She does not like big chains.",
+     b2:"She prefers a small salon to a big chain.",
+     note:"prefer 的比較對象用 to，不是 than：prefer A to B。A、B 兩邊的形式要對齊——兩邊都是名詞（a small salon to a big chain），或兩邊都是動名詞（washing her hair at home to lying back in a salon basin）。✗ prefer a small salon than a big chain 是中文直譯最常出的錯。如果比較的是兩個動作、又想用原形動詞，句型要換成 prefer to do ... rather than (do)：She prefers to walk to the station rather than wait for a bus. 這裡的 rather than 後面接原形，不加 to。",
+     sp:"She's more of a small-salon person.",
+     spNote:"be more of a ... person 是口語的「比較算是喜歡…的那種人」。",
+     b1Cn:"她喜歡小髮廊。她不喜歡大型連鎖店。",
+     b2Cn:"她喜歡小髮廊，勝過大型連鎖店。",
+     spCn:"她比較算是喜歡小髮廊的那種人。"},
+    {b1:"She wanted to keep the length. She did not want it short.",
+     b2:"She would rather keep the length than cut it short.",
+     note:"would rather（口語常縮成 I'd rather）後面一律接原形動詞，不加 to、也不用 -ing：✓ would rather keep、✗ would rather to keep、✗ would rather keeping。比較的對象用 than ＋原形：than cut it short。否定是把 not 放在 rather 後面（she would rather not），問法是 Would you rather A or B?。另外有一個進階用法：要說「我寧願『你』去做」時，後面接「主詞＋過去式」，但講的是現在或未來：I'd rather you came on Tuesday.、I'd rather you didn't tell her. 這個過去式不是過去的意思。",
+     sp:"She'd sooner keep it long.",
+     spNote:"would sooner 是 would rather 的口語同義說法，後面一樣接原形。",
+     b1Cn:"她想留著長度。她不想剪短。",
+     b2Cn:"她寧願留著長度，也不要剪短。",
+     spCn:"她寧可留長。"}
+  ]
+},
+
+/* ---------------------------------------------------------- 45 */
+{
+  id:"r45", level:"B1+", topic:"機車定檢與驗車", words:259,
+  title:"Tom's Scooter and the Emission Test",
+  titleCn:"Tom 的機車與排氣定檢",
+  focus:"名詞＋名詞 與 -'s、of 的所有格",
+  intro:"Tom 的機車定檢通知單在鞋櫃上躺了三個星期，最後連罰款一起繳。注意英文三種「的」的分工：名詞＋名詞講的是「哪一種」，前面那個名詞當形容詞用、原則上保持單數（an emission test、a shoe cabinet、a ten-minute clean）；-'s 用在人、機構和時間（the mechanic's hands、the shop's opening hours、last month's deadline）；of 用在東西的部位（the left side of the plate、the middle of November）。中文全部都是「…的」，英文卻要先看後面接的是人、時間還是東西，放錯邊或多加一個 s，句子就怪了。",
+  spoken:[
+    {en:"In Taiwan a scooter more than five years old needs an emission test every year.",cn:"在台灣，五年以上的機車每年都要做一次排氣定檢。"},
+    {en:"The shop's opening hours are painted on the glass.",cn:"那家店的營業時間漆在玻璃上。"},
+    {en:"A mechanic pushed a probe into the exhaust pipe.",cn:"一位技師把探測管插進排氣管裡。"},
+    {en:"The sticker went on the left side of the plate.",cn:"那張貼紙貼在車牌的左邊。"}
+  ],
+  paras:[
+    {en:"The reminder for Tom's scooter inspection had been sitting on the shoe cabinet since the middle of November. In Taiwan a scooter more than five years old needs an emission test every year, and the letter gives the owner a one-month window. Tom found it again on a Sunday night, three weeks after last month's deadline, and realized he now owed a fine as well as a test.",
+     cn:"Tom 的機車定檢通知單從十一月中就一直躺在鞋櫃上。在台灣，五年以上的機車每年都要做一次排氣定檢，通知單會給車主一個月的期限。Tom 在一個星期天晚上又翻到它，已經是上個月期限過後三個星期，他這才發現自己除了要驗車，還欠一筆罰款。"},
+    {en:"The nearest testing place is a motorcycle repair shop on Minsheng Road with a government sticker in the window. Tom got there at eight on Monday and found six scooters in front of him. The shop's opening hours are painted on the glass, but the owner had opened an hour early, because the last two weeks of the year are the busiest part of his year.",
+     cn:"最近的檢驗站是民生路上一家機車行，窗戶上貼著政府發的貼紙。Tom 星期一八點到，前面已經排了六台機車。那家店的營業時間漆在玻璃上，但老闆提早一個小時開門，因為一年的最後兩個星期是他一年裡最忙的一段。"},
+    {en:"The test itself took four minutes. A mechanic pushed a probe into the exhaust pipe, a needle on the machine climbed, and a number came up on a small screen. Tom's reading was just inside the limit. The mechanic said the engine oil was black and that a ten-minute clean would keep next year's reading low, so Tom paid for that as well.",
+     cn:"檢驗本身只花了四分鐘。一位技師把探測管插進排氣管裡，機器上的指針往上爬，一個數字出現在小螢幕上。Tom 的數值剛好在標準之內。技師說引擎機油已經黑了，花十分鐘清一下可以讓明年的數值維持在低點，所以 Tom 連那個也一起付了。"},
+    {en:"The sticker went on the left side of the plate, and the fine, nine hundred dollars, arrived in the mail two weeks later. Tom has written next year's date on the kitchen calendar and keeps a photo of the test paper on his phone. The test costs less than a bowl of noodles, he says; the fine cost him a day's pay.",
+     cn:"貼紙貼在車牌的左邊，而那筆九百元的罰款兩個星期後寄到了。Tom 已經把明年的日期寫在廚房的月曆上，手機裡也留了一張檢驗單的照片。他說驗車的錢比一碗麵還便宜，罰款卻等於他一天的工資。"}
+  ],
+  target:[
+    {w:"reminder",ipa:"/rɪˈmaɪn.dɚ/",pos:"n.",cn:"通知單；提醒",def:"A letter or message that tells you not to forget something.",ex:"The library sends a reminder three days before the book is due.",exCn:"圖書館會在到期前三天寄一封提醒通知。"},
+    {w:"inspection",ipa:"/ɪnˈspek.ʃən/",pos:"n.",cn:"檢驗；查驗",def:"An official check to see whether something is safe or legal.",ex:"The elevator passed its inspection in April.",exCn:"那部電梯四月通過了檢驗。"},
+    {w:"emission",ipa:"/ɪˈmɪʃ.ən/",pos:"n.",cn:"排放（的廢氣）",def:"Gas or smoke that an engine or a factory sends into the air.",ex:"The new rule sets a lower emission limit for city buses.",exCn:"新規定把市區公車的廢氣排放標準調得更低。"},
+    {w:"exhaust",ipa:"/ɪɡˈzɑːst/",pos:"n.",cn:"排氣；排氣管",def:"The waste gas from an engine, or the pipe it comes out of.",ex:"Black smoke came out of the exhaust when the bus pulled away.",exCn:"公車開走的時候，排氣管冒出黑煙。"},
+    {w:"mechanic",ipa:"/məˈkænɪk/",pos:"n.",cn:"技師；黑手",def:"A person whose job is repairing engines and machines.",ex:"A mechanic in the alley fixed my brakes for two hundred dollars.",exCn:"巷子裡一位技師用兩百塊幫我修好煞車。"},
+    {w:"sticker",ipa:"/ˈstɪkɚ/",pos:"n.",cn:"貼紙",def:"A small piece of paper or plastic with glue on the back.",ex:"My nephew put a sticker on every page of the book.",exCn:"我姪子在那本書的每一頁都貼了貼紙。"},
+    {w:"fine",ipa:"/faɪn/",pos:"n.",cn:"罰款",def:"Money you have to pay because you broke a rule.",ex:"The parking fine was more than the meal we had that night.",exCn:"那張停車罰單比我們那天晚上吃的飯還貴。"},
+    {w:"deadline",ipa:"/ˈdedlaɪn/",pos:"n.",cn:"期限；截止日",def:"The last day or time by which something must be done.",ex:"The deadline for the school form is this Friday.",exCn:"學校那張表格的截止日是這個星期五。"}
+  ],
+  questions:[
+    {q:"Why did Tom owe a fine as well as a test fee?",
+     opts:["A. He found the reminder three weeks after the deadline","B. His reading was outside the limit","C. He parked in front of the repair shop","D. He asked for a ten-minute clean"],
+     ans:0,
+     expl:"第一段：three weeks after last month's deadline, and realized he now owed a fine as well as a test。"},
+    {q:"文章裡有 an emission test、the shop's opening hours、the left side of the plate。這三種「的」怎麼分？",
+     opts:["A. 名詞＋名詞（前面那個用單數）說的是「哪一種」，-'s 用在人、機構和時間，of 用在東西的部位","B. 三種可以互換，意思完全一樣","C. 名詞＋名詞前面那個一定要加 s（a shoes cabinet、a ten-minutes clean）","D. 人和機構要用 of，東西才用 -'s"],
+     ans:0,
+     expl:"an emission test、a shoe cabinet、a motorcycle repair shop、the kitchen calendar 都是名詞當形容詞用，前面那個名詞保持單數（✗ a shoes cabinet、✗ a ten-minutes clean）；the shop's opening hours、last month's deadline、next year's date、a day's pay 是人、機構和時間用的 -'s；the left side of the plate、the last two weeks of the year、the middle of November 講的是東西的部位或一段裡的哪一塊，用 of。"},
+    {q:"What did the mechanic say about the engine oil?",
+     opts:["A. It was black, and a ten-minute clean would keep next year's reading low","B. It was so new that the machine could not read it","C. It had to be changed before the test could start","D. It was the reason the needle climbed too fast"],
+     ans:0,
+     expl:"第三段：The mechanic said the engine oil was black and that a ten-minute clean would keep next year's reading low。"},
+    {q:"What happened two weeks after the test?",
+     opts:["A. The sticker came off the plate","B. The fine arrived in the mail","C. The repair shop closed for the year","D. A second reminder was sent to Tom"],
+     ans:1,
+     expl:"第四段：the fine, nine hundred dollars, arrived in the mail two weeks later。"}
+  ],
+  upgrade:[
+    {b1:"Tom has a scooter. It needs a test for emissions every year.",
+     b2:"Tom's scooter needs an emission test every year.",
+     note:"英文的「的」有三條路，第一條是名詞＋名詞：把前面那個名詞當形容詞用，講的是「哪一種」——an emission test、a shoe cabinet、a motorcycle repair shop、the kitchen calendar。前面那個名詞原則上用單數（✗ a shoes cabinet、✗ a books shelf；少數固定說法本身就有 s，例如 a sports shop、a clothes shop、a savings account）。數字＋單位放在名詞前面也一樣要變單數、通常加連字號：a one-month window、a ten-minute clean、a two-hour wait。第二條是 -'s，用在人、動物、機構和時間：Tom's scooter、the mechanic's hands、the shop's opening hours、last month's deadline。",
+     sp:"Tom's scooter has to go in for a test once a year.",
+     spNote:"go in for a test 是口語的「送去做檢驗」。",
+     b1Cn:"Tom 有一台機車。它每年都要做廢氣的檢驗。",
+     b2Cn:"Tom 的機車每年都要做一次排氣定檢。",
+     spCn:"Tom 的機車一年要送去驗一次。"},
+    {b1:"The plate has a left side. The sticker went there.",
+     b2:"The sticker went on the left side of the plate.",
+     note:"第三條路是 of：沒有生命的東西講「部位、部分、位置」時用它——the left side of the plate、the middle of November、the last two weeks of the year、the end of the line；這種時候不用 -'s（✗ the plate's left side）。時間剛好相反，只能用 -'s：✓ last month's deadline、next year's date、a day's pay，✗ the deadline of last month。機構兩種都說得通（the shop's opening hours ＝ the opening hours of the shop），帶 -'s 的那個比較短、也比較常用。判斷方法：後面是人、機構或一段時間 → -'s；是東西的一部分 → of；要說「哪一種」→ 兩個名詞直接疊，前面那個用單數。",
+     sp:"The sticker goes on the left-hand side of the plate.",
+     spNote:"left-hand side 是口語常說的「左手邊那一側」。",
+     b1Cn:"車牌有左邊。貼紙貼在那裡。",
+     b2Cn:"那張貼紙貼在車牌的左邊。",
+     spCn:"貼紙貼在車牌左手邊那一側。"}
+  ]
 }
 
 ];

@@ -974,6 +974,44 @@ r43:{ unit:"g15", title:"can / could / be able to 與 could have done",
     {bad:"The cloud thinned and Lisa could spot the ribbon.",good:"The cloud thinned and Lisa was able to spot the ribbon.",why:"這是「那一次終於看出來了」的單一結果，肯定句要用 was able to 或 managed to；could 會被讀成「她一向有這個本事」。"},
     {bad:"He could check the forecast at the gate, but he did not.",good:"He could have checked the forecast at the gate, but he did not.",why:"講「當時做得到卻沒做」要用 could have ＋過去分詞。could ＋原形是現在或未來的可能（He could check it tomorrow.），放在過去的句子裡意思會變成「他那時有查的能力」，和後面的 but he did not 對不起來。"}
   ]
+},
+
+r44:{ unit:"g14", title:"prefer 與 would rather",
+  formula:"prefer ＋名詞／動名詞 ＋ to ＋名詞／動名詞　|　prefer to do ＋ rather than ＋原形　‖　would rather ＋原形　|　would rather ＋原形 ＋ than ＋原形　|　would rather not ＋原形　‖　進階：would rather ＋主詞＋過去式（講現在）",
+  points:[
+    "prefer 的比較對象一律用 to，不用 than：prefer a small salon to a big chain、prefer tea to coffee。to 兩邊的形式要對齊——兩邊都是名詞，或兩邊都是動名詞：prefers washing her hair at home to lying back in a salon basin。✗ prefer a small salon than a big chain 是中文直譯最常出的錯。",
+    "比較的是兩個動作、又想用原形動詞時，句型要換成 prefer to do ... rather than (do)：I prefer to walk to the station rather than wait for a bus. 注意 rather than 後面接原形、不加 to；would prefer to ... rather than ... 也一樣。要指明「誰去做」就用 prefer somebody to do：I'd prefer you to come on Tuesday.",
+    "would rather（口語縮成 I'd rather）後面一律接原形動詞，不加 to、也不用 -ing：✓ would rather keep、✗ would rather to keep、✗ would rather keeping。比較的對象用 than ＋原形：would rather keep the length than cut it short。否定把 not 放在 rather 後面（I'd rather not say.），問法是 Would you rather A or B?",
+    "⚠ 進階：要說「我寧願『別人』怎麼做」，would rather 後面接「主詞＋過去式」，但講的是現在或未來：I'd rather you came on Tuesday.、I'd rather you didn't tell her. 這個過去式不是過去的意思，和 I wish you came earlier 是同一類用法。prefer 沒有這個句型，同樣的意思要寫成 I'd prefer you to come on Tuesday."
+  ],
+  examples:[
+    {en:"I prefer black coffee to tea, but at night I'd rather drink nothing at all.",cn:"我喜歡黑咖啡勝過茶，但晚上我寧願什麼都不喝。",note:"prefer A to B／would rather ＋原形"},
+    {en:"She prefers to take the stairs rather than wait for the elevator.",cn:"她寧願走樓梯，也不要等電梯。",note:"prefer to do ... rather than ＋原形（rather than 後面不加 to）"},
+    {en:"I'd rather you asked him yourself, and I'd rather not be in the room.",cn:"我寧願你自己去問他，而且我寧願不要待在那個房間裡。",note:"would rather ＋主詞＋過去式（講現在）／would rather not ＋原形"}
+  ],
+  traps:[
+    {bad:"She prefers a small salon than a big chain.",good:"She prefers a small salon to a big chain.",why:"prefer 的比較對象用 to；than 是 would rather 和比較級在用的。真的想用 than 就得換句型：She would rather go to a small salon than to a big chain."},
+    {bad:"Anita said she would rather to keep the length.",good:"Anita said she would rather keep the length.",why:"would rather 後面接原形動詞，不加 to、也不用 -ing。要加 to 的是 prefer：She preferred to keep the length."}
+  ]
+},
+
+r45:{ unit:"g14", title:"名詞＋名詞 與 -'s、of 的所有格",
+  formula:"「哪一種」→ 名詞＋名詞（前面那個用單數）　|　人／動物／機構／時間 → -'s（複數字尾已有 s 只加一撇）　|　東西的部位、部分 → of ＋名詞",
+  points:[
+    "名詞＋名詞是把前面那個名詞當形容詞用，講的是「哪一種」：an emission test、a shoe cabinet、a motorcycle repair shop、the kitchen calendar、a phone number。前面那個名詞原則上保持單數（✗ a shoes cabinet、✗ a books shelf）；少數固定說法本身就以 -s 結尾，是例外：a sports shop、a clothes shop、a savings account、a customs officer。",
+    "⚠ 數字＋單位放在名詞前面當形容詞時也要變單數，而且通常加連字號：a one-month window、a ten-minute clean、a two-hour wait、a five-year-old scooter（✗ a ten-minutes clean、✗ a two-hours wait）。不是當形容詞、而是直接當名詞用的時候就維持複數：The clean took ten minutes.、We waited two hours.",
+    "人、動物、機構和「一段時間」用 -'s：Tom's scooter、the mechanic's hands、the shop's opening hours、last month's deadline、next year's date、a day's pay、today's paper。名詞是複數而且字尾已經有 s，就只加一撇：my parents' house、the students' desks；不規則複數還是照加 -'s：the children's room、the women's team。",
+    "沒有生命的東西講「部位、部分、位置」時用 of：the left side of the plate、the middle of November、the last two weeks of the year、the end of the line、the back of the envelope——這種時候不用 -'s（✗ the plate's left side）。時間剛好相反，只能用 -'s（✗ the deadline of last month）。機構兩種都說得通（the shop's opening hours ＝ the opening hours of the shop），帶 -'s 的那個比較短、也比較常用。"
+  ],
+  examples:[
+    {en:"The bus driver kept today's timetable in the door pocket.",cn:"公車司機把今天的時刻表放在車門旁邊的置物袋裡。",note:"bus driver／door pocket 是名詞＋名詞；today's 是時間，用 -'s"},
+    {en:"We booked a three-day trip with my sister's old school friends.",cn:"我們跟我妹的老同學訂了一趟三天的行程。",note:"a three-day trip（數字＋單位變單數）／my sister's（人用 -'s）"},
+    {en:"Someone had written a phone number on the back of the envelope.",cn:"有人在信封背面寫了一支電話號碼。",note:"phone number 是名詞＋名詞；the back of ... 是東西的部位，用 of"}
+  ],
+  traps:[
+    {bad:"The mechanic said a ten-minutes clean would keep next year's reading low.",good:"The mechanic said a ten-minute clean would keep next year's reading low.",why:"數字＋單位放在名詞前面當形容詞時一律用單數，常加連字號：a ten-minute clean、a one-month window、a two-hour wait。要用複數就得把它放回動詞後面當真正的名詞：The clean took ten minutes."},
+    {bad:"The sticker went on the plate's left side, and the deadline of last month had passed.",good:"The sticker went on the left side of the plate, and last month's deadline had passed.",why:"東西的部位用 of（the left side of the plate）；時間反過來用 -'s（last month's deadline、next year's date）。這兩個剛好相反，最容易對調。"}
+  ]
 }
 
 };
