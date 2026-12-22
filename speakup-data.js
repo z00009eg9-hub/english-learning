@@ -2296,7 +2296,7 @@ const allTrans = [
 const allKW = [
 // ===SYNC:KW_START=== sync_date:2026-12-17 count:129
   // --- 20261217 rather than、建議與管理用語（例句全部取自筆記）---
-  {w:"even though",ipa:"/ˈiː.vən ðoʊ/",tag:"儘管（事實如此）· conj.（+ 主詞 + 動詞；不能再加 but）",exs:[
+  {w:"even though",ipa:"/ˈiː.vən ðoʊ/",tag:"儘管（事實如此）· conj.（+ 主詞 + 動詞；通常不再加 but）",exs:[
     {en:"Even though it was raining, we went hiking.",cn:"儘管當時正在下雨，我們還是去爬山了。"},
     {en:"Even though she was tired, she kept working.",cn:"儘管她很累，她還是繼續工作。"},
     {en:"Even though the test was difficult, she passed it.",cn:"儘管考試很難，她還是通過了。"},
