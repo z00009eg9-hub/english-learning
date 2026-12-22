@@ -103,7 +103,7 @@ window.GVIDEO.dg20261216a2 = {
   },
   expr: {
     mb: { t: 'must be', cn: '一定是', ex: 'The milk must be at the back of the fridge.', exCn: '牛奶一定在冰箱最裡面。', note: '後面是原形的 be' },
-    cb: { t: "can't be", cn: '不可能是', ex: "That can't be her car. Hers is white.", exCn: '那不可能是她的車。她的是白色的。', note: '否定不用 mustn t' },
+    cb: { t: "can't be", cn: '不可能是', ex: "That can't be her car. Hers is white.", exCn: '那不可能是她的車。她的是白色的。', note: "否定不用 mustn't" },
     cl: { t: '線索在前', cn: '先證據後判斷', ex: 'The window is open, so he is awake.', exCn: '窗戶開著，所以他醒了。', note: '英文習慣補理由' }
   },
   chapters: [
@@ -137,8 +137,8 @@ window.GVIDEO.dg20261216a2 = {
     { ch: 1, sp: 'N', zh: '第三張是否定。這裡最容易出錯，請跟我一起記住那個字。',
       hi: [{ t: '否定', k: 'cb', c: 2 }], vis: { type: 'cards', show: 3, pop: true } },
     { ch: 1, sp: 'T', en: "It can't be for me. I ordered nothing.", cn: '不可能是我的。我什麼都沒訂。',
-      hi: [{ t: "can't be for me", cn: '否定用 can t', k: 'cb', c: 2 }], vis: { type: 'cards', show: 3, lit: 2 } },
-    { ch: 1, sp: 'N', zh: '肯定用 must，否定用 can t。兩個都不是在講規定。', vis: { type: 'cards', show: 3 } },
+      hi: [{ t: "can't be for me", cn: "否定用 can't", k: 'cb', c: 2 }], vis: { type: 'cards', show: 3, lit: 2 } },
+    { ch: 1, sp: 'N', zh: "肯定用 must，否定用 can't。兩個都不是在講規定。", vis: { type: 'cards', show: 3 } },
 
     /* ---- 2 句型 ---- */
     { ch: 2, sp: 'N', zh: '形狀只有三塊：主詞、那個小字、再加一個 be。',
@@ -150,7 +150,7 @@ window.GVIDEO.dg20261216a2 = {
       hi: [{ t: '只換最前面那個字', k: 'cb', c: 2 }],
       vis: { type: 'pattern', kick: "can't be", rows: [
         { lab: '不可能是', blocks: [{ t: 'She', k: 's' }, { t: "can't", k: 'n' }, { t: 'be', k: 'v' }, { t: 'upstairs', k: 'o' }] }
-      ], note: '不要寫成 mustn t be，那是不准的意思' } },
+      ], note: "不要寫成 mustn't be，那是不准的意思" } },
     { ch: 2, sp: 'N', zh: '後面可以接形容詞、地點，也可以接一個名詞。',
       vis: { type: 'pattern', kick: '後面接什麼', rows: [
         { lab: '形容詞', blocks: [{ t: 'It', k: 's' }, { t: 'must', k: 'n' }, { t: 'be', k: 'v' }, { t: 'heavy', k: 'o' }] },
@@ -159,7 +159,7 @@ window.GVIDEO.dg20261216a2 = {
 
     /* ---- 3 情境對話 ---- */
     { ch: 3, sp: 'N', zh: '來聽 Nina 和 Ben 在公寓走廊上猜一件事。', vis: { type: 'scene', art: 'dg20261216a2_hall' } },
-    { ch: 3, sp: 'A', en: 'There are two pairs of shoes outside flat six.', cn: '六號門外有兩雙鞋。',
+    { ch: 3, sp: 'A', en: 'There are two pairs of shoes outside apartment six.', cn: '六號門外有兩雙鞋。',
       hi: [{ t: 'two pairs of shoes', cn: '先講線索', k: 'cl', c: 3 }], vis: { type: 'scene', art: 'dg20261216a2_shoes' } },
     { ch: 3, sp: 'T', en: 'And a wet umbrella. They must be inside.', cn: '還有一把濕雨傘。他們一定在裡面。',
       hi: [{ t: 'must be inside', cn: '從兩個線索下判斷', k: 'mb', c: 4 }], vis: { type: 'scene', art: 'dg20261216a2_umbrella' } },
@@ -222,7 +222,7 @@ window.GVIDEO.dg20261216a2 = {
       hi: [{ t: '一定是', k: 'mb', c: 4 }], vis: { type: 'flow', at: 2 } },
     { ch: 5, sp: 'T', en: 'His bag is here, so he must be in the room.', cn: '他的包包在這裡，所以他一定在房間裡。',
       hi: [{ t: 'must be in the room', cn: '後面接地點', k: 'mb', c: 4 }], vis: { type: 'flow', at: 2 } },
-    { ch: 5, sp: 'N', zh: '第三句：你要說不可能嗎？那就換成 can t，其他都不要動。',
+    { ch: 5, sp: 'N', zh: "第三句：你要說不可能嗎？那就換成 can't，其他都不要動。",
       hi: [{ t: '不可能', k: 'cb', c: 2 }], vis: { type: 'flow', at: 3 } },
     { ch: 5, sp: 'A', en: "She just left, so she can't be at the station.", cn: '她剛走，所以她不可能到車站了。',
       hi: [{ t: "can't be at the station", cn: '時間不夠，所以不可能', k: 'cb', c: 2 }], vis: { type: 'flow', at: 3 } },
@@ -237,7 +237,7 @@ window.GVIDEO.dg20261216a2 = {
     { ch: 6, sp: 'N', zh: '情境二：你朋友剛吃完兩碗飯，你要說他不可能餓。', pause: 5000,
       vis: { type: 'speak', n: 2, sit: '你朋友剛吃完兩碗飯，你要說他不可能餓。' } },
     { ch: 6, sp: 'T', en: "He ate two bowls, so he can't be hungry.", cn: '他吃了兩碗，所以他不可能餓。',
-      hi: [{ t: "can't be hungry", cn: '否定用 can t', k: 'cb', c: 2 }],
+      hi: [{ t: "can't be hungry", cn: "否定用 can't", k: 'cb', c: 2 }],
       vis: { type: 'speak', n: 2, show: true, sit: '你朋友剛吃完兩碗飯，你要說他不可能餓。', a: "He ate two bowls, so he can't be hungry." } },
     { ch: 6, sp: 'N', zh: '情境三：門外有一箱書，你要說那箱子一定很重。', pause: 5000,
       vis: { type: 'speak', n: 3, sit: '門外有一箱書，你要說那箱子一定很重。' } },
@@ -246,7 +246,7 @@ window.GVIDEO.dg20261216a2 = {
       vis: { type: 'speak', n: 3, show: true, sit: '門外有一箱書，你要說那箱子一定很重。', a: 'It is full of books, so the box must be heavy.' } },
 
     /* ---- 7 總結 ---- */
-    { ch: 7, sp: 'N', zh: '總結：沒親眼看到就是在猜，一定是用 must be，不可能是用 can t be，後面那個字永遠是 be，而且最好再補一句理由。',
+    { ch: 7, sp: 'N', zh: "總結：沒親眼看到就是在猜，一定是用 must be，不可能通常是用 can't be，後面那個字永遠是 be，而且最好再補一句理由。",
       vis: { type: 'flow', at: 3, all: true, kick: 'Summary 總結' } },
     { ch: 7, sp: 'N', zh: '寫完看一眼那個 be：有沒有被你寫成 is，有沒有多一個 to。', vis: { type: 'end' } }
   ]

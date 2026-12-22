@@ -2762,7 +2762,7 @@ window.READING = [
   title:"Tom's Scooter and the Emission Test",
   titleCn:"Tom 的機車與排氣定檢",
   focus:"名詞＋名詞 與 -'s、of 的所有格",
-  intro:"Tom 的機車定檢通知單在鞋櫃上躺了三個星期，最後連罰款一起繳。注意英文三種「的」的分工：名詞＋名詞講的是「哪一種」，前面那個名詞當形容詞用、原則上保持單數（an emission test、a shoe cabinet、a ten-minute clean）；-'s 用在人、機構和時間（the mechanic's hands、the shop's opening hours、last month's deadline）；of 用在東西的部位（the left side of the plate、the middle of November）。中文全部都是「…的」，英文卻要先看後面接的是人、時間還是東西，放錯邊或多加一個 s，句子就怪了。",
+  intro:"Tom 的機車定檢通知單在鞋櫃上躺了三個星期，後來還收到一張罰款單。注意英文三種「的」的分工：名詞＋名詞講的是「哪一種」，前面那個名詞當形容詞用、原則上保持單數（an emission test、a shoe cabinet、a ten-minute clean）；-'s 用在人、機構和時間（the mechanic's hands、the shop's opening hours、last month's deadline）；of 用在東西的部位（the left side of the plate、the middle of November）。中文全部都是「…的」，英文卻要先看後面接的是人、時間還是東西，放錯邊或多加一個 s，句子就怪了。",
   spoken:[
     {en:"In Taiwan a scooter more than five years old needs an emission test every year.",cn:"在台灣，五年以上的機車每年都要做一次排氣定檢。"},
     {en:"The shop's opening hours are painted on the glass.",cn:"那家店的營業時間漆在玻璃上。"},
@@ -2777,7 +2777,7 @@ window.READING = [
     {en:"The test itself took four minutes. A mechanic pushed a probe into the exhaust pipe, a needle on the machine climbed, and a number came up on a small screen. Tom's reading was just inside the limit. The mechanic said the engine oil was black and that a ten-minute clean would keep next year's reading low, so Tom paid for that as well.",
      cn:"檢驗本身只花了四分鐘。一位技師把探測管插進排氣管裡，機器上的指針往上爬，一個數字出現在小螢幕上。Tom 的數值剛好在標準之內。技師說引擎機油已經黑了，花十分鐘清一下可以讓明年的數值維持在低點，所以 Tom 連那個也一起付了。"},
     {en:"The sticker went on the left side of the plate, and the fine, nine hundred dollars, arrived in the mail two weeks later. Tom has written next year's date on the kitchen calendar and keeps a photo of the test paper on his phone. The test costs less than a bowl of noodles, he says; the fine cost him a day's pay.",
-     cn:"貼紙貼在車牌的左邊，而那筆九百元的罰款兩個星期後寄到了。Tom 已經把明年的日期寫在廚房的月曆上，手機裡也留了一張檢驗單的照片。他說驗車的錢比一碗麵還便宜，罰款卻等於他一天的工資。"}
+     cn:"貼紙貼在車牌的左邊，而那筆九百元的罰款兩個星期後寄到了。Tom 已經把明年的日期寫在廚房的月曆上，手機裡也留了一張檢驗單的照片。他說驗車的錢比一碗麵還便宜，罰款卻等於他一天的薪資。"}
   ],
   target:[
     {w:"reminder",ipa:"/rɪˈmaɪn.dɚ/",pos:"n.",cn:"通知單；提醒",def:"A letter or message that tells you not to forget something.",ex:"The library sends a reminder three days before the book is due.",exCn:"圖書館會在到期前三天寄一封提醒通知。"},

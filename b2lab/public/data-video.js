@@ -61458,7 +61458,7 @@ window.VIDEO["bk20261208"] = {
     "art": "costOfLiving",
     "rows": [
      {
-      "lab": "although 後面不再加 but",
+      "lab": "although 後面通常不再加 but",
       "blocks": [
        {
         "t": "Although",
@@ -62997,7 +62997,7 @@ window.VIDEO["bk20261215"] = {
    ],
    "note": "不說 dine out fees；expenses 常用複數。",
    "ex": "Business dining expenses can be reimbursed.",
-   "exCn": "業務餐飲費用可以報銷。"
+   "exCn": "業務餐飲費用可以報帳。"
   },
   "eatOut": {
    "t": "eating out",
@@ -64019,7 +64019,7 @@ window.VIDEO["bk20261217"] = {
     "連接詞",
     "句型"
    ],
-   "note": "講已經存在的事實；後面接完整子句，不能再加 but。",
+   "note": "講已經存在的事實；後面接完整子句，通常不再加 but。",
    "ex": "Even though the test was difficult, she passed it.",
    "exCn": "儘管考試很難，她還是通過了。"
   },
@@ -64786,7 +64786,7 @@ window.VIDEO["bk20261217"] = {
     "art": "rainHike",
     "rows": [
      {
-      "lab": "後半句不能再加 but",
+      "lab": "後半句通常不再加 but",
       "blocks": [
        {
         "t": "Even though",

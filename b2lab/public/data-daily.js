@@ -45,7 +45,7 @@ articles:[
       "cn": "Tom晚上七點到家。他躺在床上開始看短影片。一個小時過得很快。"
     },
     {
-      "en": "Last month his sister looked at his face. \"You look slow today. You must be tired,\" she said. Tom said, \"But I sleep eight hours.\"",
+      "en": "Last month his sister looked at his face. \"You look tired today. You must be tired,\" she said. Tom said, \"But I sleep eight hours.\"",
       "cn": "上個月他姊姊看著他的臉。她說：「你今天看起來慢吞吞的。你一定很累。」Tom說：「可是我睡八個小時啊。」"
     },
     {
@@ -167,7 +167,7 @@ articles:[
     {
       "b1": "You must be tired.",
       "b2": "You look like you have not slept much.",
-      "note": "must be 是直接下判斷，換成 look like 加一個子句，語氣軟一點，也練到 B1 常用的 that 子句結構。"
+      "note": "must be 是直接下判斷，換成 look like 加一個子句，語氣軟一點，也練到 look like ＋ 子句的說法。"
     },
     {
       "b1": "It must be the videos.",
@@ -283,7 +283,7 @@ articles:[
   ],
   "questions": [
     {
-      "q": "What made Anita realise she had a problem?",
+      "q": "What made Anita realize she had a problem?",
       "qCn": "是什麼讓Anita發現自己有問題？",
       "opts": [
         "A. Mai complained about her work",
@@ -383,12 +383,12 @@ articles:[
       "cn": "星期一有一場閱讀活動在中央大學舉辦。它屬於一個目前涵蓋全台兩千四百多所學校的推廣計畫。這個目標多年來都很簡單：在學校讀三十分鐘，回家再讀三十分鐘。"
     },
     {
-      "en": "Experts at the event warned that children who only watch short videos might lose something they cannot get back. Attention may become shorter. Sleep may get worse. School results might fall too, because deep reading is never practised.",
-      "cn": "活動上的專家警告，只看短影片的孩子可能會失去一些拿不回來的東西。注意力可能會變短。睡眠可能會變差。成績也可能下滑，因為深度閱讀從來沒有被練習到。"
+      "en": "Experts at the event warned that children who only watch short videos might lose something they cannot get back. Attention may become shorter. Sleep may get worse. School results might fall too, because deep reading is never practiced.",
+      "cn": "活動上的專家警告，只看短影片的孩子可能會失去一些拿不回來的東西。注意力可能會變短。睡眠可能會變差。成績也可能下滑，因為從來沒有練習過深度閱讀。"
     },
     {
       "en": "Chang Li-chieh, who is the dean of the College of Liberal Arts, said a phone should not be handed to a child who is bored. He suggested fifteen minutes a day at the start. Adults who read in front of their children may get further than adults who only give orders.",
-      "cn": "文學院院長張立杰說，不該因為孩子無聊就把手機塞給他。他建議一開始一天十五分鐘就好。在孩子面前讀書的大人，可能會比只會下命令的大人走得更遠。"
+      "cn": "文學院院長張立傑說，不該因為孩子無聊就把手機塞給他。他建議一開始一天十五分鐘就好。在孩子面前讀書的大人，可能會比只會下命令的大人走得更遠。"
     },
     {
       "en": "This year parents were invited to join the morning sessions, and families are encouraged to visit libraries together. One professor said that a child who reads deeply may build a kind of database in the brain, which no AI tool can build for him.",
@@ -489,8 +489,8 @@ articles:[
       "expl": "a campaign that now reaches more than 2,400 schools across Taiwan.——第一段的關係子句裡就寫了這個數字。"
     },
     {
-      "q": "What does the dean suggest parents start with?",
-      "qCn": "院長建議家長從什麼開始做起？",
+      "q": "What does the dean suggest starting with?",
+      "qCn": "院長建議一開始從什麼做起？",
       "opts": [
         "A. One hour of reading a day",
         "B. Fifteen minutes a day",
@@ -577,25 +577,25 @@ articles:[
       "cn": "一條大人自己都在破的規定，可能沒什麼價值。"
     },
     {
-      "en": "Younger students may need to build judgement first.",
+      "en": "Younger students may need to build judgment first.",
       "cn": "年紀小的學生可能需要先建立判斷力。"
     }
   ],
   "paras": [
     {
-      "en": "On Monday, National Central University opened this year's Morning Reading Movement with an event it calls Tomorrow Reading Day. The campaign itself is not new. Reading promotion of this kind now runs in more than 2,400 schools around Taiwan, and the target has stayed modest and specific: thirty minutes of reading at school, and thirty minutes at home. What has changed is who the organisers are talking to.",
+      "en": "On Monday, National Central University opened this year's Morning Reading Movement with an event it calls Tomorrow Reading Day. The campaign itself is not new. Reading promotion of this kind now runs in more than 2,400 schools around Taiwan, and the target has stayed modest and specific: thirty minutes of reading at school, and thirty minutes at home. What has changed is who the organizers are talking to.",
       "cn": "星期一，中央大學以一場他們稱為「明日閱讀日」的活動，揭開今年晨讀運動的序幕。這個計畫本身並不新。類似的閱讀推廣目前在全台兩千四百多所學校進行，目標一直都很節制也很具體：在學校讀三十分鐘，在家裡讀三十分鐘。改變的是主辦單位這次在對誰說話。"
     },
     {
       "en": "The reason given was blunt. Chang Li-chieh, dean of the College of Liberal Arts, said that long hours of fragmented short video may cost a child more than one wasted evening. Concentration may weaken and grades may slide. The social skills that only come from reading a face across a table may never develop at all. Sleep quality may drop, and the risk of screen addiction may rise with it.",
-      "cn": "理由說得很直白。文學院院長張立杰說，長時間看破碎的短影片，孩子付出的代價可能不只是浪費掉一個晚上。專注力可能變弱，成績可能下滑。那種只能從面對面看懂一張臉學到的社交能力，可能根本發展不出來。睡眠品質可能下降，螢幕成癮的風險也可能跟著上升。"
+      "cn": "理由說得很直白。文學院院長張立傑說，長時間看破碎的短影片，孩子付出的代價可能不只是浪費掉一個晚上。專注力可能變弱，成績可能下滑。那種只能從面對面看懂一張臉學到的社交能力，可能根本發展不出來。睡眠品質可能下降，螢幕成癮的風險也可能跟著上升。"
     },
     {
       "en": "His advice, by contrast, was small. Parents may well want to start with fifteen minutes a day rather than a full hour, and to cut their own phone and television time while they are at it. Children copy what adults actually do, he said, and a rule that the adult breaks every night may be worth very little.",
       "cn": "相對地，他的建議很小。家長很有可能會想從一天十五分鐘開始，而不是整整一小時，並且順手減少自己滑手機和看電視的時間。他說，孩子複製的是大人真正做的事；一條大人每天晚上自己都在破的規定，可能沒什麼價值。"
     },
     {
-      "en": "The university's president, Shiau Shu-san, framed the argument around AI. Research suggests that leaning on phones and AI tools too early may weaken creativity and comprehension, so younger students may need to build judgement through reading before such tools can help them. Chan Tak-wai, a chair professor at the university, described deep reading as a way of filling a database in the brain. Talking about books, he argued, may be what teaches a child to question an answer instead of accepting it.",
+      "en": "The university's president, Shiau Shu-san, framed the argument around AI. Research suggests that leaning on phones and AI tools too early may weaken creativity and comprehension, so younger students may need to build judgment through reading before such tools can help them. Chan Tak-wai, a chair professor at the university, described deep reading as a way of filling a database in the brain. Talking about books, he argued, may be what teaches a child to question an answer instead of accepting it.",
       "cn": "校長蕭述三則把這個論點放到AI上談。研究顯示，太早依賴手機和AI工具，可能會削弱創造力與理解力，所以年紀小的學生可能需要先透過閱讀建立判斷力，那些工具才幫得上忙。該校講座教授陳德懷把深度閱讀形容成在腦中填進一個資料庫。他認為，討論書本可能才是讓孩子學會質疑答案、而不是照單全收的關鍵。"
     }
   ],
@@ -679,7 +679,7 @@ articles:[
       "qCn": "今年的推廣計畫有什麼新的地方？",
       "opts": [
         "A. The reading target was raised to one hour",
-        "B. Who the organisers are addressing",
+        "B. Who the organizers are addressing",
         "C. The number of schools taking part",
         "D. The university running the event"
       ],
@@ -690,7 +690,7 @@ articles:[
         "D. 辦活動的大學"
       ],
       "ans": 1,
-      "expl": "What has changed is who the organisers are talking to.——第一段最後一句。同一段還說 The campaign itself is not new，目標也 has stayed modest and specific，所以 A、C 都被原文否定了。"
+      "expl": "What has changed is who the organizers are talking to.——第一段最後一句。同一段還說 The campaign itself is not new，目標也 has stayed modest and specific，所以 A、C 都被原文否定了。"
     },
     {
       "q": "Why does the dean think a household rule can fail?",
@@ -715,7 +715,7 @@ articles:[
       "qCn": "校長認為年紀小的學生在使用AI工具之前應該先做什麼？",
       "opts": [
         "A. Learn to type and search",
-        "B. Build judgement through reading",
+        "B. Build judgment through reading",
         "C. Take a course on AI safety",
         "D. Finish thirty minutes of homework"
       ],
@@ -726,7 +726,7 @@ articles:[
         "D. 先寫完三十分鐘的作業"
       ],
       "ans": 1,
-      "expl": "younger students may need to build judgement through reading before such tools can help them.——第四段。原文沒有提到打字、課程或作業。"
+      "expl": "younger students may need to build judgment through reading before such tools can help them.——第四段。原文沒有提到打字、課程或作業。"
     },
     {
       "q": "Parents ___ want to start with fifteen minutes rather than a full hour.",
@@ -19384,7 +19384,7 @@ grammar:[
           ],
           [
             "桌上有兩個空碗",
-            "他們一定吃過了",
+            "他們一定吃飽了",
             "They must be full."
           ],
           [
@@ -19499,7 +19499,7 @@ grammar:[
     {
       "bad": "She mustn't be hungry. She just ate.",
       "good": "She can't be hungry. She just ate.",
-      "why": "mustn't 是「不准」，mustn't be hungry 字面上變成「不准她餓」，母語者聽了會覺得很奇怪。推測的否定一律用 can't be。這是整課最容易錯的一點，因為中文的「不可能」和「不可以」長得很像，英文卻分得很清楚。"
+      "why": "mustn't 是「不准」，mustn't be hungry 字面上變成「不准她餓」，母語者聽了會覺得很奇怪。推測的否定通常用 can't be（couldn't be 也可以）。這是整課最容易錯的一點，因為中文的「不可能」和「不可以」長得很像，英文卻分得很清楚。"
     },
     {
       "bad": "It must is very cold outside.",
@@ -19716,7 +19716,7 @@ grammar:[
     {
       "bad": "He mustn't be at his desk. His coat is gone.",
       "good": "He can't be at his desk. His coat is gone.",
-      "why": "外套不見了是證據，說話的人在推理，所以否定要用 can't be。mustn't be 的意思是「不准他在位子上」，變成了一條規定，跟前後文完全接不起來。推測的否定永遠不是 mustn't，這一點值得單獨記起來。"
+      "why": "外套不見了是證據，說話的人在推理，所以否定要用 can't be。mustn't be 的意思是「不准他在位子上」，變成了一條規定，跟前後文完全接不起來。推測的否定通常用 can't（couldn't 也可以），不用 mustn't，這一點值得單獨記起來。"
     },
     {
       "bad": "You mustn't come to the meeting if you are busy.",
@@ -19943,7 +19943,7 @@ grammar:[
     {
       "bad": "I might went to the Taipei office last week.",
       "good": "I might go to the Taipei office next week.",
-      "why": "might 雖然長得像 may 的過去式，但它講的不是過去。單獨用的 might 指的是現在或未來的可能性，後面接原形動詞。要講「過去也許發生過」，形狀是 might have ＋ 過去分詞，那是另一個單元的事。看到 last week 就配 might have been，看到 next week 才配 might go。"
+      "why": "might 雖然長得像 may 的過去式，但它講的不是過去。單獨用的 might 指的是現在或未來的可能性，後面接原形動詞。要講「過去也許發生過」，形狀是 might have ＋ 過去分詞，那是另一個單元的事。看到 last week 就配 might have gone，看到 next week 才配 might go。"
     }
   ],
   "quiz": [
@@ -20047,7 +20047,7 @@ grammar:[
       },
       "examples": [
         {
-          "en": "Early exposure to such tools may weaken independent judgement.",
+          "en": "Early exposure to such tools may weaken independent judgment.",
           "cn": "太早接觸這類工具，可能會削弱獨立判斷力。",
           "note": "典型的研究句"
         },
@@ -20074,7 +20074,7 @@ grammar:[
       ],
       "examples": [
         {
-          "en": "Parents may well underestimate how long an evening disappears.",
+          "en": "Parents may well underestimate how fast an evening disappears.",
           "cn": "家長很有可能低估了一個晚上消失得多快。",
           "note": "may well 是加強"
         },
@@ -20118,7 +20118,7 @@ grammar:[
           [
             "把限制寫成藉口",
             "Results may not be reliable.",
-            "Results from one term may not generalise."
+            "Results from one term may not generalize."
           ]
         ]
       },
@@ -20129,8 +20129,8 @@ grammar:[
           "note": "該表態的時候就表態"
         },
         {
-          "en": "One term of data may not generalise to a whole cohort.",
-          "cn": "一個學期的資料也許無法推論到整個世代。",
+          "en": "One term of data may not generalize to a whole cohort.",
+          "cn": "一個學期的資料也許無法推論到同一群學生的全體。",
           "note": "限制寫得具體"
         },
         {

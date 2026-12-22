@@ -43,7 +43,7 @@ window.GVPLUS = {
   },
   "visual": {
     "type": "cols",
-    "cap": "左欄是你看到的線索，中欄是「一定是」，右欄是「不可能是」。兩欄的句子形狀一模一樣，差別只在最前面那個字；中欄配 must、右欄配 can't，絕對不會配 mustn't。語法重點：must 和 can't 後面那個字永遠是原形的 be，不會變成 is。",
+    "cap": "左欄是你看到的線索，中欄是「一定是」，右欄是「不可能是」。兩欄的句子形狀一模一樣，差別只在最前面那個字；中欄配 must、右欄通常配 can't（couldn't 也可以），不配 mustn't。語法重點：must 和 can't 後面那個字永遠是原形的 be，不會變成 is。",
     "cols": [
       {
         "tag": "CLUE",
@@ -117,7 +117,7 @@ window.GVPLUS = {
       "ask": "為什麼不能用 mustn't 來猜？",
       "en": "He left ten minutes ago. He can't be home.",
       "cn": "他十分鐘前才走。他不可能到家了。",
-      "why": "mustn't 的意思是「不准」。如果你說 He mustn't be home，對方聽到的是「不准他在家」，那是一條規定，不是一個判斷。英文把這兩件事分得很開：要猜「確定不是」，一律用 can't be。這是這一課最常被扣分的地方，值得單獨背起來。"
+      "why": "mustn't 的意思是「不准」。如果你說 He mustn't be home，對方聽到的是「不准他在家」，那是一條規定，不是一個判斷。英文把這兩件事分得很開：要猜「確定不是」，通常用 can't be（couldn't be 也可以）。這是這一課最常被扣分的地方，值得單獨背起來。"
     },
     {
       "key": "who",
@@ -126,7 +126,7 @@ window.GVPLUS = {
       "titleCn": "猜人是誰",
       "ask": "猜人的時候後面要接什麼？",
       "en": "That woman with the red bag must be his teacher.",
-      "cn": "那個拿紅包包的女生一定是他的老師。",
+      "cn": "那個拿紅包包的女人一定是他的老師。",
       "why": "後面接名詞就好，形狀完全不用改：must be ＋ 名詞。要注意的是主詞再長也不影響 must——that woman with the red bag 整串都是主詞，must 還是 must，be 還是 be，不會因為主詞是第三人稱就變成 is。這是情態動詞最省事的地方。"
     },
     {
@@ -229,7 +229,7 @@ window.GVPLUS = {
   },
   "visual": {
     "type": "matrix",
-    "cap": "直欄是兩種意思：左邊在猜、右邊在要求。橫列是肯定與否定。看右下角那一格——規定的否定有兩個不同的字，mustn't 是「不准」、don't have to 是「不必」，選錯會變成完全相反的指令。語法重點：推測的否定永遠是 can't，不是 mustn't。",
+    "cap": "直欄是兩種意思：左邊在猜、右邊在要求。橫列是肯定與否定。看右下角那一格——規定的否定有兩個不同的字，mustn't 是「不准」、don't have to 是「不必」，選錯會變成完全相反的指令。語法重點：推測的否定通常用 can't（couldn't 也可以），不用 mustn't。",
     "cols": [
       "推測（後面接 be）",
       "規定（後面接一般動詞）"
@@ -671,7 +671,7 @@ window.GVPLUS = {
       "icon": "balance",
       "head": "may / might",
       "headCn": "證據指向這個方向",
-      "en": "One term of data may not generalise.",
+      "en": "One term of data may not generalize.",
       "cn": "一個學期的資料也許無法推論到別處。",
       "pts": [
         "用在推論與限制",

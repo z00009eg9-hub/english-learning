@@ -65,11 +65,11 @@ notes:[
       "def": "The room where you cook food."
     },
     {
-      "w": "smile",
-      "ipa": "/smaɪl/",
-      "pos": "n. / v.",
-      "cn": "微笑",
-      "def": "A happy look on your mouth."
+      "w": "clever",
+      "ipa": "/ˈklev.ɚ/",
+      "pos": "adj.",
+      "cn": "聰明的",
+      "def": "Good at thinking of smart ideas."
     }
   ],
   "script": [
@@ -130,8 +130,8 @@ notes:[
     },
     {
       "sp": "Tom",
-      "en": "My eyes were hot, and I was sleepy in class.",
-      "cn": "我的眼睛很熱，上課也想睡。"
+      "en": "My eyes felt tired, and I was sleepy in class.",
+      "cn": "我的眼睛很累，上課也想睡。"
     },
     {
       "sp": "Hui",
@@ -273,11 +273,11 @@ notes:[
       "def": "Something you do often without thinking about it."
     },
     {
-      "w": "colleague",
-      "ipa": "/ˈkɑː.liːɡ/",
+      "w": "rule",
+      "ipa": "/ruːl/",
       "pos": "n.",
-      "cn": "同事",
-      "def": "A person who works with you."
+      "cn": "規定",
+      "def": "Something that says what you may or must not do."
     }
   ],
   "script": [
@@ -466,7 +466,7 @@ notes:[
   "minutes": 2,
   "kind": "note",
   "title": "Two Thousand Four Hundred Schools",
-  "titleCn": "兩千四百所學校",
+  "titleCn": "兩千四百多所學校",
   "series": "本站自製聽力 · 學習與心理主題",
   "topic": "🏫 Tom跟同事Lisa聊那則晨讀新聞，以及家長該不該一起讀",
   "focus": "may 和 might 講「也許」；再配上被動語態（was held、were invited）和關係子句（a child who is bored）",
@@ -549,8 +549,8 @@ notes:[
     },
     {
       "sp": "Tom",
-      "en": "The dean said the same thing. He suggested fifteen minutes at the start.",
-      "cn": "院長也這麼說。他建議一開始十五分鐘就好。"
+      "en": "The dean had a suggestion for that. He suggested fifteen minutes at the start.",
+      "cn": "院長對此有個建議。他建議一開始十五分鐘就好。"
     },
     {
       "sp": "Lisa",
@@ -704,7 +704,7 @@ notes:[
   "title": "Careful Words About a Careless Hour",
   "titleCn": "談一個散掉的小時，用字卻很小心",
   "series": "本站自製聽力 · 學習與心理主題",
-  "topic": "🧠 Anita跟主管Daniel討論那則新聞該不該寫進公司的教育訓練建議",
+  "topic": "🧠 Anita跟主管Daniel討論那則新聞該怎麼寫進給家長的建議信",
   "focus": "may／might 在正式場合的分寸：替推論留餘地，以及 may well 其實是在加強語氣",
   "intro": "Anita想把那則晨讀新聞寫進部門給家長的建議信，主管Daniel提醒她用字的分寸。兩個人的意見其實很接近，差別在於願意把話說到多滿。請特別注意 may well 出現的那一句——它不是「也許很好」，而是「很有可能」，語氣比單用 may 強一階。另外聽聽看Daniel怎麼要求她把報導動詞一起降階。",
   "tip": "第一次聽抓三個事實：Anita想寫的是什麼文件、Daniel要她改掉哪一個字、他們最後決定放幾分鐘的建議。第二次聽數 may 和 might 的次數，並注意每一次後面接的動詞都是原形；聽到 may well 的時候特別記一下前後文，那是整段語氣最強的位置。",
@@ -862,7 +862,7 @@ notes:[
         "A. A report for the university",
         "B. A letter the department sends to parents",
         "C. A training slide for new staff",
-        "D. A summary of a news programme"
+        "D. A summary of a news program"
       ],
       "optsCn": [
         "A. 給大學的報告",

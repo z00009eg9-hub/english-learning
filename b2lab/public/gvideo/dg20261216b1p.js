@@ -152,7 +152,7 @@ window.GVIDEO.dg20261216b1p = {
       hi: [{ t: '直接在後面加 not', k: 'neg', c: 4 }],
       vis: { type: 'pattern', kick: 'may not', rows: [
         { lab: '否定', blocks: [{ t: 'The parts', k: 's' }, { t: 'may', k: 'n' }, { t: 'not', k: 'n' }, { t: 'clear', k: 'v' }, { t: 'customs today', k: 'o' }] }
-      ], note: '沒有 doesn t may 這種寫法' } },
+      ], note: "沒有 doesn't may 這種寫法" } },
     { ch: 2, sp: 'N', zh: '要猜某一刻的狀態，中間補一個 be。',
       hi: [{ t: '中間補一個 be', k: 'ing', c: 2 }],
       vis: { type: 'pattern', kick: 'may be + V-ing', rows: [

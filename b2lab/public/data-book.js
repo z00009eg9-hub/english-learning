@@ -41441,7 +41441,7 @@ window.BOOK = {
         "ex": "Our dining expenses went up last month.",
         "exCn": "我們上個月的餐飲開銷增加了。",
         "ex2": "Business dining expenses can be reimbursed.",
-        "ex2Cn": "業務餐飲費用可以報銷。"
+        "ex2Cn": "業務餐飲費用可以報帳。"
       },
       {
         "p": "eating out",
@@ -42314,7 +42314,7 @@ window.BOOK = {
         "ex": "Don't worry, everything is on track for Friday.",
         "exCn": "別擔心，週五的事一切按計畫進行。",
         "ex2": "The manager confirmed that everything is on track.",
-        "ex2Cn": "經理確認一切都在進度上。"
+        "ex2Cn": "經理確認一切都按計畫進行。"
       },
       {
         "p": "speed up the process",
@@ -42600,7 +42600,7 @@ window.BOOK = {
         "pts": [
           "even though：某個事實如此，另一件事仍然發生。",
           "even when：在某個時間或情況下，某件事仍然發生。",
-          "兩者後面都接完整子句，不能再加 but。"
+          "兩者後面都接完整子句，通常不再加 but。"
         ],
         "exs": [
           {

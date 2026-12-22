@@ -43,7 +43,7 @@ window.GVIDEO_ART = window.GVIDEO_ART || {};
      +'<path d="M64 42 h72 l-14 30 H78z" fill="'+A+'" '+st+'/>'
      +'<circle cx="100" cy="88" r="12" fill="'+Y+'" '+st+'/>'
      +'<path d="M76 112 h48" fill="none" '+th(3)+'/>'),
-    /* 情境 3：安靜的泵浦 */
+    /* 情境 3：安靜的幫浦 */
     dg20261216b1_pump: svg(
       '<circle cx="86" cy="86" r="30" fill="#fff" '+st+'/>'
      +'<rect x="116" y="74" width="46" height="24" rx="4" fill="'+B+'" '+st+'/>'
@@ -106,7 +106,7 @@ window.GVIDEO.dg20261216b1 = {
   expr: {
     ing: { t: 'must be + V-ing', cn: '一定正在…', ex: 'The kettle is loud, so water must be boiling.', exCn: '水壺很大聲，所以水一定正在滾。', note: 'be 不可以省略' },
     rule: { t: 'must + 原形動詞', cn: '必須', ex: 'Drivers must park behind the yellow line.', exCn: '司機必須停在黃線後面。', note: '對所有人成立' },
-    neg: { t: "can't be + V-ing", cn: '不可能正在…', ex: "The oven is cold, so he can't be baking.", exCn: '烤箱是冷的，所以他不可能在烤東西。', note: '推測的否定不是 mustn t' }
+    neg: { t: "can't be + V-ing", cn: '不可能正在…', ex: "The oven is cold, so he can't be baking.", exCn: '烤箱是冷的，所以他不可能在烤東西。', note: "推測的否定不是 mustn't" }
   },
   chapters: [
     { cn: '開場' }, { cn: '三張卡' }, { cn: '句型' }, { cn: '情境對話' },
@@ -139,8 +139,8 @@ window.GVIDEO.dg20261216b1 = {
     { ch: 1, sp: 'N', zh: '第三張是推測的否定，這裡請特別小心。',
       hi: [{ t: '推測的否定', k: 'neg', c: 2 }], vis: { type: 'cards', show: 3, pop: true } },
     { ch: 1, sp: 'A', en: "The oven is cold, so he can't be baking.", cn: '烤箱是冷的，所以他不可能在烤東西。',
-      hi: [{ t: "can't be baking", cn: '否定用 can t be', k: 'neg', c: 2 }], vis: { type: 'cards', show: 3, lit: 2 } },
-    { ch: 1, sp: 'N', zh: '記一句話：猜事情的反面是 can t，不是 mustn t。', vis: { type: 'cards', show: 3 } },
+      hi: [{ t: "can't be baking", cn: "否定用 can't be", k: 'neg', c: 2 }], vis: { type: 'cards', show: 3, lit: 2 } },
+    { ch: 1, sp: 'N', zh: "記一句話：猜事情的反面是 can't，不是 mustn't。", vis: { type: 'cards', show: 3 } },
 
     /* ---- 2 句型 ---- */
     { ch: 2, sp: 'N', zh: '猜此刻的形狀有四塊，少一塊句子就垮了。',
@@ -164,7 +164,7 @@ window.GVIDEO.dg20261216b1 = {
     { ch: 3, sp: 'N', zh: '來聽 Grace 和 Victor 在廠區走道上。', vis: { type: 'scene', art: 'dg20261216b1_corridor' } },
     { ch: 3, sp: 'A', en: 'The test room light is on. They must be running the second batch.', cn: '試驗室的燈亮著。他們一定在跑第二批。',
       hi: [{ t: 'must be running', cn: '燈亮是證據', k: 'ing', c: 3 }], vis: { type: 'scene', art: 'dg20261216b1_lamp' } },
-    { ch: 3, sp: 'T', en: "I hear no pump. They can't be running anything in there.", cn: '我沒聽到泵浦的聲音。他們在裡面不可能在跑任何東西。',
+    { ch: 3, sp: 'T', en: "I hear no pump. They can't be running anything in there.", cn: '我沒聽到幫浦的聲音。他們在裡面不可能在跑任何東西。',
       hi: [{ t: "can't be running", cn: '用聲音推翻前一句', k: 'neg', c: 2 }], vis: { type: 'scene', art: 'dg20261216b1_pump' } },
     { ch: 3, sp: 'A', en: 'Then what is that noise behind the wall?', cn: '那牆後面那個聲音是什麼？',
       hi: [{ t: 'what is that noise', cn: '新的線索出現了', k: 'ing', c: 1 }], vis: { type: 'scene', art: 'dg20261216b1_qmark' } },
@@ -225,8 +225,8 @@ window.GVIDEO.dg20261216b1 = {
       hi: [{ t: '有證據', k: 'ing', c: 3 }], vis: { type: 'flow', at: 2 } },
     { ch: 5, sp: 'T', en: 'Her coat is still here, so she must be upstairs.', cn: '她的外套還在，所以她一定在樓上。',
       hi: [{ t: 'must be upstairs', cn: '外套就是證據', k: 'ing', c: 4 }], vis: { type: 'flow', at: 2 } },
-    { ch: 5, sp: 'N', zh: '第三句：要否定一個推測嗎？那就換 can t，不要動後面。',
-      hi: [{ t: '換 can', k: 'neg', c: 2 }], vis: { type: 'flow', at: 3 } },
+    { ch: 5, sp: 'N', zh: "第三句：要否定一個推測嗎？那就換 can't，不要動後面。",
+      hi: [{ t: "換 can't", k: 'neg', c: 2 }], vis: { type: 'flow', at: 3 } },
     { ch: 5, sp: 'A', en: "The badge reader is dark, so they can't be inside.", cn: '刷卡機沒有亮，所以他們不可能在裡面。',
       hi: [{ t: "can't be inside", cn: '刷卡機沒亮就是證據', k: 'neg', c: 2 }], vis: { type: 'flow', at: 3 } },
 
@@ -239,8 +239,8 @@ window.GVIDEO.dg20261216b1 = {
       vis: { type: 'speak', n: 1, show: true, sit: '會議室燈亮著，你要說他們一定在開會。', a: 'The light is on, so they must be holding a meeting.' } },
     { ch: 6, sp: 'N', zh: '情境二：同事昨天出國了，你要說他不可能在公司。', pause: 5000,
       vis: { type: 'speak', n: 2, sit: '同事昨天出國了，你要說他不可能在公司。' } },
-    { ch: 6, sp: 'T', en: "He flew out yesterday, so he can't be in the office.", cn: '他昨天飛出去了，所以他不可能在公司。',
-      hi: [{ t: "can't be in the office", cn: '否定推測用 can t', k: 'neg', c: 2 }],
+    { ch: 6, sp: 'T', en: "He flew out yesterday, so he can't be in the office.", cn: '他昨天搭飛機出國了，所以他不可能在公司。',
+      hi: [{ t: "can't be in the office", cn: "否定推測用 can't", k: 'neg', c: 2 }],
       vis: { type: 'speak', n: 2, show: true, sit: '同事昨天出國了，你要說他不可能在公司。', a: "He flew out yesterday, so he can't be in the office." } },
     { ch: 6, sp: 'N', zh: '情境三：你要告訴新人，所有人都必須先看安全影片。', pause: 5000,
       vis: { type: 'speak', n: 3, sit: '你要告訴新人，所有人都必須先看安全影片。' } },
@@ -249,7 +249,7 @@ window.GVIDEO.dg20261216b1 = {
       vis: { type: 'speak', n: 3, show: true, sit: '你要告訴新人，所有人都必須先看安全影片。', a: 'Everyone must watch the safety film first.' } },
 
     /* ---- 7 總結 ---- */
-    { ch: 7, sp: 'N', zh: '總結：must 後面接 be 就是在猜，猜此刻要補上 V-ing；後面接一般動詞就是規定。推測的否定是 can t，規定的否定要分不准和不必。',
+    { ch: 7, sp: 'N', zh: "總結：must 後面接 be 就是在猜，猜此刻要補上 V-ing；後面接一般動詞就是規定。推測的否定通常是 can't，規定的否定要分不准和不必。",
       vis: { type: 'flow', at: 3, all: true, kick: 'Summary 總結' } },
     { ch: 7, sp: 'N', zh: '寫完檢查兩件事：中間那個 be 還在嗎，否定有沒有挑錯字。', vis: { type: 'end' } }
   ]

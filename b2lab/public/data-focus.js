@@ -979,7 +979,7 @@ r43:{ unit:"g15", title:"can / could / be able to 與 could have done",
 r44:{ unit:"g14", title:"prefer 與 would rather",
   formula:"prefer ＋名詞／動名詞 ＋ to ＋名詞／動名詞　|　prefer to do ＋ rather than ＋原形　‖　would rather ＋原形　|　would rather ＋原形 ＋ than ＋原形　|　would rather not ＋原形　‖　進階：would rather ＋主詞＋過去式（講現在）",
   points:[
-    "prefer 的比較對象一律用 to，不用 than：prefer a small salon to a big chain、prefer tea to coffee。to 兩邊的形式要對齊——兩邊都是名詞，或兩邊都是動名詞：prefers washing her hair at home to lying back in a salon basin。✗ prefer a small salon than a big chain 是中文直譯最常出的錯。",
+    "prefer 的比較對象通常用 to，不用 than：prefer a small salon to a big chain、prefer tea to coffee。to 兩邊的形式要對齊——兩邊都是名詞，或兩邊都是動名詞：prefers washing her hair at home to lying back in a salon basin。✗ prefer a small salon than a big chain 是中文直譯最常出的錯。",
     "比較的是兩個動作、又想用原形動詞時，句型要換成 prefer to do ... rather than (do)：I prefer to walk to the station rather than wait for a bus. 注意 rather than 後面接原形、不加 to；would prefer to ... rather than ... 也一樣。要指明「誰去做」就用 prefer somebody to do：I'd prefer you to come on Tuesday.",
     "would rather（口語縮成 I'd rather）後面一律接原形動詞，不加 to、也不用 -ing：✓ would rather keep、✗ would rather to keep、✗ would rather keeping。比較的對象用 than ＋原形：would rather keep the length than cut it short。否定把 not 放在 rather 後面（I'd rather not say.），問法是 Would you rather A or B?",
     "⚠ 進階：要說「我寧願『別人』怎麼做」，would rather 後面接「主詞＋過去式」，但講的是現在或未來：I'd rather you came on Tuesday.、I'd rather you didn't tell her. 這個過去式不是過去的意思，和 I wish you came earlier 是同一類用法。prefer 沒有這個句型，同樣的意思要寫成 I'd prefer you to come on Tuesday."
