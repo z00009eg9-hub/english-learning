@@ -64999,3 +64999,1060 @@ window.VIDEO["bk20261217"] = {
   }
  ]
 };
+window.VIDEO["bk20261223"] = {
+ "title": "Important For/To, Gain & Let/Allow",
+ "titleCn": "important for／to、gain 搭配與 let／allow",
+ "date": "2026-12-23",
+ "level": "B1",
+ "scene": "Goals for Next Year",
+ "sceneCn": "明年的目標",
+ "sceneArt": "starSteps",
+ "titleArt": [
+  "weightScale",
+  "speakWave",
+  "phoneOffDrawer"
+ ],
+ "cast": {
+  "N": {
+   "name": "Narrator",
+   "cn": "旁白",
+   "voice": "n"
+  },
+  "A": {
+   "name": "Anita",
+   "cn": "Anita・品保工程師",
+   "voice": "f"
+  },
+  "T": {
+   "name": "Tom",
+   "cn": "Tom・資深工程師",
+   "voice": "m"
+  }
+ },
+ "chapters": [
+  {
+   "en": "Intro",
+   "cn": "開場"
+  },
+  {
+   "en": "Goals for Next Year",
+   "cn": "情境：明年的目標"
+  },
+  {
+   "en": "Key Expressions",
+   "cn": "重點表達"
+  },
+  {
+   "en": "Phrases & Collocations",
+   "cn": "片語搭配"
+  },
+  {
+   "en": "Grammar",
+   "cn": "文法"
+  },
+  {
+   "en": "Homework Fixes",
+   "cn": "作業訂正"
+  },
+  {
+   "en": "Quick Quiz",
+   "cn": "小測驗"
+  }
+ ],
+ "expr": {
+  "loseWeight": {
+   "t": "lose weight",
+   "cn": "減肥",
+   "tag": [
+    "搭配詞",
+    "健康"
+   ],
+   "note": "反義是 gain weight（體重增加）。",
+   "ex": "Many people try to lose weight before summer.",
+   "exCn": "很多人夏天前會想減肥。"
+  },
+  "gainWeight": {
+   "t": "gain weight",
+   "cn": "體重增加",
+   "tag": [
+    "搭配詞",
+    "健康"
+   ],
+   "note": "gain 也能搭 confidence、trust、knowledge。",
+   "ex": "The cat gained weight after the move.",
+   "exCn": "這隻貓搬家後變胖了。"
+  },
+  "importantFor": {
+   "t": "important for",
+   "cn": "對…有幫助",
+   "tag": [
+    "介系詞",
+    "效益"
+   ],
+   "note": "後面接效益、目的、結果，例如健康、成長、職涯發展。",
+   "ex": "Sleep is important for children's growth.",
+   "exCn": "睡眠對孩子的成長很重要。"
+  },
+  "importantTo": {
+   "t": "important to",
+   "cn": "對某人而言重要",
+   "tag": [
+    "介系詞",
+    "價值"
+   ],
+   "note": "後面接人或群體：誰重視它。",
+   "ex": "Education is important to everyone.",
+   "exCn": "教育對每個人都很重要。"
+  },
+  "gainConfidence": {
+   "t": "gain confidence",
+   "cn": "建立自信",
+   "tag": [
+    "搭配詞",
+    "成長"
+   ],
+   "note": "gain + 名詞：慢慢累積得到。",
+   "ex": "Practice helps you gain confidence in speaking.",
+   "exCn": "練習能幫你建立說話的自信。"
+  },
+  "opportunities": {
+   "t": "opens up new opportunities",
+   "cn": "創造新機會",
+   "tag": [
+    "片語",
+    "職涯"
+   ],
+   "note": "open up = 打開、開啟；主詞三單要加 s。",
+   "ex": "A new certificate may open up new opportunities.",
+   "exCn": "一張新證照可能帶來新機會。"
+  },
+  "horizons": {
+   "t": "broadens your horizons",
+   "cn": "開拓視野",
+   "tag": [
+    "片語",
+    "固定搭配"
+   ],
+   "note": "horizons 用複數；broaden one's horizons。",
+   "ex": "Traveling alone can broaden your horizons.",
+   "exCn": "獨自旅行能開拓你的視野。"
+  },
+  "let": {
+   "t": "lets operators spot",
+   "cn": "讓作業員發現",
+   "tag": [
+    "句型",
+    "let"
+   ],
+   "note": "let + 受詞 + 原形動詞，不加 to。",
+   "ex": "Visual management lets employees identify abnormal situations more easily.",
+   "exCn": "目視管理讓員工更容易辨識異常狀況。"
+  },
+  "allow": {
+   "t": "allow",
+   "cn": "允許",
+   "tag": [
+    "動詞",
+    "正式"
+   ],
+   "note": "allow + 受詞 + to + 原形；比 let 正式。",
+   "ex": "My company doesn't allow employees to use their phones during meetings.",
+   "exCn": "我的公司不允許員工在會議中使用手機。"
+  },
+  "prevent": {
+   "t": "prevents",
+   "cn": "防止",
+   "tag": [
+    "動詞",
+    "易混淆"
+   ],
+   "note": "prevent 防止它發生；avoid 是人自己避開。",
+   "ex": "Good communication skills prevent arguments.",
+   "exCn": "良好的溝通能力能防止爭吵。"
+  },
+  "ratherThan": {
+   "t": "Rather than",
+   "cn": "而不是",
+   "tag": [
+    "句型",
+    "取代"
+   ],
+   "note": "放句首接 V-ing；後面的 prefer 也配合用 V-ing。",
+   "ex": "Rather than taking a taxi, he prefers walking to the station.",
+   "exCn": "他不搭計程車，比較喜歡走路去車站。"
+  },
+  "beneficial": {
+   "t": "beneficial",
+   "cn": "有益的",
+   "tag": [
+    "形容詞",
+    "同義"
+   ],
+   "note": "可代替 useful：as beneficial as。",
+   "ex": "Regular exercise is beneficial to your heart.",
+   "exCn": "規律運動對你的心臟有益。"
+  },
+  "help": {
+   "t": "help him plan",
+   "cn": "幫他規劃",
+   "tag": [
+    "句型",
+    "help"
+   ],
+   "note": "help + 受詞 + 原形；並列的動詞也用原形。",
+   "ex": "Tom uses AI as a personal advisor to help him plan his daily life and solve everyday problems.",
+   "exCn": "Tom 把 AI 當作私人顧問，幫他規劃日常生活並解決日常問題。"
+  },
+  "prefer": {
+   "t": "prefers watching",
+   "cn": "比較喜歡看",
+   "tag": [
+    "句型",
+    "prefer"
+   ],
+   "note": "prefer + V-ing；搭配 gain knowledge。",
+   "ex": "I prefer watching educational videos or listening to podcasts.",
+   "exCn": "我比較喜歡看教育影片或聽 podcast。"
+  }
+ },
+ "lines": [
+  {
+   "ch": 0,
+   "sp": "N",
+   "vis": {
+    "type": "title"
+   },
+   "en": "Welcome back. Today, Anita and Tom talk about their goals for next year.",
+   "cn": "歡迎回來。今天 Anita 和 Tom 聊聊明年的目標。"
+  },
+  {
+   "ch": 0,
+   "sp": "N",
+   "vis": {
+    "type": "title"
+   },
+   "en": "Listen for important for, important to, gain, let, and allow.",
+   "cn": "注意聽 important for、important to、gain、let 和 allow。"
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "starSteps"
+   },
+   "en": "Hey Anita, got any goals for next year?",
+   "cn": "嘿 Anita，明年有什麼目標嗎？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "weightScale"
+   },
+   "en": "A few. First, I want to lose weight.",
+   "cn": "有幾個。第一個，我想減肥。",
+   "hi": [
+    {
+     "t": "lose weight",
+     "cn": "減肥",
+     "k": "loseWeight",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "turkeyDinner"
+   },
+   "en": "Same. All that holiday food made me gain weight.",
+   "cn": "我也是。過節吃太多，胖了。",
+   "hi": [
+    {
+     "t": "gain weight",
+     "cn": "體重增加",
+     "k": "gainWeight",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "marathonRunner"
+   },
+   "en": "Well, exercise is important for staying healthy.",
+   "cn": "嗯，運動對保持健康很重要。",
+   "hi": [
+    {
+     "t": "important for",
+     "cn": "對…有幫助",
+     "k": "importantFor",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "reunionDinner"
+   },
+   "en": "True. And my family's important to me, so I want more time at home.",
+   "cn": "對。而且家人對我很重要，所以我想多點時間待在家。",
+   "hi": [
+    {
+     "t": "important to",
+     "cn": "對某人而言重要",
+     "k": "importantTo",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "speakWave"
+   },
+   "en": "Makes sense. I want to gain confidence in speaking English.",
+   "cn": "有道理。我想建立說英文的自信。",
+   "hi": [
+    {
+     "t": "gain confidence",
+     "cn": "建立自信",
+     "k": "gainConfidence",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "curiousMark"
+   },
+   "en": "How come?",
+   "cn": "為什麼？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "openDoorChance"
+   },
+   "en": "Learning English opens up new opportunities.",
+   "cn": "學英文會帶來新的機會。",
+   "hi": [
+    {
+     "t": "opens up new opportunities",
+     "cn": "創造新機會",
+     "k": "opportunities",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "italyScenery"
+   },
+   "en": "Yeah, and it broadens your horizons, too.",
+   "cn": "對啊，也能開拓視野。",
+   "hi": [
+    {
+     "t": "broadens your horizons",
+     "cn": "開拓視野",
+     "k": "horizons",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "clipboard"
+   },
+   "en": "What about work? Any plans for the line?",
+   "cn": "那工作呢？產線有什麼計畫？"
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "assemblyLine"
+   },
+   "en": "We're adding a visual board. It lets operators spot problems faster.",
+   "cn": "我們要加一塊目視看板，讓作業員更快發現問題。",
+   "hi": [
+    {
+     "t": "lets operators spot",
+     "cn": "讓作業員發現",
+     "k": "let",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "phoneOffDrawer"
+   },
+   "en": "Nice. Do they allow phones on the line?",
+   "cn": "不錯。產線上允許用手機嗎？",
+   "hi": [
+    {
+     "t": "allow",
+     "cn": "允許",
+     "k": "allow",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "frustratedFace"
+   },
+   "en": "Nope. Phones stay in the locker.",
+   "cn": "不行，手機要放在置物櫃。"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "samePage"
+   },
+   "en": "Good. Clear communication prevents a lot of mistakes, too.",
+   "cn": "很好。溝通清楚也能避免很多錯誤。",
+   "hi": [
+    {
+     "t": "prevents",
+     "cn": "防止",
+     "k": "prevent",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "roundTable"
+   },
+   "en": "Right. Rather than arguing, we just check the board together.",
+   "cn": "沒錯。我們不吵架，一起看看板就好。",
+   "hi": [
+    {
+     "t": "Rather than",
+     "cn": "而不是",
+     "k": "ratherThan",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "messageBubbles"
+   },
+   "en": "Love it. Let's check in next month, okay?",
+   "cn": "讚。下個月再來對一下進度，好嗎？"
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "vs",
+    "kick": "important for vs. important to 別搞混",
+    "a": {
+     "w": "important for",
+     "cn": "對…有幫助",
+     "def": "For a benefit, purpose, or effect.",
+     "art": "marathonRunner"
+    },
+    "b": {
+     "w": "important to",
+     "cn": "對某人而言重要",
+     "def": "For who thinks it is valuable.",
+     "art": "reunionDinner"
+    }
+   },
+   "en": "Exercise is important for your health. Family is important to me.",
+   "cn": "for 講效益（運動對健康有幫助）；to 講誰重視（家人對我重要）。",
+   "hi": [
+    {
+     "t": "important to",
+     "cn": "對某人而言重要",
+     "k": "importantTo",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "slide",
+    "w": "beneficial",
+    "ipa": "/ˌben.əˈfɪʃ.əl/",
+    "pos": "adj.",
+    "art": "heartRateUp",
+    "def": "Good for you; helpful.",
+    "cn": "有益的。",
+    "note": "beneficial to／for；可代替 useful：as beneficial as。"
+   },
+   "en": "Beneficial means good for you, like regular exercise.",
+   "cn": "beneficial 是「對你有好處」，例如規律運動。",
+   "hi": [
+    {
+     "t": "Beneficial",
+     "cn": "有益的",
+     "k": "beneficial",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "vs",
+    "a": {
+     "w": "let",
+     "ipa": "/let/",
+     "cn": "讓（+ 受詞 + 原形）",
+     "def": "To give permission; more casual.",
+     "art": "openDoorChance"
+    },
+    "b": {
+     "w": "allow",
+     "ipa": "/əˈlaʊ/",
+     "cn": "允許（+ 受詞 + to + 原形）",
+     "def": "To give permission; more formal.",
+     "art": "phoneOffDrawer"
+    }
+   },
+   "en": "Let someone do it. Allow someone to do it.",
+   "cn": "let 後面直接接原形；allow 要加 to。",
+   "hi": [
+    {
+     "t": "Allow",
+     "cn": "允許",
+     "k": "allow",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "vs",
+    "a": {
+     "w": "prevent",
+     "ipa": "/prɪˈvent/",
+     "cn": "防止發生",
+     "def": "To stop something from happening.",
+     "art": "samePage"
+    },
+    "b": {
+     "w": "avoid",
+     "ipa": "/əˈvɔɪd/",
+     "cn": "避開",
+     "def": "To stay away from something.",
+     "art": "frustratedFace"
+    }
+   },
+   "en": "Good communication skills prevent arguments. We avoid arguments.",
+   "cn": "prevent 防止它發生；avoid 是人自己避開。",
+   "hi": [
+    {
+     "t": "prevent",
+     "cn": "防止",
+     "k": "prevent",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "gain ~",
+    "coreCn": "獲得、增加……",
+    "art": "careerSteps",
+    "items": [
+     {
+      "t": "~ weight",
+      "cn": "體重增加"
+     },
+     {
+      "t": "~ confidence",
+      "cn": "建立自信"
+     },
+     {
+      "t": "~ knowledge",
+      "cn": "獲得知識"
+     },
+     {
+      "t": "~ someone's trust",
+      "cn": "贏得某人的信任"
+     }
+    ]
+   },
+   "en": "Gain weight, gain confidence, gain knowledge, gain someone's trust.",
+   "cn": "體重增加、建立自信、獲得知識、贏得某人的信任。",
+   "hi": [
+    {
+     "t": "gain confidence",
+     "cn": "建立自信",
+     "k": "gainConfidence",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "gain / lose ~",
+    "coreCn": "體重與食慾",
+    "art": "appetiteMeter",
+    "items": [
+     {
+      "t": "lose weight",
+      "cn": "減肥"
+     },
+     {
+      "t": "gain weight",
+      "cn": "體重增加"
+     },
+     {
+      "t": "lose your appetite",
+      "cn": "食慾不振"
+     },
+     {
+      "t": "gain an appetite",
+      "cn": "食慾增加"
+     }
+    ]
+   },
+   "en": "Lose weight, gain weight, lose your appetite, gain an appetite.",
+   "cn": "減肥、體重增加、食慾不振、食慾增加。",
+   "hi": [
+    {
+     "t": "Lose weight",
+     "cn": "減肥",
+     "k": "loseWeight",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "important ~",
+    "coreCn": "for 還是 to",
+    "art": "careerSteps",
+    "items": [
+     {
+      "t": "~ for my health",
+      "cn": "對我的健康有幫助"
+     },
+     {
+      "t": "~ for career development",
+      "cn": "對職涯發展有幫助"
+     },
+     {
+      "t": "~ to me",
+      "cn": "對我很重要"
+     },
+     {
+      "t": "~ to employees",
+      "cn": "對員工很重要"
+     }
+    ]
+   },
+   "en": "Important for my health, important for career development, important to me, important to employees.",
+   "cn": "對健康有幫助、對職涯發展有幫助、對我很重要、對員工很重要。",
+   "hi": [
+    {
+     "t": "important for",
+     "cn": "對…有幫助",
+     "k": "importantFor",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "let + 受詞 + 原形 ／ allow + 受詞 + to + 原形",
+    "art": "assemblyLine",
+    "rows": [
+     {
+      "lab": "let：不加 to",
+      "blocks": [
+       {
+        "t": "Let",
+        "k": "v"
+       },
+       {
+        "t": "employees",
+        "k": "o"
+       },
+       {
+        "t": "identify",
+        "k": "v",
+        "add": true
+       }
+      ]
+     },
+     {
+      "lab": "allow：要加 to",
+      "blocks": [
+       {
+        "t": "Allow",
+        "k": "v"
+       },
+       {
+        "t": "employees",
+        "k": "o"
+       },
+       {
+        "t": "to",
+        "k": "n",
+        "add": true
+       },
+       {
+        "t": "identify",
+        "k": "v"
+       }
+      ]
+     }
+    ],
+    "note": "let 比較口語；allow 比較正式，常用在公司規定。"
+   },
+   "en": "Let employees identify. Allow employees to identify.",
+   "cn": "讓員工去辨識；允許員工去辨識。",
+   "hi": [
+    {
+     "t": "Allow",
+     "cn": "允許",
+     "k": "allow",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "help + 受詞 + 原形",
+    "art": "aiReport",
+    "rows": [
+     {
+      "lab": "並列的動詞也用原形",
+      "blocks": [
+       {
+        "t": "AI",
+        "k": "s"
+       },
+       {
+        "t": "helps",
+        "k": "v"
+       },
+       {
+        "t": "him",
+        "k": "o",
+        "add": true
+       },
+       {
+        "t": "plan",
+        "k": "v",
+        "add": true
+       },
+       {
+        "t": "and",
+        "k": "n"
+       },
+       {
+        "t": "solve",
+        "k": "v",
+        "add": true
+       },
+       {
+        "t": "problems",
+        "k": "o"
+       }
+      ]
+     }
+    ],
+    "note": "help 後面的動詞用原形：help him plan／grow／solve。"
+   },
+   "en": "AI helps him plan his day and solve problems.",
+   "cn": "AI 幫他規劃一天、解決問題。",
+   "hi": [
+    {
+     "t": "help",
+     "cn": "幫助",
+     "k": "help",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "Rather than + V-ing, 主詞 + prefers + V-ing",
+    "art": "fomoFeed",
+    "rows": [
+     {
+      "lab": "前後都用 V-ing",
+      "blocks": [
+       {
+        "t": "Rather than",
+        "k": "n"
+       },
+       {
+        "t": "spending time on social media,",
+        "k": "v"
+       },
+       {
+        "t": "she",
+        "k": "s"
+       },
+       {
+        "t": "prefers watching",
+        "k": "v",
+        "add": true
+       },
+       {
+        "t": "YouTube videos",
+        "k": "o"
+       }
+      ]
+     }
+    ],
+    "note": "knowledge 搭配 gain，不說 learn new knowledge。"
+   },
+   "en": "Rather than spending time on social media, she prefers watching YouTube videos to gain new knowledge.",
+   "cn": "她不把時間花在社群媒體上，而是比較喜歡看 YouTube 影片來獲得新知識。",
+   "hi": [
+    {
+     "t": "prefers watching",
+     "cn": "比較喜歡看",
+     "k": "prefer",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 5,
+   "sp": "N",
+   "vis": {
+    "type": "fix",
+    "n": 4,
+    "wrong": "Visual management lets employees to identify abnormal situations more easily.",
+    "bad": [
+     "to identify"
+    ],
+    "fix": "Visual management lets employees identify abnormal situations more easily.",
+    "good": [
+     "identify"
+    ],
+    "why": "After let + object, use the base verb. Don't add to.",
+    "whyCn": "let + 受詞 + 原形動詞，不加 to。"
+   },
+   "en": "Visual management lets employees identify abnormal situations more easily.",
+   "cn": "目視管理讓員工更容易辨識異常狀況。",
+   "hi": [
+    {
+     "t": "lets employees identify",
+     "cn": "讓員工辨識",
+     "k": "let",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 5,
+   "sp": "N",
+   "vis": {
+    "type": "fix",
+    "n": 3,
+    "wrong": "Tom uses AI as a personal advisor to help me plans his daliy life and solves everyday problems.",
+    "bad": [
+     "help me plans",
+     "daliy",
+     "solves"
+    ],
+    "fix": "Tom uses AI as a personal advisor to help him plan his daily life and solve everyday problems.",
+    "good": [
+     "help him plan",
+     "daily",
+     "solve"
+    ],
+    "why": "It's Tom's life, so use him. After help + object, use the base verb.",
+    "whyCn": "幫的是 Tom 自己，用 him；help + 受詞 + 原形，並列的 solve 也用原形。"
+   },
+   "en": "Tom uses AI as a personal advisor to help him plan his daily life and solve everyday problems.",
+   "cn": "Tom 把 AI 當作私人顧問，幫他規劃日常生活並解決日常問題。",
+   "hi": [
+    {
+     "t": "help him plan",
+     "cn": "幫他規劃",
+     "k": "help",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "Sleep is important ___ children's growth.",
+    "a": "for",
+    "n": 1
+   },
+   "en": "Sleep is important ___ children's growth.",
+   "cn": "填空：睡眠對孩子的成長很重要。",
+   "say": "Sleep is important, blank, children's growth.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "Sleep is important ___ children's growth.",
+    "a": "for",
+    "n": 1,
+    "show": true
+   },
+   "en": "Sleep is important for children's growth.",
+   "cn": "睡眠對孩子的成長很重要。",
+   "hi": [
+    {
+     "t": "important for",
+     "cn": "對…有幫助",
+     "k": "importantFor",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "My company doesn't allow employees ___ use their phones during meetings.",
+    "a": "to",
+    "n": 2
+   },
+   "en": "My company doesn't allow employees ___ use their phones during meetings.",
+   "cn": "填空：我的公司不允許員工在會議中使用手機。",
+   "say": "My company doesn't allow employees, blank, use their phones during meetings.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "My company doesn't allow employees ___ use their phones during meetings.",
+    "a": "to",
+    "n": 2,
+    "show": true
+   },
+   "en": "My company doesn't allow employees to use their phones during meetings.",
+   "cn": "我的公司不允許員工在會議中使用手機。",
+   "hi": [
+    {
+     "t": "allow",
+     "cn": "允許",
+     "k": "allow",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "Practice helps you gain ___ in speaking.",
+    "a": "confidence",
+    "n": 3
+   },
+   "en": "Practice helps you gain ___ in speaking.",
+   "cn": "填空：練習能幫你建立說話的自信。",
+   "say": "Practice helps you gain, blank, in speaking.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "Practice helps you gain ___ in speaking.",
+    "a": "confidence",
+    "n": 3,
+    "show": true
+   },
+   "en": "Practice helps you gain confidence in speaking.",
+   "cn": "練習能幫你建立說話的自信。",
+   "hi": [
+    {
+     "t": "gain confidence",
+     "cn": "建立自信",
+     "k": "gainConfidence",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "end"
+   },
+   "en": "Great job! Tap any line to hear it again, or turn on shadowing to practice speaking.",
+   "cn": "做得好！點任何一句可以再聽一次，或打開跟讀模式練習開口說。"
+  }
+ ]
+};

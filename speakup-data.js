@@ -7,9 +7,18 @@
 // VOCABULARY DATA  ← 由 /sync-notes 指令自動維護
 // ═══════════════════════════════════════════════
 // 已處理的課程筆記日期（跨批次累計，避免重複處理）
-// ===SYNC:PROCESSED_LESSONS=== 20250709, 20250717, 20250722, 20250724, 20250729, 20250805, 20250807, 20251016, 20251202, 20251209, 20251216, 20251218, 20251226, 20260106, 20260108, 20260113, 20260120, 20260122, 20260127, 20260129, 20260203, 20260210, 20260212, 20260224, 20260226, 20260305, 20260310, 20260312, 20260317, 20260319, 20260324, 20260326, 20260331, 20260402, 20260407, 20260409, 20260421, 20260423, 20260507, 20260512, 20260514, 20260519, 20260521, 20260526, 20260528, 20260602, 20260604, 20260609, 20260611, 20260618, 20260624, 20260625, 20260701, 20260708, 20260709, 20260716, 20260721, 20260731, 20260804, 20260811, 20260813, 20260818, 20260821, 20260825, 20260827, 20260903, 20260910, 20260915, 20260917, 20260922, 20261001, 20261006, 20261008, 20261013, 20261015, 20261021, 20261023, 20261027, 20261029, 20261103, 20261105, 20261110, 20261112, 20261119, 20261120, 20261124, 20261126, 20261202, 20261208, 20261210, 20261215, 20261217
+// ===SYNC:PROCESSED_LESSONS=== 20250709, 20250717, 20250722, 20250724, 20250729, 20250805, 20250807, 20251016, 20251202, 20251209, 20251216, 20251218, 20251226, 20260106, 20260108, 20260113, 20260120, 20260122, 20260127, 20260129, 20260203, 20260210, 20260212, 20260224, 20260226, 20260305, 20260310, 20260312, 20260317, 20260319, 20260324, 20260326, 20260331, 20260402, 20260407, 20260409, 20260421, 20260423, 20260507, 20260512, 20260514, 20260519, 20260521, 20260526, 20260528, 20260602, 20260604, 20260609, 20260611, 20260618, 20260624, 20260625, 20260701, 20260708, 20260709, 20260716, 20260721, 20260731, 20260804, 20260811, 20260813, 20260818, 20260821, 20260825, 20260827, 20260903, 20260910, 20260915, 20260917, 20260922, 20261001, 20261006, 20261008, 20261013, 20261015, 20261021, 20261023, 20261027, 20261029, 20261103, 20261105, 20261110, 20261112, 20261119, 20261120, 20261124, 20261126, 20261202, 20261208, 20261210, 20261215, 20261217, 20261223
 const vocab = [
-// ===SYNC:VOCAB_START=== sync_date:2026-12-17 count:980
+// ===SYNC:VOCAB_START=== sync_date:2026-12-23 count:988
+  // --- 20261223 important for／to、gain 搭配與 let／allow ---
+  {w:"beneficial",ipa:"/ˌben.əˈfɪʃ.əl/",pos:"adj.",cn:"有益的（beneficial to／for）",def:"Good for you; helpful.",exEn:"Regular exercise is beneficial to your heart.",exCn:"規律運動對你的心臟有益。",cat:"health"},
+  {w:"independence",ipa:"/ˌɪn.dɪˈpen.dəns/",pos:"n.",cn:"獨立、自主",def:"Being able to live or decide without help from others.",exEn:"Living alone taught him independence.",exCn:"一個人住讓他學會獨立。",cat:"daily"},
+  {w:"perspective",ipa:"/pɚˈspek.tɪv/",pos:"n.",cn:"觀點、角度",def:"A way of thinking about something.",exEn:"Talking to customers gave me a new perspective on our products.",exCn:"跟客戶聊天讓我對我們的產品有了新的看法。",cat:"learning"},
+  {w:"educational",ipa:"/ˌedʒ.əˈkeɪ.ʃən.əl/",pos:"adj.",cn:"教育性的、有教育意義的",def:"Helping people learn.",exEn:"This is an educational video for new employees.",exCn:"這是給新進員工看的教育影片。",cat:"learning"},
+  {w:"allow",ipa:"/əˈlaʊ/",pos:"v.",cn:"允許（allow + 人 + to + 原形）",def:"To let someone do something; more formal than let.",exEn:"My company doesn't allow employees to use their phones during meetings.",exCn:"我的公司不允許員工在會議中使用手機。",cat:"workplace"},
+  {w:"important for",ipa:"",pos:"phr.",cn:"對…有幫助、為了…而重要",def:"Used when something brings a benefit, purpose, or effect.",exEn:"Exercise is important for maintaining good health.",exCn:"運動對維持健康很重要。",cat:"daily"},
+  {w:"important to",ipa:"",pos:"phr.",cn:"對（某人）而言重要",def:"Used to say who thinks something is valuable.",exEn:"Family is very important to me.",exCn:"家人對我來說非常重要。",cat:"daily"},
+  {w:"gain someone's trust",ipa:"",pos:"phr.",cn:"贏得某人的信任",def:"To make someone believe they can depend on you.",exEn:"It takes time to gain a customer's trust.",exCn:"要贏得客戶的信任需要時間。",cat:"workplace"},
   // --- 20261217 rather than、建議與管理用語 ---
   {w:"advisor",ipa:"/ədˈvaɪ.zɚ/",pos:"n.",cn:"顧問、指導者（也拼 adviser）",def:"A person whose job is to give advice.",exEn:"She works as an advisor at a bank.",exCn:"她在銀行擔任顧問。",cat:"workplace"},
   {w:"management",ipa:"/ˈmænɪdʒmənt/",pos:"n.",cn:"管理、經營、管理階層",def:"The people who run a company, or the work of running it.",exEn:"Management approved the new plan.",exCn:"管理階層核准了新計畫。",cat:"workplace"},
@@ -1084,8 +1093,10 @@ const vocab = [
 ];
 
 // 每個單字的筆記來源 (key = word, value = note title)
-// ===SYNC:SOURCES_START=== sync_date:2026-12-17
+// ===SYNC:SOURCES_START=== sync_date:2026-12-23
 const vocabSources = {
+  // --- 20261223 important for／to、gain 搭配與 let／allow ---
+  "beneficial":"20261223 important for／to、gain 搭配與 let／allow","independence":"20261223 important for／to、gain 搭配與 let／allow","perspective":"20261223 important for／to、gain 搭配與 let／allow","educational":"20261223 important for／to、gain 搭配與 let／allow","allow":"20261223 important for／to、gain 搭配與 let／allow","important for":"20261223 important for／to、gain 搭配與 let／allow","important to":"20261223 important for／to、gain 搭配與 let／allow","gain someone's trust":"20261223 important for／to、gain 搭配與 let／allow",
   // --- 20261217 rather than、建議與管理用語 ---
   "advisor":"20261217 rather than、建議與管理用語","management":"20261217 rather than、建議與管理用語","manager":"20261217 rather than、建議與管理用語","managerial":"20261217 rather than、建議與管理用語","consultation":"20261217 rather than、建議與管理用語","financial":"20261217 rather than、建議與管理用語","independent":"20261217 rather than、建議與管理用語","horizon":"20261217 rather than、建議與管理用語",
   // --- 20261215 numerous、rather than 與費用說法 ---
@@ -1636,8 +1647,19 @@ const vocabSources = {
 };
 // ===SYNC:SOURCES_END===
 
-// ===SYNC:TRANS_START=== sync_date:2026-12-17 count:585
+// ===SYNC:TRANS_START=== sync_date:2026-12-23 count:595
 const allTrans = [
+  // --- 20261223 important for／to、gain 搭配與 let／allow cn-en ---
+  {p:"即使我有很多任務要完成，我仍會抽時間學英文，因為提升溝通能力對我的職涯發展很重要。",a:"Even when I have numerous tasks to complete, I still make time to learn English because improving my communication skills is important for my career development.",h:"tasks to complete；important for + 效益",kw:["tasks to complete","make time to","important for"],src:"20261223 important for／to、gain 搭配與 let／allow"},
+  {p:"聽長輩的建議，跟累積實務經驗一樣有用。",a:"Listening to older people's advice is as useful as gaining practical experience.",h:"as + 形容詞 + as；gain experience",kw:["as useful as","gaining practical experience"],src:"20261223 important for／to、gain 搭配與 let／allow"},
+  {p:"Tom 把 AI 當作私人顧問，幫他規劃日常生活並解決日常問題。",a:"Tom uses AI as a personal advisor to help him plan his daily life and solve everyday problems.",h:"help + 受詞 + 原形；並列動詞也用原形",kw:["help him plan","solve everyday problems"],src:"20261223 important for／to、gain 搭配與 let／allow"},
+  {p:"目視管理讓員工更容易辨識異常狀況。",a:"Visual management lets employees identify abnormal situations more easily.",h:"let + 受詞 + 原形（不加 to）",kw:["lets employees identify","abnormal situations"],src:"20261223 important for／to、gain 搭配與 let／allow"},
+  {p:"學英文是開拓視野的有效方法。",a:"Learning English is an effective way to broaden my horizons.",h:"an effective way to + 原形；broaden one's horizons",kw:["effective way to","broaden my horizons"],src:"20261223 important for／to、gain 搭配與 let／allow"},
+  {p:"她不把時間花在社群媒體上，而是比較喜歡看 YouTube 影片來獲得新知識。",a:"Rather than spending time on social media, she prefers watching YouTube videos to gain new knowledge.",h:"Rather than + V-ing；prefer + V-ing；gain knowledge",kw:["Rather than spending","prefers watching","gain new knowledge"],src:"20261223 important for／to、gain 搭配與 let／allow"},
+  {p:"定期保養對機器的性能很重要。",a:"Regular maintenance is important for machine performance.",h:"important for + 效果",kw:["Regular maintenance","important for"],src:"20261223 important for／to、gain 搭配與 let／allow"},
+  {p:"工作與生活的平衡對員工來說很重要。",a:"Having a work-life balance is important to employees.",h:"important to + 人／群體",kw:["work-life balance","important to"],src:"20261223 important for／to、gain 搭配與 let／allow"},
+  {p:"我的公司不允許員工在會議中使用手機。",a:"My company doesn't allow employees to use their phones during meetings.",h:"allow + 人 + to + 原形",kw:["doesn't allow","to use"],src:"20261223 important for／to、gain 搭配與 let／allow"},
+  {p:"學英文為我打開新的機會，也幫助我從不同角度看世界。",a:"Learning English opens up new opportunities and helps me see the world from different perspectives.",h:"open up new opportunities；see the world from different perspectives",kw:["opens up new opportunities","different perspectives"],src:"20261223 important for／to、gain 搭配與 let／allow"},
   // --- 20261217 rather than、建議與管理用語 cn-en ---
   {p:"與其花很多小時準備測試報告，我比較想用 AI 工具加快流程。",a:"Rather than spending numerous hours preparing test reports, I prefer to use AI tools to speed up the process.",h:"Rather than + V-ing；spend hours + V-ing；speed up",kw:["Rather than spending","prefer to use","speed up the process"],src:"20261217 rather than、建議與管理用語"},
   {p:"我比較想用實際數據做評估，而不是憑個人經驗做決定。",a:"I prefer to conduct an assessment using actual data instead of making decisions based on personal experience.",h:"一個子句一個主要動詞 → using；instead of + V-ing",kw:["conduct an assessment","using actual data","instead of making"],src:"20261217 rather than、建議與管理用語"},
@@ -2294,7 +2316,26 @@ const allTrans = [
 ];
 
 const allKW = [
-// ===SYNC:KW_START=== sync_date:2026-12-17 count:129
+// ===SYNC:KW_START=== sync_date:2026-12-23 count:132
+  // --- 20261223 important for／to、gain 搭配與 let／allow（例句全部取自筆記）---
+  {w:"important for",tag:"對…有幫助（效益、目的、結果）· phr.",exs:[
+    {en:"Sleep is important for children's growth.",cn:"睡眠對孩子的成長很重要。"},
+    {en:"English is important for my future career.",cn:"英文對我未來的職涯很重要。"},
+    {en:"Exercise is important for maintaining good health.",cn:"運動對維持健康很重要。"},
+    {en:"Regular maintenance is important for machine performance.",cn:"定期保養對機器的性能很重要。"},
+  ]},
+  {w:"important to",tag:"對（某人）而言重要（誰重視）· phr.",exs:[
+    {en:"Family is very important to me.",cn:"家人對我來說非常重要。"},
+    {en:"Education is important to everyone.",cn:"教育對每個人都很重要。"},
+    {en:"Financial security is important to most people.",cn:"財務安全對大多數人來說很重要。"},
+    {en:"Having a work-life balance is important to employees.",cn:"工作與生活的平衡對員工來說很重要。"},
+  ]},
+  {w:"gain",ipa:"/ɡeɪn/",tag:"獲得、增加 · v.（gain weight／confidence／trust／knowledge）",exs:[
+    {en:"Practice helps you gain confidence in speaking.",cn:"練習能幫你建立說話的自信。"},
+    {en:"It takes time to gain a customer's trust.",cn:"要贏得客戶的信任需要時間。"},
+    {en:"Reading helps me gain knowledge about other countries.",cn:"閱讀幫我獲得其他國家的知識。"},
+    {en:"I gain weight easily during the holidays.",cn:"我過節時很容易變胖。"},
+  ]},
   // --- 20261217 rather than、建議與管理用語（例句全部取自筆記）---
   {w:"even though",ipa:"/ˈiː.vən ðoʊ/",tag:"儘管（事實如此）· conj.（+ 主詞 + 動詞；通常不再加 but）",exs:[
     {en:"Even though it was raining, we went hiking.",cn:"儘管當時正在下雨，我們還是去爬山了。"},
@@ -4190,7 +4231,28 @@ const articles = [
 // 題型：mc（answer 為 0-based 索引）、fill（answer 為可接受答案陣列）。請勿手動更動 SYNC 標記行。
 // ═══════════════════════════════════════════════
 const DAYQUIZ = {
-// ===SYNC:DAYQUIZ_START=== sync_date:2026-12-17 count:55
+// ===SYNC:DAYQUIZ_START=== sync_date:2026-12-23 count:56
+  "20261223": {
+    title: "important for／to、gain 搭配與 let／allow",
+    subtitle: "Important For/To, Gain & Let/Allow",
+    questions: [
+      {type:"mc",tag:"改錯",q:"哪一句正確？",options:["Even when I have numerous tasks need to be completed, I still make time to learn English.","Even when I have numerous tasks to complete, I still make time to learn English."],answer:1,explain:"have 和 need 兩個動詞不能直接相連，改成 tasks to complete（或 tasks that need to be completed）。"},
+      {type:"mc",tag:"for／to",q:"Improving my communication skills is important ___ my career development.",options:["to","for"],answer:1,explain:"強調對職涯發展的助益（效益、目的），用 important for。"},
+      {type:"fill",tag:"for／to",q:"Family is very important ___ me.",cn:"家人對我來說非常重要。",answer:["to"],explain:"說「誰重視它」，後面接人，用 important to。"},
+      {type:"fill",tag:"for／to",q:"Sleep is important ___ children's growth.",cn:"睡眠對孩子的成長很重要。",answer:["for"],explain:"成長是「效果、結果」，用 important for。"},
+      {type:"mc",tag:"for／to",q:"Having a work-life balance is important ___ employees.",options:["to","for"],answer:0,explain:"後面接人或群體（employees），表示他們重視，用 important to。"},
+      {type:"mc",tag:"改錯",q:"哪一句正確？",options:["Visual management lets employees to identify abnormal situations more easily.","Visual management lets employees identify abnormal situations more easily."],answer:1,explain:"let + 受詞 + 原形動詞，不加 to。"},
+      {type:"fill",tag:"allow",q:"My company doesn't allow employees ___ use their phones during meetings.",cn:"我的公司不允許員工在會議中使用手機。",answer:["to"],explain:"allow + 受詞 + to + 原形動詞。"},
+      {type:"mc",tag:"改錯",q:"哪一句正確？",options:["Tom uses AI to help him plan his daily life and solve everyday problems.","Tom uses AI to help me plans his daily life and solves everyday problems."],answer:0,explain:"help + 受詞 + 原形：help him plan；並列的 solve 也用原形。"},
+      {type:"fill",tag:"prefer",q:"Rather than spending time on social media, she prefers ___ YouTube videos. (watch)",cn:"她不把時間花在社群媒體上，而是比較喜歡看 YouTube 影片。",answer:["watching"],explain:"句首 Rather than + V-ing，後面的 prefer 也配合用 V-ing。"},
+      {type:"mc",tag:"搭配詞",q:"She prefers watching YouTube videos to ___ new knowledge.",options:["learn","gain"],answer:1,explain:"knowledge 搭配 gain；learn new knowledge 不自然。"},
+      {type:"mc",tag:"would rather",q:"I would rather ___ overseas.",options:["to work","work"],answer:1,explain:"would rather 後面直接接原形動詞，不加 to。"},
+      {type:"mc",tag:"搭配詞",q:"「贏得某人的信任」怎麼說？",options:["gain someone's trust","win someone's believe"],answer:0,explain:"gain someone's trust 贏得某人的信任。"},
+      {type:"mc",tag:"搭配詞",q:"「食慾不振」怎麼說？",options:["lose appetite","lose weight"],answer:0,explain:"lose (one's) appetite 食慾不振；lose weight 是減肥。"},
+      {type:"mc",tag:"prevent／avoid",q:"Good communication skills ___ arguments.",options:["prevent","avoid"],answer:0,explain:"prevent 是「防止它發生」，主詞是能防止問題的事物；avoid 是人自己避開。"},
+      {type:"trans",tag:"翻譯",q:"學英文是開拓視野的有效方法。",answer:"Learning English is an effective way to broaden my horizons.",explain:"an effective way to + 原形；broaden one's horizons 開拓視野。"},
+    ]
+  },
   "20261217": {
     title: "rather than、建議與管理用語",
     subtitle: "Rather Than, Advice & Management",
@@ -6516,7 +6578,23 @@ const DAYQUIZ = {
 // 沒有腳本的日期會自動退回「教練只說引導語」的模式。
 // ═══════════════════════════════════════════════
 const DAYTALK = {
-// ===SYNC:DAYTALK_START=== sync_date:2026-12-17 count:29
+// ===SYNC:DAYTALK_START=== sync_date:2026-12-23 count:30
+  "20261223": {
+    title: "important for／to、gain 搭配與 let／allow",
+    turns: [
+      {q:"A coworker asks why you still study English when you're so busy. What do you say?",qCn:"同事問你這麼忙為什麼還學英文。你怎麼說？",en:"Even when I have numerous tasks to complete, I still make time to learn English because improving my communication skills is important for my career development.",cn:"即使我有很多任務要完成，我仍會抽時間學英文，因為提升溝通能力對我的職涯發展很重要。",hint:"Even when；important for"},
+      {q:"A friend asks how Tom uses AI every day. What do you say?",qCn:"朋友問 Tom 每天怎麼用 AI。你怎麼說？",en:"Tom uses AI as a personal advisor to help him plan his daily life and solve everyday problems.",cn:"Tom 把 AI 當作私人顧問，幫他規劃日常生活並解決日常問題。",hint:"help him plan … and solve"},
+      {q:"A visitor asks why your line has a big board with colored signs. What do you say?",qCn:"訪客問你們產線為什麼有一塊彩色標示的大看板。你怎麼說？",en:"Visual management lets employees identify abnormal situations more easily.",cn:"目視管理讓員工更容易辨識異常狀況。",hint:"let + 受詞 + 原形"},
+      {q:"A new employee asks if they can check their phone in meetings. What do you say?",qCn:"新同事問開會時能不能看手機。你怎麼說？",en:"My company doesn't allow employees to use their phones during meetings.",cn:"我的公司不允許員工在會議中使用手機。",hint:"allow + 人 + to + V"},
+      {q:"Your manager asks why the machines need checks every month. What do you say?",qCn:"主管問你機器為什麼每個月都要檢查。你怎麼說？",en:"Regular maintenance is important for machine performance.",cn:"定期保養對機器的性能很重要。",hint:"important for"},
+      {q:"A friend asks what matters most to you in life. What do you say?",qCn:"朋友問你人生中最重要的是什麼。你怎麼說？",en:"Family is very important to me.",cn:"家人對我來說非常重要。",hint:"important to + 人"},
+      {q:"HR asks what employees care about most. What do you say?",qCn:"人資問你員工最在乎什麼。你怎麼說？",en:"Having a work-life balance is important to employees.",cn:"工作與生活的平衡對員工來說很重要。",hint:"important to + 群體"},
+      {q:"A classmate asks how learning English helps you. What do you say?",qCn:"同學問你學英文有什麼幫助。你怎麼說？",en:"Learning English opens up new opportunities and helps me see the world from different perspectives.",cn:"學英文為我打開新的機會，也幫助我從不同角度看世界。",hint:"open up new opportunities"},
+      {q:"Your teacher asks: would you rather work in Taiwan or overseas? What do you say?",qCn:"老師問你寧願在台灣還是海外工作。你怎麼說？",en:"I would rather work overseas because it gives me an opportunity to experience different cultures, improve my communication skills, and earn a higher salary.",cn:"我寧願到海外工作，因為這讓我有機會體驗不同的文化、提升溝通能力、賺更高的薪水。",hint:"would rather + 原形"},
+      {q:"A friend asks what you like to watch in your free time. What do you say?",qCn:"朋友問你空閒時喜歡看什麼。你怎麼說？",en:"I prefer watching educational videos or listening to podcasts because I can gain new knowledge and broaden my horizons.",cn:"我比較喜歡看教育影片或聽 podcast，因為我可以獲得新知識、開拓視野。",hint:"prefer + V-ing；gain knowledge"},
+      {q:"A coworker asks why good communication matters on your team. What do you say?",qCn:"同事問你為什麼團隊溝通很重要。你怎麼說？",en:"Good communication skills prevent arguments.",cn:"良好的溝通能力能防止爭吵。",hint:"prevent + 名詞"},
+    ]
+  },
   "20261217": {
     title: "rather than、建議與管理用語",
     turns: [

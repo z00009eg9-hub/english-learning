@@ -42672,6 +42672,471 @@ window.BOOK = {
         "aCn": "我的第一個建議是學當地語言。出發前也應該存一些錢。先了解當地文化和生活費很有幫助。最後，遇到新挑戰時保持開放的心態。"
       }
     ]
+  },
+  /* ---- bk20261223 Important For/To, Gain & Let/Allow ---- */
+  {
+    "id": "bk20261223",
+    "video": true,
+    "icon": "⚖️",
+    "date": "2026-12-23",
+    "doc": "https://docs.google.com/document/d/1IJiE9KFm0986xZ0uA_VAUxqHkXFRSo4-hfn_7Zc62_M/edit",
+    "title": "Important For/To, Gain & Let/Allow",
+    "titleCn": "important for／to、gain 搭配與 let／allow",
+    "topics": "作業複習(tasks to complete／important for／help him plan／let + 原形／prefer + V-ing)・單字・片語與搭配詞(gain／lose 搭配)・important for vs. important to・let vs. allow・rather than／would rather／prefer・prevent vs. avoid・口說練習",
+    "iconSvg": "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"48\" cy=\"48\" r=\"45\" fill=\"#fff\" stroke=\"#f0c9a0\" stroke-width=\"3\"/><path d=\"M48 22v52M34 74h28\" stroke=\"#2b2118\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M20 40l56-10\" stroke=\"#2b2118\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"48\" cy=\"35\" r=\"4\" fill=\"#2b2118\"/><path d=\"M12 56l9-18 9 18z\" fill=\"#f7e3c9\" stroke=\"#2b2118\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M66 46l9-17 9 17z\" fill=\"#f7e3c9\" stroke=\"#2b2118\" stroke-width=\"3\" stroke-linejoin=\"round\"/><circle cx=\"21\" cy=\"62\" r=\"9\" fill=\"#e8813a\" stroke=\"#2b2118\" stroke-width=\"3\"/><path d=\"M17 62h8M21 58v8\" stroke=\"#fff\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"75\" cy=\"52\" r=\"9\" fill=\"#fff\" stroke=\"#2b2118\" stroke-width=\"3\"/><path d=\"M71 52h8\" stroke=\"#2b2118\" stroke-width=\"2.8\" stroke-linecap=\"round\"/></svg>",
+    "hwTitle": "I. ★ 12/23 作業複習 Homework Review",
+    "hw": [
+      {
+        "n": 1,
+        "wrong": "Even when I have numerous tasks need to be completed, I still make time to learn English because improving my communication skills is important to my career development.",
+        "fix": "Even when I have numerous tasks to complete, I still make time to learn English because improving my communication skills is important for my career development.",
+        "cn": "即使我有很多任務要完成，我仍會抽時間學英文，因為提升溝通能力對我的職涯發展很重要。",
+        "pat": "Even when + 子句, 主詞 + still + 動詞；important for + 目的／效益",
+        "note": "原句 have 與 need 兩個動詞直接相連，缺少連接。tasks 後面要補 that（tasks that need to be completed），或改成更簡潔的 tasks to complete。這裡要強調「提升溝通能力對職涯發展有幫助」，著重效益與目的，所以用 important for，不用 important to。"
+      },
+      {
+        "n": 2,
+        "ok": "Listening to older people's advice is as useful as adding practical experience.",
+        "cn": "聽長輩的建議，跟累積實務經驗一樣有用。",
+        "pat": "A is as + 形容詞 + as B",
+        "note": "這句話文法正確。Listening 是動名詞當主詞，視為單數，所以用 is。「累積經驗」搭配 gain 更自然：gaining practical experience（adding 也能懂，但不是常見搭配）。"
+      },
+      {
+        "n": 3,
+        "wrong": "Tom uses AI as a personal advisor to help me plans his daliy life and solves everyday problems.",
+        "fix": "Tom uses AI as a personal advisor to help him plan his daily life and solve everyday problems.",
+        "cn": "Tom 把 AI 當作私人顧問，幫他規劃日常生活並解決日常問題。",
+        "pat": "help + 受詞 + (to) 原形動詞 and 原形動詞",
+        "note": "help me 的 me 要改成 him，因為主詞是 Tom，幫的是 Tom 自己。help + 受詞 + 原形動詞，plans 要改成 plan；and 後面的 solves 與 plan 並列，也要用原形 solve。daliy 拼字錯誤，正確是 daily。"
+      },
+      {
+        "n": 4,
+        "wrong": "Visual management lets employees to identify abnormal situations more easily.",
+        "fix": "Visual management lets employees identify abnormal situations more easily.",
+        "cn": "目視管理讓員工更容易辨識異常狀況。",
+        "pat": "let + 受詞 + 原形動詞（不加 to）／allow + 受詞 + to + 原形動詞",
+        "note": "let 後面接「受詞 + 原形動詞」，不加 to，所以 to identify 要改成 identify。也可以改寫成 allows employees to identify：allow 後面一定要加 to。"
+      },
+      {
+        "n": 5,
+        "ok": "Learning English is an effective way to broaden my horizons.",
+        "cn": "學英文是開拓視野的有效方法。",
+        "pat": "an effective way to + 原形動詞",
+        "note": "這句話文法正確。way to + 原形動詞 = …的方法。broaden one's horizons = 開拓視野，是固定搭配。"
+      },
+      {
+        "n": 6,
+        "wrong": "Rather than spending time on social media, she prefers to watch Youtube videos to learn new knowledge.",
+        "fix": "Rather than spending time on social media, she prefers watching YouTube videos to gain new knowledge.",
+        "cn": "她不把時間花在社群媒體上，而是比較喜歡看 YouTube 影片來獲得新知識。",
+        "pat": "Rather than + V-ing, 主詞 + prefers + V-ing",
+        "note": "Rather than 後面用 spending（V-ing），後面的 prefers 也配合用 V-ing：prefers watching。knowledge 搭配 gain（獲得知識），learn new knowledge 不自然；想用 learn 可說 learn something new。"
+      }
+    ],
+    "vocabTitle": "II. 單字 Vocabulary",
+    "vocab": [
+      {
+        "w": "beneficial",
+        "ipa": "/ˌben.əˈfɪʃ.əl/",
+        "pos": "adj.",
+        "cn": "有益的（beneficial to／for；也可代替 useful：as beneficial as）",
+        "ex": "Regular exercise is beneficial to your heart.",
+        "exCn": "規律運動對你的心臟有益。",
+        "star": true
+      },
+      {
+        "w": "appetite",
+        "ipa": "/ˈæpɪˌtaɪt/",
+        "pos": "n.",
+        "cn": "食慾、胃口",
+        "ex": "I have a good appetite in the morning.",
+        "exCn": "我早上食慾很好。"
+      },
+      {
+        "w": "confidence",
+        "ipa": "/ˈkɑːnfɪdəns/",
+        "pos": "n.",
+        "cn": "自信、信心",
+        "ex": "Her confidence grew after the first meeting.",
+        "exCn": "第一次會議後，她越來越有自信。"
+      },
+      {
+        "w": "independence",
+        "ipa": "/ˌɪn.dɪˈpen.dəns/",
+        "pos": "n.",
+        "cn": "獨立、自主",
+        "ex": "Living alone taught him independence.",
+        "exCn": "一個人住讓他學會獨立。",
+        "star": true
+      },
+      {
+        "w": "knowledge",
+        "ipa": "/ˈnɑː.lɪdʒ/",
+        "pos": "n.",
+        "cn": "知識（不可數）",
+        "ex": "He has a lot of knowledge about cars.",
+        "exCn": "他對汽車懂很多。"
+      },
+      {
+        "w": "perspective",
+        "ipa": "/pɚˈspek.tɪv/",
+        "pos": "n.",
+        "cn": "觀點、角度",
+        "ex": "Talking to customers gave me a new perspective on our products.",
+        "exCn": "跟客戶聊天讓我對我們的產品有了新的看法。",
+        "star": true
+      },
+      {
+        "w": "opportunity",
+        "ipa": "/ˌɑːpɚˈtuːnəti/",
+        "pos": "n.",
+        "cn": "機會",
+        "ex": "This job is a great opportunity for young engineers.",
+        "exCn": "這份工作對年輕工程師是很好的機會。"
+      },
+      {
+        "w": "overseas",
+        "ipa": "/ˌoʊvɚˈsiːz/",
+        "pos": "adv.／adj.",
+        "cn": "在海外、國外的",
+        "ex": "Many of our customers are overseas.",
+        "exCn": "我們有很多客戶在海外。"
+      },
+      {
+        "w": "educational",
+        "ipa": "/ˌedʒ.əˈkeɪ.ʃən.əl/",
+        "pos": "adj.",
+        "cn": "教育性的、有教育意義的",
+        "ex": "This is an educational video for new employees.",
+        "exCn": "這是給新進員工看的教育影片。",
+        "star": true
+      },
+      {
+        "w": "salary",
+        "ipa": "/ˈsæləri/",
+        "pos": "n.",
+        "cn": "薪水",
+        "ex": "His salary goes up every year.",
+        "exCn": "他的薪水每年都會調高。"
+      }
+    ],
+    "phrasesTitle": "III. 片語與搭配詞 Phrases & Collocations",
+    "phrasesCard": true,
+    "phrases": [
+      {
+        "p": "important for",
+        "cn": "對…有幫助、為了…而重要",
+        "ex": "Vitamin D is important for strong bones.",
+        "exCn": "維生素 D 對強健骨骼很重要。",
+        "ex2": "Clear instructions are important for new operators.",
+        "ex2Cn": "清楚的指示對新進操作員很重要。"
+      },
+      {
+        "p": "important to",
+        "cn": "對…而言重要",
+        "ex": "Honesty is important to our team.",
+        "exCn": "誠實對我們團隊很重要。",
+        "ex2": "Is this schedule important to you?",
+        "ex2Cn": "這個時程對你來說重要嗎？"
+      },
+      {
+        "p": "lose weight",
+        "cn": "減肥",
+        "ex": "He lost five kilos by walking every day.",
+        "exCn": "他每天走路，瘦了五公斤。",
+        "ex2": "Many people try to lose weight before summer.",
+        "ex2Cn": "很多人夏天前會想減肥。"
+      },
+      {
+        "p": "lose (one's) appetite",
+        "cn": "食慾不振",
+        "ex": "I lose my appetite when I am stressed.",
+        "exCn": "我壓力大的時候會食慾不振。",
+        "ex2": "The heat made her lose her appetite.",
+        "ex2Cn": "天氣太熱讓她沒胃口。"
+      },
+      {
+        "p": "gain an appetite",
+        "cn": "食慾增加",
+        "ex": "My son gained an appetite after he started swimming.",
+        "exCn": "我兒子開始游泳後食慾變好了。",
+        "ex2": "Fresh air can help you gain an appetite.",
+        "ex2Cn": "新鮮空氣能幫你增加食慾。"
+      },
+      {
+        "p": "gain weight",
+        "cn": "體重增加",
+        "ex": "I gain weight easily during the holidays.",
+        "exCn": "我過節時很容易變胖。",
+        "ex2": "The cat gained weight after the move.",
+        "ex2Cn": "這隻貓搬家後變胖了。"
+      },
+      {
+        "p": "gain confidence",
+        "cn": "建立自信",
+        "ex": "Practice helps you gain confidence in speaking.",
+        "exCn": "練習能幫你建立說話的自信。",
+        "ex2": "She gained confidence after her first successful project.",
+        "ex2Cn": "她第一個專案成功後建立了自信。"
+      },
+      {
+        "p": "gain independence",
+        "cn": "獲得獨立",
+        "ex": "Moving abroad helped him gain independence.",
+        "exCn": "搬到國外幫助他獲得獨立。",
+        "ex2": "Teenagers want to gain independence from their parents.",
+        "ex2Cn": "青少年想脫離父母而獨立。"
+      },
+      {
+        "p": "gain someone's trust",
+        "cn": "贏得某人的信任",
+        "ex": "It takes time to gain a customer's trust.",
+        "exCn": "要贏得客戶的信任需要時間。",
+        "ex2": "He gained his manager's trust by finishing every task on time.",
+        "ex2Cn": "他準時完成每項任務，贏得了主管的信任。"
+      },
+      {
+        "p": "gain knowledge",
+        "cn": "獲得知識",
+        "ex": "Reading helps me gain knowledge about other countries.",
+        "exCn": "閱讀幫我獲得其他國家的知識。",
+        "ex2": "Interns gain knowledge of the whole production line.",
+        "ex2Cn": "實習生會學到整條產線的知識。"
+      },
+      {
+        "p": "gain experience",
+        "cn": "累積經驗",
+        "ex": "Summer jobs help students gain experience.",
+        "exCn": "暑期打工幫助學生累積經驗。",
+        "ex2": "You can gain experience by working on small projects first.",
+        "ex2Cn": "你可以先從小專案累積經驗。"
+      },
+      {
+        "p": "gain a skill",
+        "cn": "學會一項技能",
+        "ex": "It takes months to gain a skill like welding.",
+        "exCn": "學會焊接這類技能需要好幾個月。",
+        "ex2": "She gained a useful skill during her internship.",
+        "ex2Cn": "她在實習期間學會了一項實用的技能。"
+      },
+      {
+        "p": "gain new skills",
+        "cn": "學到新技能",
+        "ex": "Employees can gain new skills through job rotation.",
+        "exCn": "員工可以透過輪調學到新技能。",
+        "ex2": "I joined a course to gain new skills in Excel.",
+        "ex2Cn": "我報名課程，學 Excel 的新技能。"
+      },
+      {
+        "p": "broaden one's horizons",
+        "cn": "開拓視野",
+        "ex": "Traveling alone can broaden your horizons.",
+        "exCn": "獨自旅行能開拓你的視野。",
+        "ex2": "A company trip abroad broadened our horizons.",
+        "ex2Cn": "公司的海外旅遊開拓了我們的視野。"
+      },
+      {
+        "p": "open up new opportunities",
+        "cn": "創造新機會",
+        "ex": "A new certificate may open up new opportunities.",
+        "exCn": "一張新證照可能帶來新機會。",
+        "ex2": "Moving to a bigger city opened up new opportunities for her.",
+        "ex2Cn": "搬到大城市為她帶來新機會。"
+      },
+      {
+        "p": "see the world from different perspectives",
+        "cn": "從不同角度看世界",
+        "ex": "Reading novels helps children see the world from different perspectives.",
+        "exCn": "讀小說幫助孩子從不同角度看世界。",
+        "ex2": "Working with people from other countries made me see things differently.",
+        "ex2Cn": "和來自其他國家的人共事，讓我用不同的眼光看事情。"
+      },
+      {
+        "p": "work overseas",
+        "cn": "到海外工作",
+        "ex": "Some engineers work overseas for two years.",
+        "exCn": "有些工程師會到海外工作兩年。",
+        "ex2": "He plans to work overseas after graduation.",
+        "ex2Cn": "他打算畢業後到海外工作。"
+      }
+    ],
+    "grammarTitle": "IV. 句型與文法解說 Sentence Patterns & Grammar",
+    "grammar": [
+      {
+        "k": "IV-A",
+        "title": "important for vs. important to",
+        "pat": "important for + 目的／效益／結果　important to + 人（對…而言重要）",
+        "pts": [
+          "important for：著重「利益、目的、效果」，意思是對…有幫助、為了…而重要。",
+          "important to：著重「誰認為它有價值」，後面通常接人或團體。",
+          "對照：important for my health（對我的健康有幫助）／important to me（我個人很重視）。",
+          "對照：important for career development（對職涯發展有幫助）／important to my career（對我的職涯而言很重要）。",
+          "🔬 for 後面常接成長、健康、表現這類「結果」，也可接 V-ing（maintaining）。to 後面接人或群體：me、everyone、employees、most people。"
+        ],
+        "exs": [
+          {
+            "tag": "important for",
+            "en": "Sleep is important for children's growth.",
+            "cn": "睡眠對孩子的成長很重要。"
+          },
+          {
+            "tag": "important for",
+            "en": "English is important for my future career.",
+            "cn": "英文對我未來的職涯很重要。"
+          },
+          {
+            "tag": "important for",
+            "en": "Exercise is important for maintaining good health.",
+            "cn": "運動對維持健康很重要。"
+          },
+          {
+            "tag": "important for",
+            "en": "Regular maintenance is important for machine performance.",
+            "cn": "定期保養對機器的性能很重要。"
+          },
+          {
+            "tag": "important to",
+            "en": "Family is very important to me.",
+            "cn": "家人對我來說非常重要。"
+          },
+          {
+            "tag": "important to",
+            "en": "Education is important to everyone.",
+            "cn": "教育對每個人都很重要。"
+          },
+          {
+            "tag": "important to",
+            "en": "Financial security is important to most people.",
+            "cn": "財務安全對大多數人來說很重要。"
+          },
+          {
+            "tag": "important to",
+            "en": "Trust is important to a healthy relationship.",
+            "cn": "信任對健康的關係來說很重要。"
+          },
+          {
+            "tag": "important to",
+            "en": "Having a work-life balance is important to employees.",
+            "cn": "工作與生活的平衡對員工來說很重要。"
+          },
+          {
+            "tag": "important to",
+            "en": "Sending high-quality products is important to us.",
+            "cn": "寄出高品質的產品對我們來說很重要。"
+          }
+        ]
+      },
+      {
+        "k": "IV-B",
+        "title": "let vs. allow",
+        "pat": "let + 受詞 + 原形動詞（不加 to）　allow + 受詞 + to + 原形動詞",
+        "pts": [
+          "let 比較口語；allow 比較正式，常用在公司規定、政策、許可。",
+          "help + 受詞 + 原形動詞也是同樣用法：help him plan／grow／solve。",
+          "否定時 don't allow + 受詞 + to V，表示「不允許」。",
+          "🔬 let 後面的動詞要用原形，不能寫 let someone to do。allow 後面一定要有 to，而且受詞後面是 to + 原形。"
+        ],
+        "exs": [
+          {
+            "tag": "let",
+            "en": "Let employees identify.",
+            "cn": "讓員工去辨識。"
+          },
+          {
+            "tag": "allow",
+            "en": "Allow employees to identify.",
+            "cn": "允許員工去辨識。"
+          },
+          {
+            "tag": "allow",
+            "en": "My company doesn't allow employees to use their phones during meetings.",
+            "cn": "我的公司不允許員工在會議中使用手機。"
+          },
+          {
+            "tag": "allow",
+            "en": "I don't allow anyone to speak to me disrespectfully.",
+            "cn": "我不允許任何人用不尊重的方式對我說話。"
+          },
+          {
+            "tag": "let",
+            "en": "Don't let anyone speak to you disrespectfully.",
+            "cn": "別讓任何人用不尊重的方式對你說話。"
+          }
+        ]
+      },
+      {
+        "k": "IV-C",
+        "title": "rather than、would rather 與 prefer",
+        "pat": "Rather than + V-ing, 主詞 + prefer(s) + V-ing／would rather + 原形動詞 (+ than + 原形動詞)／Would you rather + A or B?",
+        "pts": [
+          "prefer 後面可接 V-ing 或 to + 原形；句首的 Rather than 用 V-ing，後面的 prefer 也配合用 V-ing。",
+          "would rather 後面直接接原形動詞，沒有 to。",
+          "想表達獲得知識，搭配 gain knowledge；不要說 learn new knowledge。",
+          "🔬 would rather 是一個固定片語，功能像助動詞，後面接原形。Would you rather A or B? 是請對方二選一的問句。"
+        ],
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "Rather than taking a taxi, he prefers walking to the station.",
+            "cn": "他不搭計程車，比較喜歡走路去車站。"
+          },
+          {
+            "tag": "例句",
+            "en": "I would rather stay home than go out in the rain.",
+            "cn": "我寧願待在家，也不想冒雨出門。"
+          }
+        ]
+      },
+      {
+        "k": "IV-D",
+        "title": "溝通能力的好處與 prevent vs. avoid",
+        "pat": "prevent + 名詞（防止、避免發生）　avoid + 名詞／V-ing（避開、不去做）",
+        "pts": [
+          "回答「為什麼要提升溝通能力」，可以說出具體好處：能和同事有效合作、防止誤會、爭吵或業務上的麻煩。",
+          "溝通清楚可以省下爭論的時間，留給其他工作；也能讓大家合作得更好。",
+          "回答時不要只說一句，要補上原因或例子，答案才完整。",
+          "🔬 prevent 是「防止它發生」，主詞通常是能防止問題的事物。avoid 是「自己避開」，主詞通常是人。"
+        ],
+        "exs": [
+          {
+            "tag": "prevent",
+            "en": "Good communication skills prevent arguments.",
+            "cn": "良好的溝通能力能防止爭吵。"
+          },
+          {
+            "tag": "avoid",
+            "en": "We avoid arguments.",
+            "cn": "我們避免爭吵。"
+          },
+          {
+            "tag": "例句",
+            "en": "I gained two kilos this year. I want to lose them.",
+            "cn": "我今年胖了兩公斤，我想把它們減掉。"
+          }
+        ]
+      }
+    ],
+    "discussionTitle": "V. 口說練習 Speaking",
+    "discussion": [
+      {
+        "q": "Would you rather work in Taiwan or overseas?",
+        "qCn": "你寧願在台灣還是海外工作？",
+        "a": "I would rather work overseas because it gives me an opportunity to experience different cultures, improve my communication skills, and earn a higher salary. It also helps me become more independent.",
+        "aCn": "我寧願到海外工作，因為這讓我有機會體驗不同的文化、提升溝通能力、賺更高的薪水，也幫助我變得更獨立。"
+      },
+      {
+        "q": "What kind of videos do you prefer to watch?",
+        "qCn": "你比較喜歡看哪種影片？",
+        "a": "I prefer watching educational videos or listening to podcasts because I can gain new knowledge and broaden my horizons.",
+        "aCn": "我比較喜歡看教育影片或聽 podcast，因為我可以獲得新知識、開拓視野。"
+      },
+      {
+        "q": "How does learning English help you?",
+        "qCn": "學英文對你有什麼幫助？",
+        "a": "Learning English opens up new opportunities and helps me see the world from different perspectives.",
+        "aCn": "學英文為我打開新的機會，也幫助我從不同角度看世界。"
+      }
+    ]
   }
   ]
 };
