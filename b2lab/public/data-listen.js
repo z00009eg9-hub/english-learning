@@ -14,6 +14,951 @@ window.LISTEN = {
 
 /* ========== 依課堂筆記自製（每週三更新） ========== */
 notes:[
+/* ---------- 2026-12-23 本站自製聽力（天災與天氣：入冬第一波強冷空氣） ---------- */
+{
+  "id": "dl20261223a2",
+  "date": "2026-12-23",
+  "level": "A2",
+  "minutes": 1,
+  "kind": "note",
+  "title": "What Should I Wear on Saturday?",
+  "titleCn": "星期六該穿什麼？",
+  "series": "本站自製聽力 · 天災與天氣主題",
+  "topic": "🧥 Tom跟姊姊一起翻衣櫃，決定寒流那天要穿什麼",
+  "focus": "may 和 might 講「也許、說不定」：後面接原形動詞，否定只要加 not",
+  "intro": "Tom的姊姊Hui幫他看星期六要穿什麼。這段對話很短，可是數字不少：星期六的低溫、外套掉了幾顆釦子、他打算幾點出門。請數一數兩個人一共用了幾次 may 和 might——每一次後面那個動詞都是原形，不加 s 也不加 to。另外注意Hui否定的時候說了什麼，她沒有借用 doesn't。",
+  "tip": "第一次聽只抓三件事：星期六大概幾度、Tom的外套缺了什麼、他們最後決定加買哪一樣東西。第二次聽專心聽 may 和 might，每聽到一次就在心裡問自己：這句話如果換成 will，意思會差在哪裡？答案通常是「說話的人其實沒有把握」。",
+  "pre": [
+    {
+      "w": "degree",
+      "ipa": "/dɪˈɡriː/",
+      "pos": "n.",
+      "cn": "度（溫度單位）",
+      "def": "A unit we use to say how hot or cold it is."
+    },
+    {
+      "w": "coat",
+      "ipa": "/koʊt/",
+      "pos": "n.",
+      "cn": "外套、大衣",
+      "def": "A warm thing you wear over your clothes."
+    },
+    {
+      "w": "button",
+      "ipa": "/ˈbʌt̬.ən/",
+      "pos": "n.",
+      "cn": "釦子",
+      "def": "A small round thing that closes your shirt."
+    },
+    {
+      "w": "scarf",
+      "ipa": "/skɑːrf/",
+      "pos": "n.",
+      "cn": "圍巾",
+      "def": "A long piece of cloth you put around your neck."
+    },
+    {
+      "w": "wind",
+      "ipa": "/wɪnd/",
+      "pos": "n.",
+      "cn": "風",
+      "def": "Moving air that you can feel outside."
+    },
+    {
+      "w": "warm",
+      "ipa": "/wɔːrm/",
+      "pos": "adj.",
+      "cn": "溫暖的",
+      "def": "A little hot, in a way that feels nice."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Hui",
+      "en": "Tom, the app says Saturday may be ten degrees.",
+      "cn": "Tom，App說星期六也許只有十度。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Ten? That is cold for this city.",
+      "cn": "十度？以這個城市來說算很冷了。"
+    },
+    {
+      "sp": "Hui",
+      "en": "The wind might be strong too. Open your closet.",
+      "cn": "風說不定也很大。把你的衣櫃打開。"
+    },
+    {
+      "sp": "Tom",
+      "en": "I have the big coat from last winter.",
+      "cn": "我有去年冬天那件大外套。"
+    },
+    {
+      "sp": "Hui",
+      "en": "Show me. Oh, two buttons are gone.",
+      "cn": "拿給我看。喔，掉了兩顆釦子。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Only two. I may sew them tonight.",
+      "cn": "才兩顆而已。我今天晚上說不定會縫一縫。"
+    },
+    {
+      "sp": "Hui",
+      "en": "You say that every year. You might forget again.",
+      "cn": "你每年都這樣說。你說不定又會忘記。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Then I might wear my grey jacket instead.",
+      "cn": "那我說不定改穿我那件灰夾克。"
+    },
+    {
+      "sp": "Hui",
+      "en": "The grey one is thin. It may not be warm enough.",
+      "cn": "灰色那件很薄。可能不夠暖。"
+    },
+    {
+      "sp": "Tom",
+      "en": "What about a scarf? I have one somewhere.",
+      "cn": "那圍巾呢？我有一條在某個地方。"
+    },
+    {
+      "sp": "Hui",
+      "en": "Good idea. A scarf may help more than a jacket.",
+      "cn": "好主意。一條圍巾也許比夾克還有用。"
+    },
+    {
+      "sp": "Tom",
+      "en": "I leave at seven on Saturday morning.",
+      "cn": "我星期六早上七點出門。"
+    },
+    {
+      "sp": "Hui",
+      "en": "Seven? Then it might still be nine degrees.",
+      "cn": "七點？那時候說不定還只有九度。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Fine. I will sew the buttons after dinner.",
+      "cn": "好啦。我晚餐後就把釦子縫好。"
+    },
+    {
+      "sp": "Hui",
+      "en": "Now that is a plan. Where is the box?",
+      "cn": "這才像個計畫。針線盒在哪？"
+    },
+    {
+      "sp": "Tom",
+      "en": "Under my bed, with the hats and the scarf.",
+      "cn": "在我床底下，跟帽子和圍巾放在一起。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "What temperature does the app say for Saturday?",
+      "qCn": "App說星期六大概幾度？",
+      "opts": [
+        "A. Seven degrees",
+        "B. Nine degrees",
+        "C. Ten degrees",
+        "D. Twelve degrees"
+      ],
+      "optsCn": [
+        "A. 七度",
+        "B. 九度",
+        "C. 十度",
+        "D. 十二度"
+      ],
+      "ans": 2,
+      "expl": "Hui的第一句就說 Saturday may be ten degrees.。九度是Tom早上七點出門時的溫度（後面那句 it might still be nine degrees），七點是時間不是溫度，不要混在一起。"
+    },
+    {
+      "q": "What is wrong with the big coat?",
+      "qCn": "那件大外套出了什麼問題？",
+      "opts": [
+        "A. It is too thin",
+        "B. Two buttons are gone",
+        "C. It is the wrong colour",
+        "D. It is too small"
+      ],
+      "optsCn": [
+        "A. 太薄了",
+        "B. 掉了兩顆釦子",
+        "C. 顏色不對",
+        "D. 太小件"
+      ],
+      "ans": 1,
+      "expl": "Hui看了以後說 Oh, two buttons are gone.。太薄的是那件灰夾克（The grey one is thin.），兩件衣服的問題不一樣。"
+    },
+    {
+      "q": "What does Tom finally agree to do after dinner?",
+      "qCn": "Tom最後答應晚餐後要做什麼？",
+      "opts": [
+        "A. Buy a new coat",
+        "B. Wash the scarf",
+        "C. Sew the buttons",
+        "D. Look at the app again"
+      ],
+      "optsCn": [
+        "A. 買一件新外套",
+        "B. 洗圍巾",
+        "C. 把釦子縫好",
+        "D. 再看一次App"
+      ],
+      "ans": 2,
+      "expl": "倒數第三句他說 I will sew the buttons after dinner.，而且這裡用的是 will 不是 may——他從「說不定會做」變成「我會做」，Hui才說 Now that is a plan."
+    },
+    {
+      "q": "Hui says the grey jacket \"may not be warm enough.\" What does this mean?",
+      "qCn": "Hui說灰夾克 may not be warm enough，意思是什麼？",
+      "opts": [
+        "A. She is sure it is warm enough",
+        "B. She thinks it is probably not warm enough",
+        "C. The jacket is not allowed",
+        "D. The jacket was warm last year"
+      ],
+      "optsCn": [
+        "A. 她很確定那件夠暖",
+        "B. 她覺得那件可能不夠暖",
+        "C. 那件夾克不准穿",
+        "D. 那件夾克去年很暖"
+      ],
+      "ans": 1,
+      "expl": "may not 是「也許不會、可能不是」，是沒有把握的否定，不是規定。前一句 The grey one is thin. 就是她這樣說的理由。要講「不准」會用別的字，這裡完全沒有那個意思。"
+    }
+  ]
+},
+{
+  "id": "dl20261223b1",
+  "date": "2026-12-23",
+  "level": "B1",
+  "minutes": 2,
+  "kind": "note",
+  "title": "The Call That Came Back",
+  "titleCn": "回撥回來的那通電話",
+  "series": "本站自製聽力 · 天災與天氣主題",
+  "topic": "📞 Anita從越南打回台灣，猜媽媽剛剛在忙什麼",
+  "focus": "may／might be ＋ V-ing：猜對方此刻可能正在做什麼；配上 must be、can't be 就是把握度的三格",
+  "intro": "Anita人在越南，打電話回台灣問寒流的事，第一次沒人接。請注意她跟媽媽怎麼互相猜對方那一頭的狀況——好幾句都是 may／might ＋ be ＋ V-ing，意思是「這一刻可能正在…」。那個 be 一次都沒有被省略，聽的時候試著把它聽出來。另外媽媽用了一次 can't be，請想想她是看到什麼才敢這樣說。",
+  "tip": "第一次聽抓三個事實：Anita打了幾次電話、媽媽剛剛在做什麼、週末的低溫是幾度。第二次聽把注意力放在 be 這個字上面——中文說「可能在煮飯」只有一個「在」，英文卻要 be 和 -ing 兩個零件一起出現，聽熟了自己講的時候才不會漏掉。",
+  "pre": [
+    {
+      "w": "heater",
+      "ipa": "/ˈhiː.t̬ɚ/",
+      "pos": "n.",
+      "cn": "暖氣機、電暖器",
+      "def": "A machine that makes a room warmer."
+    },
+    {
+      "w": "blanket",
+      "ipa": "/ˈblæŋkɪt/",
+      "pos": "n.",
+      "cn": "毯子、棉被",
+      "def": "A thick cover you put on a bed to keep warm."
+    },
+    {
+      "w": "forecast",
+      "ipa": "/ˈfɔːrkæst/",
+      "pos": "n. / v.",
+      "cn": "預報；預測",
+      "def": "A statement about what the weather will probably do."
+    },
+    {
+      "w": "wet",
+      "ipa": "/wet/",
+      "pos": "adj.",
+      "cn": "潮濕的",
+      "def": "Covered with water, or full of water."
+    },
+    {
+      "w": "balcony",
+      "ipa": "/ˈbælkəni/",
+      "pos": "n.",
+      "cn": "陽台",
+      "def": "A small outdoor floor on the side of a building."
+    },
+    {
+      "w": "charger",
+      "ipa": "/ˈtʃɑːr.dʒɚ/",
+      "pos": "n.",
+      "cn": "充電器",
+      "def": "A thing you use to put power back into a phone."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Anita",
+      "en": "Mom, I called you three times. Were you asleep?",
+      "cn": "媽，我打了三次給你。你在睡覺嗎？"
+    },
+    {
+      "sp": "Mom",
+      "en": "No, I was out on the balcony taking in the washing.",
+      "cn": "沒有，我在陽台收衣服。"
+    },
+    {
+      "sp": "Anita",
+      "en": "I thought you might be watching your eight o'clock show.",
+      "cn": "我還以為你可能正在看你八點的節目。"
+    },
+    {
+      "sp": "Mom",
+      "en": "That finished an hour ago. Why are you calling so late?",
+      "cn": "那個一小時前就播完了。你怎麼這麼晚打來？"
+    },
+    {
+      "sp": "Anita",
+      "en": "The forecast says it may drop to eleven degrees at the weekend.",
+      "cn": "預報說週末可能會降到十一度。"
+    },
+    {
+      "sp": "Mom",
+      "en": "Eleven is not so bad. I have two blankets on the bed.",
+      "cn": "十一度還好啦。我床上有兩條毯子。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Is the heater still in the back room?",
+      "cn": "暖氣機還在後面那間房嗎？"
+    },
+    {
+      "sp": "Mom",
+      "en": "It might be behind the boxes. I have not looked since March.",
+      "cn": "它可能在那些箱子後面。我從三月就沒去看過了。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Please check tomorrow. Taipei feels colder when the air is wet.",
+      "cn": "明天去看一下。台北空氣濕的時候感覺更冷。"
+    },
+    {
+      "sp": "Mom",
+      "en": "Your brother may be coming over on Saturday. He can move the boxes.",
+      "cn": "你弟弟星期六可能會過來。他可以搬那些箱子。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Then call him now before he makes other plans.",
+      "cn": "那趁他還沒有別的安排，現在就打給他。"
+    },
+    {
+      "sp": "Mom",
+      "en": "He can't be awake. He starts work at five these days.",
+      "cn": "他不可能醒著。他最近五點就要上班。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Five? Then he must be going to bed at nine.",
+      "cn": "五點？那他一定九點就上床了。"
+    },
+    {
+      "sp": "Mom",
+      "en": "About then. I will send him a message instead.",
+      "cn": "差不多那個時間。我改傳訊息給他好了。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Good. And keep your phone on the table, not on the balcony.",
+      "cn": "很好。還有手機放桌上，不要放陽台。"
+    },
+    {
+      "sp": "Mom",
+      "en": "The charger is on the table. That is why I miss your calls.",
+      "cn": "充電器在桌上。所以我才會錯過你的電話。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Then the phone may be charging in the wrong room every night.",
+      "cn": "那手機可能每天晚上都在錯的房間充電。"
+    },
+    {
+      "sp": "Mom",
+      "en": "You sound like an engineer. Go to sleep, Anita.",
+      "cn": "你講話真像工程師。去睡覺吧，Anita。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "What was Anita's mother doing when the first calls came?",
+      "qCn": "前幾通電話打來的時候，Anita的媽媽在做什麼？",
+      "opts": [
+        "A. Watching her eight o'clock show",
+        "B. Taking in the washing on the balcony",
+        "C. Looking for the heater",
+        "D. Sleeping"
+      ],
+      "optsCn": [
+        "A. 在看她八點的節目",
+        "B. 在陽台收衣服",
+        "C. 在找暖氣機",
+        "D. 在睡覺"
+      ],
+      "ans": 1,
+      "expl": "媽媽第一句就說 I was out on the balcony taking in the washing.。看節目是Anita猜錯的那一個（I thought you might be watching your eight o'clock show.），而且節目一小時前就結束了。"
+    },
+    {
+      "q": "Where might the heater be?",
+      "qCn": "暖氣機可能在哪裡？",
+      "opts": [
+        "A. On the balcony",
+        "B. Under the bed",
+        "C. Behind the boxes in the back room",
+        "D. At her brother's place"
+      ],
+      "optsCn": [
+        "A. 在陽台",
+        "B. 在床底下",
+        "C. 在後面房間那些箱子後面",
+        "D. 在她弟弟那裡"
+      ],
+      "ans": 2,
+      "expl": "媽媽說 It might be behind the boxes.，而Anita問的是 Is the heater still in the back room?，兩句合起來就是答案。她還補了一句三月之後就沒去看過，所以只能用 might be 來猜。"
+    },
+    {
+      "q": "Why does the mother say her son can't be awake?",
+      "qCn": "媽媽為什麼說她兒子不可能醒著？",
+      "opts": [
+        "A. He is away on a trip",
+        "B. He starts work at five these days",
+        "C. He never answers the phone",
+        "D. He is at the hospital"
+      ],
+      "optsCn": [
+        "A. 他出門旅行了",
+        "B. 他最近五點就要上班",
+        "C. 他從來不接電話",
+        "D. 他在醫院"
+      ],
+      "ans": 1,
+      "expl": "她說 He can't be awake. He starts work at five these days.——五點上班是她的證據，所以她敢用把握度最高的否定 can't be，而不是比較軟的 might not be。"
+    },
+    {
+      "q": "\"Your brother ___ over on Saturday.\" Which form did the mother use?",
+      "qCn": "「你弟弟星期六可能會過來。」媽媽用的是哪一個形狀？",
+      "opts": [
+        "A. may be coming",
+        "B. may coming",
+        "C. may comes",
+        "D. may to come"
+      ],
+      "ans": 0,
+      "expl": "她說的是 Your brother may be coming over on Saturday.——may ＋ be ＋ V-ing。B 漏了 be；C 把動詞加了 s；D 多了一個 to，may 後面不加 to。"
+    },
+    {
+      "q": "What does the mother decide to do in the end?",
+      "qCn": "媽媽最後決定怎麼做？",
+      "opts": [
+        "A. Phone her son now",
+        "B. Send her son a message",
+        "C. Move the boxes herself",
+        "D. Buy a new heater"
+      ],
+      "optsCn": [
+        "A. 現在打給兒子",
+        "B. 傳訊息給兒子",
+        "C. 自己去搬箱子",
+        "D. 買一台新的暖氣機"
+      ],
+      "ans": 1,
+      "expl": "她說 I will send him a message instead.。打電話被她自己否決了（He can't be awake.），搬箱子是留給弟弟做的，買新暖氣機整段對話都沒有提到。"
+    }
+  ]
+},
+{
+  "id": "dl20261223b1p",
+  "date": "2026-12-23",
+  "level": "B1+",
+  "minutes": "1–2",
+  "kind": "note",
+  "title": "Reading the Forecast at the Office",
+  "titleCn": "在辦公室讀那份預報",
+  "series": "本站自製聽力 · 天災與天氣主題",
+  "topic": "📰 Tom跟同事Lisa在茶水間讀連假的天氣新聞",
+  "focus": "行程還沒定案就用 may／might ＋ 原形；鎖定未來某一刻就換成 may be ＋ V-ing；另外還有 may as well",
+  "intro": "這一課對應今天那則氣象新聞。Tom和同事Lisa在茶水間邊看手機邊討論連假。請注意他們講「還沒決定的事」時完全沒有用 will，而是用 may 和 might；Lisa後面還用了一次 might as well，那不是「我想要」，是「反正沒更好的選擇」。新聞裡的被動語態（is forecast to、are expected to）也會在對話裡出現一次。",
+  "tip": "第一次聽抓三個數字或時間：冷空氣哪一天到、週末北部的低溫、氣溫哪一天開始回升。第二次聽數一數 may 和 might 出現幾次，並且特別留意 Lisa 說 might as well 的那一句——先聽清楚她前面給了什麼理由，再判斷這個片語的語氣到底是開心還是無奈。",
+  "pre": [
+    {
+      "w": "forecast",
+      "ipa": "/ˈfɔːrkæst/",
+      "pos": "n. / v.",
+      "cn": "預報；預測",
+      "def": "A statement about what the weather will probably do."
+    },
+    {
+      "w": "mass",
+      "ipa": "/mæs/",
+      "pos": "n.",
+      "cn": "團、氣團",
+      "def": "A large amount of something that moves or sits together."
+    },
+    {
+      "w": "weaken",
+      "ipa": "/ˈwiːkən/",
+      "pos": "v.",
+      "cn": "減弱",
+      "def": "To become less strong."
+    },
+    {
+      "w": "coast",
+      "ipa": "/koʊst/",
+      "pos": "n.",
+      "cn": "海岸、沿海",
+      "def": "The land right next to the sea."
+    },
+    {
+      "w": "expect",
+      "ipa": "/ɪkˈspekt/",
+      "pos": "v.",
+      "cn": "預計、預期",
+      "def": "To think that something will happen."
+    },
+    {
+      "w": "delay",
+      "ipa": "/dɪˈleɪ/",
+      "pos": "n. / v.",
+      "cn": "延誤、耽擱",
+      "def": "A wait that makes something start or arrive late."
+    },
+    {
+      "w": "refund",
+      "ipa": "/ˈriːfʌnd/",
+      "pos": "n.",
+      "cn": "退款",
+      "def": "Money given back to you after you cancel something."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Lisa",
+      "en": "Have you seen this? A cold air mass is forecast to arrive on Friday.",
+      "cn": "你看到這則了嗎？預報說一波冷空氣星期五會到。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Friday? That is the first day of the long weekend.",
+      "cn": "星期五？那是連假的第一天欸。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "Exactly. Lows may fall to ten or eleven degrees in the north.",
+      "cn": "沒錯。北部低溫可能會降到十或十一度。"
+    },
+    {
+      "sp": "Tom",
+      "en": "And today it reached twenty-six. That is a drop of fifteen.",
+      "cn": "今天還到二十六度。那是降十五度。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "Showers might be seen along the east coast as well.",
+      "cn": "東部沿海可能也會出現零星陣雨。"
+    },
+    {
+      "sp": "Tom",
+      "en": "I was going to take my parents to Hualien on Saturday.",
+      "cn": "我本來打算星期六帶爸媽去花蓮。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "Have you booked anything yet?",
+      "cn": "你訂了什麼了嗎？"
+    },
+    {
+      "sp": "Tom",
+      "en": "Only the train. I may move it to Sunday instead.",
+      "cn": "只訂了火車。我也許會改成星期天。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "Sunday might still be wet on that side of the island.",
+      "cn": "星期天那一側說不定還是濕的。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Then I might keep Saturday and just take more clothes.",
+      "cn": "那我說不定維持星期六，多帶幾件衣服就好。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "Temperatures are expected to rise again on Monday.",
+      "cn": "氣溫預計星期一會再回升。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Monday is back to work. That does not help me.",
+      "cn": "星期一就要上班了。那對我沒幫助。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "The ticket has a free refund until Thursday night, right?",
+      "cn": "那張票星期四晚上以前都可以免費退，對吧？"
+    },
+    {
+      "sp": "Tom",
+      "en": "It does. I checked that part twice.",
+      "cn": "對。那部分我檢查了兩次。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "Then you might as well keep it and decide on Thursday.",
+      "cn": "那你不如就留著，星期四再決定。"
+    },
+    {
+      "sp": "Tom",
+      "en": "You mean waiting costs me nothing?",
+      "cn": "你是說等下去不花我什麼成本？"
+    },
+    {
+      "sp": "Lisa",
+      "en": "Nothing at all. At nine on Thursday you may be reading a much better forecast.",
+      "cn": "完全不花。星期四九點你說不定正在讀一份好很多的預報。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Fine. I may not tell my parents until then.",
+      "cn": "好吧。我可能到那時候才跟爸媽說。"
+    },
+    {
+      "sp": "Lisa",
+      "en": "That is the sensible part. Nobody packs twice for one trip.",
+      "cn": "那才是聰明的地方。沒有人會為一趟行程打包兩次。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "When is the cold air mass forecast to arrive?",
+      "qCn": "預報說冷空氣什麼時候到？",
+      "opts": [
+        "A. Thursday",
+        "B. Friday",
+        "C. Saturday",
+        "D. Monday"
+      ],
+      "optsCn": [
+        "A. 星期四",
+        "B. 星期五",
+        "C. 星期六",
+        "D. 星期一"
+      ],
+      "ans": 1,
+      "expl": "Lisa第一句就說 A cold air mass is forecast to arrive on Friday.。星期四是退票的期限，星期一是氣溫回升的日子，三個日期各有各的事，不要對調。"
+    },
+    {
+      "q": "How big is the temperature drop that Tom works out?",
+      "qCn": "Tom算出來的溫差有多大？",
+      "opts": [
+        "A. Ten degrees",
+        "B. Eleven degrees",
+        "C. Fifteen degrees",
+        "D. Twenty-six degrees"
+      ],
+      "optsCn": [
+        "A. 十度",
+        "B. 十一度",
+        "C. 十五度",
+        "D. 二十六度"
+      ],
+      "ans": 2,
+      "expl": "他說 today it reached twenty-six. That is a drop of fifteen.——二十六度是今天的高溫、十一度是週末的低溫，相減就是他講的十五度。"
+    },
+    {
+      "q": "Why does Lisa say Tom might as well keep the ticket?",
+      "qCn": "Lisa為什麼說Tom不如把票留著？",
+      "opts": [
+        "A. Because the trip will definitely happen",
+        "B. Because the refund is free until Thursday night",
+        "C. Because Sunday will be sunny",
+        "D. Because the train will be full later"
+      ],
+      "optsCn": [
+        "A. 因為這趟行程一定會成行",
+        "B. 因為星期四晚上以前都可以免費退",
+        "C. 因為星期天會放晴",
+        "D. 因為火車之後會客滿"
+      ],
+      "ans": 1,
+      "expl": "她先確認 The ticket has a free refund until Thursday night, right?，Tom說對，她才說 you might as well keep it。might as well 的理由就是「留著不用付代價」，不是因為行程確定。"
+    },
+    {
+      "q": "\"At nine on Thursday you ___ a much better forecast.\" Which form does Lisa use?",
+      "qCn": "「星期四九點你說不定正在讀一份好很多的預報。」Lisa用的是哪一個形狀？",
+      "opts": [
+        "A. may be reading",
+        "B. may read",
+        "C. may reads",
+        "D. may to read"
+      ],
+      "ans": 0,
+      "expl": "句子鎖定了未來的一個時間點（At nine on Thursday），而且要講那一刻正在進行的狀態，所以用 may ＋ be ＋ V-ing。B 只講「會不會讀」；C 加了 s；D 多了 to。"
+    },
+    {
+      "q": "What does Tom decide about telling his parents?",
+      "qCn": "關於要不要跟爸媽說，Tom決定怎麼做？",
+      "opts": [
+        "A. He will tell them tonight",
+        "B. He will not tell them at all",
+        "C. He may wait until Thursday",
+        "D. He will ask Lisa to tell them"
+      ],
+      "optsCn": [
+        "A. 他今晚就說",
+        "B. 他完全不打算說",
+        "C. 他可能等到星期四",
+        "D. 他要請Lisa去說"
+      ],
+      "ans": 2,
+      "expl": "他說 I may not tell my parents until then.，而 then 指的是前一句的星期四。他沒有說完全不講，只是把時間往後挪——這就是 may not 跟 will not 的差別。"
+    }
+  ]
+},
+{
+  "id": "dl20261223b2",
+  "date": "2026-12-23",
+  "level": "B2",
+  "minutes": 2,
+  "kind": "note",
+  "title": "Two Plans on One Whiteboard",
+  "titleCn": "白板上的兩個計畫",
+  "series": "本站自製聽力 · 天災與天氣主題",
+  "topic": "✈️ Anita跟同事Mai在下班前談那趟還沒訂的返鄉行程",
+  "focus": "If ＋ 過去式搭配 might 的假設句、If ＋ had ＋ 過去分詞搭配 might have 的反事實，以及 might 和 would 在把握度上的差別",
+  "intro": "Anita還沒訂連假的機票，同事Mai覺得她太猶豫。請特別聽兩個人用 if 的方式：Mai那句 If you waited… 是把事情推遠一格的假設，Anita後面那句 If I had booked… 則是在講一件已經發生過、而且付出代價的事。兩句都掛著 might，但一個指向未來，一個指向回不去的過去。最後Anita還解釋了她為什麼不用 would。",
+  "tip": "第一次聽抓三個事實：去年Anita在機場等了多久、她這次打算什麼時候做決定、Mai最後接受了哪一個理由。第二次聽把 if 子句的動詞記下來——是 waited 還是 had booked，退了幾格，這會直接告訴你那句話講的是還沒發生的想像，還是已經來不及改變的過去。",
+  "pre": [
+    {
+      "w": "runway",
+      "ipa": "/ˈrʌn.weɪ/",
+      "pos": "n.",
+      "cn": "跑道",
+      "def": "The long flat road where planes take off and land."
+    },
+    {
+      "w": "refund",
+      "ipa": "/ˈriːfʌnd/",
+      "pos": "n.",
+      "cn": "退款",
+      "def": "Money given back to you after you cancel something."
+    },
+    {
+      "w": "delay",
+      "ipa": "/dɪˈleɪ/",
+      "pos": "n. / v.",
+      "cn": "延誤、耽擱",
+      "def": "A wait that makes something start or arrive late."
+    },
+    {
+      "w": "fare",
+      "ipa": "/fer/",
+      "pos": "n.",
+      "cn": "票價",
+      "def": "The money you pay to travel on a plane, bus or train."
+    },
+    {
+      "w": "stubborn",
+      "ipa": "/ˈstʌb.ɚn/",
+      "pos": "adj.",
+      "cn": "固執的",
+      "def": "Not willing to change your mind."
+    },
+    {
+      "w": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "pos": "n.",
+      "cn": "期限、截止時間",
+      "def": "The latest time by which something must be done."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Mai",
+      "en": "You still have not booked. The long weekend starts in two days.",
+      "cn": "你還是沒訂。連假兩天後就開始了。"
+    },
+    {
+      "sp": "Anita",
+      "en": "I know. The cold air moved forward again this morning.",
+      "cn": "我知道。冷空氣今天早上又提前了。"
+    },
+    {
+      "sp": "Mai",
+      "en": "If you waited another day, the cheap fares might disappear completely.",
+      "cn": "你要是再等一天，便宜的票價可能就完全消失了。"
+    },
+    {
+      "sp": "Anita",
+      "en": "They might. But a cheap seat on a plane that cannot leave is not cheap.",
+      "cn": "有可能。可是飛不出去的飛機上，便宜的位子一點也不便宜。"
+    },
+    {
+      "sp": "Mai",
+      "en": "That sounds like something that happened to you.",
+      "cn": "聽起來像是你自己遇過的事。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Last January. I sat on the runway for four hours in strong wind.",
+      "cn": "去年一月。我在強風裡的跑道上坐了四個小時。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Four hours before take-off?",
+      "cn": "起飛前四個小時？"
+    },
+    {
+      "sp": "Anita",
+      "en": "Before the airline cancelled it. If I had booked a later flight, I might have avoided the whole night.",
+      "cn": "是在航空公司取消之前。如果我當時訂了晚一點的班機，那一整晚大概就不用熬了。"
+    },
+    {
+      "sp": "Mai",
+      "en": "So now you wait. What exactly are you waiting for?",
+      "cn": "所以你現在就等。你到底在等什麼？"
+    },
+    {
+      "sp": "Anita",
+      "en": "One more forecast. I have a deadline of Thursday at six.",
+      "cn": "再一份預報。我給自己的期限是星期四六點。"
+    },
+    {
+      "sp": "Mai",
+      "en": "And if the forecast is still bad on Thursday?",
+      "cn": "那如果星期四預報還是很糟呢？"
+    },
+    {
+      "sp": "Anita",
+      "en": "Then I might as well stay here and move the trip to January.",
+      "cn": "那我還不如待在這裡，把行程挪到一月。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Your mother would be disappointed.",
+      "cn": "你媽會很失望。"
+    },
+    {
+      "sp": "Anita",
+      "en": "She would be more disappointed if I spent the holiday in an airport.",
+      "cn": "如果我把假期花在機場，她會更失望。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Fair. Why do you keep saying might instead of would?",
+      "cn": "有道理。你為什麼一直說 might 而不是 would？"
+    },
+    {
+      "sp": "Anita",
+      "en": "Because would sounds like a promise, and I have no data yet.",
+      "cn": "因為 would 聽起來像一個承諾，而我現在還沒有數據。"
+    },
+    {
+      "sp": "Mai",
+      "en": "You write quality reports. Of course you talk like that.",
+      "cn": "你是寫品質報告的人。你當然會這樣講話。"
+    },
+    {
+      "sp": "Anita",
+      "en": "It is the same habit. Say might until you can prove would.",
+      "cn": "是同一個習慣。在能證明 would 之前，都說 might。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Then I will stop calling you stubborn and call you careful.",
+      "cn": "那我不再說你固執，改說你謹慎好了。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Call me both. The refund closes at midnight on Thursday anyway.",
+      "cn": "兩個都說吧。反正退款星期四午夜就截止了。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "How long did Anita sit on the runway last January?",
+      "qCn": "去年一月Anita在跑道上坐了多久？",
+      "opts": [
+        "A. Two hours",
+        "B. Three hours",
+        "C. Four hours",
+        "D. The whole night"
+      ],
+      "optsCn": [
+        "A. 兩個小時",
+        "B. 三個小時",
+        "C. 四個小時",
+        "D. 一整晚"
+      ],
+      "ans": 2,
+      "expl": "她說 I sat on the runway for four hours in strong wind.。整晚是後面那句 I might have avoided the whole night 講的結果，不是坐在跑道上的時間。"
+    },
+    {
+      "q": "What is Anita's deadline for deciding?",
+      "qCn": "Anita給自己的決定期限是什麼時候？",
+      "opts": [
+        "A. Wednesday at six",
+        "B. Thursday at six",
+        "C. Thursday at midnight",
+        "D. Friday morning"
+      ],
+      "optsCn": [
+        "A. 星期三六點",
+        "B. 星期四六點",
+        "C. 星期四午夜",
+        "D. 星期五早上"
+      ],
+      "ans": 1,
+      "expl": "她說 I have a deadline of Thursday at six.。星期四午夜是退款截止的時間（最後一句），兩個時間都在星期四，但做的是不同的事。"
+    },
+    {
+      "q": "\"If I ___ a later flight, I might have avoided the whole night.\" Which form does Anita use?",
+      "qCn": "「如果我當時訂了晚一點的班機，那一整晚大概就不用熬了。」Anita用的是哪一個形狀？",
+      "opts": [
+        "A. had booked",
+        "B. booked",
+        "C. would book",
+        "D. have booked"
+      ],
+      "ans": 0,
+      "expl": "主要子句是 might have avoided，講的是沒有發生的過去，所以條件子句要退到過去完成式 had booked。B 只退一格，配的是 might avoid；C 不能把 would 放進 if 子句；D 的現在完成式不進假設句。"
+    },
+    {
+      "q": "Why does Anita prefer might to would?",
+      "qCn": "Anita為什麼偏好用 might 而不是 would？",
+      "opts": [
+        "A. Because might is more polite in Vietnamese",
+        "B. Because would sounds like a promise and she has no data yet",
+        "C. Because her manager told her to",
+        "D. Because would is only for the past"
+      ],
+      "optsCn": [
+        "A. 因為 might 在越南語裡比較客氣",
+        "B. 因為 would 聽起來像承諾，而她還沒有數據",
+        "C. 因為主管要求她這樣寫",
+        "D. 因為 would 只能用在過去"
+      ],
+      "ans": 1,
+      "expl": "她直接說 Because would sounds like a promise, and I have no data yet.，後面再補一句 Say might until you can prove would.。這跟禮貌或主管的要求都沒有關係，是把握程度要對得上證據。"
+    },
+    {
+      "q": "What does Mai finally agree to call Anita?",
+      "qCn": "Mai最後決定要怎麼形容Anita？",
+      "opts": [
+        "A. Stubborn",
+        "B. Careful",
+        "C. Slow",
+        "D. Lucky"
+      ],
+      "optsCn": [
+        "A. 固執",
+        "B. 謹慎",
+        "C. 慢",
+        "D. 幸運"
+      ],
+      "ans": 1,
+      "expl": "Mai說 Then I will stop calling you stubborn and call you careful.——她把 stubborn 收回，改用 careful。Anita回她 Call me both，但Mai自己改口的那個字是 careful。"
+    }
+  ]
+},
 /* ---------- 2026-12-16 本站自製聽力（學習與心理：短影片與每天一小時的閱讀） ---------- */
 {
   "id": "dl20261216a2",

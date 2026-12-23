@@ -7,6 +7,751 @@
 window.DAILY = {
 
 articles:[
+/* ---------- 2026-12-23 每日文章（天災與天氣：入冬第一波強冷空氣） ---------- */
+{
+  "id": "d20261223a2",
+  "date": "2026-12-23",
+  "level": "A2",
+  "topic": "天氣與衣服",
+  "words": 109,
+  "kind": "orig",
+  "title": "The Coat in the Box",
+  "titleCn": "箱子裡的那件外套",
+  "focus": "may 和 might 講「也許、說不定」：後面接原形動詞，不確定的事就用它",
+  "upFrom": "A2",
+  "upTo": "B1",
+  "intro": "這一篇講Tom準備過冬天的第一波冷空氣。請盯住 may 和 might 這兩個小字：它們不是在講規定，是在說「我沒有把握，但有可能」。後面那個動詞永遠是原形，不加 s、不加 to。文章裡也有幾個確定的句子，請比較一下它們長得有什麼不一樣。",
+  "spoken": [
+    {
+      "en": "The app says cold air may come on Friday.",
+      "cn": "App說冷空氣星期五也許會來。"
+    },
+    {
+      "en": "It might be ten degrees on Saturday.",
+      "cn": "星期六也許只有十度。"
+    },
+    {
+      "en": "Then you might need your big coat.",
+      "cn": "那你說不定會需要你那件大外套。"
+    },
+    {
+      "en": "He may also buy a warm hat at the store.",
+      "cn": "他說不定也會在店裡買一頂保暖的帽子。"
+    }
+  ],
+  "paras": [
+    {
+      "en": "Tom looks at his phone on Tuesday night. The app says cold air may come on Friday. He writes a note on the door.",
+      "cn": "Tom星期二晚上看他的手機。App說冷空氣星期五也許會來。他在門上寫了一張便條。"
+    },
+    {
+      "en": "\"It might be ten degrees on Saturday,\" he tells his sister. She says, \"Then you might need your big coat.\" Tom looks in the box under his bed.",
+      "cn": "他跟姊姊說：「星期六也許只有十度。」她說：「那你說不定會需要你那件大外套。」Tom翻了翻床底下的箱子。"
+    },
+    {
+      "en": "The coat is there, but one button is gone. Tom might fix the button tonight after dinner. He may also buy a warm hat at the store.",
+      "cn": "外套在裡面，可是掉了一顆釦子。Tom說不定今天晚餐後會把釦子縫好。他說不定也會在店裡買一頂保暖的帽子。"
+    },
+    {
+      "en": "On Friday morning the wind is very cold. Tom wears the big coat and feels warm on the bus. He smiles and says, \"The app may be right this time.\"",
+      "cn": "星期五早上風很冷。Tom穿上那件大外套，在公車上覺得很暖。他笑著說：「App這次說不定是對的。」"
+    }
+  ],
+  "target": [
+    {
+      "w": "degree",
+      "ipa": "/dɪˈɡriː/",
+      "pos": "n.",
+      "cn": "度（溫度單位）",
+      "def": "A unit we use to say how hot or cold it is.",
+      "ex": "Water turns to ice at zero degrees.",
+      "exCn": "水在零度會結成冰。"
+    },
+    {
+      "w": "coat",
+      "ipa": "/koʊt/",
+      "pos": "n.",
+      "cn": "外套、大衣",
+      "def": "A warm thing you wear over your clothes.",
+      "ex": "My brother left his coat at the restaurant.",
+      "exCn": "我哥哥把外套忘在餐廳了。"
+    },
+    {
+      "w": "button",
+      "ipa": "/ˈbʌt̬.ən/",
+      "pos": "n.",
+      "cn": "釦子",
+      "def": "A small round thing that closes your shirt.",
+      "ex": "She sewed a button back onto her shirt.",
+      "exCn": "她把一顆釦子縫回襯衫上。"
+    },
+    {
+      "w": "wind",
+      "ipa": "/wɪnd/",
+      "pos": "n.",
+      "cn": "風",
+      "def": "Moving air that you can feel outside.",
+      "ex": "A strong wind closed the harbor for a day.",
+      "exCn": "強風讓港口關閉了一天。"
+    },
+    {
+      "w": "hat",
+      "ipa": "/hæt/",
+      "pos": "n.",
+      "cn": "帽子",
+      "def": "A thing you wear on your head.",
+      "ex": "He pulled his hat down over his ears.",
+      "exCn": "他把帽子拉下來蓋住耳朵。"
+    },
+    {
+      "w": "note",
+      "ipa": "/noʊt/",
+      "pos": "n.",
+      "cn": "便條、紙條",
+      "def": "A few words you write to tell someone something.",
+      "ex": "Please leave a note if the parcel does not fit.",
+      "exCn": "如果包裹放不下，請留一張紙條。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "What does the app say about Friday?",
+      "qCn": "App對星期五的說法是什麼？",
+      "opts": [
+        "A. Snow will fall in the city",
+        "B. Cold air may come",
+        "C. The bus will be late",
+        "D. The day will be warm"
+      ],
+      "optsCn": [
+        "A. 市區會下雪",
+        "B. 冷空氣也許會來",
+        "C. 公車會誤點",
+        "D. 那天會很暖"
+      ],
+      "ans": 1,
+      "expl": "第一段寫 The app says cold air may come on Friday.——用的是 may，所以是「也許會來」，不是「一定會來」。下雪、公車、變暖文章都沒有提到。"
+    },
+    {
+      "q": "Why does Tom look in the box under his bed?",
+      "qCn": "Tom為什麼翻床底下的箱子？",
+      "opts": [
+        "A. To find his big coat",
+        "B. To find his phone",
+        "C. To find a warm hat",
+        "D. To find his homework"
+      ],
+      "optsCn": [
+        "A. 要找他的大外套",
+        "B. 要找他的手機",
+        "C. 要找保暖的帽子",
+        "D. 要找他的作業"
+      ],
+      "ans": 0,
+      "expl": "姊姊先說 Then you might need your big coat.，下一句他就去翻箱子，第三段也說 The coat is there.，所以他找的是外套。帽子是他打算去店裡買的，不在箱子裡。"
+    },
+    {
+      "q": "The app is not sure. It says the cold air ___ come on Friday.",
+      "qCn": "App沒有把握。它說冷空氣星期五也許會來。",
+      "opts": [
+        "A. may",
+        "B. mays",
+        "C. may to",
+        "D. may came"
+      ],
+      "ans": 0,
+      "expl": "沒有把握就用 may，後面接原形動詞 come。B 的 may 不會加 s；C 多了一個 to；D 把原形寫成過去式 came。"
+    }
+  ],
+  "upgrade": [
+    {
+      "b1": "It might be ten degrees on Saturday.",
+      "b2": "The temperature could fall to ten degrees on Saturday.",
+      "note": "把 It might be 換成主詞 temperature 加 could fall，意思一樣是「也許會降到十度」，但句子從「猜天氣」變成「報天氣」，寫作時更正式，也順便練到 fall to 這個搭配。"
+    },
+    {
+      "b1": "He may also buy a warm hat at the store.",
+      "b2": "He is thinking about buying a warm hat as well.",
+      "note": "may 是「說不定會」，換成 is thinking about buying 就把「還在考慮」講得更清楚，而且練到 about 後面要接 V-ing 這個常錯的地方。"
+    }
+  ]
+},
+{
+  "id": "d20261223b1",
+  "date": "2026-12-23",
+  "level": "B1",
+  "topic": "天氣與家人",
+  "words": 121,
+  "kind": "orig",
+  "title": "Two Weather Maps",
+  "titleCn": "兩張天氣圖",
+  "focus": "may / might be ＋ V-ing：猜「此刻可能正在做什麼」；和 must be、can't be 一起看就是把握度的三格",
+  "upFrom": "B1",
+  "upTo": "B1+",
+  "intro": "這一篇把鏡頭放在Anita身上：人在越南，心卻在台灣的天氣圖上。請注意她電話沒人接的那一段——她連猜了兩件事，用的都是 may／might be ＋ V-ing，意思是「這一刻可能正在…」。再看看 might not need 這個否定：只是加 not，沒有借用 doesn't。",
+  "spoken": [
+    {
+      "en": "She might be watching her show.",
+      "cn": "她可能正在看她的節目。"
+    },
+    {
+      "en": "She may be cooking dinner.",
+      "cn": "她可能正在煮晚餐。"
+    },
+    {
+      "en": "It may drop to eleven degrees at the weekend.",
+      "cn": "週末可能會降到十一度。"
+    },
+    {
+      "en": "Her mother laughed and said she might not need it.",
+      "cn": "她媽媽笑著說她說不定用不到。"
+    }
+  ],
+  "paras": [
+    {
+      "en": "Anita has lived in Vietnam for three years, and she still checks two weather maps every night. On Tuesday the map of Taiwan turned blue, so she called her mother at once.",
+      "cn": "Anita在越南住了三年，每天晚上還是會看兩張天氣圖。星期二台灣那張圖變成藍色，她馬上打電話給媽媽。"
+    },
+    {
+      "en": "Her mother did not answer. \"She might be watching her show,\" Anita thought, \"or she may be cooking dinner.\" Ten minutes later the call came back.",
+      "cn": "媽媽沒有接。Anita心想：「她可能正在看她的節目，或者正在煮晚餐。」十分鐘後電話回撥過來了。"
+    },
+    {
+      "en": "\"The news says it may drop to eleven degrees at the weekend,\" Anita said. \"Is the heater still in the back room?\" Her mother laughed and said she might not need it.",
+      "cn": "Anita說：「新聞說週末可能會降到十一度。暖氣機還在後面那間房嗎？」她媽媽笑著說她說不定用不到。"
+    },
+    {
+      "en": "Anita was not sure about that. Taipei feels colder than Hanoi when the wind blows, because the air is wet. She sent her mother a photo of a thick blanket instead.",
+      "cn": "Anita對這點可不太確定。起風的時候，台北感覺比河內還冷，因為空氣是濕的。她改成傳了一張厚毯子的照片給媽媽。"
+    }
+  ],
+  "target": [
+    {
+      "w": "blanket",
+      "ipa": "/ˈblæŋkɪt/",
+      "pos": "n.",
+      "cn": "毯子、棉被",
+      "def": "A thick cover you put on a bed to keep warm.",
+      "ex": "The hotel gave us an extra blanket at night.",
+      "exCn": "飯店晚上多給了我們一條毯子。"
+    },
+    {
+      "w": "heater",
+      "ipa": "/ˈhiː.t̬ɚ/",
+      "pos": "n.",
+      "cn": "暖氣機、電暖器",
+      "def": "A machine that makes a room warmer.",
+      "ex": "Our old heater makes a loud noise every morning.",
+      "exCn": "我們那台舊電暖器每天早上都很吵。"
+    },
+    {
+      "w": "drop",
+      "ipa": "/drɑːp/",
+      "pos": "v.",
+      "cn": "下降",
+      "def": "To go down to a lower number or level.",
+      "ex": "Prices usually drop right after the holiday season.",
+      "exCn": "價格通常在假期旺季過後就會往下掉。"
+    },
+    {
+      "w": "wet",
+      "ipa": "/wet/",
+      "pos": "adj.",
+      "cn": "潮濕的",
+      "def": "Covered with water, or full of water.",
+      "ex": "The path was still wet from last night's rain.",
+      "exCn": "小路因為昨晚的雨還是濕的。"
+    },
+    {
+      "w": "map",
+      "ipa": "/mæp/",
+      "pos": "n.",
+      "cn": "地圖",
+      "def": "A drawing that shows where places are.",
+      "ex": "He drew a small map for the taxi driver.",
+      "exCn": "他畫了一張小地圖給計程車司機。"
+    },
+    {
+      "w": "thick",
+      "ipa": "/θɪk/",
+      "pos": "adj.",
+      "cn": "厚的",
+      "def": "Not thin; there is a lot of it between two sides.",
+      "ex": "She wore thick socks because the floor was cold.",
+      "exCn": "地板很冷，所以她穿了厚襪子。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why did Anita call her mother on Tuesday?",
+      "qCn": "Anita星期二為什麼打電話給媽媽？",
+      "opts": [
+        "A. The map of Taiwan turned blue",
+        "B. Her mother asked for a photo",
+        "C. She wanted to buy a heater",
+        "D. It was her mother's birthday"
+      ],
+      "optsCn": [
+        "A. 台灣那張天氣圖變成藍色",
+        "B. 媽媽跟她要照片",
+        "C. 她想買一台暖氣機",
+        "D. 那天是媽媽的生日"
+      ],
+      "ans": 0,
+      "expl": "第一段說 the map of Taiwan turned blue, so she called her mother at once.——藍色代表冷空氣來了，這就是她打電話的原因。照片是後來她自己傳的，不是媽媽要的。"
+    },
+    {
+      "q": "What did Anita guess while the phone was not answered?",
+      "qCn": "電話沒人接的時候，Anita猜了什麼？",
+      "opts": [
+        "A. Her mother was asleep",
+        "B. Her mother was out in the rain",
+        "C. Her mother was watching a show or cooking",
+        "D. Her mother had lost her phone"
+      ],
+      "optsCn": [
+        "A. 媽媽睡著了",
+        "B. 媽媽在雨中",
+        "C. 媽媽正在看節目或煮晚餐",
+        "D. 媽媽把手機弄丟了"
+      ],
+      "ans": 2,
+      "expl": "第二段她想的是 She might be watching her show… or she may be cooking dinner.——兩個猜測都用 may／might be ＋ V-ing，講的是「此刻可能正在做的事」。睡著、淋雨、手機弄丟都沒有出現。"
+    },
+    {
+      "q": "\"Don't phone her now. She ___ dinner at this hour.\"",
+      "qCn": "「現在別打給她。她這個時間可能正在煮晚餐。」",
+      "opts": [
+        "A. may be cooking",
+        "B. may cooking",
+        "C. may be cooks",
+        "D. may to cook"
+      ],
+      "ans": 0,
+      "expl": "要講「此刻可能正在做」，形狀是 may／might ＋ be ＋ V-ing，所以是 may be cooking。B 漏了 be；C 把 V-ing 寫成 cooks；D 多了一個 to，may 後面不加 to。"
+    }
+  ],
+  "upgrade": [
+    {
+      "b1": "She might be watching her show.",
+      "b2": "She is probably in the middle of her show.",
+      "note": "might be ＋ V-ing 換成 is probably in the middle of，把「可能正在」的時間感講得更準，也避開了連續兩個動詞的結構，寫作時讀起來更順。"
+    },
+    {
+      "b1": "Taipei feels colder than Hanoi when the wind blows.",
+      "b2": "Taipei feels colder than Hanoi once the wind picks up.",
+      "note": "把 when 換成 once，語氣從「當…的時候」變成「一…就…」，再把 blows 換成片語動詞 picks up，兩個地方都往上提了一級。"
+    }
+  ]
+},
+{
+  "id": "d20261223b1p",
+  "date": "2026-12-23",
+  "level": "B1+",
+  "topic": "新聞·天災與天氣",
+  "words": 186,
+  "kind": "news",
+  "title": "A Warm Break Before the Cold Returns",
+  "titleCn": "冷空氣回來之前的短暫回溫",
+  "source": "改寫自 Focus Taiwan／中央社報導（2026/12/22）— 事實取自原文，英文由本站重寫",
+  "sourceUrl": "https://focustaiwan.tw/society/202612220005",
+  "focus": "被動語態（is forecast to、was recorded、are expected to）配上 may／might 講未來的可能性，這是氣象新聞最常見的兩種句型",
+  "upFrom": "B1+",
+  "upTo": "B2",
+  "intro": "這一篇是氣象新聞的改寫。請一邊讀一邊做兩件事：先把被動語態圈起來（was recorded、is forecast to、are expected to），注意動作的人不重要、所以根本沒出現；再把 may 和 might 圈起來，看預報員怎麼用它們替還沒發生的事留餘地。數字很多，讀第二次時再記。",
+  "spoken": [
+    {
+      "en": "The break may not last long.",
+      "cn": "這段回溫可能撐不久。"
+    },
+    {
+      "en": "Lows may fall to ten or eleven degrees in the northern half of the island.",
+      "cn": "北半部的低溫可能降到十或十一度。"
+    },
+    {
+      "en": "Showers might be seen along the east coast.",
+      "cn": "東部沿海可能會出現零星陣雨。"
+    },
+    {
+      "en": "Holiday plans may have to be checked twice.",
+      "cn": "假期計畫可能得多確認一次。"
+    }
+  ],
+  "paras": [
+    {
+      "en": "After a cold start to the week, Taiwan has been given a short warm break. The Central Weather Administration said on Tuesday that highs of twenty-four to twenty-six degrees were expected in the north and the east on Wednesday and Thursday, with twenty-six to twenty-eight degrees in central and southern areas.",
+      "cn": "在一週的寒冷開端之後，台灣迎來一段短暫的回溫。中央氣象署星期二表示，星期三、星期四北部與東部高溫預計可達二十四到二十六度，中南部則有二十六到二十八度。"
+    },
+    {
+      "en": "Early on Tuesday the picture was very different. A low of eight point six degrees was recorded in Guanxi, Hsinchu County, and a low of nine point eight degrees was recorded in Xihu, Miaoli County.",
+      "cn": "星期二清晨的情況則完全不同。新竹縣關西測得八點六度的低溫，苗栗縣西湖則測得九點八度。"
+    },
+    {
+      "en": "The break may not last long. A cold air mass is forecast to arrive on Friday, the first day of the Constitution Day long weekend, and lows may fall to ten or eleven degrees in the northern half of the island over the weekend. Showers might be seen along the east coast and on the Hengchun Peninsula.",
+      "cn": "這段回溫可能撐不久。預報指出一波冷空氣星期五會抵達，也就是行憲紀念日連假的第一天；週末北半部的低溫可能降到十或十一度。東部沿海與恆春半島則可能出現零星陣雨。"
+    },
+    {
+      "en": "One well-known forecaster has said that the mass might be the first strong continental cold air to reach Taiwan this winter. Temperatures are expected to rise again on Monday as the cold air weakens, so holiday plans may have to be checked twice.",
+      "cn": "一位知名的預報員表示，這波冷空氣可能是今年冬天第一波抵達台灣的強烈大陸冷氣團。隨著冷空氣減弱，氣溫預計星期一再度回升，所以假期計畫可能得多確認一次。"
+    }
+  ],
+  "target": [
+    {
+      "w": "forecast",
+      "ipa": "/ˈfɔːrkæst/",
+      "pos": "n. / v.",
+      "cn": "預報；預測",
+      "def": "A statement about what the weather will probably do.",
+      "ex": "The tour company checks the forecast before every boat trip.",
+      "exCn": "那家旅行社每次出船前都會看預報。"
+    },
+    {
+      "w": "mass",
+      "ipa": "/mæs/",
+      "pos": "n.",
+      "cn": "團、氣團",
+      "def": "A large amount of something that moves or sits together.",
+      "ex": "A mass of warm water sits off the south of the island.",
+      "exCn": "島的南邊外海有一大片暖水。"
+    },
+    {
+      "w": "county",
+      "ipa": "/ˈkaʊn.t̬i/",
+      "pos": "n.",
+      "cn": "縣",
+      "def": "An area of a country with its own local government.",
+      "ex": "Three towns in the county share one small clinic.",
+      "exCn": "那個縣裡有三個鎮共用一間小診所。"
+    },
+    {
+      "w": "coast",
+      "ipa": "/koʊst/",
+      "pos": "n.",
+      "cn": "海岸、沿海",
+      "def": "The land right next to the sea.",
+      "ex": "Ferries along the coast stop running in bad weather.",
+      "exCn": "天氣不好時，沿海的渡輪會停駛。"
+    },
+    {
+      "w": "peninsula",
+      "ipa": "/pəˈnɪn.sə.lə/",
+      "pos": "n.",
+      "cn": "半島",
+      "def": "A piece of land with sea on three sides.",
+      "ex": "A narrow road runs down the middle of the peninsula.",
+      "exCn": "有一條窄路沿著半島中央延伸。"
+    },
+    {
+      "w": "weaken",
+      "ipa": "/ˈwiːkən/",
+      "pos": "v.",
+      "cn": "減弱",
+      "def": "To become less strong.",
+      "ex": "The storm began to weaken once it crossed the mountains.",
+      "exCn": "暴風一越過山區就開始減弱。"
+    },
+    {
+      "w": "expect",
+      "ipa": "/ɪkˈspekt/",
+      "pos": "v.",
+      "cn": "預計、預期",
+      "def": "To think that something will happen.",
+      "ex": "Shops expect more customers before a long holiday.",
+      "exCn": "商家預期長假前客人會變多。"
+    },
+    {
+      "w": "low",
+      "ipa": "/loʊ/",
+      "pos": "n.",
+      "cn": "最低溫",
+      "def": "The lowest temperature in a day or a period.",
+      "ex": "Tuesday's low in the mountains was below freezing.",
+      "exCn": "星期二山上的最低溫在冰點以下。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "What did the Central Weather Administration say about Wednesday and Thursday?",
+      "qCn": "中央氣象署對星期三、星期四的說法是什麼？",
+      "opts": [
+        "A. Highs would reach twenty-four to twenty-six degrees in the north and the east",
+        "B. Lows would fall below ten degrees everywhere",
+        "C. Snow would fall on the east coast",
+        "D. A cold air mass would arrive on Wednesday"
+      ],
+      "optsCn": [
+        "A. 北部與東部高溫可達二十四到二十六度",
+        "B. 各地低溫都會降到十度以下",
+        "C. 東部沿海會下雪",
+        "D. 冷空氣星期三就會抵達"
+      ],
+      "ans": 0,
+      "expl": "第一段寫 highs of twenty-four to twenty-six degrees were expected in the north and the east on Wednesday and Thursday。十度以下是星期二清晨的數字（第二段），冷空氣是星期五才到（第三段）。"
+    },
+    {
+      "q": "Where was the low of eight point six degrees recorded?",
+      "qCn": "八點六度的低溫是在哪裡測到的？",
+      "opts": [
+        "A. Xihu, Miaoli County",
+        "B. Guanxi, Hsinchu County",
+        "C. The Hengchun Peninsula",
+        "D. The east coast"
+      ],
+      "optsCn": [
+        "A. 苗栗縣西湖",
+        "B. 新竹縣關西",
+        "C. 恆春半島",
+        "D. 東部沿海"
+      ],
+      "ans": 1,
+      "expl": "第二段兩個地名各配一個數字：Guanxi 是八點六度，Xihu 是九點八度。西湖是九點八度，不要對調。恆春半島與東部沿海講的是陣雨，不是低溫。"
+    },
+    {
+      "q": "Why does the writer say holiday plans may have to be checked twice?",
+      "qCn": "作者為什麼說假期計畫可能得多確認一次？",
+      "opts": [
+        "A. Because the trains will stop running",
+        "B. Because the cold air will stay for a month",
+        "C. Because the weather changes across the long weekend",
+        "D. Because the forecast was wrong last year"
+      ],
+      "optsCn": [
+        "A. 因為火車會停駛",
+        "B. 因為冷空氣會停留一個月",
+        "C. 因為連假期間天氣會變",
+        "D. 因為去年的預報錯了"
+      ],
+      "ans": 2,
+      "expl": "第三、四段把連假排成一條線：星期五冷空氣到、週末低溫十到十一度、星期一又回升。天氣在連假中間翻兩次，所以計畫要再確認。火車停駛與去年的預報文章都沒有提到。"
+    },
+    {
+      "q": "A cold air mass ___ to arrive on Friday.",
+      "qCn": "預報指出一波冷空氣星期五會抵達。",
+      "opts": [
+        "A. is forecast",
+        "B. is forecasting",
+        "C. forecasts",
+        "D. has forecast"
+      ],
+      "ans": 0,
+      "expl": "氣象新聞講「被預報為…」用被動：be ＋ 過去分詞，所以是 is forecast to arrive。B、C、D 都是主動，變成冷空氣自己在做預報。"
+    }
+  ],
+  "upgrade": [
+    {
+      "b1": "The break may not last long.",
+      "b2": "The break is unlikely to last long.",
+      "note": "may not last 是「可能撐不久」，換成 is unlikely to last 把同一件事講得更像書面預報；unlikely 後面接 to ＋ 原形，這個形狀在報告裡很常用。"
+    },
+    {
+      "b1": "Showers might be seen along the east coast.",
+      "b2": "Scattered showers are possible along the east coast.",
+      "note": "原句是被動加 might，換成 are possible 就把重點從「被看到」移回「這件事有可能」，而且 scattered 是氣象報告講零星陣雨的標準用字。"
+    }
+  ]
+},
+{
+  "id": "d20261223b2",
+  "date": "2026-12-23",
+  "level": "B2",
+  "topic": "天災與天氣",
+  "words": 245,
+  "kind": "original",
+  "title": "Two Plans and One Forecast",
+  "titleCn": "兩個計畫，一份預報",
+  "focus": "might 在假設句裡：If ＋ 過去式, … might …（不太可能發生的狀況）、might as well（反正不如…），以及 would have ＋ 過去分詞的「本來會」",
+  "intro": "這一篇是Anita的連假決定。請特別讀第三段的兩個 if：條件子句用過去式，主要子句用 might，講的不是「過去」，而是「還沒發生、也不一定會發生」。最後一段的 If she had tried… she would have spent… 又更退一步，講的是「本來會，但沒發生」。這兩個形狀差一格時態，意思差很多。",
+  "spoken": [
+    {
+      "en": "If you wait until Thursday, the cheap seats might be gone.",
+      "cn": "你要是等到星期四，便宜的位子可能就沒了。"
+    },
+    {
+      "en": "If the cold came in slowly, she might take the Friday evening flight.",
+      "cn": "如果冷空氣來得慢，她也許會搭星期五傍晚那班。"
+    },
+    {
+      "en": "If it came in fast, she might as well stay in Hanoi.",
+      "cn": "如果來得快，那她還不如待在河內。"
+    },
+    {
+      "en": "Waiting was not a lack of courage.",
+      "cn": "等待並不是缺乏勇氣。"
+    }
+  ],
+  "paras": [
+    {
+      "en": "Anita had booked nothing for the long weekend, and that was on purpose. Every December her plans were decided by a forecast she could not control, and this year the forecast kept moving. On Monday the cold air was due on Saturday; by Tuesday it had moved forward to Friday night.",
+      "cn": "連假Anita什麼都還沒訂，而且是故意的。每年十二月，她的計畫都由一份她控制不了的預報決定，而今年那份預報一直在變。星期一說冷空氣星期六到，到了星期二就提前到星期五晚上。"
+    },
+    {
+      "en": "Her colleague Mai thought she was being too careful. \"Just buy the ticket,\" Mai said. \"If you wait until Thursday, the cheap seats might be gone.\" Anita understood the argument, but three winters of travel had taught her something: a flight that leaves in strong wind may sit on the runway for two hours, and a flight that never leaves costs far more than an expensive seat.",
+      "cn": "她的同事Mai覺得她太小心了。Mai說：「票就買下去吧。你要是等到星期四，便宜的位子可能就沒了。」Anita懂這個道理，但三個冬天的往返教會她一件事：強風中起飛的班機可能在跑道上等兩個小時，而一班根本飛不出去的飛機，代價遠比一張貴的機票高。"
+    },
+    {
+      "en": "So she built two plans instead of one. If the cold came in slowly, she might take the Friday evening flight and reach Taipei before midnight. If it came in fast, she might as well stay in Hanoi, cook something warm, and move the trip to the middle of January. Neither plan was exciting, but both of them worked.",
+      "cn": "於是她做了兩個計畫，而不是一個。如果冷空氣來得慢，她也許會搭星期五傍晚那班飛機，在午夜前抵達台北。如果來得快，那她還不如待在河內，煮點熱的東西，把這趟行程挪到一月中。兩個計畫都不精采，但兩個都走得通。"
+    },
+    {
+      "en": "On Wednesday she wrote one line in her notebook: decide on Thursday at six. It looked like nothing, but it was the only part of the week she could actually control. If she had tried to decide earlier, she would have spent three days reading the same forecast and changing her mind. Waiting was not a lack of courage; it was a way of keeping both doors open.",
+      "cn": "星期三她在筆記本上只寫了一行：星期四六點決定。那看起來什麼都不是，卻是這一週裡她唯一真正能控制的部分。如果她更早逼自己決定，她大概會花三天反覆讀同一份預報、反覆改主意。等待並不是缺乏勇氣，而是一種把兩扇門都留著的方法。"
+    }
+  ],
+  "target": [
+    {
+      "w": "purpose",
+      "ipa": "/ˈpɝːpəs/",
+      "pos": "n.",
+      "cn": "目的；（on purpose）故意",
+      "def": "The reason you do something.",
+      "ex": "The second meeting had no clear purpose at all.",
+      "exCn": "第二場會議根本沒有明確的目的。"
+    },
+    {
+      "w": "colleague",
+      "ipa": "/ˈkɑː.liːɡ/",
+      "pos": "n.",
+      "cn": "同事",
+      "def": "Someone who works with you.",
+      "ex": "A colleague from the lab drove me to the airport.",
+      "exCn": "實驗室的一位同事開車送我去機場。"
+    },
+    {
+      "w": "argument",
+      "ipa": "/ˈɑːrɡ.jə.mənt/",
+      "pos": "n.",
+      "cn": "論點、說法",
+      "def": "A reason you give to show that you are right.",
+      "ex": "His argument for a bigger team convinced the manager.",
+      "exCn": "他主張擴編的論點說服了經理。"
+    },
+    {
+      "w": "control",
+      "ipa": "/kənˈtroʊl/",
+      "pos": "v. / n.",
+      "cn": "控制",
+      "def": "To decide how something happens or changes.",
+      "ex": "No one can control how long a typhoon stays.",
+      "exCn": "沒有人能控制颱風會停留多久。"
+    },
+    {
+      "w": "midnight",
+      "ipa": "/ˈmɪd.naɪt/",
+      "pos": "n.",
+      "cn": "午夜、半夜十二點",
+      "def": "Twelve o'clock at night.",
+      "ex": "The night market was still busy at midnight.",
+      "exCn": "半夜十二點夜市還是很熱鬧。"
+    },
+    {
+      "w": "notebook",
+      "ipa": "/ˈnoʊt.bʊk/",
+      "pos": "n.",
+      "cn": "筆記本",
+      "def": "A small book with empty pages for writing.",
+      "ex": "She keeps one notebook for work and one for study.",
+      "exCn": "她用一本筆記本記工作，另一本記學習。"
+    },
+    {
+      "w": "courage",
+      "ipa": "/ˈkɝː.ɪdʒ/",
+      "pos": "n.",
+      "cn": "勇氣",
+      "def": "The strength to do something hard or frightening.",
+      "ex": "It takes courage to say that a plan is wrong.",
+      "exCn": "要說出一個計畫有問題，是需要勇氣的。"
+    },
+    {
+      "w": "expensive",
+      "ipa": "/ɪkˈspensɪv/",
+      "pos": "adj.",
+      "cn": "昂貴的",
+      "def": "Costing a lot of money.",
+      "ex": "Expensive gear does not make anyone a better cook.",
+      "exCn": "昂貴的器具不會讓人變成更好的廚師。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why had Anita booked nothing for the long weekend?",
+      "qCn": "Anita為什麼連假什麼都沒訂？",
+      "opts": [
+        "A. She had no money left in December",
+        "B. She was waiting on purpose because the forecast kept changing",
+        "C. Her company would not approve the days off",
+        "D. Her mother had asked her not to come"
+      ],
+      "optsCn": [
+        "A. 十二月她沒錢了",
+        "B. 預報一直變，她是故意先等",
+        "C. 公司不准她請假",
+        "D. 媽媽叫她不要回去"
+      ],
+      "ans": 1,
+      "expl": "第一段直接寫 that was on purpose，並說明原因：this year the forecast kept moving。錢、請假、媽媽的要求文章都沒有提到。"
+    },
+    {
+      "q": "What was Mai's argument?",
+      "qCn": "Mai的論點是什麼？",
+      "opts": [
+        "A. The weather would be fine on Friday",
+        "B. Flights are always delayed in winter",
+        "C. Waiting could cost her the cheap seats",
+        "D. January is a better month to travel"
+      ],
+      "optsCn": [
+        "A. 星期五天氣會很好",
+        "B. 冬天的班機一定誤點",
+        "C. 再等下去便宜的位子會沒有",
+        "D. 一月比較適合出遊"
+      ],
+      "ans": 2,
+      "expl": "第二段 Mai 的原話是 If you wait until Thursday, the cheap seats might be gone.——她擔心的是價格與座位，不是天氣本身。一月是Anita自己的備案（第三段），不是Mai說的。"
+    },
+    {
+      "q": "What does \"she might as well stay in Hanoi\" mean here?",
+      "qCn": "這裡的 she might as well stay in Hanoi 是什麼意思？",
+      "opts": [
+        "A. Staying is her favourite choice",
+        "B. Staying is not great, but it is the sensible one left",
+        "C. She is not allowed to leave Hanoi",
+        "D. She has already decided to stay"
+      ],
+      "optsCn": [
+        "A. 留下來是她最喜歡的選擇",
+        "B. 留下來不算好，但已經是剩下比較合理的那個",
+        "C. 她不被允許離開河內",
+        "D. 她已經決定要留下來"
+      ],
+      "ans": 1,
+      "expl": "might as well 的語氣是「反正也沒更好的選擇，那就…」，不是在表達喜歡。下一句 Neither plan was exciting 正好證明：她不是高興地留下來，而是接受剩下那個講得通的做法。"
+    },
+    {
+      "q": "If she ___ to decide earlier, she would have spent three days changing her mind.",
+      "qCn": "如果她更早逼自己決定，她大概會花三天一直改主意。",
+      "opts": [
+        "A. had tried",
+        "B. tried",
+        "C. has tried",
+        "D. would try"
+      ],
+      "ans": 0,
+      "expl": "主要子句是 would have spent（本來會…但沒發生），條件子句就要退到過去完成式 had tried。B 是單純過去式，配的是 would spend；C 的現在完成式不能進 if 的假設句；D 不能在 if 子句裡放 would。"
+    }
+  ],
+  "upgrade": [
+    {
+      "b1": "If the cold came in slowly, she might take the Friday evening flight.",
+      "b2": "Should the cold come in slowly, she would consider the Friday evening flight.",
+      "note": "把 If 拿掉、讓 should 跑到最前面，是正式書寫常見的倒裝條件句；might take 換成 would consider，語氣從「也許會做」變成「會納入考慮」，更像在寫說明而不是在猜。"
+    },
+    {
+      "b1": "It was the only part of the week she could actually control.",
+      "b2": "It was the one thing that week that remained within her control.",
+      "note": "把動詞 control 改成名詞片語 within her control，句子的重心從「她做了什麼」移到「什麼在她手上」；remained 也比 was 更能帶出「一路下來只剩這個」的意思。"
+    }
+  ]
+},
 /* ---------- 2026-12-16 每日文章（學習與心理：短影片與每天一小時的閱讀） ---------- */
 {
   "id": "d20261216a2",
@@ -19351,6 +20096,886 @@ articles:[
 ],
 
 grammar:[
+/* ---------- 2026-12-23 每日文法（may／might 的可能性與假設句） ---------- */
+{
+  "id": "dg20261223a2",
+  "date": "2026-12-23",
+  "unitNo": 29,
+  "level": "A2",
+  "title": "may and might: maybe",
+  "titleCn": "may 和 might：也許、說不定",
+  "srcDays": [],
+  "summary": "中文的「也許」「說不定」，英文交給 may 和 might 這兩個小字。它們放在主詞後面，後面接原形動詞；想講「也許不會」，直接加 not 就好，不用借 don't。",
+  "sections": [
+    {
+      "h": "沒把握的時候，把 may 或 might 放進去",
+      "body": "一句話你有九成把握，英文就直接講 It will rain。只有五成把握呢？那就在主詞後面放一個 may 或 might，後面接原形動詞：It may rain。這兩個字在初階可以當成一樣的意思，都是「也許、說不定」。要特別注意的是 might 看起來像過去式，但它跟過去完全沒有關係——這是中文母語者第一次學這課最容易誤會的地方。",
+      "table": {
+        "head": [
+          "你的把握",
+          "英文怎麼講",
+          "中文意思"
+        ],
+        "rows": [
+          [
+            "很確定",
+            "It will rain tonight.",
+            "今晚會下雨。"
+          ],
+          [
+            "一半一半",
+            "It may rain tonight.",
+            "今晚也許會下雨。"
+          ],
+          [
+            "一半一半",
+            "It might rain tonight.",
+            "今晚說不定會下雨。"
+          ],
+          [
+            "很確定不會",
+            "It will not rain tonight.",
+            "今晚不會下雨。"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "I may take the early train.",
+          "cn": "我也許會搭早班的火車。",
+          "note": "後面是原形 take"
+        },
+        {
+          "en": "She might know the answer.",
+          "cn": "她說不定知道答案。",
+          "note": "主詞是 she，也不加 s"
+        },
+        {
+          "en": "The shop may open at ten.",
+          "cn": "那家店也許十點開門。",
+          "note": "開門時間不確定"
+        }
+      ]
+    },
+    {
+      "h": "否定：直接加 not，不要借 don't",
+      "body": "「也許不會」只要在 may 或 might 後面加一個 not 就好：It may not rain。很多人會寫成 It doesn't may rain，那是把一般動詞的規則搬過來用。may 和 might 本身就是助動詞，它們不需要別人幫忙變否定。另外提醒一句：mightn't 這個縮寫在美式英文裡幾乎沒有人用，寫 might not 就好，may not 也不要縮寫。",
+      "bullets": [
+        "也許會 → may / might ＋ 原形動詞",
+        "也許不會 → may not / might not ＋ 原形動詞",
+        "不要寫 don't may、doesn't might",
+        "寫 might not，不要縮寫成 mightn't"
+      ],
+      "examples": [
+        {
+          "en": "He might not come to class today.",
+          "cn": "他今天說不定不會來上課。",
+          "note": "not 放在 might 後面"
+        },
+        {
+          "en": "We may not have enough time.",
+          "cn": "我們也許時間不夠。",
+          "note": "後面接原形 have"
+        },
+        {
+          "en": "The bus might not stop here.",
+          "cn": "這班公車說不定不會停這裡。",
+          "note": "stop 保持原形"
+        }
+      ]
+    },
+    {
+      "h": "問別人的時候，不要用 may 開頭問可能性",
+      "body": "想問「會不會下雨」，英文不說 May it rain?，而是用 Is it going to rain? 這種問法，或是在前面加上 Do you think 再接一個完整的子句。may 和 might 很少放在句首問可能性，這一點跟 can、will 不一樣。May I…? 當然有，但那是在問「我可以嗎」，是客氣地要許可，不是在問可能性，兩個用法不要混在一起。初階只要記住一句話：講可能性的 may 和 might 待在主詞後面就好。",
+      "table": {
+        "head": [
+          "你想問什麼",
+          "不要這樣寫",
+          "這樣寫才自然"
+        ],
+        "rows": [
+          [
+            "會不會下雨？",
+            "May it rain?",
+            "Do you think it will rain?"
+          ],
+          [
+            "他會不會來？",
+            "Might he come?",
+            "Do you think he will come?"
+          ],
+          [
+            "我可以坐這裡嗎？",
+            "—",
+            "May I sit here?"
+          ],
+          [
+            "也許他會來。",
+            "—",
+            "He may come."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Do you think the rain will stop soon?",
+          "cn": "你覺得雨會很快停嗎？",
+          "note": "問可能性用 Do you think"
+        },
+        {
+          "en": "May I close the window?",
+          "cn": "我可以把窗戶關起來嗎？",
+          "note": "這個 may 是在問可以不可以"
+        },
+        {
+          "en": "Her flight may be late.",
+          "cn": "她的班機也許會誤點。",
+          "note": "講可能性，may 在主詞後面"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "bad": "It might rained yesterday.",
+      "good": "It might rain tomorrow.",
+      "why": "might 的樣子很像 may 的過去式，所以很多人以為它是用來講過去的事，就在後面放了過去式動詞。其實初階用到的 might 講的是「現在或以後的可能」，後面永遠接原形。想講過去還要再加一個 have，那是之後的進階內容，這一課先把原形記牢。"
+    },
+    {
+      "bad": "She doesn't may come tonight.",
+      "good": "She may not come tonight.",
+      "why": "may 已經是助動詞，不需要 do 或 does 來幫它變否定。中文「她不一定會來」只有一個否定的概念，但很多人會先想到學過的 doesn't，再把 may 塞進去，結果一句話裡出現兩個助動詞。記法：看到 may 或 might，否定就在它後面加 not，其他都不要動。"
+    },
+    {
+      "bad": "He may goes to the market.",
+      "good": "He may go to the market.",
+      "why": "主詞是 he，所以很自然會想加 s。但 may 和 might 後面一律接原形動詞，該變化的位置已經被助動詞吃掉了。這跟 can、will 完全一樣：He can go、He will go、He may go，三句的動詞都沒有 s。"
+    },
+    {
+      "bad": "Maybe she might come later.",
+      "good": "She might come later.",
+      "why": "maybe 和 might 是同一個意思講兩次，母語者聽起來會覺得囉唆。選一個就好：Maybe she will come later，或是 She might come later。順便注意 maybe 是一個字、當副詞用，may be 是兩個字、是動詞片語，兩個不要寫混了。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "I am not sure about tonight. It ___ rain.",
+      "qCn": "我對今晚沒把握。也許會下雨。",
+      "opts": [
+        "A. may",
+        "B. mays",
+        "C. may to",
+        "D. may rains"
+      ],
+      "ans": 0,
+      "expl": "沒把握就用 may，後面接原形 rain。B 的 may 不會加 s；C 多了一個 to；D 把動詞加了 s，may 後面一律用原形。"
+    },
+    {
+      "q": "He ___ come to the party. He is still at work.",
+      "qCn": "他說不定不會來派對。他還在上班。",
+      "opts": [
+        "A. might not",
+        "B. doesn't might",
+        "C. might not to",
+        "D. not might"
+      ],
+      "ans": 0,
+      "expl": "否定就在 might 後面加 not。B 多借了 doesn't；C 多了一個 to；D 把 not 放錯位置，否定要跟在助動詞後面。"
+    },
+    {
+      "q": "Which sentence talks about tomorrow, not yesterday?",
+      "qCn": "哪一句講的是明天，不是昨天？",
+      "opts": [
+        "A. It might snow next week.",
+        "B. It snowed last week.",
+        "C. It was cold last night.",
+        "D. We went home early."
+      ],
+      "optsCn": [
+        "A. 下星期說不定會下雪。",
+        "B. 上星期下了雪。",
+        "C. 昨天晚上很冷。",
+        "D. 我們早早就回家了。"
+      ],
+      "ans": 0,
+      "expl": "A 的 might 雖然長得像過去式，講的卻是還沒發生的事，後面接原形 snow。B、C、D 的動詞都是過去式（snowed、was、went），講的都是已經發生的事。"
+    },
+    {
+      "q": "\"___ I use your pen?\" \"Sure, here you are.\"",
+      "qCn": "「我可以用你的筆嗎？」「當然，拿去。」",
+      "opts": [
+        "A. Might",
+        "B. May",
+        "C. Maybe",
+        "D. May be"
+      ],
+      "ans": 1,
+      "expl": "這裡不是在猜，是在客氣地問可不可以，標準說法是 May I…?。A 在美式英文裡很少這樣開頭；C 的 maybe 是副詞「也許」；D 的 may be 是兩個字，不能拿來問問題。"
+    }
+  ]
+},
+{
+  "id": "dg20261223b1",
+  "date": "2026-12-23",
+  "unitNo": 29,
+  "level": "B1",
+  "title": "may / might be doing",
+  "titleCn": "may／might be ＋ V-ing：此刻可能正在…",
+  "srcDays": [],
+  "summary": "要猜「這一刻可能正在做什麼」，英文把 may／might 跟現在進行式疊起來：may be ＋ V-ing。再把 must be、can't be 擺進來，你就有了一條從「一定是」到「不可能是」的把握度刻度。",
+  "sections": [
+    {
+      "h": "把握度有三格，不是只有是跟不是",
+      "body": "英文講推測的時候，很少只有「是」跟「不是」兩個選項，中間還有一格很常用。最有把握的是 must be，最確定不是的是 can't be，而 may be 和 might be 就站在中間，意思是「有可能，但我不敢說死」。選錯一格，對方收到的訊息會差很多：你說 He must be in a meeting，對方會直接去會議室找人；你說 He may be in a meeting，對方知道那只是一個猜測，會先打電話確認。",
+      "table": {
+        "head": [
+          "把握度",
+          "說法",
+          "例句"
+        ],
+        "rows": [
+          [
+            "很有把握是",
+            "must be",
+            "She must be at the airport by now."
+          ],
+          [
+            "有可能",
+            "may be / might be",
+            "She may be at the airport by now."
+          ],
+          [
+            "有可能不是",
+            "may not be / might not be",
+            "She might not be at the airport yet."
+          ],
+          [
+            "很有把握不是",
+            "can't be",
+            "She can't be at the airport yet."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The lights are off, so the office may be closed.",
+          "cn": "燈都關了，所以辦公室可能已經關了。",
+          "note": "中間那一格：不敢說死"
+        },
+        {
+          "en": "His coat is here, so he must be somewhere upstairs.",
+          "cn": "他的外套在這裡，所以他一定在樓上某個地方。",
+          "note": "證據夠強就往上跳一格"
+        },
+        {
+          "en": "The train left at six, so he can't be on it.",
+          "cn": "火車六點就開了，所以他不可能在車上。",
+          "note": "時間對不上就往下跳一格"
+        }
+      ]
+    },
+    {
+      "h": "此刻正在做：may / might ＋ be ＋ V-ing",
+      "body": "猜「狀態」用 may be ＋ 形容詞或地點就夠了，但如果你要猜的是「他現在正在做的動作」，就得把現在進行式整個搬進來：may／might ＋ be ＋ V-ing。那個 be 千萬不要漏掉，它是進行式的零件，不是可有可無的裝飾。中文說「他可能在開會」只有一個「在」，英文卻要同時出現 be 和 -ing 兩個記號，這就是最常漏字的地方。",
+      "bullets": [
+        "猜狀態：may be ＋ 形容詞／地點（She may be busy.）",
+        "猜動作：may be ＋ V-ing（She may be driving.）",
+        "那個 be 不可以省略，-ing 也不可以換成原形",
+        "否定一樣只加 not：might not be driving"
+      ],
+      "examples": [
+        {
+          "en": "Do not call her now. She may be driving home.",
+          "cn": "現在先別打給她。她可能正在開車回家。",
+          "note": "be ＋ V-ing 都齊了"
+        },
+        {
+          "en": "They might be waiting outside the wrong gate.",
+          "cn": "他們說不定正在錯的門口等。",
+          "note": "猜一個正在進行的動作"
+        },
+        {
+          "en": "He might not be reading your message yet.",
+          "cn": "他說不定還沒在看你的訊息。",
+          "note": "not 放在 might 後面"
+        }
+      ]
+    },
+    {
+      "h": "也可以用 could，但 can 不行",
+      "body": "講「有可能」的時候，could 跟 may、might 幾乎可以互換：It could be a mistake 和 It may be a mistake 意思差不多。但肯定句裡的 can 不能這樣用——It can be a mistake 的意思會變成「這種事有時候會是個錯誤」，講的是一般情況，不是在猜眼前這一件。這個差別很細，但在寫作裡很重要：你想講的是「這一次」，就不要用 can。",
+      "table": {
+        "head": [
+          "你想表達",
+          "可以用",
+          "不要用"
+        ],
+        "rows": [
+          [
+            "這一次有可能",
+            "may / might / could",
+            "can"
+          ],
+          [
+            "這一次不可能",
+            "can't / couldn't",
+            "may not（意思會變成也許不）"
+          ],
+          [
+            "這一次一定是",
+            "must",
+            "can"
+          ],
+          [
+            "一般來說有時會",
+            "can",
+            "may（意思會變成也許）"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The noise could be coming from the next room.",
+          "cn": "那個聲音可能是從隔壁房間傳來的。",
+          "note": "could 也能配 be ＋ V-ing"
+        },
+        {
+          "en": "That number can't be right. Check it again.",
+          "cn": "那個數字不可能對。再檢查一次。",
+          "note": "確定不是就用 can't"
+        },
+        {
+          "en": "Winter here can be very wet.",
+          "cn": "這裡的冬天有時候會非常潮濕。",
+          "note": "這個 can 講的是一般情況"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "bad": "She may cooking dinner now.",
+      "good": "She may be cooking dinner now.",
+      "why": "漏掉了 be。中文「她可能在煮晚餐」只有一個「在」字，所以寫英文時很容易以為加了 -ing 就夠了。但 may 後面接的是原形動詞，而進行式的原形是 be ＋ V-ing，兩個零件要一起出現。檢查的方法很簡單：把 may 蓋起來，剩下的字必須能單獨成句（She is cooking dinner），不能成句就是漏了東西。"
+    },
+    {
+      "bad": "He may is in the meeting room.",
+      "good": "He may be in the meeting room.",
+      "why": "may 後面只能接原形，be 動詞的原形就是 be。寫成 may is 等於把兩個會變化的字疊在一起。這一類錯誤幾乎都發生在主詞是 he、she、it 的時候，因為我們太習慣替第三人稱加變化了——但該變化的位置已經被 may 佔走，後面那個字維持原形就好。"
+    },
+    {
+      "bad": "She mustn't be in her office. The light is off.",
+      "good": "She can't be in her office. The light is off.",
+      "why": "mustn't 是「不准」，是一條規定，不是推測。燈關著這個線索要導出的結論是「不可能在辦公室」，那要用 can't be。英文把推測的肯定和否定交給了兩個不同的字——must be 和 can't be——這一組不對稱是中文母語者最常被扣分的地方，值得單獨背下來。"
+    },
+    {
+      "bad": "Maybe he may be sleeping.",
+      "good": "He may be sleeping.",
+      "why": "maybe 和 may 是同一層意思說兩次，聽起來很囉唆。英文裡「軟化語氣」的工具通常用一個就夠：要嘛 Maybe he is sleeping，要嘛 He may be sleeping。另外 maybe 是一個字的副詞，may be 是兩個字的動詞片語，寫作時拼錯會讓整句的結構垮掉。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Do not phone her now. She ___ home from work.",
+      "qCn": "現在先別打給她。她可能正在下班開車回家。",
+      "opts": [
+        "A. may be driving",
+        "B. may driving",
+        "C. may drives",
+        "D. may to drive"
+      ],
+      "ans": 0,
+      "expl": "要猜「此刻正在做的動作」，形狀是 may ＋ be ＋ V-ing。B 漏了 be；C 把動詞加了 s；D 多了一個 to。"
+    },
+    {
+      "q": "His bag is still on the desk, so he ___ in the building.",
+      "qCn": "他的包包還在桌上，所以他一定還在這棟樓裡。",
+      "opts": [
+        "A. must be",
+        "B. can't be",
+        "C. may not be",
+        "D. mustn't be"
+      ],
+      "ans": 0,
+      "expl": "包包還在是很強的線索，所以往把握度最高那一格走，用 must be。B、C 的意思相反；D 的 mustn't 是「不准」，不能拿來推測。"
+    },
+    {
+      "q": "The last bus left an hour ago. She ___ at the stop now.",
+      "qCn": "最後一班公車一小時前就開走了。她現在不可能還在站牌那裡。",
+      "opts": [
+        "A. can't be",
+        "B. must be",
+        "C. may be",
+        "D. mustn't be"
+      ],
+      "ans": 0,
+      "expl": "時間完全對不上，所以要走到「很有把握不是」那一格，用 can't be。C 的 may be 把話講得太軟，跟一小時這個明確證據不搭；D 的 mustn't 是規定。"
+    },
+    {
+      "q": "Which sentence is a guess about one single moment?",
+      "qCn": "哪一句在猜「此刻這一瞬間」的情況？",
+      "opts": [
+        "A. Summer here can be very hot.",
+        "B. They might be having lunch right now.",
+        "C. He must leave before six.",
+        "D. We can take the stairs."
+      ],
+      "optsCn": [
+        "A. 這裡的夏天有時候會非常熱。",
+        "B. 他們現在說不定正在吃午餐。",
+        "C. 他必須六點前離開。",
+        "D. 我們可以走樓梯。"
+      ],
+      "ans": 1,
+      "expl": "B 用了 might be ＋ V-ing，又加上 right now，講的就是這一瞬間的猜測。A 的 can 講一般情況；C 的 must ＋ 原形動詞是規定；D 的 can 是「做得到」。"
+    }
+  ]
+},
+{
+  "id": "dg20261223b1p",
+  "date": "2026-12-23",
+  "unitNo": 30,
+  "level": "B1+",
+  "title": "may / might for plans you have not fixed",
+  "titleCn": "may／might 講還沒定案的打算；順便學 may as well",
+  "srcDays": [],
+  "summary": "行程還沒拍板的時候，英文不用 will，而是用 may／might ＋ 原形講「也許會去做」；想強調那個動作到時候會持續進行，就換成 may be ＋ V-ing。另外 may as well 是「反正沒更好的選擇，那就…」，語氣跟「我想做」完全不同。",
+  "sections": [
+    {
+      "h": "還沒決定的未來，就不要用 will",
+      "body": "will 聽起來像已經定了，所以當你還在兩三個選項之間搖擺時，用 will 會讓對方以為可以把你排進行程表。這時候正確的工具是 may 或 might：I may go to Tainan next weekend 的意思是「我還在考慮，台南是其中一個選項」。兩個字在這個用法上幾乎可以互換，只是 might 聽起來稍微更沒把握一點點，所以談公事時要留退路，很多人會偏好 might。",
+      "table": {
+        "head": [
+          "你的狀態",
+          "英文怎麼講",
+          "對方會怎麼理解"
+        ],
+        "rows": [
+          [
+            "已經訂好票",
+            "I am flying home on Friday.",
+            "這是確定的行程"
+          ],
+          [
+            "決定了但還沒訂",
+            "I will fly home on Friday.",
+            "他打算這麼做"
+          ],
+          [
+            "還在考慮",
+            "I may fly home on Friday.",
+            "有可能，但別先排進去"
+          ],
+          [
+            "比較沒把握",
+            "I might fly home on Friday.",
+            "機會不大，但沒排除"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "We may move the review to the following week.",
+          "cn": "我們也許會把審查挪到下一週。",
+          "note": "還沒定案，所以不用 will"
+        },
+        {
+          "en": "I might ask for two days off in January.",
+          "cn": "我說不定會在一月請兩天假。",
+          "note": "只是一個還在考慮的念頭"
+        },
+        {
+          "en": "The supplier may not confirm the price before Friday.",
+          "cn": "供應商也許星期五前不會把價格確認下來。",
+          "note": "否定一樣只加 not"
+        }
+      ]
+    },
+    {
+      "h": "may be ＋ V-ing：到時候可能正在進行",
+      "body": "同樣是講未來，may ＋ 原形講的是「也許會做這件事」，may be ＋ V-ing 則把鏡頭推到未來的某一刻，講「到那個時候可能正在進行」。差別在哪裡？I may work late tonight 是在說「加班是選項之一」；At nine I may still be working 是在說「九點那個時間點，我人可能還在工作狀態裡」。報告裡要講一段時間的狀態，後者準確得多。",
+      "bullets": [
+        "may ＋ 原形：也許會做（整件事）",
+        "may be ＋ V-ing：到時候可能正在做（某一刻的狀態）",
+        "常跟 at ten、this time tomorrow、by then 這類時間點一起出現",
+        "否定：may not be ＋ V-ing，not 仍然緊跟在 may 後面"
+      ],
+      "examples": [
+        {
+          "en": "This time tomorrow I may be sitting in a waiting room.",
+          "cn": "明天的這個時候，我可能正坐在候診間裡。",
+          "note": "鎖定未來的某一刻"
+        },
+        {
+          "en": "By ten the team might still be testing the samples.",
+          "cn": "到十點，團隊說不定還在測樣品。",
+          "note": "強調狀態還沒結束"
+        },
+        {
+          "en": "She may not be answering calls during the audit.",
+          "cn": "稽核期間她可能不會在接電話。",
+          "note": "否定也可以配進行式"
+        }
+      ]
+    },
+    {
+      "h": "may as well：反正沒更好的選擇",
+      "body": "may as well（或 might as well）是一個很好用、但很容易被誤解的片語。它的意思不是「我很想做」，而是「既然沒有更好的選擇，那做這個也行」。所以它幾乎都接在一個讓步的理由後面：既然雨這麼大、既然店都關了、既然人都已經來了。如果你用它來表達期待，對方會覺得你其實不太情願——這在跟客戶講話時是個真實的風險，用之前先想清楚語氣。",
+      "table": {
+        "head": [
+          "情境",
+          "說法",
+          "背後的意思"
+        ],
+        "rows": [
+          [
+            "雨太大，哪裡都去不了",
+            "We may as well stay in.",
+            "留下來不是首選，但剩下只有這個"
+          ],
+          [
+            "已經排了一小時的隊",
+            "We might as well wait.",
+            "走了更虧，那就等下去"
+          ],
+          [
+            "兩個方案成本一樣",
+            "We may as well take the simpler one.",
+            "沒差別，那就挑省事的"
+          ],
+          [
+            "我很期待去",
+            "—（不要用 as well）",
+            "想表達期待就直接說 I want to go."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The last ferry has gone, so we may as well book a room.",
+          "cn": "最後一班渡輪走了，那我們不如就訂個房間。",
+          "note": "先給理由，再給結論"
+        },
+        {
+          "en": "Since the file is open, I might as well fix the headings.",
+          "cn": "既然檔案都開著了，那我順手把標題改一改。",
+          "note": "順手做掉的語氣"
+        },
+        {
+          "en": "Both routes take the same time, so we may as well walk.",
+          "cn": "兩條路一樣久，那我們乾脆用走的。",
+          "note": "沒有差別，所以選省事的"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "bad": "I will maybe join the trip in January.",
+      "good": "I may join the trip in January.",
+      "why": "will 和 maybe 在同一句裡互相打架：will 表示定了，maybe 表示沒定，讀的人不知道該信哪一個。英文的習慣是讓情態動詞自己承擔不確定感，所以直接把 will maybe 換成 may 或 might 就好。要留下 maybe 也可以，但那就把 will 拿掉：Maybe I will join the trip。"
+    },
+    {
+      "bad": "We may as well cancel, because the plan is great.",
+      "good": "We may as well cancel, because nobody signed up.",
+      "why": "may as well 後面接的動作，必須是在「沒有更好的選擇」之下才成立的。句子前半說要取消、後半卻說計畫很好，語氣完全對不上，母語者會以為你在說反話。用這個片語之前，先問自己一句：我是因為沒得選才做這件事嗎？不是的話，就改用一般的說法。"
+    },
+    {
+      "bad": "She might to take the later flight.",
+      "good": "She might take the later flight.",
+      "why": "might 後面不加 to，這一點跟 have to、be going to 不一樣，所以很容易被它們帶壞。記法：情態動詞後面乾乾淨淨接原形，一個字都不加。順帶一提，may as well 和 might as well 後面接的也是原形，不是 to ＋ 原形。"
+    },
+    {
+      "bad": "At nine tomorrow I may work still.",
+      "good": "At nine tomorrow I may still be working.",
+      "why": "兩個問題疊在一起。第一，要講「那一刻還在進行」要用 may be ＋ V-ing，不能只用原形；第二，still 的位置不對，它應該放在 may 和 be 中間。英文副詞的習慣位置是「助動詞後面、主要動詞前面」，把它丟到句尾聽起來會像硬加上去的補充。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Nothing is booked yet. I ___ take the Friday flight.",
+      "qCn": "什麼都還沒訂。我也許會搭星期五那班飛機。",
+      "opts": [
+        "A. may",
+        "B. will maybe",
+        "C. may to",
+        "D. am may"
+      ],
+      "ans": 0,
+      "expl": "行程還沒定案，用 may ＋ 原形最準。B 讓 will 和 maybe 互相矛盾；C 多了一個 to；D 把 be 動詞跟情態動詞疊在一起。"
+    },
+    {
+      "q": "At eight tomorrow the team ___ the last batch.",
+      "qCn": "明天八點，團隊可能還在測最後一批。",
+      "opts": [
+        "A. might still be testing",
+        "B. might still testing",
+        "C. might still tests",
+        "D. might still to test"
+      ],
+      "ans": 0,
+      "expl": "指定了未來的一個時間點、又要講「還在進行」，就用 might ＋ be ＋ V-ing，still 放在 might 後面。B 漏了 be；C 把動詞加了 s；D 多了 to。"
+    },
+    {
+      "q": "The shops are all closed, so we ___ go home.",
+      "qCn": "店都關了，那我們不如回家吧。",
+      "opts": [
+        "A. may as well",
+        "B. may as well to",
+        "C. may well as",
+        "D. as well may"
+      ],
+      "ans": 0,
+      "expl": "「反正沒更好的選擇，那就…」固定說法是 may as well ＋ 原形。B 多了 to；C、D 把三個字的順序打亂了，這個片語的順序是固定的。"
+    },
+    {
+      "q": "Which sentence shows that the speaker has NOT decided yet?",
+      "qCn": "哪一句顯示說話的人還沒決定？",
+      "opts": [
+        "A. I am leaving on Saturday morning.",
+        "B. I leave on Saturday morning.",
+        "C. I might leave on Saturday morning.",
+        "D. I left on Saturday morning."
+      ],
+      "optsCn": [
+        "A. 我星期六早上要走了。",
+        "B. 我星期六早上的班次。",
+        "C. 我說不定星期六早上走。",
+        "D. 我星期六早上走的。"
+      ],
+      "ans": 2,
+      "expl": "C 的 might 把這件事標成「還在考慮」。A 的現在進行式講已經安排好的行程；B 的現在簡單式講時刻表那種固定班次；D 是過去式，事情已經發生。"
+    }
+  ]
+},
+{
+  "id": "dg20261223b2",
+  "date": "2026-12-23",
+  "unitNo": 30,
+  "level": "B2",
+  "title": "might in if-sentences",
+  "titleCn": "might 走進假設句：從「也許會」退到「本來會」",
+  "srcDays": [],
+  "summary": "把 might 放進 if 句，時態退一格，語氣就跟著退一步：If they offer…, I may accept 是真的有可能；If they offered…, I might accept 是在談一個比較遠的假設；If they had offered…, I might have accepted 則是在談沒發生的過去。",
+  "sections": [
+    {
+      "h": "退一格時態，就退一步語氣",
+      "body": "英文談假設不是靠一個特別的語氣詞，而是靠「把時態往回推一格」。條件子句用現在式配 may／will，表示你認為這件事真的可能發生；條件子句退到過去式、主要子句改成 might，整件事就被推遠成一個比較不像會發生的想像；再退到過去完成式配 might have，就變成已經結束、沒有發生的過去。三層的字面意思相近，分寸卻差很多，寫作時選錯層會讓讀者誤判你的立場。",
+      "table": {
+        "head": [
+          "層次",
+          "條件子句",
+          "主要子句",
+          "傳達的意思"
+        ],
+        "rows": [
+          [
+            "真的有可能",
+            "If the price drops",
+            "we may order more",
+            "這件事很可能發生"
+          ],
+          [
+            "比較遠的假設",
+            "If the price dropped",
+            "we might order more",
+            "想像一下，但不預期"
+          ],
+          [
+            "沒發生的過去",
+            "If the price had dropped",
+            "we might have ordered more",
+            "當時沒降，所以沒訂"
+          ],
+          [
+            "純粹不可能",
+            "If I were the supplier",
+            "I might price it lower",
+            "事實上我不是供應商"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "If the audit falls in March, we may need a second reviewer.",
+          "cn": "如果稽核落在三月，我們也許會需要第二位審查員。",
+          "note": "第一層：真的可能"
+        },
+        {
+          "en": "If the audit fell in March, we might need a second reviewer.",
+          "cn": "如果稽核落在三月（但看來不會），我們大概會需要第二位審查員。",
+          "note": "第二層：推遠成假設"
+        },
+        {
+          "en": "If the audit had fallen in March, we might have needed a second reviewer.",
+          "cn": "如果當時稽核落在三月，我們大概就會需要第二位審查員了。",
+          "note": "第三層：已經過去"
+        }
+      ]
+    },
+    {
+      "h": "為什麼在正式文件裡 might 比 would 安全",
+      "body": "would 在假設句裡聽起來像在下結論：If we changed suppliers, the cost would fall 等於向讀者保證成本一定會降。might 則只承諾「有這個可能」。在品質報告、風險評估或提案裡，這個差別就是責任歸屬：寫 would 的人要為那個數字負責，寫 might 的人是在提出一個待驗證的可能性。所以不確定的時候選 might，不是因為它比較客氣，而是因為它比較誠實。",
+      "bullets": [
+        "would ＝ 在這個條件下，結果就是這樣（像在保證）",
+        "might ＝ 在這個條件下，有可能變成這樣（留驗證空間）",
+        "could ＝ 做得到、有能力，不一定會真的發生",
+        "同一段裡不要 would、might 隨意混用，讀者會抓不到你的把握程度"
+      ],
+      "examples": [
+        {
+          "en": "If we tightened the limit, the reject rate would fall by half.",
+          "cn": "如果我們把上限收緊，不良率就會減半。",
+          "note": "等於替這個數字背書"
+        },
+        {
+          "en": "If we tightened the limit, the reject rate might fall noticeably.",
+          "cn": "如果我們把上限收緊，不良率可能會明顯下降。",
+          "note": "留下被推翻的空間"
+        },
+        {
+          "en": "A tighter limit could cut the reject rate, but nobody has tested it.",
+          "cn": "更嚴的上限有可能降低不良率，但還沒有人驗證過。",
+          "note": "could 偏向「辦得到」"
+        }
+      ]
+    },
+    {
+      "h": "might have ＋ 過去分詞：兩種讀法要分清楚",
+      "body": "might have 後面接過去分詞，在英文裡有兩個不同的工作，靠上下文分辨。第一種是在猜過去發生了什麼：He might have missed the train 的意思是「他說不定錯過了火車」，事情的真相我不知道。第二種出現在假設句裡：If he had left earlier, he might have caught the train，講的是「本來有機會，但沒發生」。前者是推測，後者是反事實，一句話讀錯就完全反過來，所以寫的時候最好讓 if 子句陪著出現。",
+      "table": {
+        "head": [
+          "讀法",
+          "句子",
+          "真實情況"
+        ],
+        "rows": [
+          [
+            "猜過去",
+            "She might have left the keys at work.",
+            "鑰匙在哪裡，我真的不知道"
+          ],
+          [
+            "反事實",
+            "If she had checked, she might have found them.",
+            "她沒檢查，所以沒找到"
+          ],
+          [
+            "猜過去的否定",
+            "He might not have seen the notice.",
+            "也許他沒看到，也許看到了"
+          ],
+          [
+            "反事實的否定",
+            "If we had sent it earlier, it might not have been late.",
+            "我們寄晚了，所以遲到了"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The sample might have been stored above ten degrees.",
+          "cn": "那個樣品說不定被存放在十度以上。",
+          "note": "對過去的推測，真相未知"
+        },
+        {
+          "en": "If the alarm had worked, we might have caught it sooner.",
+          "cn": "如果警報有作用，我們大概就能更早發現。",
+          "note": "警報沒作用，所以沒更早發現"
+        },
+        {
+          "en": "They might not have read the second page at all.",
+          "cn": "他們說不定根本沒讀第二頁。",
+          "note": "否定的推測，語氣仍然保留"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "bad": "If the price would drop, we might order more.",
+      "good": "If the price dropped, we might order more.",
+      "why": "would 不進 if 子句，這是英文假設句最硬的一條規則。中文的「如果價格會降」裡那個「會」很容易被直譯成 would，但英文把不確定感全部交給主要子句的 might／would 承擔，條件子句只負責退時態。少數把 would 放進 if 的情況是在表達意願（If you would wait here），那是另一個用法，跟假設無關。"
+    },
+    {
+      "bad": "If we had tested it, we might find the fault.",
+      "good": "If we had tested it, we might have found the fault.",
+      "why": "兩邊的時態沒有對齊。條件子句已經退到過去完成式（had tested），表示在講沒發生的過去，主要子句就必須跟著退成 might have ＋ 過去分詞。寫成 might find，句子會變成一半在談過去、一半在談現在，讀的人會不確定那個錯誤到底有沒有被找到。"
+    },
+    {
+      "bad": "The report shows the limit would be too low, but we have not checked.",
+      "good": "The report shows the limit might be too low, but we have not checked.",
+      "why": "後半句自己承認還沒驗證，前半句卻用 would 把結論講死，讀起來像是先射箭再畫靶。在報告裡，把握程度要跟證據對齊：沒驗證就用 might 或 appears to be，驗證過再換成 would 或直接用現在式陳述。這不只是語氣問題，而是數據責任。"
+    },
+    {
+      "bad": "He might have been late, if the road had not been closed.",
+      "good": "He might have been late if the road had been closed.",
+      "why": "兩個否定疊在一起，把意思弄反了。原意是「如果路封了，他可能會遲到」，但 had not been closed 變成「路沒封」，整句就成了「路沒封他就會遲到」。寫反事實句時，先用一句中文確認事實是什麼，再決定 if 子句要不要否定；另外 if 前面通常不用逗號。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "If the supplier ___ the price, we might order a second batch.",
+      "qCn": "如果供應商降價（不過看來不會），我們大概會再訂一批。",
+      "opts": [
+        "A. dropped",
+        "B. would drop",
+        "C. drops",
+        "D. had dropped"
+      ],
+      "ans": 0,
+      "expl": "主要子句是 might order，屬於「比較遠的假設」那一層，條件子句要用過去式 dropped。B 把 would 放進 if 子句；C 是真的可能那一層，要配 may／will order；D 退到過去完成式，要配 might have ordered。"
+    },
+    {
+      "q": "If the alarm had worked, we ___ the leak much sooner.",
+      "qCn": "如果警報當時有作用，我們大概就能更早發現那個洩漏。",
+      "opts": [
+        "A. might have found",
+        "B. might find",
+        "C. would found",
+        "D. might had found"
+      ],
+      "ans": 0,
+      "expl": "條件子句是 had worked，講的是沒發生的過去，主要子句要對齊成 might have ＋ 過去分詞。B 停在現在；C 少了 have；D 把 had 誤放在情態動詞後面，該位置只能放 have。"
+    },
+    {
+      "q": "Which sentence is the safest choice in a report where nothing has been tested yet?",
+      "qCn": "在一份什麼都還沒驗證的報告裡，哪一句最保險？",
+      "opts": [
+        "A. A tighter limit would cut the reject rate by half.",
+        "B. A tighter limit might cut the reject rate.",
+        "C. A tighter limit cuts the reject rate by half.",
+        "D. A tighter limit will cut the reject rate by half."
+      ],
+      "optsCn": [
+        "A. 更嚴的上限會把不良率砍半。",
+        "B. 更嚴的上限可能會降低不良率。",
+        "C. 更嚴的上限把不良率砍半。",
+        "D. 更嚴的上限將會把不良率砍半。"
+      ],
+      "ans": 1,
+      "expl": "還沒驗證就只能主張「有可能」，所以 might 最貼近事實。A、C、D 都把結論講死，等於替一個還沒量過的數字背書，讀者有權要求你拿出數據。"
+    },
+    {
+      "q": "\"She might have left the keys at work.\" What does this tell us?",
+      "qCn": "「她說不定把鑰匙留在公司了。」這句話告訴我們什麼？",
+      "opts": [
+        "A. She did not leave them at work",
+        "B. We know where the keys are",
+        "C. The speaker does not know where the keys are",
+        "D. She was not allowed to take the keys"
+      ],
+      "optsCn": [
+        "A. 她沒有把鑰匙留在公司",
+        "B. 我們知道鑰匙在哪裡",
+        "C. 說話的人不知道鑰匙在哪裡",
+        "D. 她不被允許帶走鑰匙"
+      ],
+      "ans": 2,
+      "expl": "這裡的 might have ＋ 過去分詞是在猜過去，真相未知，所以答案是 C。要變成「其實沒有」那種反事實的讀法，句子必須有 if 子句陪著，例如 If she had checked her desk… 。"
+    }
+  ]
+},
 /* ---------- 2026-12-16 每日文法（must／can not 推測 ＋ may／might 可能性） ---------- */
 {
   "id": "dg20261216a2",

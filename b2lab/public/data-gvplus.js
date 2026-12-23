@@ -32,6 +32,670 @@
    ⚠ 文字欄位一律寫純文字，不要寫 HTML 標籤（渲染時會被轉義顯示出來）。
    ============================================================ */
 window.GVPLUS = {
+/* ---------- 2026-12-23 每日文法（may and might：可能性與假設句） ---------- */
+"dg20261223a2": {
+  "vis": true,
+  "oneLine": "把握夠就直接講 will；只有一半把握，就在主詞後面塞一個 may 或 might——它不是過去式，是「也許」。",
+  "map": {
+    "when": "你想講一件還沒發生、而且你自己也不敢打包票的事",
+    "why": "中文靠「也許」兩個字就能軟化語氣，英文得換掉動詞前面那個助動詞",
+    "form": "肯定 主詞 + may / might + 原形動詞　|　否定 主詞 + may not / might not + 原形動詞"
+  },
+  "visual": {
+    "type": "scale",
+    "cap": "這條線從左到右是「會不會發生」的把握度：最左邊是確定不會，最右邊是確定會，may 和 might 一起站在中間那一段。四句話講的是同一件事，差別只在動詞前面那一個字。語法重點：四個字後面接的都是原形的 come，形狀完全沒變，變的只有把握。",
+    "lo": "確定不會發生",
+    "hi": "確定會發生",
+    "stops": [
+      {
+        "at": 5,
+        "label": "will not",
+        "labelCn": "確定不會",
+        "en": "The cold air will not come this week.",
+        "cn": "這一週冷空氣不會來。"
+      },
+      {
+        "at": 38,
+        "label": "might",
+        "labelCn": "也許會（更沒把握）",
+        "en": "The cold air might come on Friday.",
+        "cn": "冷空氣星期五說不定會來。"
+      },
+      {
+        "at": 58,
+        "label": "may",
+        "labelCn": "也許會",
+        "en": "The cold air may come at the weekend.",
+        "cn": "冷空氣週末也許會來。"
+      },
+      {
+        "at": 95,
+        "label": "will",
+        "labelCn": "確定會",
+        "en": "The cold air will come on Saturday.",
+        "cn": "冷空氣星期六會來。"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "guess",
+      "icon": "eye",
+      "title": "A guess about later",
+      "titleCn": "猜等一下的事",
+      "ask": "為什麼這裡不能直接用 will？",
+      "en": "The sky is grey. It may rain before lunch.",
+      "cn": "天色灰灰的。午餐前也許會下雨。",
+      "why": "因為說話的人只是看到天色，沒有看到氣象資料。用 will 的話，對方會以為你查過預報、很有把握，出門就不帶傘了。may 等於先打預防針：有可能，但我不敢保證。英文很在意「你憑什麼這麼說」，把握不夠就換一個比較軟的字，不是客氣，是誠實。"
+    },
+    {
+      "key": "no",
+      "icon": "cross",
+      "title": "Maybe not",
+      "titleCn": "也許不會",
+      "ask": "否定為什麼不用 doesn't？",
+      "en": "The store might not open before nine.",
+      "cn": "那家店九點前說不定不會開。",
+      "why": "因為 might 本身就是助動詞，它不需要 do 或 does 幫忙。中文「說不定不會開」只有一個否定的意思，但我們學英文時先學會的是 doesn't open，所以很容易把兩個都寫進去。規則很單純：看到 may 或 might，否定就在它後面加一個 not，句子其他部分一個字都不要動。"
+    },
+    {
+      "key": "plan",
+      "icon": "clock",
+      "title": "A plan you have not fixed",
+      "titleCn": "還沒定下來的打算",
+      "ask": "後面那個動詞要不要變化？",
+      "en": "I may leave work early today.",
+      "cn": "我今天也許會早點下班。",
+      "why": "不用變化，永遠是原形。主詞換成 he 或 she 也一樣：He may leave、She may leave，都不加 s。原因是該變化的位置已經被 may 佔走了，一句話裡只會有一個地方扛時態與人稱。這跟 can 和 will 的規則完全相同，可以一起記。"
+    },
+    {
+      "key": "ask",
+      "icon": "house",
+      "title": "May I...?",
+      "titleCn": "May I…? 是另一回事",
+      "ask": "May I…? 跟「也許」有關係嗎？",
+      "en": "May I leave my bag here?",
+      "cn": "我可以把包包放在這裡嗎？",
+      "why": "沒有關係。放在句首的 May I…? 是在客氣地問「我可以嗎」，問的是許可，不是可能性。想問「會不會下雨」要說 Do you think it will rain?，不要寫成 May it rain?。兩個用法長得像，但一個在句首、一個在主詞後面，位置就是最好的分辨方法。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "朋友問你明天要不要一起去山上，可是天氣還沒定。"
+    },
+    {
+      "label": "先問自己有幾成把握",
+      "text": "九成以上就寫 will；只有一半左右，就要換一個字。"
+    },
+    {
+      "label": "放進 may 或 might",
+      "text": "位置在主詞後面、動詞前面：I may go、I might go。"
+    },
+    {
+      "label": "檢查後面那個動詞",
+      "text": "一定是原形：不加 s、不加 to、不寫成過去式。"
+    },
+    {
+      "label": "要講也許不會就加 not",
+      "text": "I may not go tomorrow. 不要借 don't 或 doesn't。"
+    }
+  ],
+  "comparison": {
+    "title": "will（我有把握）　vs　may / might（我只有一半把握）",
+    "left": {
+      "tag": "SURE",
+      "tagCn": "有把握",
+      "icon": "check",
+      "head": "will",
+      "headCn": "會",
+      "en": "The bus will stop at the night market.",
+      "cn": "這班公車會停夜市。",
+      "pts": [
+        "你查過或很確定",
+        "對方可以照著安排",
+        "否定是 will not"
+      ]
+    },
+    "right": {
+      "tag": "MAYBE",
+      "tagCn": "也許",
+      "icon": "star",
+      "head": "may / might",
+      "headCn": "也許會",
+      "en": "The bus may stop at the night market.",
+      "cn": "這班公車也許會停夜市。",
+      "pts": [
+        "你只是猜",
+        "對方會再確認一次",
+        "否定是 may not"
+      ]
+    },
+    "note": "判斷口訣：你敢不敢讓對方照這句話去安排？敢就用 will，不敢就用 may 或 might。"
+  },
+  "quizMore": [
+    {
+      "q": "The sky is grey. It ___ before lunch.",
+      "opts": [
+        "may rain",
+        "may rains",
+        "may to rain",
+        "may rained"
+      ],
+      "ans": 0,
+      "expl": "沒把握就用 may，後面接原形 rain。may rains 多加了 s；may to rain 多了 to；may rained 把原形寫成過去式。"
+    },
+    {
+      "q": "I am still thinking about it. I ___ work early today.",
+      "opts": [
+        "may leave",
+        "may left",
+        "am may leave",
+        "may leaving"
+      ],
+      "ans": 0,
+      "expl": "還在考慮就用 may ＋ 原形，所以是 may leave。may left 用了過去式；am may leave 把兩個助動詞疊在一起；may leaving 漏了 be，而且這裡也不需要進行式。"
+    }
+  ]
+},
+"dg20261223b1": {
+  "vis": true,
+  "oneLine": "猜「他現在正在做什麼」的時候，英文要把兩個零件一起搬進來：may／might 後面先放 be，再放 V-ing。",
+  "map": {
+    "when": "電話沒人接、人不在位子上，你要猜他此刻可能正在忙什麼",
+    "why": "中文一個「在」字就夠，英文得同時出現 be 和 -ing 兩個記號",
+    "form": "主詞 + may / might + be + V-ing　|　否定 may not / might not + be + V-ing"
+  },
+  "visual": {
+    "type": "chain",
+    "cap": "四塊從左到右拼起來就是一個猜測句：主詞 → may 或 might → be → V-ing。紫色那塊是唯一不變形的情態動詞，橘色的 be 是最常被漏掉的一塊，綠色是動作本身。語法重點：把紫色那塊蓋起來，剩下的字要能單獨成句（She is waiting outside.），不能成句就是漏了 be。",
+    "links": [
+      {
+        "t": "主詞",
+        "c": "She / They / He",
+        "role": "subj"
+      },
+      {
+        "t": "may / might",
+        "c": "一定不變形",
+        "role": "glue"
+      },
+      {
+        "t": "be",
+        "c": "最常被漏掉",
+        "role": "verb"
+      },
+      {
+        "t": "V-ing",
+        "c": "waiting / testing",
+        "role": "obj"
+      }
+    ],
+    "eg": {
+      "en": "She may be waiting outside the north gate.",
+      "cn": "她可能正在北門外面等。"
+    },
+    "variants": [
+      {
+        "k": "否定",
+        "en": "She might not be waiting there any more.",
+        "cn": "她說不定已經不在那裡等了。"
+      },
+      {
+        "k": "換成猜狀態",
+        "en": "She may be free after four o'clock.",
+        "cn": "她四點以後可能有空。"
+      },
+      {
+        "k": "換成最有把握",
+        "en": "She must be waiting at the other gate.",
+        "cn": "她一定是在另一個門口等。"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "now",
+      "icon": "person",
+      "title": "Right this minute",
+      "titleCn": "就在這一分鐘",
+      "ask": "為什麼要用 be ＋ V-ing，不能只用原形？",
+      "en": "Her screen is on, so she might be working from home.",
+      "cn": "她的畫面亮著，所以她說不定正在家裡上班。",
+      "why": "因為你猜的是一個「正在進行的動作」，不是一件「會不會發生的事」。may work 講的是「也許會上班」，像在講安排；may be working 把鏡頭對準此刻，講的是她現在人就在工作狀態裡。中文兩句都翻成「可能在上班」，英文卻靠 be ＋ V-ing 把這個差別標得很清楚。"
+    },
+    {
+      "key": "miss",
+      "icon": "bubble",
+      "title": "The missing be",
+      "titleCn": "被漏掉的那個 be",
+      "ask": "怎麼檢查自己有沒有漏字？",
+      "en": "They may be testing the new line today.",
+      "cn": "他們今天可能正在測試新的產線。",
+      "why": "方法是把情態動詞蓋起來，看剩下的部分能不能單獨成一句。蓋掉 may 之後剩下 They be testing，這不是一句話，所以你知道 be 是必要的零件而不是多餘的。反過來說，如果你寫成 They may testing，蓋掉 may 剩下 They testing，一樣不成句——這就是漏字的訊號。"
+    },
+    {
+      "key": "scale",
+      "icon": "check",
+      "title": "Three levels, not two",
+      "titleCn": "把握度有三格",
+      "ask": "證據很強的時候要換哪一個字？",
+      "en": "His jacket is gone, so he must be on his way home.",
+      "cn": "他的外套不見了，所以他一定正在回家的路上。",
+      "why": "證據夠強就往上跳一格，用 must be。英文的推測不是「是」跟「不是」而已，中間還有 may be 和 might be 這一格。選哪一格會真的影響對方的行動：你說 must be，同事會直接掛掉電話；你說 may be，他會再打一次確認。把握程度要跟手上的線索對齊。"
+    },
+    {
+      "key": "not",
+      "icon": "arrow",
+      "title": "Not the other way",
+      "titleCn": "否定不要借錯字",
+      "ask": "推測的否定為什麼不用 mustn't？",
+      "en": "The gate can't be open at this hour.",
+      "cn": "這個時間大門不可能開著。",
+      "why": "因為 mustn't 講的是「不准」，是一條規定，不是判斷。要說「我很確定不是這樣」，英文用 can't be。所以推測的這條刻度是不對稱的：肯定那一頭是 must be，否定那一頭卻換成 can't be。這一組中間沒有邏輯可以推，只能記起來，但它在口語和寫作裡都非常高頻。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "你打給同事三次都沒人接，想跟另一個人解釋他現在可能在忙什麼。"
+    },
+    {
+      "label": "先決定你在猜什麼",
+      "text": "猜狀態（忙不忙、在不在）還是猜動作（正在做什麼）？"
+    },
+    {
+      "label": "猜動作就把進行式整組搬進來",
+      "text": "may／might ＋ be ＋ V-ing，兩個零件缺一不可。"
+    },
+    {
+      "label": "對一下手上的線索夠不夠強",
+      "text": "線索很強換 must be，完全對不上換 can't be。"
+    },
+    {
+      "label": "最後檢查有沒有漏 be",
+      "text": "蓋掉 may 後剩下的字要能單獨成句，不成句就是漏了。"
+    }
+  ],
+  "comparison": {
+    "title": "may ＋ 原形（也許會做）　vs　may be ＋ V-ing（此刻可能正在做）",
+    "left": {
+      "tag": "WHETHER",
+      "tagCn": "會不會做",
+      "icon": "fork",
+      "head": "may + 原形",
+      "headCn": "也許會",
+      "en": "He may call you after the meeting.",
+      "cn": "他開完會也許會打給你。",
+      "pts": [
+        "講的是會不會發生",
+        "常配未來的時間",
+        "後面直接接原形"
+      ]
+    },
+    "right": {
+      "tag": "IN PROGRESS",
+      "tagCn": "正在進行",
+      "icon": "clock",
+      "head": "may be + V-ing",
+      "headCn": "可能正在",
+      "en": "He may be calling the supplier right now.",
+      "cn": "他現在可能正在打給供應商。",
+      "pts": [
+        "講的是此刻的狀態",
+        "常配 now、at the moment",
+        "be 和 -ing 要一起出現"
+      ]
+    },
+    "note": "判斷口訣：句子裡能不能插進 right now？插得進去就用 be ＋ V-ing。"
+  },
+  "quizMore": [
+    {
+      "q": "Her screen is on, so she ___ from home today.",
+      "opts": [
+        "might be working",
+        "might working",
+        "might works",
+        "might be work"
+      ],
+      "ans": 0,
+      "expl": "猜此刻正在進行的狀態，用 might ＋ be ＋ V-ing。might working 漏了 be；might works 加了 s；might be work 漏了 -ing。"
+    },
+    {
+      "q": "The gate closed at six, so it ___ open now.",
+      "opts": [
+        "can't be",
+        "mustn't be",
+        "may be",
+        "can't is"
+      ],
+      "ans": 0,
+      "expl": "六點就關了是很明確的線索，所以用 can't be「不可能是」。mustn't be 是「不准」；may be 把話講得太軟；can't 後面要接原形 be。"
+    }
+  ]
+},
+"dg20261223b1p": {
+  "vis": true,
+  "oneLine": "行程還沒拍板就別用 will——may／might 替你留一條退路；而 may as well 不是「我想」，是「反正沒更好的選擇」。",
+  "map": {
+    "when": "你在兩三個方案之間還沒選定，但得先跟別人交代目前的想法",
+    "why": "will 會讓對方把你排進行程表，may 讓對方知道這件事還會變",
+    "form": "整件事 may / might + 原形　|　未來某一刻 may / might + be + V-ing"
+  },
+  "visual": {
+    "type": "timeline",
+    "nowAt": 14,
+    "cap": "橘色虛線是「現在」，三列都落在它的右邊，所以講的都是還沒發生的事。第一列是一段已經排定的行程，用現在進行式；第二列是一整件還在考慮的事，用 may ＋ 原形；第三列只蓋住未來的一個時間點，用 may be ＋ V-ing 講那一刻可能正在進行。語法重點：同一個 may，涵蓋多長的時間完全由後面那一塊決定。",
+    "rows": [
+      {
+        "kind": "range",
+        "from": 20,
+        "to": 46,
+        "label": "已經定了（現在進行式）",
+        "tone": "ink",
+        "sub": "I am flying to Taipei on Friday evening.",
+        "subCn": "我星期五傍晚飛台北。（票已經訂了）"
+      },
+      {
+        "kind": "range",
+        "from": 20,
+        "to": 92,
+        "label": "may + 原形",
+        "tone": "accent",
+        "sub": "I may take a few days off in January.",
+        "subCn": "我一月也許會請幾天假。（還在考慮）"
+      },
+      {
+        "kind": "point",
+        "at": 76,
+        "label": "may be + V-ing",
+        "tone": "accent",
+        "sub": "At ten tomorrow I may still be queuing at the counter.",
+        "subCn": "明天十點我可能還在櫃台那邊排隊。（鎖定那一刻）"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "open",
+      "icon": "calendar",
+      "title": "Nothing is fixed yet",
+      "titleCn": "都還沒定案",
+      "ask": "為什麼不能先寫 will，之後再改？",
+      "en": "We may move the inspection to the following Monday.",
+      "cn": "我們也許會把檢驗挪到下一個星期一。",
+      "why": "因為對方收到 will 之後，就會開始調人、訂車、通知客戶。等你改口時，動的不只是你的行事曆。英文把這個責任交給情態動詞：may 和 might 等於先掛上一個「尚未確認」的標籤，日後改動是預期之內的事。先寫 will 再改，在工作場合會被視為訊息不可靠。"
+    },
+    {
+      "key": "moment",
+      "icon": "plane",
+      "title": "At that exact hour",
+      "titleCn": "鎖定未來的某一刻",
+      "ask": "什麼時候要把 be ＋ V-ing 加進去？",
+      "en": "By nine on Friday I might already be waiting at the gate.",
+      "cn": "星期五九點我大概已經在登機門等了。",
+      "why": "句子裡出現了一個明確的時間點（by nine、at ten、this time tomorrow），而你要講的是「那一刻的狀態」而不是「這件事會不會做」，就把進行式整組加進去。I might wait 講的是會不會等；I might be waiting 講的是那個時間點你人就在等待的狀態裡。報告裡寫時程時，後者精確得多。"
+    },
+    {
+      "key": "aswell",
+      "icon": "fork",
+      "title": "May as well",
+      "titleCn": "反正也沒更好的選擇",
+      "ask": "may as well 是在表達期待嗎？",
+      "en": "The last ferry has gone, so we may as well find a room.",
+      "cn": "最後一班渡輪走了，那我們乾脆找個房間住。",
+      "why": "不是。它表達的是「既然沒有更好的選擇，那就這樣吧」，所以前面幾乎一定有一個讓步的理由。如果你用它來講自己很想做的事，對方會聽成你其實不太情願——跟客戶講話時這是真實的風險。想表達期待就直接說 I would like to 或 I want to，把 as well 留給那些無奈的選擇。"
+    },
+    {
+      "key": "weigh",
+      "icon": "balance",
+      "title": "Same cost, pick the easy one",
+      "titleCn": "一樣的成本就挑省事的",
+      "ask": "兩個方案差不多時要怎麼說？",
+      "en": "Both suppliers quoted the same, so we might as well keep the current one.",
+      "cn": "兩家供應商報一樣的價，那我們不如就維持現在這家。",
+      "why": "這是 may／might as well 最正派的用法：當兩個選項的成本、時間、風險都差不多，你需要一個理由收尾，而這個片語正好把「沒有明顯差別」這件事講出來。注意後面接的是原形動詞 keep，不是 to keep；這個片語的三個字順序也是固定的，不能寫成 may well as。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "主管問你連假要不要回台灣，但冷空氣的時間還在變。"
+    },
+    {
+      "label": "先確認自己到底定了沒",
+      "text": "票訂了用現在進行式，決定了沒訂用 will，還在考慮用 may／might。"
+    },
+    {
+      "label": "看看你要講整件事還是某一刻",
+      "text": "整件事用原形；鎖定一個時間點就加 be ＋ V-ing。"
+    },
+    {
+      "label": "否定只加 not",
+      "text": "may not confirm、might not be answering，不要借 don't。"
+    },
+    {
+      "label": "要收尾時才動用 may as well",
+      "text": "前面先給一個「沒有更好選擇」的理由，後面接原形動詞。"
+    }
+  ],
+  "comparison": {
+    "title": "will（決定了）　vs　may / might（還在考慮）",
+    "left": {
+      "tag": "DECIDED",
+      "tagCn": "已決定",
+      "icon": "flag",
+      "head": "will",
+      "headCn": "會",
+      "en": "I will send the revised plan on Thursday.",
+      "cn": "我星期四會把修改後的計畫寄出去。",
+      "pts": [
+        "對方可以照著排行程",
+        "改了要道歉",
+        "適合已經拍板的事"
+      ]
+    },
+    "right": {
+      "tag": "OPEN",
+      "tagCn": "未定案",
+      "icon": "cycle",
+      "head": "may / might",
+      "headCn": "也許會",
+      "en": "I may send the revised plan on Thursday.",
+      "cn": "我也許星期四會把修改後的計畫寄出去。",
+      "pts": [
+        "對方知道還會變",
+        "改了是預期之內",
+        "適合還在等條件的事"
+      ]
+    },
+    "note": "判斷口訣：對方能不能拿這句話去跟第三個人承諾？能就用 will，不能就用 may。"
+  },
+  "quizMore": [
+    {
+      "q": "Nothing is confirmed. We ___ the inspection to the following Monday.",
+      "opts": [
+        "may move",
+        "will maybe move",
+        "may to move",
+        "may moving"
+      ],
+      "ans": 0,
+      "expl": "還沒確認就用 may ＋ 原形。will maybe 讓兩個相反的訊號擠在一起；may to move 多了 to；may moving 漏了 be，而且這裡也不需要進行式。"
+    },
+    {
+      "q": "Both suppliers quoted the same, so we ___ keep the current one.",
+      "opts": [
+        "might as well",
+        "might well as",
+        "might as well to",
+        "as well might"
+      ],
+      "ans": 0,
+      "expl": "「反正沒差別，那就…」固定說法是 might as well ＋ 原形。其他三個選項不是順序錯，就是多了一個 to，這個片語的形狀不能動。"
+    }
+  ]
+},
+"dg20261223b2": {
+  "vis": true,
+  "oneLine": "假設句不靠特別的語氣詞，靠時態往回退：退一格變成遠一點的想像，退兩格變成沒發生的過去。",
+  "map": {
+    "when": "你要談一個條件下的結果，而且想精準標出這個條件有多可能成立",
+    "why": "英文用時態的距離代表「離現實多遠」，不是用另一套語氣字",
+    "form": "真的可能 If + 現在式, … may …　|　較遠的假設 If + 過去式, … might …　|　沒發生 If + had + 過去分詞, … might have + 過去分詞"
+  },
+  "visual": {
+    "type": "branch",
+    "cap": "中間那句是真正的處境：價格還沒動，而下一批的量還沒決定。三條岔路是從同一個處境長出來的三種寫法，差別只在時態退了幾格——第一條還在現實裡，第二條被推遠成想像，第三條指向一個已經錯過的時間點。語法重點：條件子句負責退時態，主要子句負責掛上 may、might 或 might have。",
+    "cond": {
+      "en": "The supplier has not changed the price, and the next order is still open.",
+      "cn": "供應商還沒調價，而下一批訂單也還沒下。"
+    },
+    "fan": [
+      {
+        "tag": "真的有可能",
+        "tone": "real",
+        "prob": "現實",
+        "en": "If the price drops, we may order a second batch.",
+        "cn": "如果價格下降，我們也許會再訂一批。"
+      },
+      {
+        "tag": "比較遠的假設",
+        "tone": "unreal",
+        "prob": "想像",
+        "en": "If the price dropped, we might order a second batch.",
+        "cn": "如果價格下降（看來不會），我們大概會再訂一批。"
+      },
+      {
+        "tag": "已經錯過了",
+        "tone": "impossible",
+        "prob": "沒發生",
+        "en": "If the price had dropped last quarter, we might have ordered more.",
+        "cn": "如果上一季價格有降，我們大概就會多訂一些。"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "step",
+      "icon": "key",
+      "title": "One step back",
+      "titleCn": "退一格",
+      "ask": "為什麼條件子句要用過去式？",
+      "en": "If the schedule allowed it, I might join the Hanoi audit myself.",
+      "cn": "如果時程允許（但看來不允許），我大概會親自去河內那場稽核。",
+      "why": "因為英文用「時態的距離」代表「離現實的距離」。退一格不是在講過去，而是在說「這件事我不太預期它成立」。這一點跟中文很不一樣：中文的「如果」本身就帶了假設感，所以時態可以完全不動。寫英文時要記得，不動時態等於告訴讀者你認為這個條件真的可能發生。"
+    },
+    {
+      "key": "weight",
+      "icon": "balance",
+      "title": "might or would",
+      "titleCn": "might 還是 would",
+      "ask": "報告裡該選哪一個比較誠實？",
+      "en": "A longer soak time might reduce the surface defects.",
+      "cn": "延長浸泡時間可能會減少表面缺陷。",
+      "why": "沒驗證過就選 might。would 在假設句裡等於向讀者保證結果，寫下去你就得為那個數字負責；might 只承諾「有這個可能」，把驗證的空間留著。所以這個選擇不只是語氣問題，而是數據責任。整段文字裡也要維持一致：前面用 might、後面突然用 would，讀者會抓不到你真正的把握程度。"
+    },
+    {
+      "key": "past",
+      "icon": "cycle",
+      "title": "Two readings of might have",
+      "titleCn": "might have 的兩種讀法",
+      "ask": "怎麼知道它是在猜還是在談沒發生的事？",
+      "en": "The sample might have been left outside overnight.",
+      "cn": "那個樣品說不定在外面放了一整晚。",
+      "why": "看有沒有 if 子句陪著。單獨出現時，might have ＋ 過去分詞通常是在猜過去發生了什麼，真相未知；一旦前面掛上 If… had…，它就變成反事實，意思是「本來有機會，但沒發生」。這兩種讀法剛好相反，所以寫反事實時最好讓條件子句留在句子裡，不要為了精簡把它省掉。"
+    },
+    {
+      "key": "money",
+      "icon": "money",
+      "title": "Keep the tenses aligned",
+      "titleCn": "兩邊時態要對齊",
+      "ask": "為什麼不能一邊過去完成式、一邊現在？",
+      "en": "If we had booked earlier, the fare might have been half as much.",
+      "cn": "如果我們早點訂，票價大概只要一半。",
+      "why": "因為兩邊談的必須是同一個時間層。條件子句退到 had booked，表示你在講一個已經結束、而且沒有發生的狀況；主要子句如果停在 might be，句子就一半在過去、一半在現在，讀者會不確定那個票價到底有沒有付出去。檢查方法：把兩邊的時態擺在一起看，都退兩格才算對齊。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "你要在報告裡寫一句「如果收緊規格，不良率可能會下降」。"
+    },
+    {
+      "label": "先判斷這個條件真的可能嗎",
+      "text": "真的可能就不退時態；只是想像一下就退一格。"
+    },
+    {
+      "label": "選主要子句的那個字",
+      "text": "想保證結果用 would，想留驗證空間用 might。"
+    },
+    {
+      "label": "如果談的是已經錯過的事",
+      "text": "條件子句退到 had ＋ 過去分詞，主要子句改成 might have ＋ 過去分詞。"
+    },
+    {
+      "label": "最後把兩邊擺在一起核對",
+      "text": "退的格數要一樣，而且 would 絕對不進 if 子句。"
+    }
+  ],
+  "comparison": {
+    "title": "would（替結果背書）　vs　might（留下驗證空間）",
+    "left": {
+      "tag": "COMMIT",
+      "tagCn": "下結論",
+      "icon": "flag",
+      "head": "would",
+      "headCn": "就會",
+      "en": "If we replaced the filter, the pressure would stay stable.",
+      "cn": "如果換掉濾網，壓力就會保持穩定。",
+      "pts": [
+        "等於向讀者保證",
+        "要有數據才寫得下去",
+        "被追問時你得拿出證據"
+      ]
+    },
+    "right": {
+      "tag": "HEDGE",
+      "tagCn": "留餘地",
+      "icon": "star",
+      "head": "might",
+      "headCn": "可能會",
+      "en": "If we replaced the filter, the pressure might stay stable.",
+      "cn": "如果換掉濾網，壓力可能會保持穩定。",
+      "pts": [
+        "只主張有這個可能",
+        "還沒驗證時最誠實",
+        "後續被推翻也不算失誤"
+      ]
+    },
+    "note": "判斷口訣：這句話被追問「你驗過嗎」時答得出來嗎？答得出來才寫 would。"
+  },
+  "quizMore": [
+    {
+      "q": "If the schedule ___ it, I might join the Hanoi audit myself.",
+      "opts": [
+        "allowed",
+        "would allow",
+        "allows",
+        "had allowed"
+      ],
+      "ans": 0,
+      "expl": "主要子句是 might join，屬於退一格的假設，條件子句就用過去式 allowed。would allow 把 would 放進了 if 子句；allows 是真的可能那一層；had allowed 退了兩格，要配 might have joined。"
+    },
+    {
+      "q": "If we ___ earlier, the fare might have been half as much.",
+      "opts": [
+        "had booked",
+        "booked",
+        "have booked",
+        "would book"
+      ],
+      "ans": 0,
+      "expl": "主要子句是 might have been，講的是沒發生的過去，條件子句要對齊成 had booked。booked 只退一格；have booked 的現在完成式不能進假設句；would book 不能放在 if 後面。"
+    }
+  ]
+},
 /* ---------- 2026-12-16 每日文法（must be and can not be／may and might） ---------- */
 "dg20261216a2": {
   "vis": true,
