@@ -91,7 +91,7 @@
     '🚗':'@car','🚕':'@car','💳':'@card','🗺':'@map','🎬':'@camera','🖼':'@camera','📷':'@camera','🕐':'@clock','🕘':'@clock','🕠':'@clock','🕰':'@clock','💉':'@syringe','🧾':'@receipt',
     '🛠':'@toolboxL','🔧':'@wrench','🔩':'@wrench','🧧':'@redpacket','🩺':'@stethoL','⚕':'@cross','🌿':'@sprout','🌸':'@sprout','🥕':'@sprout','🥬':'@sprout','🧹':'@broomL','🧺':'@basket',
     '💭':'@talk','💬':'@talk','🚧':'@signL','🍱':'@bowl','🥣':'@bowl','🍚':'@rice','🌏':'@globe','🌐':'@globe','🌍':'@globe','🌎':'@globe','🌪':'@tornadoL','🌀':'@typhoon',
-    '🛂':'@passport','🛫':'@plane','✈':'@plane','🚀':'@plane','💺':'@sofa','🪑':'@sofa','🔑':'@key','🦺':'@shirt','👔':'@shirt','🎩':'@shirt','🎓':'@gradcap','🏋':'@dumbbell',
+    '🛂':'@passport','🛫':'@plane','✈':'@plane','🚀':'@plane','💺':'@sofa','🪑':'@sofa','🔑':'@key','🦺':'@shirt','👔':'@shirt','🧥':'@shirt','🎩':'@shirt','🎓':'@gradcap','🏋':'@dumbbell',
     '🏷':'@nametag','📺':'@tv','🎮':'@tv','🍕':'@food','🍔':'@food','🐟':'@fish','🗓':'@calendar','📅':'@calendar','📆':'@calendar','🍞':'@bread','🥖':'@bread','🏙':'@building','🏢':'@building','🏦':'@building',
     '🎫':'@ticket','🎤':'@mic','🎙':'@mic','📣':'@mic','📢':'@mic','🎁':'@gift','🧨':'@firework','🎆':'@firework','🕯':'@candle','🏘':'@house','🏠':'@house','🪟':'@house','🏡':'@house',
     '📶':'@chartUp','🦠':'@mask','🌩':'@bolt','⚡':'@bolt','💈':'@scissors','🪒':'@scissors','✂':'@scissors','💨':'@wind','🌬':'@wind','🌋':'@mountain','⛰':'@mountain','🏔':'@mountain',
