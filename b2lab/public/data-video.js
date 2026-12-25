@@ -66056,3 +66056,1067 @@ window.VIDEO["bk20261223"] = {
   }
  ]
 };
+window.VIDEO["bk20261224"] = {
+ "title": "Comfort Zone, Remain & Keep",
+ "titleCn": "舒適圈、remain 與 keep 搭配",
+ "date": "2026-12-24",
+ "level": "B1",
+ "scene": "Year-End Career Chat",
+ "sceneCn": "年底職涯聊天",
+ "sceneArt": "careerSteps",
+ "titleArt": [
+  "stagePerformance",
+  "functionalTestPass",
+  "careerSteps"
+ ],
+ "cast": {
+  "N": {
+   "name": "Narrator",
+   "cn": "旁白",
+   "voice": "n"
+  },
+  "A": {
+   "name": "Anita",
+   "cn": "Anita・品保工程師",
+   "voice": "f"
+  },
+  "T": {
+   "name": "Tom",
+   "cn": "Tom・資深工程師",
+   "voice": "m"
+  }
+ },
+ "chapters": [
+  {
+   "en": "Intro",
+   "cn": "開場"
+  },
+  {
+   "en": "Year-End Career Chat",
+   "cn": "情境：年底職涯聊天"
+  },
+  {
+   "en": "Key Expressions",
+   "cn": "重點表達"
+  },
+  {
+   "en": "Phrases & Collocations",
+   "cn": "片語搭配"
+  },
+  {
+   "en": "Grammar",
+   "cn": "文法"
+  },
+  {
+   "en": "Homework Fixes",
+   "cn": "作業訂正"
+  },
+  {
+   "en": "Quick Quiz",
+   "cn": "小測驗"
+  }
+ ],
+ "expr": {
+  "comfortZone": {
+   "t": "step outside my comfort zone",
+   "cn": "走出舒適圈",
+   "tag": [
+    "搭配詞",
+    "職涯"
+   ],
+   "note": "「走出」用 step outside；是 comfort zone，不是 comfortable zone。",
+   "ex": "Giving a speech made me step outside my comfort zone.",
+   "exCn": "上台演講讓我走出舒適圈。"
+  },
+  "potential": {
+   "t": "discover my potential",
+   "cn": "發掘潛能",
+   "tag": [
+    "搭配詞",
+    "職涯"
+   ],
+   "note": "用 discover；finding 聽起來像在找遺失的東西。",
+   "ex": "Sports let children discover their full potential.",
+   "exCn": "運動讓孩子探索自己的全部潛能。"
+  },
+  "expect": {
+   "t": "expect + 受詞 + to V",
+   "cn": "預期…會",
+   "tag": [
+    "句型",
+    "hope vs. expect"
+   ],
+   "note": "換主詞時用 expect + 受詞 + to V；hope 不能這樣接。",
+   "ex": "We expect the parts to arrive on Monday.",
+   "exCn": "我們預期零件星期一會到。"
+  },
+  "hope": {
+   "t": "hope to",
+   "cn": "希望（不確定）",
+   "tag": [
+    "句型",
+    "hope vs. expect"
+   ],
+   "note": "hope 是希望但不確定會不會發生；換主詞時 hope 要接子句。",
+   "ex": "I hope to develop my skills, and I expect these skills to create better career opportunities for me.",
+   "exCn": "我希望培養自己的技能，並預期這些技能能為我創造更好的職涯機會。"
+  },
+  "remainFunctional": {
+   "t": "remain functional",
+   "cn": "維持正常運作",
+   "tag": [
+    "搭配詞",
+    "remain + 形容詞"
+   ],
+   "note": "maintain 接名詞；後面是形容詞要用 remain。",
+   "ex": "Only one elevator remained functional.",
+   "exCn": "只有一台電梯還能正常使用。"
+  },
+  "remainUnchanged": {
+   "t": "remain unchanged",
+   "cn": "保持不變",
+   "tag": [
+    "搭配詞",
+    "remain + 形容詞"
+   ],
+   "note": "正式說法；口語也可以說 stay unchanged。",
+   "ex": "Our office hours will remain unchanged.",
+   "exCn": "我們的上班時間將維持不變。"
+  },
+  "remainCalm": {
+   "t": "remain calm",
+   "cn": "保持冷靜",
+   "tag": [
+    "搭配詞",
+    "remain + 形容詞"
+   ],
+   "note": "remain 接形容詞 calm，不是 calmly。",
+   "ex": "He remained calm during the audit.",
+   "exCn": "他在稽核時保持冷靜。"
+  },
+  "keepUpdated": {
+   "t": "keep someone updated",
+   "cn": "隨時更新消息給某人",
+   "tag": [
+    "搭配詞",
+    "keep + 人 + 形容詞"
+   ],
+   "note": "說明哪件事：keep someone updated about／on + 事情。",
+   "ex": "Keep the manager updated every Friday.",
+   "exCn": "每週五向主管更新進度。"
+  },
+  "keepInformed": {
+   "t": "keep someone informed",
+   "cn": "隨時告知某人",
+   "tag": [
+    "搭配詞",
+    "keep + 人 + 形容詞"
+   ],
+   "note": "informed 是過去分詞當形容詞，描述那個人的狀態。",
+   "ex": "The school keeps parents informed by email.",
+   "exCn": "學校用電子郵件讓家長掌握資訊。"
+  },
+  "keepLearning": {
+   "t": "keep learning",
+   "cn": "持續學習",
+   "tag": [
+    "搭配詞",
+    "keep + V-ing"
+   ],
+   "note": "keep 後面接 V-ing，不接 to + 原形。",
+   "ex": "I want to keep learning Japanese.",
+   "exCn": "我想繼續學日文。"
+  },
+  "keepImproving": {
+   "t": "keep improving",
+   "cn": "持續進步",
+   "tag": [
+    "搭配詞",
+    "keep + V-ing"
+   ],
+   "note": "持續做某個動作用 keep + V-ing，不說 stay improving。",
+   "ex": "Your pronunciation keeps improving.",
+   "exCn": "你的發音一直在進步。"
+  },
+  "stayCompetitive": {
+   "t": "stay competitive",
+   "cn": "保持競爭力",
+   "tag": [
+    "搭配詞",
+    "remain vs. stay"
+   ],
+   "note": "stay 比較口語；正式文件可說 remain competitive。",
+   "ex": "Small shops must change to remain competitive.",
+   "exCn": "小店必須改變才能保有競爭力。"
+  },
+  "hasHelped": {
+   "t": "has helped me become",
+   "cn": "已經幫助我變得",
+   "tag": [
+    "文法",
+    "現在完成式"
+   ],
+   "note": "has helped 表示影響持續到現在；help + 受詞 + 原形。",
+   "ex": "Having a pen pal helped me develop my language skills.",
+   "exCn": "有筆友幫助我培養了語言能力。"
+  },
+  "keepInTouch": {
+   "t": "keep in touch",
+   "cn": "保持聯繫",
+   "tag": [
+    "搭配詞",
+    "keep"
+   ],
+   "note": "跟誰保持聯繫：keep in touch with + 人。",
+   "ex": "I still keep in touch with my old classmates.",
+   "exCn": "我仍和老同學保持聯繫。"
+  },
+  "advanceCareer": {
+   "t": "advance my career",
+   "cn": "推動職涯發展",
+   "tag": [
+    "搭配詞",
+    "職涯"
+   ],
+   "note": "advance 在這裡當動詞，意思是往前推進。",
+   "ex": "He moved to Vietnam to advance his career.",
+   "exCn": "他為了職涯發展搬到越南。"
+  },
+  "judgment": {
+   "t": "human judgment",
+   "cn": "人的判斷",
+   "tag": [
+    "搭配詞",
+    "作業訂正"
+   ],
+   "note": "human's decisions 不自然，說 human judgment。",
+   "ex": "The inspector used good judgment.",
+   "exCn": "檢驗員做了很好的判斷。"
+  }
+ },
+ "lines": [
+  {
+   "ch": 0,
+   "sp": "N",
+   "vis": {
+    "type": "title"
+   },
+   "en": "Welcome back. Today, Anita and Tom look back on the year and talk about next year.",
+   "cn": "歡迎回來。今天 Anita 和 Tom 回顧這一年，也聊聊明年。"
+  },
+  {
+   "ch": 0,
+   "sp": "N",
+   "vis": {
+    "type": "title"
+   },
+   "en": "Listen for comfort zone, remain, keep, hope, and expect.",
+   "cn": "注意聽 comfort zone、remain、keep、hope 和 expect。"
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "coffeeBreak"
+   },
+   "en": "Hey Anita, how's your year been?",
+   "cn": "嘿 Anita，今年過得怎樣？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "stagePerformance"
+   },
+   "en": "Busy. I joined the AI competition. I really had to step outside my comfort zone.",
+   "cn": "很忙。我參加了 AI 競賽，真的得走出舒適圈。",
+   "hi": [
+    {
+     "t": "step outside my comfort zone",
+     "cn": "走出舒適圈",
+     "k": "comfortZone",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "curiousMark"
+   },
+   "en": "Nice. Did it help?",
+   "cn": "不錯。有幫助嗎？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "starSteps"
+   },
+   "en": "Yeah. It helped me discover my potential.",
+   "cn": "有。它幫我發掘了自己的潛能。",
+   "hi": [
+    {
+     "t": "discover my potential",
+     "cn": "發掘潛能",
+     "k": "potential",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "bikeFrame"
+   },
+   "en": "Good. And the bikes? Customers expect them to last for years.",
+   "cn": "很好。那健身車呢？客戶預期它們能用很多年。",
+   "hi": [
+    {
+     "t": "expect them to",
+     "cn": "預期它們會",
+     "k": "expect",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "functionalTestPass"
+   },
+   "en": "Right. They have to remain functional after long-term use.",
+   "cn": "對。長期使用後也必須維持正常運作。",
+   "hi": [
+    {
+     "t": "remain functional",
+     "cn": "維持正常運作",
+     "k": "remainFunctional",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "labExperiment"
+   },
+   "en": "How's the new test going?",
+   "cn": "新的測試進行得怎樣？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "messageBubbles"
+   },
+   "en": "We're still testing. I'll keep you updated.",
+   "cn": "我們還在測試，我會隨時跟你更新。",
+   "hi": [
+    {
+     "t": "keep you updated",
+     "cn": "隨時更新給你",
+     "k": "keepUpdated",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "postponeCalendar"
+   },
+   "en": "Thanks. So the schedule remains unchanged?",
+   "cn": "謝謝。所以時程維持不變？",
+   "hi": [
+    {
+     "t": "remains unchanged",
+     "cn": "保持不變",
+     "k": "remainUnchanged",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "clipboard"
+   },
+   "en": "Yep. No changes so far.",
+   "cn": "對，目前沒有變動。"
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "careerSteps"
+   },
+   "en": "What about next year? Any plans?",
+   "cn": "那明年呢？有什麼計畫？"
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "aimGoalTarget"
+   },
+   "en": "Well, I hope to get a promotion. Can't be sure, though.",
+   "cn": "嗯，我希望能升遷，不過還說不準。",
+   "hi": [
+    {
+     "t": "hope to",
+     "cn": "希望",
+     "k": "hope",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "wordNotebook"
+   },
+   "en": "Then keep learning new skills. That keeps you competitive.",
+   "cn": "那就持續學新技能，這能讓你保有競爭力。",
+   "hi": [
+    {
+     "t": "keep learning",
+     "cn": "持續學習",
+     "k": "keepLearning",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "overseasPlane"
+   },
+   "en": "Totally. Working overseas has helped me become more independent, too.",
+   "cn": "完全同意。在海外工作也讓我變得更獨立。",
+   "hi": [
+    {
+     "t": "has helped me become",
+     "cn": "已經幫助我變得",
+     "k": "hasHelped",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "T",
+   "vis": {
+    "type": "scene",
+    "art": "haveYourBack"
+   },
+   "en": "Love that. Let's keep in touch over the holidays, okay?",
+   "cn": "很棒。放假期間我們保持聯絡，好嗎？",
+   "hi": [
+    {
+     "t": "keep in touch",
+     "cn": "保持聯繫",
+     "k": "keepInTouch",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "sp": "A",
+   "vis": {
+    "type": "scene",
+    "art": "toastGlasses"
+   },
+   "en": "Will do. Happy holidays, Tom!",
+   "cn": "好啊。Tom，節日快樂！"
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "vs",
+    "kick": "hope vs. expect 別搞混",
+    "a": {
+     "w": "hope",
+     "ipa": "/hoʊp/",
+     "cn": "希望（不確定）",
+     "def": "To want something to happen, but you are not sure.",
+     "art": "starSteps"
+    },
+    "b": {
+     "w": "expect",
+     "ipa": "/ɪkˈspekt/",
+     "cn": "預期（很可能）",
+     "def": "To think something will probably happen.",
+     "art": "careerSteps"
+    }
+   },
+   "en": "I hope to get a promotion. I expect to get a promotion.",
+   "cn": "hope 是希望但不確定；expect 是有根據地認為很可能會發生。",
+   "hi": [
+    {
+     "t": "expect",
+     "cn": "預期",
+     "k": "expect",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "vs",
+    "a": {
+     "w": "remain",
+     "ipa": "/rɪˈmeɪn/",
+     "cn": "保持（正式）",
+     "def": "To stay in the same state; more formal.",
+     "art": "functionalTestPass"
+    },
+    "b": {
+     "w": "stay",
+     "ipa": "/steɪ/",
+     "cn": "保持（口語）",
+     "def": "To continue to be; more casual.",
+     "art": "coffeeBreak"
+    }
+   },
+   "en": "The delivery date remains unchanged. Our company needs to stay competitive.",
+   "cn": "remain 比較正式，常用在報告；stay 比較口語。後面都接形容詞。",
+   "hi": [
+    {
+     "t": "remains unchanged",
+     "cn": "保持不變",
+     "k": "remainUnchanged",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "slide",
+    "w": "potential",
+    "ipa": "/pəˈtenʃəl/",
+    "pos": "n.",
+    "art": "starSteps",
+    "def": "A natural ability that can grow.",
+    "cn": "潛力、潛能。",
+    "note": "發掘潛能說 discover my potential，不用 find。"
+   },
+   "en": "Potential is an ability that can grow. The new engineer shows a lot of potential.",
+   "cn": "potential 是能成長的能力。這位新工程師很有潛力。",
+   "hi": [
+    {
+     "t": "potential",
+     "cn": "潛力",
+     "k": "potential",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "sp": "N",
+   "vis": {
+    "type": "slide",
+    "w": "judgment",
+    "ipa": "/ˈdʒʌdʒ.mənt/",
+    "pos": "n.",
+    "art": "aiCamera",
+    "def": "The ability to make good decisions.",
+    "cn": "判斷（力）。",
+    "note": "說 human judgment，不說 human's decisions。"
+   },
+   "en": "AI should support our decision-making rather than replace human judgment.",
+   "cn": "AI 應該輔助我們做決策，而不是取代人的判斷。",
+   "hi": [
+    {
+     "t": "human judgment",
+     "cn": "人的判斷",
+     "k": "judgment",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "remain ~",
+    "coreCn": "保持某種狀態（+ 形容詞）",
+    "art": "functionalTestPass",
+    "items": [
+     {
+      "t": "~ safe",
+      "cn": "保持安全"
+     },
+     {
+      "t": "~ functional",
+      "cn": "維持正常運作"
+     },
+     {
+      "t": "~ calm",
+      "cn": "保持冷靜"
+     },
+     {
+      "t": "~ stable",
+      "cn": "保持穩定"
+     }
+    ]
+   },
+   "en": "Remain safe, remain functional, remain calm, remain stable.",
+   "cn": "保持安全、維持正常運作、保持冷靜、保持穩定。",
+   "hi": [
+    {
+     "t": "remain functional",
+     "cn": "維持正常運作",
+     "k": "remainFunctional",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "keep ~ing",
+    "coreCn": "持續做……",
+    "art": "progressSteps",
+    "items": [
+     {
+      "t": "~ working",
+      "cn": "繼續工作"
+     },
+     {
+      "t": "~ learning",
+      "cn": "持續學習"
+     },
+     {
+      "t": "~ improving",
+      "cn": "持續進步"
+     },
+     {
+      "t": "~ trying",
+      "cn": "繼續嘗試"
+     }
+    ]
+   },
+   "en": "Keep working, keep learning, keep improving, keep trying.",
+   "cn": "繼續工作、持續學習、持續進步、繼續嘗試。",
+   "hi": [
+    {
+     "t": "keep learning",
+     "cn": "持續學習",
+     "k": "keepLearning",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "sp": "N",
+   "vis": {
+    "type": "family",
+    "core": "職涯成長",
+    "coreCn": "Career Growth",
+    "art": "careerSteps",
+    "items": [
+     {
+      "t": "step outside my comfort zone",
+      "cn": "走出舒適圈"
+     },
+     {
+      "t": "broaden my horizons",
+      "cn": "開闊視野"
+     },
+     {
+      "t": "enhance my professional skills",
+      "cn": "提升專業技能"
+     },
+     {
+      "t": "advance my career",
+      "cn": "推動職涯發展"
+     }
+    ]
+   },
+   "en": "Step outside my comfort zone, broaden my horizons, enhance my professional skills, advance my career.",
+   "cn": "走出舒適圈、開闊視野、提升專業技能、推動職涯發展。",
+   "hi": [
+    {
+     "t": "advance my career",
+     "cn": "推動職涯發展",
+     "k": "advanceCareer",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "expect + 受詞 + to + 原形；remain + 形容詞",
+    "art": "bikeFrame",
+    "rows": [
+     {
+      "lab": "hope 不能接「受詞 + to V」",
+      "blocks": [
+       {
+        "t": "They",
+        "k": "s"
+       },
+       {
+        "t": "hope",
+        "k": "x"
+       },
+       {
+        "t": "expect",
+        "k": "v",
+        "add": true
+       },
+       {
+        "t": "the equipment",
+        "k": "o"
+       },
+       {
+        "t": "to",
+        "k": "n"
+       },
+       {
+        "t": "remain",
+        "k": "v"
+       },
+       {
+        "t": "safe",
+        "k": "o"
+       }
+      ]
+     }
+    ],
+    "note": "maintain 接名詞；後面是形容詞要用 remain。"
+   },
+   "en": "They expect the equipment to remain safe.",
+   "cn": "他們期望器材保持安全。",
+   "hi": [
+    {
+     "t": "expect",
+     "cn": "預期",
+     "k": "expect",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "keep + V-ing ／ keep + 人 + updated",
+    "art": "messageBubbles",
+    "rows": [
+     {
+      "lab": "持續做：keep + V-ing",
+      "blocks": [
+       {
+        "t": "We",
+        "k": "s"
+       },
+       {
+        "t": "need to keep",
+        "k": "v"
+       },
+       {
+        "t": "improving",
+        "k": "v",
+        "add": true
+       },
+       {
+        "t": "our products",
+        "k": "o"
+       }
+      ]
+     },
+     {
+      "lab": "讓人掌握消息：keep + 人 + 形容詞",
+      "blocks": [
+       {
+        "t": "I",
+        "k": "s"
+       },
+       {
+        "t": "will keep",
+        "k": "v"
+       },
+       {
+        "t": "you",
+        "k": "o"
+       },
+       {
+        "t": "updated",
+        "k": "o",
+        "add": true
+       }
+      ]
+     }
+    ],
+    "note": "不說 stay testing；持續做某個動作用 keep testing。"
+   },
+   "en": "We need to keep improving our products. I will keep you updated.",
+   "cn": "我們需要持續改進產品。我會隨時跟你更新。",
+   "hi": [
+    {
+     "t": "keep improving",
+     "cn": "持續進步",
+     "k": "keepImproving",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "sp": "N",
+   "vis": {
+    "type": "pattern",
+    "kick": "remain + 形容詞（不是副詞）",
+    "art": "emergencyDrill",
+    "rows": [
+     {
+      "lab": "calm，不是 calmly",
+      "blocks": [
+       {
+        "t": "Please",
+        "k": "n"
+       },
+       {
+        "t": "remain",
+        "k": "v"
+       },
+       {
+        "t": "calmly",
+        "k": "x"
+       },
+       {
+        "t": "calm",
+        "k": "o",
+        "add": true
+       }
+      ]
+     }
+    ],
+    "note": "remain、stay 後面接形容詞，描述狀態。"
+   },
+   "en": "Please remain calm and use the stairs.",
+   "cn": "請保持冷靜並走樓梯。",
+   "hi": [
+    {
+     "t": "remain calm",
+     "cn": "保持冷靜",
+     "k": "remainCalm",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 5,
+   "sp": "N",
+   "vis": {
+    "type": "fix",
+    "n": 2,
+    "wrong": "Product reliability is important to our customers because they hope fitness equipment to maintain safe and functional after long-term use.",
+    "bad": [
+     "hope",
+     "maintain"
+    ],
+    "fix": "Product reliability is important to our customers because they expect fitness equipment to remain safe and functional after long-term use.",
+    "good": [
+     "expect",
+     "remain"
+    ],
+    "why": "Use expect + object + to V. Before adjectives, use remain, not maintain.",
+    "whyCn": "「受詞 + to V」要用 expect；後面是形容詞要用 remain。"
+   },
+   "en": "Product reliability is important to our customers because they expect fitness equipment to remain safe and functional after long-term use.",
+   "cn": "產品可靠度對我們的客戶很重要，因為他們期望健身器材在長期使用後仍保持安全、正常運作。",
+   "hi": [
+    {
+     "t": "expect fitness equipment to",
+     "cn": "預期健身器材會",
+     "k": "expect",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 5,
+   "sp": "N",
+   "vis": {
+    "type": "fix",
+    "n": 1,
+    "wrong": "Walking outside comfortable zoen is important for finding my potential and creating more opportunities for the future.",
+    "bad": [
+     "Walking outside comfortable zoen",
+     "finding"
+    ],
+    "fix": "Stepping outside my comfort zone is important for discovering my potential and creating more opportunities for the future.",
+    "good": [
+     "Stepping outside my comfort zone",
+     "discovering"
+    ],
+    "why": "It's comfort zone, and we step outside it. Discover your potential, don't find it.",
+    "whyCn": "舒適圈是 comfort zone，「走出」用 step outside；發掘潛能用 discover。"
+   },
+   "en": "Stepping outside my comfort zone is important for discovering my potential and creating more opportunities for the future.",
+   "cn": "走出我的舒適圈，對於發掘潛能、為未來創造更多機會很重要。",
+   "hi": [
+    {
+     "t": "Stepping outside my comfort zone",
+     "cn": "走出舒適圈",
+     "k": "comfortZone",
+     "c": 1
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "The machine needs to ___ safe during operation.",
+    "a": "remain",
+    "n": 1
+   },
+   "en": "The machine needs to ___ safe during operation.",
+   "cn": "填空：機器在運轉期間必須保持安全。",
+   "say": "The machine needs to, blank, safe during operation.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "The machine needs to ___ safe during operation.",
+    "a": "remain",
+    "n": 1,
+    "show": true
+   },
+   "en": "The machine needs to remain safe during operation.",
+   "cn": "機器在運轉期間必須保持安全。（stay 也可以，remain 較正式）",
+   "hi": [
+    {
+     "t": "remain",
+     "cn": "保持",
+     "k": "remainFunctional",
+     "c": 4
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "We expect the parts ___ arrive on Monday.",
+    "a": "to",
+    "n": 2
+   },
+   "en": "We expect the parts ___ arrive on Monday.",
+   "cn": "填空：我們預期零件星期一會到。",
+   "say": "We expect the parts, blank, arrive on Monday.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "We expect the parts ___ arrive on Monday.",
+    "a": "to",
+    "n": 2,
+    "show": true
+   },
+   "en": "We expect the parts to arrive on Monday.",
+   "cn": "我們預期零件星期一會到。",
+   "hi": [
+    {
+     "t": "expect the parts to",
+     "cn": "預期零件會",
+     "k": "expect",
+     "c": 3
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "Please keep me ___ about the shipment.",
+    "a": "informed",
+    "n": 3
+   },
+   "en": "Please keep me ___ about the shipment.",
+   "cn": "填空：出貨情況請隨時讓我知道。",
+   "say": "Please keep me, blank, about the shipment.",
+   "pause": 4000
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "quiz",
+    "q": "Please keep me ___ about the shipment.",
+    "a": "informed",
+    "n": 3,
+    "show": true
+   },
+   "en": "Please keep me informed about the shipment.",
+   "cn": "出貨情況請隨時讓我知道。",
+   "hi": [
+    {
+     "t": "keep me informed",
+     "cn": "隨時讓我知道",
+     "k": "keepInformed",
+     "c": 2
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "sp": "N",
+   "vis": {
+    "type": "end"
+   },
+   "en": "Great job! Tap any line to hear it again, or turn on shadowing to practice speaking.",
+   "cn": "做得好！點任何一句可以再聽一次，或打開跟讀模式練習開口說。"
+  }
+ ]
+};

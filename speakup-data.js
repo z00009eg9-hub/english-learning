@@ -7,9 +7,20 @@
 // VOCABULARY DATA  ← 由 /sync-notes 指令自動維護
 // ═══════════════════════════════════════════════
 // 已處理的課程筆記日期（跨批次累計，避免重複處理）
-// ===SYNC:PROCESSED_LESSONS=== 20250709, 20250717, 20250722, 20250724, 20250729, 20250805, 20250807, 20251016, 20251202, 20251209, 20251216, 20251218, 20251226, 20260106, 20260108, 20260113, 20260120, 20260122, 20260127, 20260129, 20260203, 20260210, 20260212, 20260224, 20260226, 20260305, 20260310, 20260312, 20260317, 20260319, 20260324, 20260326, 20260331, 20260402, 20260407, 20260409, 20260421, 20260423, 20260507, 20260512, 20260514, 20260519, 20260521, 20260526, 20260528, 20260602, 20260604, 20260609, 20260611, 20260618, 20260624, 20260625, 20260701, 20260708, 20260709, 20260716, 20260721, 20260731, 20260804, 20260811, 20260813, 20260818, 20260821, 20260825, 20260827, 20260903, 20260910, 20260915, 20260917, 20260922, 20261001, 20261006, 20261008, 20261013, 20261015, 20261021, 20261023, 20261027, 20261029, 20261103, 20261105, 20261110, 20261112, 20261119, 20261120, 20261124, 20261126, 20261202, 20261208, 20261210, 20261215, 20261217, 20261223
+// ===SYNC:PROCESSED_LESSONS=== 20250709, 20250717, 20250722, 20250724, 20250729, 20250805, 20250807, 20251016, 20251202, 20251209, 20251216, 20251218, 20251226, 20260106, 20260108, 20260113, 20260120, 20260122, 20260127, 20260129, 20260203, 20260210, 20260212, 20260224, 20260226, 20260305, 20260310, 20260312, 20260317, 20260319, 20260324, 20260326, 20260331, 20260402, 20260407, 20260409, 20260421, 20260423, 20260507, 20260512, 20260514, 20260519, 20260521, 20260526, 20260528, 20260602, 20260604, 20260609, 20260611, 20260618, 20260624, 20260625, 20260701, 20260708, 20260709, 20260716, 20260721, 20260731, 20260804, 20260811, 20260813, 20260818, 20260821, 20260825, 20260827, 20260903, 20260910, 20260915, 20260917, 20260922, 20261001, 20261006, 20261008, 20261013, 20261015, 20261021, 20261023, 20261027, 20261029, 20261103, 20261105, 20261110, 20261112, 20261119, 20261120, 20261124, 20261126, 20261202, 20261208, 20261210, 20261215, 20261217, 20261223, 20261224
 const vocab = [
-// ===SYNC:VOCAB_START=== sync_date:2026-12-23 count:988
+// ===SYNC:VOCAB_START=== sync_date:2026-12-25 count:998
+  // --- 20261224 舒適圈、remain 與 keep 搭配 ---
+  {w:"functional",ipa:"/ˈfʌŋk.ʃən.əl/",pos:"adj.",cn:"能正常運作的",def:"Working in the right way.",exEn:"The display is still functional after the drop test.",exCn:"顯示器在落下測試後仍能正常運作。",cat:"workplace"},
+  {w:"equipment",ipa:"/ɪˈkwɪpmənt/",pos:"n.",cn:"器材、設備（不可數）",def:"The machines and tools you need for a job or activity.",exEn:"The gym ordered new equipment last month.",exCn:"健身房上個月訂了新器材。",cat:"workplace"},
+  {w:"judgment",ipa:"/ˈdʒʌdʒ.mənt/",pos:"n.",cn:"判斷（力）",def:"The ability to make good decisions.",exEn:"The inspector used good judgment.",exCn:"檢驗員做了很好的判斷。",cat:"workplace"},
+  {w:"decision-making",ipa:"/dɪˈsɪʒ.ənˌmeɪ.kɪŋ/",pos:"n.",cn:"決策（過程）",def:"The process of deciding what to do.",exEn:"Clear data makes decision-making easier.",exCn:"清楚的數據讓決策更容易。",cat:"workplace"},
+  {w:"committed",ipa:"/kəˈmɪt̬.ɪd/",pos:"adj.",cn:"投入的、堅定承諾的",def:"Working very hard for something you believe in.",exEn:"Our team is committed to quality.",exCn:"我們團隊致力於品質。",cat:"workplace"},
+  {w:"promotion",ipa:"/prəˈmoʊ.ʃən/",pos:"n.",cn:"升遷、升職",def:"A move to a higher job in a company.",exEn:"She got a promotion after two years.",exCn:"她兩年後升職了。",cat:"workplace"},
+  {w:"professional",ipa:"/prəˈfeʃ.ən.əl/",pos:"adj.",cn:"專業的",def:"Showing the skill of someone trained for a job.",exEn:"His report looks very professional.",exCn:"他的報告看起來很專業。",cat:"workplace"},
+  {w:"enhance",ipa:"/ɪnˈhæns/",pos:"v.",cn:"提升、增強",def:"To make something better.",exEn:"Good lighting can enhance inspection accuracy.",exCn:"良好的照明能提高檢驗準確度。",cat:"workplace"},
+  {w:"advance",ipa:"/ədˈvæns/",pos:"v.",cn:"推進、晉升（advance my career）",def:"To move forward or make progress.",exEn:"He took a course to advance in his field.",exCn:"他為了在專業領域更進一步而去上課。",cat:"learning"},
+  {w:"expect",ipa:"/ɪkˈspekt/",pos:"v.",cn:"預期、期望（expect + 受詞 + to V）",def:"To think something will probably happen.",exEn:"We expect the parts to arrive on Monday.",exCn:"我們預期零件星期一會到。",cat:"workplace"},
   // --- 20261223 important for／to、gain 搭配與 let／allow ---
   {w:"beneficial",ipa:"/ˌben.əˈfɪʃ.əl/",pos:"adj.",cn:"有益的（beneficial to／for）",def:"Good for you; helpful.",exEn:"Regular exercise is beneficial to your heart.",exCn:"規律運動對你的心臟有益。",cat:"health"},
   {w:"independence",ipa:"/ˌɪn.dɪˈpen.dəns/",pos:"n.",cn:"獨立、自主",def:"Being able to live or decide without help from others.",exEn:"Living alone taught him independence.",exCn:"一個人住讓他學會獨立。",cat:"daily"},
@@ -1093,8 +1104,10 @@ const vocab = [
 ];
 
 // 每個單字的筆記來源 (key = word, value = note title)
-// ===SYNC:SOURCES_START=== sync_date:2026-12-23
+// ===SYNC:SOURCES_START=== sync_date:2026-12-25
 const vocabSources = {
+  // --- 20261224 舒適圈、remain 與 keep 搭配 ---
+  "functional":"20261224 舒適圈、remain 與 keep 搭配","equipment":"20261224 舒適圈、remain 與 keep 搭配","judgment":"20261224 舒適圈、remain 與 keep 搭配","decision-making":"20261224 舒適圈、remain 與 keep 搭配","committed":"20261224 舒適圈、remain 與 keep 搭配","promotion":"20261224 舒適圈、remain 與 keep 搭配","professional":"20261224 舒適圈、remain 與 keep 搭配","enhance":"20261224 舒適圈、remain 與 keep 搭配","advance":"20261224 舒適圈、remain 與 keep 搭配","expect":"20261224 舒適圈、remain 與 keep 搭配",
   // --- 20261223 important for／to、gain 搭配與 let／allow ---
   "beneficial":"20261223 important for／to、gain 搭配與 let／allow","independence":"20261223 important for／to、gain 搭配與 let／allow","perspective":"20261223 important for／to、gain 搭配與 let／allow","educational":"20261223 important for／to、gain 搭配與 let／allow","allow":"20261223 important for／to、gain 搭配與 let／allow","important for":"20261223 important for／to、gain 搭配與 let／allow","important to":"20261223 important for／to、gain 搭配與 let／allow","gain someone's trust":"20261223 important for／to、gain 搭配與 let／allow",
   // --- 20261217 rather than、建議與管理用語 ---
@@ -1647,8 +1660,19 @@ const vocabSources = {
 };
 // ===SYNC:SOURCES_END===
 
-// ===SYNC:TRANS_START=== sync_date:2026-12-23 count:595
+// ===SYNC:TRANS_START=== sync_date:2026-12-25 count:605
 const allTrans = [
+  // --- 20261224 舒適圈、remain 與 keep 搭配 cn-en ---
+  {p:"走出我的舒適圈，對於發掘潛能、為未來創造更多機會很重要。",a:"Stepping outside my comfort zone is important for discovering my potential and creating more opportunities for the future.",h:"step outside my comfort zone；discover my potential",kw:["Stepping outside my comfort zone","discovering my potential"],src:"20261224 舒適圈、remain 與 keep 搭配"},
+  {p:"產品可靠度對我們的客戶很重要，因為他們期望健身器材在長期使用後仍保持安全、正常運作。",a:"Product reliability is important to our customers because they expect fitness equipment to remain safe and functional after long-term use.",h:"expect + 受詞 + to V；remain + 形容詞",kw:["expect fitness equipment to","remain safe and functional"],src:"20261224 舒適圈、remain 與 keep 搭配"},
+  {p:"依我看，AI 應該用來輔助我們做決策，而不是取代人的判斷。",a:"From my perspective, AI should be used to support our decision-making rather than replace human judgment.",h:"From my perspective；rather than + 原形",kw:["From my perspective","rather than replace","human judgment"],src:"20261224 舒適圈、remain 與 keep 搭配"},
+  {p:"在海外工作讓我變得更獨立，也提升了我解決問題的能力。",a:"Working overseas has helped me become more independent and improve my problem-solving skills.",h:"has helped + 受詞 + 原形；problem-solving skills",kw:["has helped me become","problem-solving skills"],src:"20261224 舒適圈、remain 與 keep 搭配"},
+  {p:"參加公司的 AI 競賽，可能帶來為日常工作開發實用解決方案的新機會。",a:"Taking part in the company's AI competition may open up new opportunities to develop practical solutions for daily work.",h:"V-ing 當主詞；open up new opportunities",kw:["Taking part in","open up new opportunities"],src:"20261224 舒適圈、remain 與 keep 搭配"},
+  {p:"機器在運轉期間必須保持安全。",a:"The machine needs to remain safe during operation.",h:"remain + 形容詞（stay 也可以，remain 較正式）",kw:["remain safe"],src:"20261224 舒適圈、remain 與 keep 搭配"},
+  {p:"我們公司需要在全球市場中保持競爭力。",a:"Our company needs to stay competitive in the global market.",h:"stay + 形容詞",kw:["stay competitive"],src:"20261224 舒適圈、remain 與 keep 搭配"},
+  {p:"持續學習新技能，以保持競爭力。",a:"Keep learning new skills to stay competitive.",h:"keep + V-ing；to + 原形表目的",kw:["Keep learning","stay competitive"],src:"20261224 舒適圈、remain 與 keep 搭配"},
+  {p:"我希望培養自己的技能，並預期這些技能能為我創造更好的職涯機會。",a:"I hope to develop my skills, and I expect these skills to create better career opportunities for me.",h:"hope to + 原形；expect + 受詞 + to V",kw:["hope to develop","expect these skills to"],src:"20261224 舒適圈、remain 與 keep 搭配"},
+  {p:"團隊合作對成功的專案很重要。",a:"Teamwork is important to a successful project.",h:"important to + 重視的事物",kw:["important to"],src:"20261224 舒適圈、remain 與 keep 搭配"},
   // --- 20261223 important for／to、gain 搭配與 let／allow cn-en ---
   {p:"即使我有很多任務要完成，我仍會抽時間學英文，因為提升溝通能力對我的職涯發展很重要。",a:"Even when I have numerous tasks to complete, I still make time to learn English because improving my communication skills is important for my career development.",h:"tasks to complete；important for + 效益",kw:["tasks to complete","make time to","important for"],src:"20261223 important for／to、gain 搭配與 let／allow"},
   {p:"聽長輩的建議，跟累積實務經驗一樣有用。",a:"Listening to older people's advice is as useful as gaining practical experience.",h:"as + 形容詞 + as；gain experience",kw:["as useful as","gaining practical experience"],src:"20261223 important for／to、gain 搭配與 let／allow"},
@@ -2316,7 +2340,26 @@ const allTrans = [
 ];
 
 const allKW = [
-// ===SYNC:KW_START=== sync_date:2026-12-23 count:132
+// ===SYNC:KW_START=== sync_date:2026-12-25 count:135
+  // --- 20261224 舒適圈、remain 與 keep 搭配（例句全部取自筆記）---
+  {w:"remain",ipa:"/rɪˈmeɪn/",tag:"保持（某種狀態）· v.（+ 形容詞；比 stay 正式）",exs:[
+    {en:"The delivery date remains unchanged.",cn:"交貨日期維持不變。"},
+    {en:"Please remain calm and use the stairs.",cn:"請保持冷靜並走樓梯。"},
+    {en:"The temperature must remain stable during the test.",cn:"測試期間溫度必須保持穩定。"},
+    {en:"Small shops must change to remain competitive.",cn:"小店必須改變才能保有競爭力。"},
+  ]},
+  {w:"expect",ipa:"/ɪkˈspekt/",tag:"預期、期望 · v.（expect (+ 受詞) to + 原形；比 hope 更有把握）",exs:[
+    {en:"We expect the parts to arrive on Monday.",cn:"我們預期零件星期一會到。"},
+    {en:"I expect to get a promotion.",cn:"我預期自己會升遷。"},
+    {en:"I expect to earn a higher salary.",cn:"我預期能賺到更高的薪水。"},
+    {en:"Product reliability is important to our customers because they expect fitness equipment to remain safe and functional after long-term use.",cn:"產品可靠度對我們的客戶很重要，因為他們期望健身器材在長期使用後仍保持安全、正常運作。"},
+  ]},
+  {w:"keep someone informed／updated",tag:"隨時讓某人掌握最新消息 · phr.（keep + 人 + 過去分詞）",exs:[
+    {en:"Please keep me informed about the shipment.",cn:"出貨情況請隨時讓我知道。"},
+    {en:"The school keeps parents informed by email.",cn:"學校用電子郵件讓家長掌握資訊。"},
+    {en:"I will keep you updated on the repair.",cn:"維修進度我會隨時更新給你。"},
+    {en:"Keep the manager updated every Friday.",cn:"每週五向主管更新進度。"},
+  ]},
   // --- 20261223 important for／to、gain 搭配與 let／allow（例句全部取自筆記）---
   {w:"important for",tag:"對…有幫助（效益、目的、結果）· phr.",exs:[
     {en:"Sleep is important for children's growth.",cn:"睡眠對孩子的成長很重要。"},
@@ -4231,7 +4274,28 @@ const articles = [
 // 題型：mc（answer 為 0-based 索引）、fill（answer 為可接受答案陣列）。請勿手動更動 SYNC 標記行。
 // ═══════════════════════════════════════════════
 const DAYQUIZ = {
-// ===SYNC:DAYQUIZ_START=== sync_date:2026-12-23 count:56
+// ===SYNC:DAYQUIZ_START=== sync_date:2026-12-25 count:57
+  "20261224": {
+    title: "舒適圈、remain 與 keep 搭配",
+    subtitle: "Comfort Zone, Remain & Keep",
+    questions: [
+      {type:"mc",tag:"改錯",q:"哪一句正確？",options:["Walking outside comfortable zone is important for finding my potential.","Stepping outside my comfort zone is important for discovering my potential."],answer:1,explain:"「舒適圈」說 comfort zone，「走出」用 step outside；發掘潛能用 discover。"},
+      {type:"mc",tag:"hope／expect",q:"They ___ fitness equipment to remain safe and functional.",options:["hope","expect"],answer:1,explain:"「受詞 + to V」要用 expect，hope 不能這樣接。"},
+      {type:"mc",tag:"remain",q:"They expect fitness equipment to ___ safe and functional.",options:["maintain","remain"],answer:1,explain:"maintain 接名詞；後面是形容詞要用 remain。"},
+      {type:"fill",tag:"介系詞",q:"___ my perspective, AI should be used to support our decision-making.",cn:"依我看，AI 應該用來輔助我們做決策。",answer:["From","from"],explain:"From my perspective 的介系詞是 from。"},
+      {type:"mc",tag:"搭配詞",q:"AI should support our decision-making rather than replace ___.",options:["human's decisions","human judgment"],answer:1,explain:"human's decisions 不自然，用 human judgment。"},
+      {type:"mc",tag:"改錯",q:"哪一句正確？",options:["Working overseas has helped me become more independent and improve my problem-solving skills.","Working overseas helped me gain independence and solve problem quickly."],answer:0,explain:"problem 可數，要說 solve problems 或 problem-solving skills；has helped 表示影響持續到現在。"},
+      {type:"fill",tag:"remain",q:"The machine needs to ___ safe during operation.",cn:"機器在運轉期間必須保持安全。",answer:["remain","stay"],explain:"remain + 形容詞；stay 也可以，remain 較正式。"},
+      {type:"mc",tag:"remain",q:"Please remain ___ and use the stairs.",options:["calmly","calm"],answer:1,explain:"remain 接形容詞：remain calm，不是 remain calmly。"},
+      {type:"mc",tag:"keep",q:"We need to keep ___ our products.",options:["to improve","improving"],answer:1,explain:"keep 後面的動作要用 V-ing，不能接 to + 原形。"},
+      {type:"fill",tag:"keep",q:"Please keep me ___ about the shipment. (inform)",cn:"出貨情況請隨時讓我知道。",answer:["informed"],explain:"keep + 人 + informed／updated：過去分詞當形容詞，描述那個人的狀態。"},
+      {type:"mc",tag:"keep",q:"「我們還在測試，我會隨時跟你更新。」哪一句正確？",options:["We are staying testing. I will keep you updated.","We are still testing. I will keep you updated."],answer:1,explain:"不說 stay testing；說明現況用 still testing，持續做某個動作用 keep testing。"},
+      {type:"mc",tag:"hope／expect",q:"有根據地認為「我很可能會升遷」：",options:["I hope to get a promotion.","I expect to get a promotion."],answer:1,explain:"hope 是希望但不確定；expect 是有根據地認為很可能會發生。"},
+      {type:"mc",tag:"for／to",q:"Good sleep is important ___ your memory.",options:["to","for"],answer:1,explain:"important for 強調好處、優勢或目標。"},
+      {type:"mc",tag:"搭配詞",q:"「走出舒適圈」怎麼說？",options:["step outside my comfort zone","walk out my comfortable zone"],answer:0,explain:"step outside my comfort zone 走出舒適圈。"},
+      {type:"trans",tag:"翻譯",q:"持續學習新技能，以保持競爭力。",answer:"Keep learning new skills to stay competitive.",explain:"keep + V-ing 開頭的祈使句；to stay competitive 表示目的。"},
+    ]
+  },
   "20261223": {
     title: "important for／to、gain 搭配與 let／allow",
     subtitle: "Important For/To, Gain & Let/Allow",
@@ -6578,7 +6642,23 @@ const DAYQUIZ = {
 // 沒有腳本的日期會自動退回「教練只說引導語」的模式。
 // ═══════════════════════════════════════════════
 const DAYTALK = {
-// ===SYNC:DAYTALK_START=== sync_date:2026-12-23 count:30
+// ===SYNC:DAYTALK_START=== sync_date:2026-12-25 count:31
+  "20261224": {
+    title: "舒適圈、remain 與 keep 搭配",
+    turns: [
+      {q:"A coworker asks why you joined the hard AI training this year. What do you say?",qCn:"同事問你今年為什麼參加很難的 AI 訓練。你怎麼說？",en:"Stepping outside my comfort zone is important for discovering my potential and creating more opportunities for the future.",cn:"走出我的舒適圈，對於發掘潛能、為未來創造更多機會很重要。",hint:"step outside my comfort zone；discover"},
+      {q:"A new engineer asks why customers care so much about product reliability. What do you say?",qCn:"新工程師問你客戶為什麼這麼在意產品可靠度。你怎麼說？",en:"Product reliability is important to our customers because they expect fitness equipment to remain safe and functional after long-term use.",cn:"產品可靠度對我們的客戶很重要，因為他們期望健身器材在長期使用後仍保持安全、正常運作。",hint:"expect + 受詞 + to V；remain + 形容詞"},
+      {q:"Your manager asks whether AI should make decisions for the team. What do you say?",qCn:"主管問你 AI 是否該替團隊做決定。你怎麼說？",en:"From my perspective, AI should be used to support our decision-making rather than replace human judgment.",cn:"依我看，AI 應該用來輔助我們做決策，而不是取代人的判斷。",hint:"From my perspective；rather than"},
+      {q:"A friend asks how working overseas has changed you. What do you say?",qCn:"朋友問你海外工作讓你有什麼改變。你怎麼說？",en:"Working overseas has helped me become more independent and improve my problem-solving skills.",cn:"在海外工作讓我變得更獨立，也提升了我解決問題的能力。",hint:"has helped me + 原形"},
+      {q:"A coworker asks if the company's AI competition is worth joining. What do you say?",qCn:"同事問你公司的 AI 競賽值不值得參加。你怎麼說？",en:"Taking part in the company's AI competition may open up new opportunities to develop practical solutions for daily work.",cn:"參加公司的 AI 競賽，可能帶來為日常工作開發實用解決方案的新機會。",hint:"V-ing 當主詞；may"},
+      {q:"A new operator asks what matters most while the machine is running. What do you say?",qCn:"新作業員問你機器運轉時最重要的是什麼。你怎麼說？",en:"The machine needs to remain safe during operation.",cn:"機器在運轉期間必須保持安全。",hint:"remain + 形容詞"},
+      {q:"Your boss asks why the company keeps cutting costs. What do you say?",qCn:"老闆問你公司為什麼一直在降低成本。你怎麼說？",en:"Our company needs to stay competitive in the global market.",cn:"我們公司需要在全球市場中保持競爭力。",hint:"stay competitive"},
+      {q:"A junior coworker asks for one piece of career advice. What do you say?",qCn:"資淺同事請你給一個職涯建議。你怎麼說？",en:"Keep learning new skills to stay competitive.",cn:"持續學習新技能，以保持競爭力。",hint:"keep + V-ing"},
+      {q:"Your manager asks you about the new machine test. What do you say?",qCn:"主管問你新機器測試的狀況。你怎麼說？",en:"We are still testing the machines.",cn:"我們還在測試這些機器。",hint:"still + V-ing"},
+      {q:"Your teacher asks about your plans for next year. What do you say?",qCn:"老師問你明年的計畫。你怎麼說？",en:"I hope to develop my skills, and I expect these skills to create better career opportunities for me.",cn:"我希望培養自己的技能，並預期這些技能能為我創造更好的職涯機會。",hint:"hope to；expect + 受詞 + to V"},
+      {q:"A classmate asks if working abroad has any other benefits. What do you say?",qCn:"同學問你在國外工作還有沒有別的好處。你怎麼說？",en:"Working overseas can also help me save money quickly.",cn:"在海外工作也能幫我快速存錢。",hint:"help me + 原形"},
+    ]
+  },
   "20261223": {
     title: "important for／to、gain 搭配與 let／allow",
     turns: [

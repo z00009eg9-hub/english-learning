@@ -43137,6 +43137,631 @@ window.BOOK = {
         "aCn": "學英文為我打開新的機會，也幫助我從不同角度看世界。"
       }
     ]
+  },
+  /* ---- bk20261224 Comfort Zone, Remain & Keep ---- */
+  {
+    "id": "bk20261224",
+    "video": true,
+    "icon": "🚀",
+    "date": "2026-12-24",
+    "doc": "https://docs.google.com/document/d/1aa-a8IdqDxGHcANrIMiDyjma187ON1CYZqRTcs1hzxM/edit",
+    "title": "Comfort Zone, Remain & Keep",
+    "titleCn": "舒適圈、remain 與 keep 搭配",
+    "topics": "作業複習(comfort zone／expect + 受詞 + to V／From my perspective／has helped／V-ing 當主詞)・單字・片語與搭配詞(remain + 形容詞／keep 搭配／職涯成長)・remain vs. stay・keep + V-ing・hope vs. expect・keep／continue／still・important to vs. for・課堂練習與口說",
+    "iconSvg": "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"48\" cy=\"48\" r=\"45\" fill=\"#fff\" stroke=\"#f0c9a0\" stroke-width=\"3\"/><circle cx=\"36\" cy=\"54\" r=\"21\" fill=\"#f7e3c9\" stroke=\"#2b2118\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><rect x=\"24\" y=\"52\" width=\"24\" height=\"10\" rx=\"3\" fill=\"#fff\" stroke=\"#2b2118\" stroke-width=\"2.6\"/><path d=\"M26 62v4M46 62v4\" stroke=\"#2b2118\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"66\" cy=\"28\" r=\"6\" fill=\"#e8813a\" stroke=\"#2b2118\" stroke-width=\"3\"/><path d=\"M66 34l-2 16M64 50l-7 11M64 50l9 9M65 40l-9 4M65 40l9-5\" stroke=\"#2b2118\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M62 74h20l-6-5m6 5l-6 5\" stroke=\"#e8813a\" stroke-width=\"3.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></svg>",
+    "hwTitle": "I. ★ 12/24 作業複習 Homework Review",
+    "hw": [
+      {
+        "n": 1,
+        "wrong": "Walking outside comfortable zoen is important for finding my potential and creating more opportunities for the future.",
+        "fix": "Stepping outside my comfort zone is important for discovering my potential and creating more opportunities for the future.",
+        "cn": "走出我的舒適圈，對於發掘潛能、為未來創造更多機會很重要。",
+        "pat": "Stepping outside my comfort zone + is important for + V-ing and V-ing",
+        "note": "「舒適圈」說 comfort zone，「走出」用 step outside。發掘潛能用 discover；finding 聽起來像在找遺失的東西。"
+      },
+      {
+        "n": 2,
+        "wrong": "Product reliability is important to our customers because they hope fitness equipment to maintain safe and functional after long-term use.",
+        "fix": "Product reliability is important to our customers because they expect fitness equipment to remain safe and functional after long-term use.",
+        "cn": "產品可靠度對我們的客戶很重要，因為他們期望健身器材在長期使用後仍保持安全、正常運作。",
+        "pat": "expect + 受詞 + to + 原形動詞；remain + 形容詞",
+        "note": "「受詞 + to V」要用 expect，hope 不能這樣接。maintain 接名詞；後面是形容詞要用 remain。"
+      },
+      {
+        "n": 3,
+        "wrong": "For my perspective, AI should be used to support our decisions instead of replacing human's decisions.",
+        "fix": "From my perspective, AI should be used to support our decision-making rather than replace human judgment.",
+        "cn": "依我看，AI 應該用來輔助我們做決策，而不是取代人的判斷。",
+        "pat": "From my perspective, ... should be used to + 原形 + rather than + 原形",
+        "note": "From my perspective 的介系詞是 from。human's decisions 不自然，用 human judgment。rather than 前後對稱：to support … rather than replace。"
+      },
+      {
+        "n": 4,
+        "wrong": "Working overseas helped me gain independence and solve problem quickly.",
+        "fix": "Working overseas has helped me become more independent and improve my problem-solving skills.",
+        "cn": "在海外工作讓我變得更獨立，也提升了我解決問題的能力。",
+        "pat": "V-ing 當主詞 + has helped + 受詞 + 原形動詞 and 原形動詞",
+        "note": "problem 可數：solve problems 或 problem-solving skills。has helped 表示影響持續到現在。help + 受詞 + 原形，become 與 improve 並列。"
+      },
+      {
+        "n": 5,
+        "ok": "Taking part in the company's AI competition may open up new opportunities to develop practical solutions for daily work.",
+        "cn": "參加公司的 AI 競賽，可能帶來為日常工作開發實用解決方案的新機會。",
+        "pat": "V-ing 當主詞 + may + 原形動詞 + opportunities to + 原形動詞",
+        "note": "這句話文法正確。動名詞片語 Taking part in... 當主詞。may 表示「有可能」，語氣比 will 保留。"
+      }
+    ],
+    "vocabTitle": "II. 單字 Vocabulary",
+    "vocab": [
+      {
+        "w": "potential",
+        "ipa": "/pəˈtenʃəl/",
+        "pos": "n.",
+        "cn": "潛力、潛能",
+        "ex": "The new engineer shows a lot of potential.",
+        "exCn": "這位新工程師很有潛力。",
+        "star": true
+      },
+      {
+        "w": "reliability",
+        "ipa": "/rɪˌlaɪ.əˈbɪl.ə.t̬i/",
+        "pos": "n.",
+        "cn": "可靠度",
+        "ex": "We test each bike to check its reliability.",
+        "exCn": "我們測試每台健身車的可靠度。",
+        "star": true
+      },
+      {
+        "w": "functional",
+        "ipa": "/ˈfʌŋk.ʃən.əl/",
+        "pos": "adj.",
+        "cn": "能正常運作的",
+        "ex": "The display is still functional after the drop test.",
+        "exCn": "顯示器在落下測試後仍能正常運作。"
+      },
+      {
+        "w": "equipment",
+        "ipa": "/ɪˈkwɪpmənt/",
+        "pos": "n.",
+        "cn": "器材、設備（不可數）",
+        "ex": "The gym ordered new equipment last month.",
+        "exCn": "健身房上個月訂了新器材。"
+      },
+      {
+        "w": "perspective",
+        "ipa": "/pɚˈspek.tɪv/",
+        "pos": "n.",
+        "cn": "觀點、角度",
+        "ex": "Try to see it from the user's perspective.",
+        "exCn": "試著從使用者的角度來看。",
+        "star": true
+      },
+      {
+        "w": "judgment",
+        "ipa": "/ˈdʒʌdʒ.mənt/",
+        "pos": "n.",
+        "cn": "判斷（力）",
+        "ex": "The inspector used good judgment.",
+        "exCn": "檢驗員做了很好的判斷。",
+        "star": true
+      },
+      {
+        "w": "decision-making",
+        "ipa": "/dɪˈsɪʒ.ənˌmeɪ.kɪŋ/",
+        "pos": "n.",
+        "cn": "決策（過程）",
+        "ex": "Clear data makes decision-making easier.",
+        "exCn": "清楚的數據讓決策更容易。",
+        "star": true
+      },
+      {
+        "w": "independent",
+        "ipa": "/ˌɪn.dɪˈpen.dənt/",
+        "pos": "adj.",
+        "cn": "獨立的",
+        "ex": "Children become more independent at school.",
+        "exCn": "孩子在學校會變得更獨立。"
+      },
+      {
+        "w": "competitive",
+        "ipa": "/kəmˈpet̬.ə.t̬ɪv/",
+        "pos": "adj.",
+        "cn": "有競爭力的",
+        "ex": "Our price is very competitive.",
+        "exCn": "我們的價格很有競爭力。",
+        "star": true
+      },
+      {
+        "w": "competition",
+        "ipa": "/ˌkɑːmpəˈtɪʃən/",
+        "pos": "n.",
+        "cn": "競賽、競爭",
+        "ex": "Twenty teams joined the competition.",
+        "exCn": "二十支隊伍參加了比賽。"
+      },
+      {
+        "w": "committed",
+        "ipa": "/kəˈmɪt̬.ɪd/",
+        "pos": "adj.",
+        "cn": "投入的、堅定承諾的",
+        "ex": "Our team is committed to quality.",
+        "exCn": "我們團隊致力於品質。",
+        "star": true
+      },
+      {
+        "w": "practical",
+        "ipa": "/ˈpræk.tɪ.kəl/",
+        "pos": "adj.",
+        "cn": "實用的",
+        "ex": "This is a practical tool for new staff.",
+        "exCn": "這是對新人很實用的工具。"
+      },
+      {
+        "w": "solution",
+        "ipa": "/səˈluː.ʃən/",
+        "pos": "n.",
+        "cn": "解決方案",
+        "ex": "We found a simple solution to the noise problem.",
+        "exCn": "我們找到解決噪音問題的簡單方法。"
+      },
+      {
+        "w": "promotion",
+        "ipa": "/prəˈmoʊ.ʃən/",
+        "pos": "n.",
+        "cn": "升遷、升職",
+        "ex": "She got a promotion after two years.",
+        "exCn": "她兩年後升職了。"
+      },
+      {
+        "w": "professional",
+        "ipa": "/prəˈfeʃ.ən.əl/",
+        "pos": "adj.",
+        "cn": "專業的",
+        "ex": "His report looks very professional.",
+        "exCn": "他的報告看起來很專業。"
+      },
+      {
+        "w": "enhance",
+        "ipa": "/ɪnˈhæns/",
+        "pos": "v.",
+        "cn": "提升、增強",
+        "ex": "Good lighting can enhance inspection accuracy.",
+        "exCn": "良好的照明能提高檢驗準確度。",
+        "star": true
+      },
+      {
+        "w": "advance",
+        "ipa": "/ədˈvæns/",
+        "pos": "v.",
+        "cn": "推進、晉升",
+        "ex": "He took a course to advance in his field.",
+        "exCn": "他為了在專業領域更進一步而去上課。"
+      },
+      {
+        "w": "expect",
+        "ipa": "/ɪkˈspekt/",
+        "pos": "v.",
+        "cn": "預期、期望",
+        "ex": "We expect the parts to arrive on Monday.",
+        "exCn": "我們預期零件星期一會到。",
+        "star": true
+      }
+    ],
+    "phrasesTitle": "III. 片語與搭配詞 Phrases & Collocations",
+    "phrasesCard": true,
+    "phrases": [
+      {
+        "p": "remain safe",
+        "cn": "保持安全",
+        "ex": "Workers must remain safe near moving parts.",
+        "exCn": "工人在運轉零件旁必須保持安全。",
+        "ex2": "The road did not remain safe after the storm.",
+        "ex2Cn": "暴風雨後道路就不安全了。"
+      },
+      {
+        "p": "remain functional",
+        "cn": "維持正常運作",
+        "ex": "The motor should remain functional for ten years.",
+        "exCn": "馬達應能正常運作十年。",
+        "ex2": "Only one elevator remained functional.",
+        "ex2Cn": "只有一台電梯還能正常使用。"
+      },
+      {
+        "p": "remain effective",
+        "cn": "保持有效",
+        "ex": "Will this medicine remain effective next year?",
+        "exCn": "這種藥到明年還有效嗎？",
+        "ex2": "The rule remains effective until March.",
+        "ex2Cn": "這項規定到三月前都有效。"
+      },
+      {
+        "p": "remain unchanged",
+        "cn": "保持不變",
+        "ex": "The delivery date remains unchanged.",
+        "exCn": "交貨日期維持不變。",
+        "ex2": "Our office hours will remain unchanged.",
+        "ex2Cn": "我們的上班時間將維持不變。"
+      },
+      {
+        "p": "remain calm",
+        "cn": "保持冷靜",
+        "ex": "Please remain calm and use the stairs.",
+        "exCn": "請保持冷靜並走樓梯。",
+        "ex2": "He remained calm during the audit.",
+        "ex2Cn": "他在稽核時保持冷靜。"
+      },
+      {
+        "p": "remain stable",
+        "cn": "保持穩定",
+        "ex": "Oil prices remained stable this week.",
+        "exCn": "本週油價保持穩定。",
+        "ex2": "The temperature must remain stable during the test.",
+        "ex2Cn": "測試期間溫度必須保持穩定。"
+      },
+      {
+        "p": "remain independent",
+        "cn": "保持獨立",
+        "ex": "My grandmother wants to remain independent.",
+        "exCn": "我奶奶想維持獨立生活。",
+        "ex2": "The quality team should remain independent.",
+        "ex2Cn": "品保團隊應保持獨立。"
+      },
+      {
+        "p": "remain competitive",
+        "cn": "保持競爭力",
+        "ex": "Small shops must change to remain competitive.",
+        "exCn": "小店必須改變才能保有競爭力。",
+        "ex2": "Lower costs help the factory remain competitive.",
+        "ex2Cn": "降低成本幫助工廠維持競爭力。"
+      },
+      {
+        "p": "remain committed",
+        "cn": "保持投入／堅定承諾",
+        "ex": "We remain committed to customer safety.",
+        "exCn": "我們仍堅定承諾顧客安全。",
+        "ex2": "She remained committed to her study plan.",
+        "ex2Cn": "她持續投入她的讀書計畫。"
+      },
+      {
+        "p": "remain focused",
+        "cn": "保持專注",
+        "ex": "It is hard to remain focused in a noisy room.",
+        "exCn": "在吵雜的房間很難保持專注。",
+        "ex2": "Short breaks help me remain focused.",
+        "ex2Cn": "短暫休息幫助我保持專注。"
+      },
+      {
+        "p": "remain available",
+        "cn": "仍然可以使用／仍然有空",
+        "ex": "The old manual will remain available online.",
+        "exCn": "舊手冊線上仍可查閱。",
+        "ex2": "I will remain available after 6 p.m.",
+        "ex2Cn": "六點後我還是有空。"
+      },
+      {
+        "p": "keep working",
+        "cn": "繼續工作",
+        "ex": "They kept working after the meeting.",
+        "exCn": "會議後他們繼續工作。",
+        "ex2": "My old laptop keeps working well.",
+        "ex2Cn": "我的舊筆電一直運作良好。"
+      },
+      {
+        "p": "keep learning",
+        "cn": "持續學習",
+        "ex": "Good engineers keep learning.",
+        "exCn": "好的工程師會持續學習。",
+        "ex2": "I want to keep learning Japanese.",
+        "ex2Cn": "我想繼續學日文。"
+      },
+      {
+        "p": "keep improving",
+        "cn": "持續進步",
+        "ex": "Your pronunciation keeps improving.",
+        "exCn": "你的發音一直在進步。",
+        "ex2": "The new process keeps improving week by week.",
+        "ex2Cn": "新流程每週都在改善。"
+      },
+      {
+        "p": "keep practicing",
+        "cn": "持續練習",
+        "ex": "Keep practicing and you will speak more naturally.",
+        "exCn": "持續練習，你會說得更自然。",
+        "ex2": "She keeps practicing the piano every night.",
+        "ex2Cn": "她每晚持續練鋼琴。"
+      },
+      {
+        "p": "keep trying",
+        "cn": "繼續嘗試",
+        "ex": "Don't give up. Keep trying!",
+        "exCn": "別放棄，繼續試！",
+        "ex2": "He kept trying until the machine started.",
+        "ex2Cn": "他一直試到機器啟動為止。"
+      },
+      {
+        "p": "keep moving",
+        "cn": "繼續前進",
+        "ex": "Please keep moving toward the exit.",
+        "exCn": "請繼續往出口走。",
+        "ex2": "We have to keep moving despite the delay.",
+        "ex2Cn": "即使延誤，我們也得繼續推進。"
+      },
+      {
+        "p": "keep growing",
+        "cn": "持續成長",
+        "ex": "The online market keeps growing.",
+        "exCn": "網路市場持續成長。",
+        "ex2": "Plants keep growing in spring.",
+        "ex2Cn": "植物在春天持續生長。"
+      },
+      {
+        "p": "keep developing",
+        "cn": "持續發展",
+        "ex": "The city keeps developing quickly.",
+        "exCn": "這座城市持續快速發展。",
+        "ex2": "We should keep developing our own products.",
+        "ex2Cn": "我們應持續開發自家產品。"
+      },
+      {
+        "p": "keep exercising",
+        "cn": "持續運動",
+        "ex": "My doctor told me to keep exercising.",
+        "exCn": "醫生要我持續運動。",
+        "ex2": "I keep exercising even in winter.",
+        "ex2Cn": "即使冬天我也持續運動。"
+      },
+      {
+        "p": "keep in touch",
+        "cn": "保持聯繫",
+        "ex": "Let's keep in touch after you move.",
+        "exCn": "你搬家後我們保持聯絡。",
+        "ex2": "I still keep in touch with my old classmates.",
+        "ex2Cn": "我仍和老同學保持聯繫。"
+      },
+      {
+        "p": "keep someone informed",
+        "cn": "隨時向某人提供最新資訊",
+        "ex": "Please keep me informed about the shipment.",
+        "exCn": "出貨情況請隨時讓我知道。",
+        "ex2": "The school keeps parents informed by email.",
+        "ex2Cn": "學校用電子郵件讓家長掌握資訊。"
+      },
+      {
+        "p": "keep someone updated",
+        "cn": "隨時向某人更新最新消息",
+        "ex": "I will keep you updated on the repair.",
+        "exCn": "維修進度我會隨時更新給你。",
+        "ex2": "Keep the manager updated every Friday.",
+        "ex2Cn": "每週五向主管更新進度。"
+      },
+      {
+        "p": "keep a promise",
+        "cn": "信守承諾",
+        "ex": "Dad always keeps his promises.",
+        "exCn": "爸爸總是信守承諾。",
+        "ex2": "We must keep our promise to the customer.",
+        "ex2Cn": "我們必須遵守對客戶的承諾。"
+      },
+      {
+        "p": "keep a record",
+        "cn": "保留紀錄",
+        "ex": "Keep a record of every test result.",
+        "exCn": "每次測試結果都要留紀錄。",
+        "ex2": "I keep a record of my monthly spending.",
+        "ex2Cn": "我會記錄每個月的花費。"
+      },
+      {
+        "p": "discover my full potential",
+        "cn": "發揮並探索自己的全部潛能",
+        "ex": "This project helped me discover my full potential.",
+        "exCn": "這個專案幫我發掘自己全部的潛能。",
+        "ex2": "Sports let children discover their full potential.",
+        "ex2Cn": "運動讓孩子探索自己的全部潛能。"
+      },
+      {
+        "p": "broaden my horizons",
+        "cn": "開闊視野",
+        "ex": "I read foreign news to broaden my horizons.",
+        "exCn": "我看外國新聞來開闊視野。",
+        "ex2": "Visiting the trade show broadened my horizons.",
+        "ex2Cn": "參觀展覽開闊了我的視野。"
+      },
+      {
+        "p": "step outside my comfort zone",
+        "cn": "走出舒適圈",
+        "ex": "Giving a speech made me step outside my comfort zone.",
+        "exCn": "上台演講讓我走出舒適圈。",
+        "ex2": "Try to step outside your comfort zone once a week.",
+        "ex2Cn": "試著每週走出舒適圈一次。"
+      },
+      {
+        "p": "enhance my professional skills",
+        "cn": "提升專業技能",
+        "ex": "I joined the training to enhance my professional skills.",
+        "exCn": "我參加訓練來提升專業技能。",
+        "ex2": "Reading standards can enhance your professional skills.",
+        "ex2Cn": "研讀標準能提升你的專業技能。"
+      },
+      {
+        "p": "advance my career",
+        "cn": "推動職涯發展",
+        "ex": "A certificate may help me advance my career.",
+        "exCn": "證照或許能幫助我的職涯發展。",
+        "ex2": "He moved to Vietnam to advance his career.",
+        "ex2Cn": "他為了職涯發展搬到越南。"
+      },
+      {
+        "p": "keep your word",
+        "cn": "信守諾言（= keep your promise）",
+        "ex": "You can trust Amy because she always keeps her word.",
+        "exCn": "Amy 說到做到，可以信任。",
+        "ex2": "The supplier kept its word and shipped the parts early.",
+        "ex2Cn": "供應商說到做到，提早出了零件。"
+      },
+      {
+        "p": "develop my language skills",
+        "cn": "培養語言能力",
+        "ex": "I watch English videos to develop my language skills.",
+        "exCn": "我看英文影片來培養語言能力。",
+        "ex2": "Having a pen pal helped me develop my language skills.",
+        "ex2Cn": "有筆友幫助我培養了語言能力。"
+      }
+    ],
+    "grammarTitle": "IV. 句型與文法解說 Sentence Patterns & Grammar",
+    "grammar": [
+      {
+        "k": "IV-A",
+        "title": "remain vs. stay",
+        "pat": "remain / stay + 形容詞",
+        "pts": [
+          "兩者意思都是「保持某種狀態」；remain 比較正式專業，常用在商業英文與報告。",
+          "stay 比較口語。課堂以 Remain unchanged（保持不變）示範正式說法。",
+          "🔬 stay unchanged 也沒有錯，正式文件較常用 remain。remain 接形容詞：remain calm，不是 remain calmly。"
+        ],
+        "exs": [
+          {
+            "tag": "stay",
+            "en": "Our company needs to stay competitive in the global market.",
+            "cn": "我們公司需要在全球市場中保持競爭力。"
+          }
+        ]
+      },
+      {
+        "k": "IV-B",
+        "title": "keep + V-ing 與 keep + 人 + 形容詞",
+        "pat": "keep + V-ing（持續做）　keep + 人 + informed / updated",
+        "pts": [
+          "keep 後面的動作要用 V-ing，不能接 to + 原形。",
+          "informed、updated 是過去分詞當形容詞，描述「那個人」的狀態。",
+          "🔬 Keep + V-ing 開頭的祈使句常用來鼓勵人。句尾的 to stay competitive 表示目的。"
+        ],
+        "exs": [
+          {
+            "tag": "keep + V-ing",
+            "en": "We need to keep improving our products.",
+            "cn": "我們需要持續改進產品。"
+          },
+          {
+            "tag": "keep + V-ing",
+            "en": "Keep learning new skills to stay competitive.",
+            "cn": "持續學習新技能，以保持競爭力。"
+          }
+        ]
+      },
+      {
+        "k": "IV-C",
+        "title": "hope vs. expect",
+        "pat": "hope to + 原形　expect (+ 受詞) to + 原形",
+        "pts": [
+          "hope：希望發生，但不確定會不會。",
+          "expect：有根據地認為很可能會發生。",
+          "🔬 換主詞時：expect + 受詞 + to V；hope 要接子句。"
+        ],
+        "exs": [
+          {
+            "tag": "hope",
+            "en": "I hope to get a promotion.",
+            "cn": "我希望能升遷。"
+          },
+          {
+            "tag": "expect",
+            "en": "I expect to get a promotion.",
+            "cn": "我預期自己會升遷。"
+          },
+          {
+            "tag": "hope／expect",
+            "en": "I hope to develop my skills, and I expect these skills to create better career opportunities for me.",
+            "cn": "我希望培養自己的技能，並預期這些技能能為我創造更好的職涯機會。"
+          },
+          {
+            "tag": "expect",
+            "en": "I expect to earn a higher salary.",
+            "cn": "我預期能賺到更高的薪水。"
+          }
+        ]
+      },
+      {
+        "k": "IV-D",
+        "title": "keep／continue／still：表達「持續」",
+        "pat": "keep + V-ing　continue + V-ing 或 to + 原形",
+        "pts": [
+          "不說 stay testing；持續做某個動作用 keep testing。stay／remain 後面接形容詞。",
+          "continue 也能表達持續；課堂的例子裡，老師建議用 keep doing something。",
+          "說明某件事的最新狀況：keep someone updated about + 事情。"
+        ],
+        "exs": [
+          {
+            "tag": "still",
+            "en": "We are still testing the machines.",
+            "cn": "我們還在測試這些機器。"
+          },
+          {
+            "tag": "still",
+            "en": "The machine is still under test.",
+            "cn": "這台機器仍在測試中。"
+          }
+        ]
+      },
+      {
+        "k": "IV-E",
+        "title": "important to vs. important for",
+        "pat": "important to + 人／重視的事物　important for + 好處／目的",
+        "pts": [
+          "important to：對某人、或對某個被重視的事物很重要，例如職涯、健康的關係。",
+          "important for：強調好處、優勢或目標。"
+        ],
+        "exs": [
+          {
+            "tag": "important to",
+            "en": "Teamwork is important to a successful project.",
+            "cn": "團隊合作對成功的專案很重要。"
+          },
+          {
+            "tag": "important for",
+            "en": "Good sleep is important for your memory.",
+            "cn": "好的睡眠對記憶力很重要。"
+          }
+        ]
+      }
+    ],
+    "extraTitle": "V. 課堂練習與口說 Practice & Speaking",
+    "extra": [
+      {
+        "title": "A. 填空",
+        "exs": [
+          {
+            "tag": "答案",
+            "en": "The machine needs to remain safe during operation.",
+            "cn": "機器在運轉期間必須保持安全。（題目：The machine needs to _____ safe during operation.；stay 也可以，remain 較正式）"
+          }
+        ]
+      },
+      {
+        "title": "B. 口說範例：海外工作與持續進修",
+        "exs": [
+          {
+            "tag": "口說",
+            "en": "Working overseas has created great opportunities for me to discover my potential, develop my communication skills, and step outside my comfort zone. During this time, I was also able to earn a higher salary and become more independent.",
+            "cn": "在海外工作為我創造了很好的機會，讓我發掘潛能、培養溝通能力並走出舒適圈。這段期間，我也得以賺到更高的薪水，並變得更獨立。"
+          },
+          {
+            "tag": "口說",
+            "en": "I believe developing new skills is important for everyone who wants to stay competitive in the workplace. Keeping yourself updated with the latest knowledge and skills can help you grow professionally and create more opportunities for your future.",
+            "cn": "我相信，對每個想在職場上保持競爭力的人來說，培養新技能很重要。持續更新最新的知識與技能，能幫助你在專業上成長，並為未來創造更多機會。"
+          }
+        ]
+      },
+      {
+        "title": "C. 海外工作的另一個好處",
+        "exs": [
+          {
+            "tag": "例句",
+            "en": "Working overseas can also help me save money quickly.",
+            "cn": "在海外工作也能幫我快速存錢。"
+          }
+        ]
+      }
+    ]
   }
   ]
 };
