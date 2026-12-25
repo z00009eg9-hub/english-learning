@@ -3653,7 +3653,7 @@ window.VIDEO.bk20260811 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "V-ing 片語當主詞：動詞用單數", art: "twoMonitors",
         rows: [
-          { lab: "❌", blocks: [{ t: "Using two monitors", k: "s" }, { t: "are", k: "v", x: true }, { t: "an efficient setup", k: "o" }] },
+          { lab: "❌", blocks: [{ t: "Using two monitors", k: "s" }, { t: "are", k: "x" }, { t: "an efficient setup", k: "o" }] },
           { lab: "✅", blocks: [{ t: "Using two monitors", k: "s" }, { t: "is", k: "v", add: true }, { t: "an efficient setup", k: "o" }] }
         ],
         note: "雖然提到「兩個」螢幕，主詞是「使用兩個螢幕」這一件事，所以用 is。" },
@@ -3674,7 +3674,7 @@ window.VIDEO.bk20260811 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "make up for + 事 ／ make it up to + 人", art: "gift",
         rows: [
-          { lab: "❌", blocks: [{ t: "make up for", k: "v" }, { t: "someone", k: "o", x: true }] },
+          { lab: "❌", blocks: [{ t: "make up for", k: "v" }, { t: "someone", k: "x" }] },
           { lab: "✅ 事", blocks: [{ t: "make up for", k: "v" }, { t: "something", k: "o" }] },
           { lab: "✅ 人", blocks: [{ t: "make it up to", k: "v", add: true }, { t: "someone", k: "o" }] }
         ],
@@ -3982,7 +3982,7 @@ window.VIDEO.bk20260813 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "instead of + V-ing：沒有……而是……", art: "deliveryTruck",
         rows: [
-          { lab: "❌", blocks: [{ t: "Instead of", k: "n" }, { t: "blame", k: "v", x: true }, { t: "others", k: "o" }] },
+          { lab: "❌", blocks: [{ t: "Instead of", k: "n" }, { t: "blame", k: "x" }, { t: "others", k: "o" }] },
           { lab: "✅", blocks: [{ t: "Instead of", k: "n" }, { t: "blaming", k: "v", add: true }, { t: "others,", k: "o" }, { t: "she took action", k: "s" }] }
         ],
         note: "instead of 是介系詞，後面接名詞或 V-ing，不能接原形動詞。" },
@@ -3992,7 +3992,7 @@ window.VIDEO.bk20260813 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "時間長度 + late 的語序", art: "clock",
         rows: [
-          { lab: "❌", blocks: [{ t: "I", k: "s" }, { t: "am late", k: "v", x: true }, { t: "for one hour", k: "o", x: true }] },
+          { lab: "❌", blocks: [{ t: "I", k: "s" }, { t: "am late", k: "x" }, { t: "for one hour", k: "x" }] },
           { lab: "✅", blocks: [{ t: "I", k: "s" }, { t: "was", k: "v" }, { t: "one hour", k: "n", add: true }, { t: "late", k: "o" }] }
         ],
         note: "時間長度放在 late 前面、不加 for；遲到已經發生，用過去式 was。" },
@@ -4314,7 +4314,7 @@ window.VIDEO.bk20260818 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "be curious about + N／V-ing", art: "curiousMark",
         rows: [
-          { lab: "❌", blocks: [{ t: "She", k: "s" }, { t: "is curious", k: "v" }, { t: "for", k: "n", x: true }, { t: "the new project", k: "o" }] },
+          { lab: "❌", blocks: [{ t: "She", k: "s" }, { t: "is curious", k: "v" }, { t: "for", k: "x" }, { t: "the new project", k: "o" }] },
           { lab: "✅", blocks: [{ t: "She", k: "s" }, { t: "is curious", k: "v" }, { t: "about", k: "n", add: true }, { t: "the new project", k: "o" }] }
         ],
         note: "curious 固定接 about：curious about learning Japanese。" },
@@ -4334,7 +4334,7 @@ window.VIDEO.bk20260818 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "make it up to + 人 + by + V-ing", art: "heart",
         rows: [
-          { lab: "❌", blocks: [{ t: "I'll", k: "s" }, { t: "make up to", k: "v", x: true }, { t: "you", k: "o" }] },
+          { lab: "❌", blocks: [{ t: "I'll", k: "s" }, { t: "make up to", k: "x" }, { t: "you", k: "o" }] },
           { lab: "✅", blocks: [{ t: "I'll", k: "s" }, { t: "make it up to", k: "v", add: true }, { t: "you", k: "o" }, { t: "by buying you dinner", k: "n" }] }
         ],
         note: "it 不能省；by + V-ing 說明怎麼補償。" },
@@ -11465,7 +11465,7 @@ window.VIDEO.bk20260212 = {
       vis: { type: "pattern", kick: "pray for ＋ 名詞", art: "building",
         rows: [
           { lab: "正確", blocks: [{ t: "People", k: "s" }, { t: "pray for", k: "v" }, { t: "a good year", k: "o" }] },
-          { lab: "常見錯誤", blocks: [{ t: "pray for", k: "v" }, { t: "bring good luck", k: "o", x: true }] }
+          { lab: "常見錯誤", blocks: [{ t: "pray for", k: "v" }, { t: "bring good luck", k: "x" }] }
         ],
         note: "pray for 後面只放名詞：good luck／health／a good year，不能接動詞。" },
       en: "Pray for a good year. Pray for health. A noun always follows for.",
@@ -11788,7 +11788,7 @@ window.VIDEO.bk20260224 = {
       vis: { type: "pattern", kick: "make ＋ 受詞 ＋ 形容詞", art: "makeLively",
         rows: [
           { lab: "句型", blocks: [{ t: "Lanterns", k: "s" }, { t: "make", k: "v" }, { t: "the festival", k: "o" }, { t: "lively", k: "n", add: true }] },
-          { lab: "常見錯誤", blocks: [{ t: "make the festival", k: "o" }, { t: "to be lively", k: "n", x: true }] }
+          { lab: "常見錯誤", blocks: [{ t: "make the festival", k: "o" }, { t: "to be lively", k: "x" }] }
         ],
         note: "make 後面直接接形容詞，不加 to be：make the festival lively。" },
       en: "Lanterns make the festival lively. Do not add to be after the object.",
@@ -12470,7 +12470,7 @@ window.VIDEO.bk20260226b = {
       vis: { type: "pattern", kick: "prevent ＋ 受詞 ＋ from ＋ V-ing", art: "stopRepeat",
         rows: [
           { lab: "正確", blocks: [{ t: "prevent", k: "v" }, { t: "the same issues", k: "o" }, { t: "from happening", k: "n", add: true }, { t: "again", k: "n" }] },
-          { lab: "常見錯誤", blocks: [{ t: "prevent", k: "v" }, { t: "the same issue", k: "o" }, { t: "happen", k: "n", x: true }] }
+          { lab: "常見錯誤", blocks: [{ t: "prevent", k: "v" }, { t: "the same issue", k: "o" }, { t: "happen", k: "x" }] }
         ],
         note: "from 一定要寫，動詞改成 V-ing：prevent it from happening。" },
       en: "Prevent the same issues from happening again. The word from is required.",
@@ -12480,7 +12480,7 @@ window.VIDEO.bk20260226b = {
       vis: { type: "pattern", kick: "主詞 I ＋ 原形動詞", art: "check",
         rows: [
           { lab: "正確", blocks: [{ t: "I", k: "s" }, { t: "make sure", k: "v" }, { t: "the product meets quality standards", k: "o" }] },
-          { lab: "常見錯誤", blocks: [{ t: "I", k: "s" }, { t: "makes", k: "v", x: true }, { t: "sure …", k: "o" }] }
+          { lab: "常見錯誤", blocks: [{ t: "I", k: "s" }, { t: "makes", k: "x" }, { t: "sure …", k: "o" }] }
         ],
         note: "只有第三人稱單數（he／she／the product）才加 s：the product meets。" },
       en: "I make sure the product meets quality standards. Only the product takes the s.",
@@ -12856,7 +12856,7 @@ window.VIDEO.bk20260305 = {
       vis: { type: "pattern", kick: "because 前面不加逗號", art: "doc",
         rows: [
           { lab: "正確", blocks: [{ t: "I pay a monthly fee", k: "s" }, { t: "because", k: "n" }, { t: "I want to stay healthy", k: "o" }] },
-          { lab: "常見錯誤", blocks: [{ t: "I pay a monthly fee", k: "s" }, { t: ", because", k: "n", x: true }] }
+          { lab: "常見錯誤", blocks: [{ t: "I pay a monthly fee", k: "s" }, { t: ", because", k: "x" }] }
         ],
         note: "because 接在主句後面時，前面不用逗號。" },
       en: "I pay a monthly fee because I want to stay healthy. No comma before because.",
@@ -15192,7 +15192,7 @@ window.VIDEO.bk20260331 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "虛主詞 It：It is／was + 形容詞 + that …", art: "check",
         rows: [
-          { lab: "太長", blocks: [{ t: "That she was tired", k: "s", x: true }, { t: "was", k: "v" }, { t: "obvious", k: "o" }] },
+          { lab: "太長", blocks: [{ t: "That she was tired", k: "x" }, { t: "was", k: "v" }, { t: "obvious", k: "o" }] },
           { lab: "用 It", blocks: [{ t: "It", k: "s", add: true }, { t: "was obvious", k: "v" }, { t: "that she was tired", k: "o" }] }
         ],
         note: "主詞太長時用 It 放前面，真正的內容放在 that 子句裡。" },
@@ -15527,7 +15527,7 @@ window.VIDEO.bk20260402 = {
       vis: { type: "pattern", kick: "沒有受詞就不能改被動", art: "activePassive",
         rows: [
           { lab: "可以", blocks: [{ t: "Everyone", k: "s" }, { t: "understood", k: "v" }, { t: "the topic", k: "o" }] },
-          { lab: "不行", blocks: [{ t: "I", k: "s" }, { t: "go", k: "v" }, { t: "to school", k: "n", x: true }] }
+          { lab: "不行", blocks: [{ t: "I", k: "s" }, { t: "go", k: "v" }, { t: "to school", k: "x" }] }
         ],
         note: "to school 是地點，不是直接受詞，所以 I go 沒辦法改成被動。過去被動：was／were + p.p." },
       en: "The topic was understood by everyone. But I go has no object, so it has no passive form.",
@@ -15546,7 +15546,7 @@ window.VIDEO.bk20260402 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "need + to be + 過去分詞", art: "tombSweep",
         rows: [
-          { lab: "錯", blocks: [{ t: "The grass", k: "s" }, { t: "needs to clean", k: "v", x: true }] },
+          { lab: "錯", blocks: [{ t: "The grass", k: "s" }, { t: "needs to clean", k: "x" }] },
           { lab: "對", blocks: [{ t: "The grass", k: "s" }, { t: "needs to be cleaned", k: "v", add: true }] }
         ],
         note: "草不會自己清理，所以要用被動不定詞 need to be + p.p." },
@@ -15867,7 +15867,7 @@ window.VIDEO.bk20260407 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "動名詞當主詞：視為單數", art: "talk",
         rows: [
-          { lab: "錯", blocks: [{ t: "Negotiating these differences", k: "s" }, { t: "require", k: "v", x: true }, { t: "patience", k: "o" }] },
+          { lab: "錯", blocks: [{ t: "Negotiating these differences", k: "s" }, { t: "require", k: "x" }, { t: "patience", k: "o" }] },
           { lab: "對", blocks: [{ t: "Negotiating these differences", k: "s" }, { t: "requires", k: "v", add: true }, { t: "patience", k: "o" }] }
         ],
         note: "動名詞片語不管多長都是單數，動詞要加 s：Sharing chores keeps the peace." },
@@ -15896,7 +15896,7 @@ window.VIDEO.bk20260407 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "Despite + 名詞 vs Although + 子句", art: "house",
         rows: [
-          { lab: "錯", blocks: [{ t: "Despite", k: "n" }, { t: "he was tired,", k: "s", x: true }, { t: "he worked hard", k: "o" }] },
+          { lab: "錯", blocks: [{ t: "Despite", k: "n" }, { t: "he was tired,", k: "x" }, { t: "he worked hard", k: "o" }] },
           { lab: "對", blocks: [{ t: "Despite", k: "n" }, { t: "his tiredness,", k: "s", add: true }, { t: "he worked hard", k: "o" }] },
           { lab: "或", blocks: [{ t: "Although", k: "n", add: true }, { t: "he was tired,", k: "s" }, { t: "he worked hard", k: "o" }] }
         ],
@@ -16214,7 +16214,7 @@ window.VIDEO.bk20260409 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "Despite + 名詞／V-ing", art: "cloudRain",
         rows: [
-          { lab: "錯", blocks: [{ t: "Despite", k: "n" }, { t: "he was tired,", k: "s", x: true }, { t: "he worked hard", k: "o" }] },
+          { lab: "錯", blocks: [{ t: "Despite", k: "n" }, { t: "he was tired,", k: "x" }, { t: "he worked hard", k: "o" }] },
           { lab: "對", blocks: [{ t: "Despite", k: "n" }, { t: "his tiredness,", k: "s", add: true }, { t: "he worked hard", k: "o" }] }
         ],
         note: "Despite 後面只能接名詞或 V-ing，絕對不加 of、不接完整子句。" },
@@ -16567,7 +16567,7 @@ window.VIDEO.bk20260421 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "第三人稱單數：動詞加 -s", art: "sneezeAllergy",
         rows: [
-          { lab: "錯", blocks: [{ t: "He", k: "s" }, { t: "sneeze", k: "v", x: true }, { t: "because of allergies", k: "o" }] },
+          { lab: "錯", blocks: [{ t: "He", k: "s" }, { t: "sneeze", k: "x" }, { t: "because of allergies", k: "o" }] },
           { lab: "對", blocks: [{ t: "He", k: "s" }, { t: "sneezes", k: "v", add: true }, { t: "because of allergies", k: "o" }] }
         ],
         note: "He／She／It ＋ 動詞加 -s／-es：sneezes、vomits、feels；have 要變 has。" },
@@ -16577,7 +16577,7 @@ window.VIDEO.bk20260421 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "There was／were：講「有」多少", art: "people",
         rows: [
-          { lab: "錯", blocks: [{ t: "It was tiring because", k: "n" }, { t: "they were", k: "s", x: true }, { t: "many people", k: "o" }] },
+          { lab: "錯", blocks: [{ t: "It was tiring because", k: "n" }, { t: "they were", k: "x" }, { t: "many people", k: "o" }] },
           { lab: "對", blocks: [{ t: "It was tiring because", k: "n" }, { t: "there were", k: "s", add: true }, { t: "many people", k: "o" }] }
         ],
         note: "「有」用 There is／are（過去 There was／were）；they were many people 是中式英文。" },
@@ -16899,7 +16899,7 @@ window.VIDEO.bk20260423 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "助動詞 + 原形動詞", art: "horseInside",
         rows: [
-          { lab: "錯", blocks: [{ t: "The storm", k: "s" }, { t: "could", k: "n" }, { t: "topples", k: "v", x: true }, { t: "the bridge", k: "o" }] },
+          { lab: "錯", blocks: [{ t: "The storm", k: "s" }, { t: "could", k: "n" }, { t: "topples", k: "x" }, { t: "the bridge", k: "o" }] },
           { lab: "對", blocks: [{ t: "The storm", k: "s" }, { t: "could", k: "n" }, { t: "topple", k: "v", add: true }, { t: "the bridge", k: "o" }] }
         ],
         note: "can、could、may、might、will、should、must 後面一律接原形動詞。" },
@@ -17209,7 +17209,7 @@ window.VIDEO.bk20260507 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "coax + 受詞 + to V", art: "talk",
         rows: [
-          { lab: "錯", blocks: [{ t: "We", k: "s" }, { t: "coaxed", k: "v" }, { t: "him", k: "o" }, { t: "take", k: "v", x: true }, { t: "a bottle", k: "o" }] },
+          { lab: "錯", blocks: [{ t: "We", k: "s" }, { t: "coaxed", k: "v" }, { t: "him", k: "o" }, { t: "take", k: "x" }, { t: "a bottle", k: "o" }] },
           { lab: "對", blocks: [{ t: "We", k: "s" }, { t: "coaxed", k: "v" }, { t: "him", k: "o" }, { t: "to take", k: "n", add: true }, { t: "a bottle", k: "o" }] }
         ],
         note: "coax、persuade、ask 這類動詞，後面的動作都要接 to V。" },
@@ -17548,7 +17548,7 @@ window.VIDEO.bk20260512 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "虛受詞：S + find + it + adj. + to V", art: "brainBlank",
         rows: [
-          { lab: "太長", blocks: [{ t: "I found", k: "s" }, { t: "to recognize new words", k: "o", x: true }, { t: "difficult", k: "n" }] },
+          { lab: "太長", blocks: [{ t: "I found", k: "s" }, { t: "to recognize new words", k: "x" }, { t: "difficult", k: "n" }] },
           { lab: "虛受詞", blocks: [{ t: "I found", k: "s" }, { t: "it", k: "n", add: true }, { t: "difficult", k: "n" }, { t: "to recognize new words", k: "o" }] }
         ],
         note: "受詞是一個動作時，用 it 先佔位，真正的動作放到形容詞後面。" },
@@ -17920,7 +17920,7 @@ window.VIDEO.bk20260514 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "may + can ✗ → may + be able to", art: "warning",
         rows: [
-          { lab: "錯", blocks: [{ t: "Learners", k: "s" }, { t: "may not", k: "n" }, { t: "can", k: "v", x: true }, { t: "use new words", k: "o" }] },
+          { lab: "錯", blocks: [{ t: "Learners", k: "s" }, { t: "may not", k: "n" }, { t: "can", k: "x" }, { t: "use new words", k: "o" }] },
           { lab: "對", blocks: [{ t: "Learners", k: "s" }, { t: "may not", k: "n" }, { t: "be able to", k: "v", add: true }, { t: "use new words", k: "o" }] }
         ],
         note: "兩個情態助動詞不能連用；can 換成 be able to。" },
@@ -18584,7 +18584,7 @@ window.VIDEO.bk20260521 = {
     { ch: 4, sp: "N",
       vis: { type: "pattern", kick: "even though 不與 but 連用", art: "leftoverBento",
         rows: [
-          { lab: "錯", blocks: [{ t: "Even though they offered variety", k: "s" }, { t: "but", k: "n", x: true }, { t: "they looked boring", k: "o" }] },
+          { lab: "錯", blocks: [{ t: "Even though they offered variety", k: "s" }, { t: "but", k: "x" }, { t: "they looked boring", k: "o" }] },
           { lab: "對", blocks: [{ t: "Even though they offered variety", k: "s" }, { t: "they looked boring", k: "o", add: true }] }
         ],
         note: "even though 已經有「雖然」的意思，後面不能再加 but。" },
@@ -48193,8 +48193,7 @@ window.VIDEO["bk20261015"] = {
        },
        {
         "t": "came",
-        "k": "v",
-        "x": true
+        "k": "x"
        },
        {
         "t": "come loose",
@@ -49219,8 +49218,7 @@ window.VIDEO["bk20261021"] = {
        },
        {
         "t": "analysis the root cause",
-        "k": "v",
-        "x": true
+        "k": "x"
        },
        {
         "t": "for root cause analysis",
@@ -49285,8 +49283,7 @@ window.VIDEO["bk20261021"] = {
        },
        {
         "t": "send",
-        "k": "v",
-        "x": true
+        "k": "x"
        },
        {
         "t": "sends",
@@ -50182,8 +50179,7 @@ window.VIDEO["bk20261023"] = {
        },
        {
         "t": "happen",
-        "k": "v",
-        "x": true
+        "k": "x"
        },
        {
         "t": "from happening",
@@ -53498,7 +53494,7 @@ window.VIDEO["bk20261027"] = {
     "cn": "檢查塗層品質、檢查框架有無明顯瑕疵、檢查產品品質。" },
   { "ch": 4, "sp": "N",
     "vis": { "type": "pattern", "kick": "avoid + V-ing", "art": "helmet",
-      "rows": [{ "lab": "avoid 後面接 V-ing", "blocks": [{ "t": "You should", "k": "s" }, { "t": "avoid", "k": "v" }, { "t": "to use", "k": "o", "x": true }, { "t": "using", "k": "n", "add": true }, { "t": "damaged tools", "k": "o" }] }],
+      "rows": [{ "lab": "avoid 後面接 V-ing", "blocks": [{ "t": "You should", "k": "s" }, { "t": "avoid", "k": "v" }, { "t": "to use", "k": "x" }, { "t": "using", "k": "n", "add": true }, { "t": "damaged tools", "k": "o" }] }],
       "note": "avoid 不接 to V，也不接 from。" },
     "en": "You should avoid using damaged tools.",
     "cn": "你應該避免使用損壞的工具。",
@@ -53512,7 +53508,7 @@ window.VIDEO["bk20261027"] = {
     "hi": [{ "t": "prevents us from getting wet", "cn": "防止我們淋濕", "k": "prevent", "c": 1 }] },
   { "ch": 4, "sp": "N",
     "vis": { "type": "pattern", "kick": "have difficulty + V-ing", "art": "qa5Hole",
-      "rows": [{ "lab": "difficulty 後面接 V-ing", "blocks": [{ "t": "The operator", "k": "s" }, { "t": "had difficulty", "k": "v" }, { "t": "to install", "k": "o", "x": true }, { "t": "installing", "k": "n", "add": true }, { "t": "the parts", "k": "o" }] }],
+      "rows": [{ "lab": "difficulty 後面接 V-ing", "blocks": [{ "t": "The operator", "k": "s" }, { "t": "had difficulty", "k": "v" }, { "t": "to install", "k": "x" }, { "t": "installing", "k": "n", "add": true }, { "t": "the parts", "k": "o" }] }],
       "note": "報告已發生的事用過去式 had。" },
     "en": "The operator had difficulty installing the parts.",
     "cn": "作業員安裝零件有困難。",
@@ -53732,7 +53728,7 @@ window.VIDEO["bk20261029"] = {
     "cn": "我們必須防止新舊零件被混在一起。" },
   { "ch": 4, "sp": "N",
     "vis": { "type": "pattern", "kick": "help us + V1, V2, and V3", "art": "sopUpdate",
-      "rows": [{ "lab": "三個動作平行，都用原形", "blocks": [{ "t": "it helps us", "k": "s" }, { "t": "avoid", "k": "v" }, { "t": "assembly errors,", "k": "o" }, { "t": "reduces", "k": "v", "x": true }, { "t": "reduce", "k": "v", "add": true }, { "t": "defects, and", "k": "o" }, { "t": "improve", "k": "v" }, { "t": "product quality", "k": "o" }] }],
+      "rows": [{ "lab": "三個動作平行，都用原形", "blocks": [{ "t": "it helps us", "k": "s" }, { "t": "avoid", "k": "v" }, { "t": "assembly errors,", "k": "o" }, { "t": "reduces", "k": "x" }, { "t": "reduce", "k": "v", "add": true }, { "t": "defects, and", "k": "o" }, { "t": "improve", "k": "v" }, { "t": "product quality", "k": "o" }] }],
       "note": "help + 人 + 原形動詞；後面每個動詞都要原形，不加 s。" },
     "en": "It helps us avoid assembly errors, reduce defects, and improve product quality.",
     "cn": "它能幫助我們避免組裝錯誤、減少瑕疵並提升產品品質。",
@@ -53950,7 +53946,7 @@ window.VIDEO["bk20261103"] = {
     "hi": [{ "t": "getting mixed up", "cn": "被搞混", "k": "mixedUp", "c": 4 }] },
   { "ch": 4, "sp": "N",
     "vis": { "type": "pattern", "kick": "prevent + A + from + V-ing", "art": "au7RedBoxLabel",
-      "rows": [{ "lab": "介系詞是 from，後面接 V-ing", "blocks": [{ "t": "We need to", "k": "s" }, { "t": "prevent", "k": "v" }, { "t": "rejected parts", "k": "o" }, { "t": "for", "k": "n", "x": true }, { "t": "from", "k": "n", "add": true }, { "t": "entering the warehouse", "k": "o" }] }],
+      "rows": [{ "lab": "介系詞是 from，後面接 V-ing", "blocks": [{ "t": "We need to", "k": "s" }, { "t": "prevent", "k": "v" }, { "t": "rejected parts", "k": "o" }, { "t": "for", "k": "x" }, { "t": "from", "k": "n", "add": true }, { "t": "entering the warehouse", "k": "o" }] }],
       "note": "先放被防止的對象，再接 from + V-ing。" },
     "en": "We need to prevent rejected parts from entering the warehouse.",
     "cn": "我們必須防止不良品進入倉庫。",
@@ -54180,7 +54176,7 @@ window.VIDEO["bk20261105"] = {
     "cn": "量產、降低生產成本、避免生產延誤。" },
   { "ch": 4, "sp": "N",
     "vis": { "type": "pattern", "kick": "affect + N ／ have an effect on + N", "art": "defectUp",
-      "rows": [{ "lab": "affect 直接接受詞，不加 on", "blocks": [{ "t": "Defects", "k": "s" }, { "t": "may affect", "k": "v" }, { "t": "on", "k": "n", "x": true }, { "t": "product quality", "k": "o" }] },
+      "rows": [{ "lab": "affect 直接接受詞，不加 on", "blocks": [{ "t": "Defects", "k": "s" }, { "t": "may affect", "k": "v" }, { "t": "on", "k": "x" }, { "t": "product quality", "k": "o" }] },
         { "lab": "名詞 effect 才搭配 on", "blocks": [{ "t": "The defect", "k": "s" }, { "t": "had", "k": "v" }, { "t": "a negative effect", "k": "o" }, { "t": "on", "k": "n", "add": true }, { "t": "product quality", "k": "o" }] }],
       "note": "動作用 affect，「一個影響」用 effect。" },
     "en": "The defect had a negative effect on product quality.",
@@ -54420,7 +54416,7 @@ window.VIDEO["bk20261110"] = {
   { "ch": 4, "sp": "N",
     "vis": { "type": "pattern", "kick": "hardly 放一般動詞前、助動詞後", "art": "hardVsHardly",
       "rows": [{ "lab": "一般動詞前", "blocks": [{ "t": "I", "k": "s" }, { "t": "hardly", "k": "n" }, { "t": "have", "k": "v" }, { "t": "time to watch TV", "k": "o" }] },
-        { "lab": "hardly 已是否定，不加 not", "blocks": [{ "t": "I", "k": "s" }, { "t": "can", "k": "v" }, { "t": "not", "k": "n", "x": true }, { "t": "hardly", "k": "n", "add": true }, { "t": "eat", "k": "v" }] }],
+        { "lab": "hardly 已是否定，不加 not", "blocks": [{ "t": "I", "k": "s" }, { "t": "can", "k": "v" }, { "t": "not", "k": "x" }, { "t": "hardly", "k": "n", "add": true }, { "t": "eat", "k": "v" }] }],
       "note": "不要雙重否定：hardly 不再加 not 或 never。" },
     "en": "I hardly have time to watch TV because I am so busy.",
     "cn": "我太忙了，幾乎沒時間看電視。",
@@ -57176,8 +57172,7 @@ window.VIDEO["bk20261120"] = {
        },
        {
         "t": "paid",
-        "k": "v",
-        "x": true
+        "k": "x"
        },
        {
         "t": "pay",
@@ -59305,8 +59300,7 @@ window.VIDEO["bk20261126"] = {
        },
        {
         "t": "to",
-        "k": "n",
-        "x": true
+        "k": "x"
        },
        {
         "t": "my manager",
@@ -59353,8 +59347,7 @@ window.VIDEO["bk20261126"] = {
        },
        {
         "t": "it is",
-        "k": "n",
-        "x": true
+        "k": "x"
        },
        {
         "t": "heated",
@@ -60437,8 +60430,7 @@ window.VIDEO["bk20261202"] = {
        },
        {
         "t": "use",
-        "k": "v",
-        "x": true
+        "k": "x"
        },
        {
         "t": "implementing",
@@ -60541,8 +60533,7 @@ window.VIDEO["bk20261202"] = {
        },
        {
         "t": "living",
-        "k": "v",
-        "x": true
+        "k": "x"
        },
        {
         "t": "live",
@@ -61474,8 +61465,7 @@ window.VIDEO["bk20261208"] = {
        },
        {
         "t": "but",
-        "k": "n",
-        "x": true
+        "k": "x"
        },
        {
         "t": "the cost of living",
