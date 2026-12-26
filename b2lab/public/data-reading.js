@@ -2825,6 +2825,146 @@ window.READING = [
      b2Cn:"那張貼紙貼在車牌的左邊。",
      spCn:"貼紙貼在車牌左手邊那一側。"}
   ]
+},
+
+/* ---------------------------------------------------------- 46 */
+{
+  id:"r46", level:"B2", topic:"搬家與搬家工人", words:294,
+  title:"The Day the Movers Came",
+  titleCn:"搬家工人來的那一天",
+  focus:"感官動詞：see / hear somebody do 與 doing",
+  intro:"Anita 從沒電梯的四樓搬走，整個早上都站在旁邊看。注意感官動詞後面那兩種寫法的分工：watched two of the men carrying the washing machine 是「看著他們正在搬的那一段過程」，saw the driver stack the boxes 則是「整件事從頭到尾看完了」。中文都是「看到他把箱子疊好」、「看著他們在搬」，英文卻要先決定你看到的是一段進行中的畫面，還是一個完成的動作；而且主動句裡一律不加 to（✗ saw the driver to stack），這點和 want、ask 那類動詞剛好相反。",
+  spoken:[
+    {en:"She asked three companies for a quote.",cn:"她跟三家公司要了報價。"},
+    {en:"Anita watched two of the men carrying the washing machine down the stairs.",cn:"Anita 看著其中兩個人把洗衣機搬下樓梯。"},
+    {en:"She saw the driver stack the boxes against the back wall of the truck.",cn:"她看到司機把箱子疊在貨車的後牆邊。"},
+    {en:"Anita heard someone say that the sofa would never fit through the new door.",cn:"Anita 聽到有人說那張沙發絕對過不了新家的門。"}
+  ],
+  paras:[
+    {en:"Anita had lived on the fourth floor of an old building in Zhonghe for six years, and the building had no elevator. When she signed a lease on a place closer to her office, she asked three companies for a quote, and the cheapest one wanted two thousand dollars extra for the stairs alone. The night before the move she labeled every box with the name of a room and marked the two with her grandmother's bowls as fragile.",
+     cn:"Anita 在中和一棟舊公寓的四樓住了六年，那棟樓沒有電梯。當她簽下一間離辦公室比較近的房子時，她跟三家公司要了報價，最便宜的那家光是樓梯就要多收兩千元。搬家前一晚，她在每個箱子上標了房間的名字，還把裝著奶奶那些碗的那兩箱標成易碎品。"},
+    {en:"The movers came at seven. From the landing above them Anita watched two of the men carrying the washing machine down the stairs, one step at a time, and she could hear the older one counting under his breath at every turn. Nobody dropped anything. What surprised her was the noise: for forty minutes the hallway outside her door was full of plastic wrap tearing and doors being held open with a foot.",
+     cn:"搬家工人七點就來了。Anita 站在他們上方的樓梯平台，看著其中兩個人一階一階把洗衣機搬下樓梯，還聽得到年紀比較大的那位在每個轉角低聲數著拍子。沒有人弄掉任何東西。真正讓她意外的是聲音：那四十分鐘裡，她家門外的走廊全是塑膠膜撕開的聲音，還有被腳抵著撐開的門。"},
+    {en:"Downstairs she saw the driver stack the boxes against the back wall of the truck and pull a strap tight across them. A neighbor on the second floor opened her window and watched the whole thing happen. Anita heard someone say that the sofa would never fit through the new door, but nobody asked her, so she said nothing and got on her scooter.",
+     cn:"到了樓下，她看到司機把箱子疊在貨車的後牆邊，再拉一條束帶橫綁過去。二樓一位鄰居打開窗戶，把整個過程看完。Anita 聽到有人說那張沙發絕對過不了新家的門，但沒有人問她，所以她什麼也沒說，騎上機車就走了。"},
+    {en:"The new apartment has an elevator, and the men finished before lunch. Anita checked everything against her list and found one scratch along the leg of the dining table; the company took three hundred dollars off the bill without an argument. Her old landlord returned the deposit two weeks later, minus the cost of painting one wall. She says she will not move again for a long time, but if she does, she will pay for the stairs.",
+     cn:"新的公寓有電梯，工人在午餐前就收工了。Anita 照著清單一樣一樣對，發現餐桌的桌腳有一道刮痕；公司二話不說就從帳單扣了三百元。舊房東兩個星期後把押金退回來，扣掉重漆一面牆的錢。她說她很久都不會再搬一次了，但如果真的要搬，她會把樓梯的錢付下去。"}
+  ],
+  target:[
+    {w:"lease",ipa:"/liːs/",pos:"n.",cn:"租約",def:"A written agreement that lets you use a place for a fixed time.",ex:"Their lease ends in March, so they are looking at apartments now.",exCn:"他們的租約三月到期，所以現在正在看房子。"},
+    {w:"quote",ipa:"/kwoʊt/",pos:"n.",cn:"報價",def:"A price that a company gives you before it does the work.",ex:"The printer sent a quote for five hundred copies.",exCn:"印刷廠寄來了印五百份的報價。"},
+    {w:"mover",ipa:"/ˈmuː.vɚ/",pos:"n.",cn:"搬家工人",def:"A worker whose job is carrying furniture and boxes to a new home.",ex:"Two movers wrapped the piano in a thick blanket.",exCn:"兩位搬家工人用厚毯子把鋼琴包起來。"},
+    {w:"label",ipa:"/ˈleɪ.bəl/",pos:"v.",cn:"貼標示；標上名字",def:"To write on something to show what it is or where it goes.",ex:"Please label the jars before you put them in the freezer.",exCn:"把罐子放進冷凍庫之前，請先標上名字。"},
+    {w:"fragile",ipa:"/ˈfrædʒaɪl/",pos:"adj.",cn:"易碎的",def:"Easy to break or damage.",ex:"The lamp shade is fragile, so carry it on your lap.",exCn:"那個燈罩很容易破，抱在腿上拿吧。"},
+    {w:"landing",ipa:"/ˈlændɪŋ/",pos:"n.",cn:"樓梯平台",def:"The flat space at the top or bottom of a set of stairs.",ex:"Someone left a bicycle on the landing again.",exCn:"又有人把腳踏車停在樓梯平台上了。"},
+    {w:"hallway",ipa:"/ˈhɑːl.weɪ/",pos:"n.",cn:"走廊",def:"A passage inside a building with doors along it.",ex:"The light in the hallway goes off after one minute.",exCn:"走廊的燈一分鐘後就會熄掉。"},
+    {w:"stack",ipa:"/stæk/",pos:"v.",cn:"疊放",def:"To put things one on top of another in a neat pile.",ex:"He stacks the chairs by the kitchen door every night.",exCn:"他每天晚上把椅子疊在廚房門邊。"},
+    {w:"scratch",ipa:"/skrætʃ/",pos:"n.",cn:"刮痕",def:"A thin mark cut into a surface by something sharp.",ex:"There is a deep scratch across the lid of my laptop.",exCn:"我筆電的上蓋有一道很深的刮痕。"},
+    {w:"deposit",ipa:"/dɪˈpɑːzɪt/",pos:"n.",cn:"押金",def:"Money you leave with a landlord and get back at the end.",ex:"The gym asks for a small deposit on the locker key.",exCn:"健身房對置物櫃鑰匙會收一筆小額押金。"}
+  ],
+  questions:[
+    {q:"Why did Anita not take the cheapest company?",
+     opts:["A. It wanted two thousand dollars extra for the stairs alone","B. It could not come before lunch","C. It refused to carry the washing machine","D. It asked for a deposit in advance"],
+     ans:0,
+     expl:"第一段：the cheapest one wanted two thousand dollars extra for the stairs alone。"},
+    {q:"文章裡有 watched two of the men carrying the washing machine 和 saw the driver stack the boxes。這兩種寫法差在哪？",
+     opts:["A. 後面接 -ing 是看到「正在進行中」的一段過程；接原形（不加 to）是整件事從頭到尾看完","B. 兩個完全一樣，可以互換","C. 感官動詞後面一定要加 to，所以兩句都該寫成 to carry、to stack","D. -ing 用在過去的事，原形用在現在的事"],
+     ans:0,
+     expl:"see / hear / watch / notice / feel ＋受詞後面有兩條路：接 -ing 表示你看到或聽到的是「進行中的一段」（watched two of the men carrying the washing machine＝他們正在搬、搬到一半的那個畫面；could hear the older one counting＝一路都在數）；接原形動詞表示那個動作從頭到尾完成了（saw the driver stack the boxes and pull a strap tight＝疊好、綁好都看完了；heard someone say＝那句話整句聽完）。主動句一律不加 to：✗ saw the driver to stack。只有改成被動時 to 才會回來：The driver was seen to stack the boxes."},
+    {q:"What did Anita find when she checked everything against her list?",
+     opts:["A. One of the fragile boxes was missing","B. One scratch along the leg of the dining table","C. The washing machine would not start","D. The sofa did not fit through the new door"],
+     ans:1,
+     expl:"第四段：found one scratch along the leg of the dining table。"},
+    {q:"What happened two weeks after the move?",
+     opts:["A. The company sent a second bill","B. The neighbor on the second floor complained","C. Her old landlord returned the deposit, minus the cost of painting one wall","D. Anita signed a new lease"],
+     ans:2,
+     expl:"第四段：Her old landlord returned the deposit two weeks later, minus the cost of painting one wall。"}
+  ],
+  upgrade:[
+    {b1:"Two of the men carried the washing machine down the stairs. Anita watched them.",
+     b2:"Anita watched two of the men carrying the washing machine down the stairs.",
+     note:"see / hear / watch / notice / feel ＋受詞 ＋ -ing 講的是「我看到／聽到的是進行中的一段」：那台洗衣機還在往下搬，Anita 看到的是中間那個畫面，不是從頭到尾。同一組的還有 could hear the older one counting under his breath（一路都在數）、was full of plastic wrap tearing（撕的聲音一直在）。⚠ 主動句裡這些動詞後面絕對不加 to：✓ watched them carrying、✓ watched them carry，✗ watched them to carry。這點和 want / ask / tell 相反（want them to carry），是中文使用者最常混的地方。",
+     sp:"She just stood there watching them haul it down.",
+     spNote:"haul something down 是口語的「硬把某樣重物搬下來」。",
+     b1Cn:"其中兩個人把洗衣機搬下樓梯。Anita 看著他們。",
+     b2Cn:"Anita 看著其中兩個人把洗衣機搬下樓梯。",
+     spCn:"她就站在那裡看他們把它搬下去。"},
+    {b1:"The driver stacked the boxes against the back wall. She saw this.",
+     b2:"She saw the driver stack the boxes against the back wall of the truck.",
+     note:"同樣的動詞後面改接「原形動詞」，意思就變成「整件事做完我都看到了」：saw the driver stack the boxes and pull a strap tight across them ＝ 疊好、綁好兩個動作都看完；heard someone say that ... ＝ 那句話整句聽完。所以 I saw him cross the road.（他過完整條馬路）和 I saw him crossing the road.（我看到他正在過）差的不是時間，是「整件事」還是「一段」。被動語態要特別注意：主動不加 to，改成被動時 to 會出現——The driver was seen to stack the boxes.、He was heard to say that it would not fit. 另外 look at、listen to、watch 也屬於這一組，但 look at somebody doing 比原形常見得多。",
+     sp:"She watched him load the whole lot in under ten minutes.",
+     spNote:"the whole lot 是口語的「全部那些東西」。",
+     b1Cn:"司機把箱子疊在後牆邊。她看到了。",
+     b2Cn:"她看到司機把箱子疊在貨車的後牆邊。",
+     spCn:"她看著他不到十分鐘就把那一整批都裝上車。"}
+  ]
+},
+
+/* ---------------------------------------------------------- 47 */
+{
+  id:"r47", level:"B1", topic:"配眼鏡與視力檢查", words:223,
+  title:"Tom's First Pair of Glasses",
+  titleCn:"Tom 的第一副眼鏡",
+  focus:"there is / there are 與 it is",
+  intro:"Tom 看不清楚會議室白板上的數字，終於去配了第一副眼鏡。注意中文的「有」和「它」在英文走的是兩條不同的路：要說「某個地方有什麼」用 there is / there are，要指「剛剛提過的那個東西」或講天氣、時間、距離、「做某件事如何如何」用 it。",
+  spoken:[
+    {en:"There is a whiteboard at the far end of the meeting room.",cn:"會議室最裡面有一塊白板。"},
+    {en:"There is no need to book a time in the morning.",cn:"早上不用先預約。"},
+    {en:"It is hard to choose when every pair looks the same in the mirror.",cn:"每一副在鏡子裡看起來都一樣的時候，很難挑。"},
+    {en:"There was a five-day wait for the lenses.",cn:"鏡片要等五天。"}
+  ],
+  paras:[
+    {en:"For a year Tom has had trouble reading the screen at work. There is a whiteboard at the far end of the meeting room, and by October he could not read the numbers on it from his seat. It is only four meters away, so he went to get his eyes tested.",
+     cn:"有一年的時間，Tom 看公司的螢幕都很吃力。會議室最裡面有一塊白板，到了十月，他從自己的位子已經看不清楚上面的數字。那塊白板才四公尺遠，所以他跑去檢查視力。"},
+    {en:"There is an optician's shop near the MRT station. It opens at ten, and there is no need to book a time in the morning. Tom went in on a Tuesday and waited ten minutes.",
+     cn:"捷運站附近有一家眼鏡行。它十點開門，早上不用先預約。Tom 星期二走進去，等了十分鐘。"},
+    {en:"There was a chart on the wall with eight rows of letters, and the bottom three rows were blurry. The woman turned one lens after another in front of his eye and asked which one was clearer. It is not an easy question, Tom says, because the difference is often very small.",
+     cn:"牆上有一張有八排字母的視力表，最下面三排是模糊的。那位小姐在他眼睛前面一片一片換鏡片，問他哪一片比較清楚。Tom 說那不是個好回答的問題，因為差別常常非常小。"},
+    {en:"Then came the frames. There are more than two hundred frames in that shop, and it is hard to choose when every pair looks the same in the mirror. His sister picked three, and in the end he took the thin metal pair, because it was the lightest.",
+     cn:"接下來是挑鏡框。那家店有兩百多副鏡框，每一副在鏡子裡看起來都一樣的時候，真的很難挑。他妹妹挑了三副，最後他拿了細細的金屬那一副，因為它最輕。"},
+    {en:"There was a five-day wait for the lenses. The glasses cost less than he expected, and there is now a case on his desk. The first week felt strange, but by Friday he had stopped noticing.",
+     cn:"鏡片要等五天。眼鏡比他想的便宜，現在他桌上多了一個眼鏡盒。第一個星期很奇怪，但到了星期五他就不再注意到了。"}
+  ],
+  target:[
+    {w:"optician",ipa:"/ɑːpˈtɪʃ.ən/",pos:"n.",cn:"驗光配鏡師；眼鏡行",def:"A person or shop that tests eyes and sells glasses.",ex:"The optician said my left eye had not changed since last year.",exCn:"驗光師說我的左眼跟去年比沒有變。"},
+    {w:"blurry",ipa:"/ˈblɝː.i/",pos:"adj.",cn:"模糊的",def:"Not clear, with edges you cannot see sharply.",ex:"Every photo from that night came out blurry.",exCn:"那天晚上拍的照片每一張都很模糊。"},
+    {w:"chart",ipa:"/tʃɑːrt/",pos:"n.",cn:"（視力）表；圖表",def:"A sheet with letters, numbers or lines printed on it for people to read or compare.",ex:"A growth chart hangs beside the door of the clinic.",exCn:"診所門邊掛著一張生長曲線表。"},
+    {w:"lens",ipa:"/lenz/",pos:"n.",cn:"鏡片",def:"A curved piece of glass or plastic that makes things look clearer or bigger.",ex:"She wiped the lens with the cloth from the case.",exCn:"她用盒子裡的布擦了擦鏡片。"},
+    {w:"frame",ipa:"/freɪm/",pos:"n.",cn:"鏡框",def:"The part of a pair of glasses that holds the lenses.",ex:"My brother bent the frame when he sat on them.",exCn:"我弟弟坐到眼鏡，把鏡框壓歪了。"},
+    {w:"mirror",ipa:"/ˈmɪr.ɚ/",pos:"n.",cn:"鏡子",def:"A piece of glass that shows you what you look like.",ex:"There is a round mirror above the sink.",exCn:"洗手台上方有一面圓形的鏡子。"}
+  ],
+  questions:[
+    {q:"Why did Tom finally decide to get his eyes tested?",
+     opts:["A. He could not read the numbers on the whiteboard from his seat","B. His sister told him his glasses were too old","C. The shop near the station was having a sale","D. His eyes hurt after twenty minutes at the screen"],
+     ans:0,
+     expl:"第一段：by October he could not read the numbers on it from his seat。"},
+    {q:"文章裡有 There are more than two hundred frames in that shop 和 it is hard to choose。這裡的 there 和 it 怎麼分？",
+     opts:["A. 要說「（某處）有什麼」用 there is / there are；指剛剛提過的那個東西，或講天氣、時間、距離、「做某事如何如何」時用 it","B. 兩個可以互換，意思一樣","C. 中文的「有」要翻成 it has","D. there 只能用在過去，it 只能用在現在"],
+     ans:0,
+     expl:"「某處有什麼」＝ there ＋ be：There is a whiteboard at the far end of the meeting room.、There are more than two hundred frames in that shop.、There was a chart on the wall.（後面是複數就用 are / were）。中文的「有」不能翻成 it has（✗ That shop it has two hundred frames.）。it 則是指「剛剛提過的那一個」（It opens at ten.＝那家店；it was the lightest＝那一副鏡框），或者放在句首代替後面的不定詞，講「做某件事怎麼樣」（It is hard to choose ...、It is not an easy question）；距離、天氣、時間也都用 it（It is only four meters away.）。"},
+    {q:"Why did Tom choose the thin metal pair?",
+     opts:["A. It was the cheapest","B. It was the lightest","C. His sister had the same pair","D. It was the only pair in his size"],
+     ans:1,
+     expl:"第四段：he took the thin metal pair, because it was the lightest。"}
+  ],
+  upgrade:[
+    {b1:"That shop has a lot of frames. Choosing is hard.",
+     b2:"There are more than two hundred frames in that shop, and it is hard to choose.",
+     note:"中文一句「那家店有兩百多副鏡框」，英文要走 there ＋ be 這條路：there is ＋單數（There is a whiteboard at the far end of the meeting room.）、there are ＋複數（There are more than two hundred frames ...）、過去是 There was / There were、未來是 There will be。⚠ 不要把「有」寫成 it has 或直接用 have（✗ That shop it has two hundred frames.、✗ In that shop have many frames.）。另一個常用句型是 there is no need to ＋原形（There is no need to book a time in the morning.），意思是「不必…」。至於 it is hard to choose，這個 it 不是指任何東西，它只是先占住主詞的位置，真正的主詞是後面的 to choose。",
+     sp:"They've got way too many frames in there.",
+     spNote:"have got 是口語的「有」，way too many 是「多到誇張」。",
+     b1Cn:"那家店有很多鏡框。挑很難。",
+     b2Cn:"那家店有兩百多副鏡框，很難挑。",
+     spCn:"他們那裡的鏡框多到誇張。"},
+    {b1:"He waited five days. Then the lenses were ready.",
+     b2:"There was a five-day wait for the lenses.",
+     note:"「要等五天」也是「有」的一種，用 There was a five-day wait ...（注意 five-day 當形容詞用，day 不加 s）。同一件事也可以用 it 開頭，但動詞要換成 take：It took five days.、It takes about twenty minutes to test both eyes. 這個「花多少時間」的句型固定用 it，不用 there。分辨方法很簡單：後面接的是名詞、講「存在」→ there is / there are；後面接的是 to ＋原形，或講天氣、時間、距離、花多少時間 → it。",
+     sp:"The lenses took the best part of a week.",
+     spNote:"the best part of a week 是口語的「差不多一個星期」。",
+     b1Cn:"他等了五天。然後鏡片就好了。",
+     b2Cn:"鏡片要等五天。",
+     spCn:"鏡片差不多花了一個星期。"}
+  ]
 }
 
 ];

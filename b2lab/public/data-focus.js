@@ -1012,6 +1012,44 @@ r45:{ unit:"g14", title:"名詞＋名詞 與 -'s、of 的所有格",
     {bad:"The mechanic said a ten-minutes clean would keep next year's reading low.",good:"The mechanic said a ten-minute clean would keep next year's reading low.",why:"數字＋單位放在名詞前面當形容詞時一律用單數，常加連字號：a ten-minute clean、a one-month window、a two-hour wait。要用複數就得把它放回動詞後面當真正的名詞：The clean took ten minutes."},
     {bad:"The sticker went on the plate's left side, and the deadline of last month had passed.",good:"The sticker went on the left side of the plate, and last month's deadline had passed.",why:"東西的部位用 of（the left side of the plate）；時間反過來用 -'s（last month's deadline、next year's date）。這兩個剛好相反，最容易對調。"}
   ]
+},
+
+r46:{ unit:"g06", title:"感官動詞：see / hear somebody do 與 doing",
+  formula:"see / hear / watch / notice / feel ＋受詞 ＋原形動詞（不加 to）＝ 整件事看完／聽完　|　see / hear / watch / notice / feel ＋受詞 ＋ -ing ＝ 看到、聽到進行中的一段　‖　被動：be seen / heard to ＋原形（to 要補回來）",
+  points:[
+    "接原形動詞（不加 to）表示「這個動作從頭到尾我都看到／聽到了」：I saw the driver stack the boxes.（箱子疊完了）、I heard someone say that it would not fit.（那句話整句聽完）、We watched the men load the truck.（整車裝完）。可以這樣用的有 see、hear、watch、notice、feel，還有 listen to、look at。",
+    "接 -ing 表示「我看到／聽到的是進行中的一段」，不保證看到結果：Anita watched two of the men carrying the washing machine down the stairs.（還在搬）、She could hear the older one counting under his breath.（一路都在數）、I saw him crossing the road.（他正在過，我沒看到他走完）。所以 I saw him cross the road. 和 I saw him crossing the road. 差的不是時間，是「整件事」還是「一段」。",
+    "⚠ 主動句裡這些動詞後面絕對不加 to：✓ saw the driver stack、✓ saw the driver stacking，✗ saw the driver to stack。這點和 want / ask / tell / expect 剛好相反（want him to stack），是中文使用者最常放錯的地方。受詞也不能省略：✗ I heard say that ...。",
+    "⚠ 改成被動時 to 會回來：The driver was seen to stack the boxes.、He was heard to say that it would not fit.；接 -ing 的那一種被動則維持 -ing：They were seen carrying the washing machine downstairs. 另外 feel 還可以講感覺：I felt the floor shake.（震完了）／I felt the floor shaking.（一直在震）。"
+  ],
+  examples:[
+    {en:"I saw her lock the gate, so nobody could have walked in after that.",cn:"我看到她把大門鎖上了，所以後來不可能有人走進來。",note:"原形 lock：整個鎖門的動作看完"},
+    {en:"We stood at the window and watched the rain filling the alley.",cn:"我們站在窗邊，看著雨水灌進巷子裡。",note:"-ing：看到的是進行中的一段"},
+    {en:"The guard was seen to open the back door just before midnight.",cn:"有人看到警衛在將近午夜的時候打開了後門。",note:"被動語態，to 要補回來"}
+  ],
+  traps:[
+    {bad:"Anita saw the driver to stack the boxes.",good:"Anita saw the driver stack the boxes.",why:"see / hear / watch / notice / feel 在主動句裡後面接原形動詞，不加 to。會想加 to 是被 want somebody to do、ask somebody to do 帶過去的；只有改成被動（was seen to stack）時 to 才出現。"},
+    {bad:"She watched two of the men carry the washing machine down the stairs, one step at a time.",good:"She watched two of the men carrying the washing machine down the stairs, one step at a time.",why:"後面有 one step at a time 這種「正在進行、還沒搬完」的描述時，要用 -ing。原形 carry 會被讀成「她從頭到尾看完了整段搬運」，和句子想講的那個畫面對不起來。"}
+  ]
+},
+
+r47:{ unit:"g14", title:"there is / there are 與 it is",
+  formula:"there is ＋單數名詞　|　there are ＋複數名詞　|　there was / there were、there will be、there is no need to ＋原形　‖　it ＝ 指剛提過的那個東西，或天氣、時間、距離　|　it is ＋形容詞 ＋ to ＋原形　|　it takes ＋時間",
+  points:[
+    "要說「（某個地方）有什麼」，英文走 there ＋ be：There is a whiteboard at the far end of the meeting room.、There are more than two hundred frames in that shop.、There was a chart on the wall. 動詞單複數看後面那個名詞，不看 there：there is a case／there are two cases。過去 There was / There were，未來 There will be，加情態 There must be、There might be。",
+    "⚠ 中文的「有」不能翻成 it has，也不能把地方當主詞：✗ That shop it has two hundred frames.、✗ In that shop have many frames.。常用的固定說法還有 there is no need to ＋原形（There is no need to book a time in the morning.＝不必先預約）、there is no point in ＋ -ing、there is something wrong with ...。",
+    "it 用在兩種地方。第一種是指「剛剛提過的那一個」：It opens at ten.（那家眼鏡行）、it was the lightest（那一副鏡框）。第二種是天氣、時間、距離：It is only four meters away.、It is nearly nine.、It was cold on Friday. 這些句子沒有別的主詞可以用，一律用 it。",
+    "第三種是 it 先占住主詞的位置，真正的主詞是後面的 to ＋原形或 that 子句：It is hard to choose ...、It is not an easy question（＝回答那個問題不容易）、It took five days.、It takes about twenty minutes to test both eyes.。「花多少時間」固定用 it take，不用 there（✗ There took five days.）。分辨方法：後面接名詞、講「存在」→ there；後面接 to ＋原形，或講天氣、時間、距離 → it。"
+  ],
+  examples:[
+    {en:"There are two post offices on this street, but it is quicker to walk to the one by the park.",cn:"這條街上有兩間郵局，但走到公園旁邊那間比較快。",note:"there are ＋複數／it is ＋形容詞 ＋ to"},
+    {en:"There was no need to call ahead, because it was raining and nobody else came.",cn:"根本不用先打電話，因為那天在下雨，也沒有別人來。",note:"there was no need to ＋原形／天氣用 it"},
+    {en:"It takes ten minutes to boil the soup, so there will be time to set the table.",cn:"湯煮滾要十分鐘，所以會有時間擺碗筷。",note:"it takes ＋時間／there will be ＝ 會有"}
+  ],
+  traps:[
+    {bad:"That shop it has more than two hundred frames.",good:"There are more than two hundred frames in that shop.",why:"中文「那家店有兩百多副鏡框」的「有」是「存在」，英文要用 there are，不是 it has，也不能把地方名詞直接當主詞配 have。真的想用 have，主詞要是人或店本身而且不加 it：That shop has more than two hundred frames. 也可以。"},
+    {bad:"There was not easy to choose a frame, and there took five days for the lenses.",good:"It was not easy to choose a frame, and it took five days for the lenses.",why:"後面接 to ＋原形講「做某件事如何如何」，以及「花多少時間」，主詞都用 it，不用 there。there ＋ be 後面要接的是名詞：There was a five-day wait for the lenses. 才是對的寫法。"}
+  ]
 }
 
 };
