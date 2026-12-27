@@ -18,6 +18,7 @@
 | **B2 Read**（分級閱讀／課本／文法／實景） | https://english-b2-lab.web.app | `b2lab/public/index.html` | **push 到 main 自動部署**（見 §2） |
 | LINE 單字查詢 Bot | Cloudflare Worker | `line-bot/` | `npm run deploy`（wrangler） |
 | Speak Up 雲端語音辨識 | Cloudflare Worker | `stt-worker/` | `cd stt-worker && npx --prefix ../line-bot wrangler deploy` |
+| B2 Read AI 語音檔 | https://english-b2-lab-audio.web.app | 另一個 repo `D:\b2lab-audio`（private） | 每日排程 `b2lab-audio-sync`（見 §4） |
 
 兩個網站都是**單一大 HTML 檔**，沒有 build step、沒有框架、沒有打包，
 CSS 與 JS 全部內嵌在同一個檔案裡：
@@ -65,18 +66,11 @@ git fetch && git status -sb && git pull --rebase
 
 ---
 
-## 2. 部署規則（重要）
+## 2. 部署規則
 
-修改完成後，依以下順序操作：
+Speak Up 與 B2 Read 都是 **push 到 main 由 CI 自動部署**（`.github/workflows/deploy-speakup.yml`、`deploy-b2lab.yml`）。push 前照 §1 先 pull，部署後打開網站確認改動生效。
 
-1. `git add` + `git commit` + `git push` — 先把改動推上 GitHub
-2. `git pull` — 部署前再拉一次，確保本地是 GitHub 上的最新版
-3. 部署指令（依子專案）：
-   - **Speak Up**：push 到 main 後 CI 自動部署（`.github/workflows/deploy-speakup.yml`）。本機備案：`cp index.html speakup-data.js public/ && npx firebase-tools deploy --only hosting --project learning-english-notes`
-   - **B2 Read**：push 到 main 後 CI 自動部署（`.github/workflows/deploy-b2lab.yml`）
-4. 部署後打開網站確認版本正確（檢查改動是否生效）
-
-**絕對不要跳過 git pull 直接部署** — 之前曾因此把舊版覆蓋到線上。
+CI 壞掉才用本機備案（Speak Up）：先 `git pull` 確認是最新版，再 `cp index.html speakup-data.js public/ && npx firebase-tools deploy --only hosting --project learning-english-notes`。**沒 pull 就部署曾把舊版蓋到線上。**
 
 ---
 
@@ -127,29 +121,9 @@ Firebase service account 金鑰（`*-firebase-adminsdk-*.json`）、`.env`、`*.
   - UI 不顯示第三方平台品牌，連結一律寫「觀看原影片 ↗」。
   - `icons[3]` / `steps[3]` 要隨內容挑，不要沿用別課的。 sign 用得很多，非必要不用，優先挑沒用過或少用的。
   - 清單縮圖：實景每課設 `thumb`（課本圖示庫 `BOOK_ICONS` 的名稱，跟別課不重複）；閱讀文章自動從插圖挑一格沒用過的圖示，不用另外設。
-- **清單縮圖一律用線稿圖示，不要用 emoji（2026-10-06 使用者指定）**：
-  全站卡片（課本、閱讀、實景、聽力）的縮圖都是 `data-book.js` 的 `BOOK_ICONS` 線稿（橘黑兩色）。
-  **聽力是唯一要手動登記的**：`index.html` 的 `lsThumb()` 查 `LS_THUMB[課程 id]`，查不到就退回
-  `topic` 開頭的 emoji，卡片上會冒出 🚐🚧✈️ 這種彩色 emoji，跟其他卡片風格不一致。
-  所以**每次新增聽力課（含每週三的四課）都要同時在 `LS_THUMB` 補一筆**。
-  挑圖示的規則：同一批不可重複、語意要貼切、**最近 6 批用過的在冷卻期內不可再用**
-  （冷卻期過了就可以重用）。
-  細則與列出可選圖示的指令見 `b2lab/DAILY_TASK.md` 第 3.6.1 節，
-  第 5 步驗證會擋下漏登記、圖示名不存在、同批重複、還在冷卻期四種情況。
-  圖示庫 `BOOK_ICONS` 是 `data-book.js` 裡手寫的 SVG（**不是產物**，可以直接加）。
-  名字會騙人（例如 `clock2` 畫出來是「24」徽章），不確定就先渲染出來看。
-- **線稿圖示不夠時自己補畫，不用問使用者（2026-10-11 使用者指定）**：
-  適用**所有**會挑線稿圖示的流程——每週三內容排程（閱讀橫幅、聽力縮圖）、
-  **課本筆記同步**（每課閱讀五圓插圖 `S[lessonId]`、封面 `iconSvg`、影片版退回 BOOK_ICONS 時）、實景 `thumb`。
-  遇到「最貼切的東西圖示庫沒有」「貼切的在冷卻中只剩勉強相關的」「正要拿星星／時鐘／文件這類萬用圖示湊數」，
-  就直接在 `data-book.js` 的 `var I={…}` 補畫（一次最多 6 個），畫法與檢查見 `b2lab/DAILY_TASK.md` **3.5.1**，
-  補完跑 `cd b2lab && node tools/check-icons.js`（名稱撞名、色盤、線寬、範圍），沒過不要 commit；
-  回報時列出新增了哪些圖示（名稱＋中文＋用在哪）。
-- **用瀏覽器 JS 直接寫 `ST.rw[id]` 的陷阱（2026-10-19 踩過）**：`save()` 的 `cloudPush` 有 1.2 秒 debounce，
-  寫完立刻關分頁／導頁，資料只留在那個瀏覽器、雲端沒有，使用者就看不到。
-  正確做法：`save()` 之後等 ≥6 秒，再用 `await cloudDoc().get()` 讀回雲端確認 `rw[id]` 在，才可跟使用者說「已加入」；
-  不要在確認前關分頁。`ST` 是 `let`，在 JS 工具要用裸 `ST`（`window.ST` 是 undefined）。
-  Claude in Chrome 要用使用者已登入的那個 Chrome（內建瀏覽器窗格沒登入，`ST.rw` 會是空的）。
+- **清單縮圖一律用 `data-book.js` 的 `BOOK_ICONS` 線稿圖示，不用 emoji**。聽力課要手動在 `index.html` 的 `LS_THUMB` 登記（每週三的四課也是），挑圖規則（同批不重複、冷卻期）見 `b2lab/DAILY_TASK.md` 3.6.1。
+- **圖示庫沒有貼切的圖就自己補畫，不用問使用者**（所有挑圖流程都適用，含課本同步、實景 `thumb`）：在 `data-book.js` 的 `var I={…}` 補（一次最多 6 個），畫法見 `b2lab/DAILY_TASK.md` 3.5.1，補完跑 `cd b2lab && node tools/check-icons.js`，回報新增了哪些。`BOOK_ICONS` 不是產物，可直接改；名字會騙人，不確定先渲染看。
+- **用瀏覽器 JS 直接寫 `ST.rw[id]` 前先讀 `b2lab/notes/browser-st-rw.md`**（cloudPush 有 debounce，沒等就關分頁資料會掉）。
 - **實景教材是兩人共用**（Anita／Tom），`rwShare()` 會把 `ST.rw` 同步到另一位的
   Firestore 文件；`rwDone`（學習進度）則各自獨立。改這塊前先看懂 `rwShare()`。
 - **生詞本同步（b2wb）**：Speak Up 的 `cloudPush` 必須剔除 `b2wb` 再 `set(merge:true)`。
@@ -184,7 +158,8 @@ node -e "global.window={};require('./b2lab/public/data-book.js');require('./b2la
   右欄上限 `min(35%, 600px)`，最小 300–340px。
   **左欄一定要明顯比右欄寬，不可以變成 1fr 1fr。**
 - 課本頁單字表用 `@container book`（`#v-book` 自己是 container），桌機雙欄，別動。
-- 文章正文行寬上限 `--read-w: 720px` 是刻意的可讀性設定，不要為了填滿畫面拿掉。
+- 文章正文行寬上限 `--read-w: 720px` 是刻意的可讀性設定，不要為了填滿畫面拿掉；新增的散文區塊也要套用。
+- 卡片底色用 `var(--card)`，不要寫 `#fff`（護眼模式靠它整批換色）；內容區字級寫 `calc(Npx * var(--fs))`（header／nav 除外）。
 - **返回導覽統一用「‹」**（b2lab/public/index.html）：電腦／平板是標題卡主標題左邊的 `tBack(分區)`，手機是頂端列 `#hd-mback`（標題卡捲出畫面後才顯示目前頁標題）。名稱與目的地都來自 `mDetail()`（回明確的上一層列表，不用 history.back）。新增詳細頁要在 `mDetail()` 加一行（含 title），主標題前面加 `tBack()`，不要另做返回按鈕或返回列。
 - **上次讀到哪裡**（`ST.last`，雲端同步、每人各自）：內頁捲動時記最遠讀到的段落標記，今日頁最上面顯示「▶ 繼續上次」，再打開時浮出「上次讀到…［跳過去］」。新增一種內頁要在 `lastCur()` 與 `LAST_MARK` 各加一筆；移除紀錄設成 null，不要 delete。
 - **卡片式清單頁共用 Card Design System**（今日、文法列表、課本、閱讀／聽力／實景列表、單字卡、進度）：
@@ -288,9 +263,4 @@ npx http-server . -p 8789 -c-1                # Speak Up
 
 ## 11. work3d 設備 3D 模組
 
-- 路徑：`b2lab/public/work3d/`，獨立測試頁 `work3d/demo.html`。Three.js r170 與 OrbitControls 固定放在 `vendor/`，附 MIT LICENSE，執行時無 CDN 請求。
-- 介面：`import { mount, list } from './work3d/index.js'`。`list()` 回傳 `[{id,en,zh}]`；`mount(containerEl,equipId,opts)` **同步**回傳 `{destroy()}`，Three.js 在 mount 時才動態載入。離頁務必呼叫 destroy（載入途中也可以），清理 WebGL、模型及監聽。
-- `opts.speak(text)` 選填，點例句後方喇叭時呼叫；未提供則不顯示喇叭。`opts.onPart(part)` 選填，初始選取及點部件時通知。CSS 變數 `--w3d-fg/bg/border/accent/button-bg` 可由外層設定，樣式限定 w3d 類別。
-- **B2 Read 職場頁用 `opts.stageOnly:true`**：模組只畫 3D 畫面與編號，標題卡（`.magttl`＋`tBack`）、全景／自動旋轉按鈕、右欄部件清單（`wpbox`）都由 index.html 用網站樣式畫，維持跟閱讀頁同一套版面。控制器另有 `select(i)`、`reset()`、`setAutoRotate(on)`；`opts.onRotate(on)` 回報旋轉狀態。不要在 stageOnly 模式加回模組自己的標題或清單。`index.js` 也 re-export `EQUIP`。
-- `equip-data.js` 匯出 `EQUIP` 陣列：每台設備 `{id,en,zh,note,icon,parts}`，`icon` 是 `BOOK_ICONS` 的線稿圖示 key（職場頁卡片縮圖用，沒合適的就照貼紙線稿風補進 BOOK_ICONS），部件 `{n,en,zh,ex,exCn,desc}`。例句原創美式英文，中文用工廠現場口語。另有 `point:[x,y,z]`（HTML 編號錨點）、`cam:[x,y,z]` 與 `target:[x,y,z]`（聚焦視角）。
-- 新增設備：在 EQUIP 加入唯一 id 與完整部件資料；在 `model.js` 新增對應的基本幾何建模函式，並在 index.js 依設備 id 選擇建模函式。不得載入外部模型；所有文字保留 HTML。用 demo 測桌機、375px、點編號／全景／自動旋轉與 mount/destroy 10 次，再整合職場頁。
+改 `b2lab/public/work3d/` 或職場頁 3D 前，先讀 `b2lab/notes/work3d.md`（介面、stageOnly 模式、新增設備步驟）。
