@@ -27,7 +27,7 @@ notes:[
   "topic": "🧥 Tom跟姊姊一起翻衣櫃，決定寒流那天要穿什麼",
   "focus": "may 和 might 講「也許、說不定」：後面接原形動詞，否定只要加 not",
   "intro": "Tom的姊姊Hui幫他看星期六要穿什麼。這段對話很短，可是數字不少：星期六的低溫、外套掉了幾顆釦子、他打算幾點出門。請數一數兩個人一共用了幾次 may 和 might——每一次後面那個動詞都是原形，不加 s 也不加 to。另外注意Hui否定的時候說了什麼，她沒有借用 doesn't。",
-  "tip": "第一次聽只抓三件事：星期六大概幾度、Tom的外套缺了什麼、他們最後決定加買哪一樣東西。第二次聽專心聽 may 和 might，每聽到一次就在心裡問自己：這句話如果換成 will，意思會差在哪裡？答案通常是「說話的人其實沒有把握」。",
+  "tip": "第一次聽只抓三件事：星期六大概幾度、Tom的外套缺了什麼、Tom最後決定晚餐後做什麼。第二次聽專心聽 may 和 might，每聽到一次就在心裡問自己：這句話如果換成 will，意思會差在哪裡？答案通常是「說話的人其實沒有把握」。",
   "pre": [
     {
       "w": "degree",
@@ -110,18 +110,18 @@ notes:[
     },
     {
       "sp": "Tom",
-      "en": "Then I might wear my grey jacket instead.",
+      "en": "Then I might wear my gray jacket instead.",
       "cn": "那我說不定改穿我那件灰夾克。"
     },
     {
       "sp": "Hui",
-      "en": "The grey one is thin. It may not be warm enough.",
+      "en": "The gray one is thin. It may not be warm enough.",
       "cn": "灰色那件很薄。可能不夠暖。"
     },
     {
       "sp": "Tom",
       "en": "What about a scarf? I have one somewhere.",
-      "cn": "那圍巾呢？我有一條在某個地方。"
+      "cn": "那圍巾呢？我記得有一條，只是不知道放哪了。"
     },
     {
       "sp": "Hui",
@@ -179,7 +179,7 @@ notes:[
       "opts": [
         "A. It is too thin",
         "B. Two buttons are gone",
-        "C. It is the wrong colour",
+        "C. It is the wrong color",
         "D. It is too small"
       ],
       "optsCn": [
@@ -189,7 +189,7 @@ notes:[
         "D. 太小件"
       ],
       "ans": 1,
-      "expl": "Hui看了以後說 Oh, two buttons are gone.。太薄的是那件灰夾克（The grey one is thin.），兩件衣服的問題不一樣。"
+      "expl": "Hui看了以後說 Oh, two buttons are gone.。太薄的是那件灰夾克（The gray one is thin.），兩件衣服的問題不一樣。"
     },
     {
       "q": "What does Tom finally agree to do after dinner?",
@@ -236,7 +236,7 @@ notes:[
   "minutes": 2,
   "kind": "note",
   "title": "The Call That Came Back",
-  "titleCn": "回撥回來的那通電話",
+  "titleCn": "媽媽回撥的那通電話",
   "series": "本站自製聽力 · 天災與天氣主題",
   "topic": "📞 Anita從越南打回台灣，猜媽媽剛剛在忙什麼",
   "focus": "may／might be ＋ V-ing：猜對方此刻可能正在做什麼；配上 must be、can't be 就是把握度的三格",
@@ -294,7 +294,7 @@ notes:[
     },
     {
       "sp": "Mom",
-      "en": "No, I was out on the balcony taking in the washing.",
+      "en": "No, I was out on the balcony bringing in the laundry.",
       "cn": "沒有，我在陽台收衣服。"
     },
     {
@@ -309,7 +309,7 @@ notes:[
     },
     {
       "sp": "Anita",
-      "en": "The forecast says it may drop to eleven degrees at the weekend.",
+      "en": "The forecast says it may drop to eleven degrees on the weekend.",
       "cn": "預報說週末可能會降到十一度。"
     },
     {
@@ -384,7 +384,7 @@ notes:[
       "qCn": "前幾通電話打來的時候，Anita的媽媽在做什麼？",
       "opts": [
         "A. Watching her eight o'clock show",
-        "B. Taking in the washing on the balcony",
+        "B. Bringing in the laundry on the balcony",
         "C. Looking for the heater",
         "D. Sleeping"
       ],
@@ -395,7 +395,7 @@ notes:[
         "D. 在睡覺"
       ],
       "ans": 1,
-      "expl": "媽媽第一句就說 I was out on the balcony taking in the washing.。看節目是Anita猜錯的那一個（I thought you might be watching your eight o'clock show.），而且節目一小時前就結束了。"
+      "expl": "媽媽第一句就說 I was out on the balcony bringing in the laundry.。看節目是Anita猜錯的那一個（I thought you might be watching your eight o'clock show.），而且節目一小時前就結束了。"
     },
     {
       "q": "Where might the heater be?",
@@ -494,11 +494,11 @@ notes:[
       "def": "A large amount of something that moves or sits together."
     },
     {
-      "w": "weaken",
-      "ipa": "/ˈwiːkən/",
-      "pos": "v.",
-      "cn": "減弱",
-      "def": "To become less strong."
+      "w": "shower",
+      "ipa": "/ˈʃaʊr/",
+      "pos": "n.",
+      "cn": "陣雨",
+      "def": "A short time of light rain."
     },
     {
       "w": "coast",
@@ -515,11 +515,11 @@ notes:[
       "def": "To think that something will happen."
     },
     {
-      "w": "delay",
-      "ipa": "/dɪˈleɪ/",
-      "pos": "n. / v.",
-      "cn": "延誤、耽擱",
-      "def": "A wait that makes something start or arrive late."
+      "w": "sensible",
+      "ipa": "/ˈsensəbəl/",
+      "pos": "adj.",
+      "cn": "明智的、合理的",
+      "def": "Based on good judgment."
     },
     {
       "w": "refund",
@@ -548,7 +548,7 @@ notes:[
     {
       "sp": "Tom",
       "en": "And today it reached twenty-six. That is a drop of fifteen.",
-      "cn": "今天還到二十六度。那是降十五度。"
+      "cn": "今天最高還有二十六度，等於一下子降了十五度。"
     },
     {
       "sp": "Lisa",
@@ -563,7 +563,7 @@ notes:[
     {
       "sp": "Lisa",
       "en": "Have you booked anything yet?",
-      "cn": "你訂了什麼了嗎？"
+      "cn": "你已經訂好什麼了嗎？"
     },
     {
       "sp": "Tom",
@@ -573,7 +573,7 @@ notes:[
     {
       "sp": "Lisa",
       "en": "Sunday might still be wet on that side of the island.",
-      "cn": "星期天那一側說不定還是濕的。"
+      "cn": "星期天東部那邊說不定還在下雨。"
     },
     {
       "sp": "Tom",
@@ -608,7 +608,7 @@ notes:[
     {
       "sp": "Tom",
       "en": "You mean waiting costs me nothing?",
-      "cn": "你是說等下去不花我什麼成本？"
+      "cn": "你是說先等等也不會有損失？"
     },
     {
       "sp": "Lisa",
@@ -709,7 +709,7 @@ notes:[
         "D. 他要請Lisa去說"
       ],
       "ans": 2,
-      "expl": "他說 I may not tell my parents until then.，而 then 指的是前一句的星期四。他沒有說完全不講，只是把時間往後挪——這就是 may not 跟 will not 的差別。"
+      "expl": "他說 I may not tell my parents until then.，而 then 指的是前一句的星期四。may not 是「可能不會」，表示他還沒有把握；will not 是「確定不會」。他只是可能先不說、等到星期四再講，不是確定完全不講，所以 B（will not tell them at all）說得太肯定。"
     }
   ]
 },
@@ -724,7 +724,7 @@ notes:[
   "series": "本站自製聽力 · 天災與天氣主題",
   "topic": "✈️ Anita跟同事Mai在下班前談那趟還沒訂的返鄉行程",
   "focus": "If ＋ 過去式搭配 might 的假設句、If ＋ had ＋ 過去分詞搭配 might have 的反事實，以及 might 和 would 在把握度上的差別",
-  "intro": "Anita還沒訂連假的機票，同事Mai覺得她太猶豫。請特別聽兩個人用 if 的方式：Mai那句 If you waited… 是把事情推遠一格的假設，Anita後面那句 If I had booked… 則是在講一件已經發生過、而且付出代價的事。兩句都掛著 might，但一個指向未來，一個指向回不去的過去。最後Anita還解釋了她為什麼不用 would。",
+  "intro": "Anita還沒訂連假的機票，同事Mai覺得她太猶豫。請特別聽兩個人用 if 的方式：Mai那句 If you waited… 是把事情推遠一格的假設，Anita後面那句 If I had booked… 則是和過去事實相反的假設，因為她當時沒有訂晚一點的班機，結果付出了代價。兩句都掛著 might，但一個指向未來，一個指向回不去的過去。最後Anita還解釋了她為什麼不用 would。",
   "tip": "第一次聽抓三個事實：去年Anita在機場等了多久、她這次打算什麼時候做決定、Mai最後接受了哪一個理由。第二次聽把 if 子句的動詞記下來——是 waited 還是 had booked，退了幾格，這會直接告訴你那句話講的是還沒發生的想像，還是已經來不及改變的過去。",
   "pre": [
     {
@@ -742,11 +742,11 @@ notes:[
       "def": "Money given back to you after you cancel something."
     },
     {
-      "w": "delay",
-      "ipa": "/dɪˈleɪ/",
-      "pos": "n. / v.",
-      "cn": "延誤、耽擱",
-      "def": "A wait that makes something start or arrive late."
+      "w": "cancel",
+      "ipa": "/ˈkænsl/",
+      "pos": "v.",
+      "cn": "取消",
+      "def": "To decide that a planned event will not happen."
     },
     {
       "w": "fare",
@@ -784,7 +784,7 @@ notes:[
     {
       "sp": "Mai",
       "en": "If you waited another day, the cheap fares might disappear completely.",
-      "cn": "你要是再等一天，便宜的票價可能就完全消失了。"
+      "cn": "你要是再等一天，便宜的票可能就全被搶光了。"
     },
     {
       "sp": "Anita",
@@ -799,16 +799,16 @@ notes:[
     {
       "sp": "Anita",
       "en": "Last January. I sat on the runway for four hours in strong wind.",
-      "cn": "去年一月。我在強風裡的跑道上坐了四個小時。"
+      "cn": "去年一月。那天風很大，我在跑道上的飛機裡枯坐了四個小時。"
     },
     {
       "sp": "Mai",
-      "en": "Four hours before take-off?",
-      "cn": "起飛前四個小時？"
+      "en": "Four hours before takeoff?",
+      "cn": "等了四個小時才起飛？"
     },
     {
       "sp": "Anita",
-      "en": "Before the airline cancelled it. If I had booked a later flight, I might have avoided the whole night.",
+      "en": "Before the airline canceled it. If I had booked a later flight, I might have avoided the whole night.",
       "cn": "是在航空公司取消之前。如果我當時訂了晚一點的班機，那一整晚大概就不用熬了。"
     },
     {
@@ -859,7 +859,7 @@ notes:[
     {
       "sp": "Anita",
       "en": "It is the same habit. Say might until you can prove would.",
-      "cn": "是同一個習慣。在能證明 would 之前，都說 might。"
+      "cn": "是同一個習慣。還沒辦法證明之前，就先說 might，不說 would。"
     },
     {
       "sp": "Mai",
@@ -919,7 +919,7 @@ notes:[
         "D. have booked"
       ],
       "ans": 0,
-      "expl": "主要子句是 might have avoided，講的是沒有發生的過去，所以條件子句要退到過去完成式 had booked。B 只退一格，配的是 might avoid；C 不能把 would 放進 if 子句；D 的現在完成式不進假設句。"
+      "expl": "主要子句是 might have avoided，講的是沒有發生的過去，所以條件子句要退到過去完成式 had booked。B 只退一格，配的是 might avoid；C 的 if 子句通常不用 would；D 的現在完成式不進假設句。"
     },
     {
       "q": "Why does Anita prefer might to would?",
@@ -1410,7 +1410,7 @@ notes:[
   "level": "B1+",
   "minutes": 2,
   "kind": "note",
-  "title": "Two Thousand Four Hundred Schools",
+  "title": "More Than Two Thousand Four Hundred Schools",
   "titleCn": "兩千四百多所學校",
   "series": "本站自製聽力 · 學習與心理主題",
   "topic": "🏫 Tom跟同事Lisa聊那則晨讀新聞，以及家長該不該一起讀",

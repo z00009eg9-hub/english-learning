@@ -9617,7 +9617,7 @@ window.BOOK = {
           ex: 'We expect some turbulence during the first hour.', exCn: '我們預期第一個小時會有一些亂流。' },
         { w: 'fasten', star: true, ipa: '/ˈfæsən/', pos: 'v.', cn: '繫緊、扣上',
           ex: 'Please fasten your seat belt.', exCn: '請繫好安全帶。（t 不發音）' },
-        { w: 'fragile', star: true, ipa: '/ˈfrædʒaɪl/', pos: 'adj.', cn: '易碎的',
+        { w: 'fragile', star: true, ipa: '/ˈfrædʒəl/', pos: 'adj.', cn: '易碎的',
           ex: 'Is there anything fragile inside?', exCn: '裡面有易碎的東西嗎？' },
         { w: 'approximately', star: true, ipa:'/əˈprɑːk.sɪ.mət.li/', pos: 'adv.', cn: '大約',
           ex: 'It will take approximately three hours.', exCn: '這大約需要三個小時。' },
@@ -9803,7 +9803,7 @@ window.BOOK = {
       ],
       vocabTitle: 'II. 單字 Vocabulary',
       vocab: [
-        { w: 'fragile', ipa: '/ˈfrædʒaɪl/', pos: 'adj.', cn: '易碎的',
+        { w: 'fragile', ipa: '/ˈfrædʒəl/', pos: 'adj.', cn: '易碎的',
           ex: "Please handle this box with care; it's fragile.", exCn: '請小心搬這個箱子，它很易碎。' },
         { w: 'contain', ipa: '/kənˈteɪn/', pos: 'v.', cn: '裝有、包含',
           ex: 'The box contains glass cups.', exCn: '這個箱子裝有玻璃杯。' },
@@ -42715,7 +42715,7 @@ window.BOOK = {
         "fix": "Visual management lets employees identify abnormal situations more easily.",
         "cn": "目視管理讓員工更容易辨識異常狀況。",
         "pat": "let + 受詞 + 原形動詞（不加 to）／allow + 受詞 + to + 原形動詞",
-        "note": "let 後面接「受詞 + 原形動詞」，不加 to，所以 to identify 要改成 identify。也可以改寫成 allows employees to identify：allow 後面一定要加 to。"
+        "note": "let 後面接「受詞 + 原形動詞」，不加 to，所以 to identify 要改成 identify。也可以改寫成 allows employees to identify：allow + 人 + 動作時要加 to。"
       },
       {
         "n": 5,
@@ -42856,12 +42856,12 @@ window.BOOK = {
         "ex2Cn": "天氣太熱讓她沒胃口。"
       },
       {
-        "p": "gain an appetite",
-        "cn": "食慾增加",
-        "ex": "My son gained an appetite after he started swimming.",
-        "exCn": "我兒子開始游泳後食慾變好了。",
-        "ex2": "Fresh air can help you gain an appetite.",
-        "ex2Cn": "新鮮空氣能幫你增加食慾。"
+        "p": "work up an appetite",
+        "cn": "（活動後）胃口大開",
+        "ex": "My son always works up an appetite at swimming practice.",
+        "exCn": "我兒子每次游泳練完都胃口大開。",
+        "ex2": "A long walk will help you work up an appetite.",
+        "ex2Cn": "走一大段路會讓你胃口大開。"
       },
       {
         "p": "gain weight",
@@ -43034,7 +43034,7 @@ window.BOOK = {
           "let 比較口語；allow 比較正式，常用在公司規定、政策、許可。",
           "help + 受詞 + 原形動詞也是同樣用法：help him plan／grow／solve。",
           "否定時 don't allow + 受詞 + to V，表示「不允許」。",
-          "🔬 let 後面的動詞要用原形，不能寫 let someone to do。allow 後面一定要有 to，而且受詞後面是 to + 原形。"
+          "🔬 let 後面的動詞要用原形，不能寫 let someone to do。allow + 人 + 動作時，受詞後面要接 to + 原形；只接名詞時不用 to（allow phones）。"
         ],
         "exs": [
           {
@@ -43283,7 +43283,7 @@ window.BOOK = {
         "w": "committed",
         "ipa": "/kəˈmɪt̬.ɪd/",
         "pos": "adj.",
-        "cn": "投入的、堅定承諾的",
+        "cn": "投入的、全心致力的",
         "ex": "Our team is committed to quality.",
         "exCn": "我們團隊致力於品質。",
         "star": true
@@ -43416,9 +43416,9 @@ window.BOOK = {
       },
       {
         "p": "remain committed",
-        "cn": "保持投入／堅定承諾",
+        "cn": "持續致力於…",
         "ex": "We remain committed to customer safety.",
-        "exCn": "我們仍堅定承諾顧客安全。",
+        "exCn": "我們會持續把顧客安全放在第一位。",
         "ex2": "She remained committed to her study plan.",
         "ex2Cn": "她持續投入她的讀書計畫。"
       },
@@ -43528,7 +43528,7 @@ window.BOOK = {
       },
       {
         "p": "keep someone updated",
-        "cn": "隨時向某人更新最新消息",
+        "cn": "隨時讓某人知道最新進度",
         "ex": "I will keep you updated on the repair.",
         "exCn": "維修進度我會隨時更新給你。",
         "ex2": "Keep the manager updated every Friday.",
@@ -43747,7 +43747,7 @@ window.BOOK = {
           {
             "tag": "口說",
             "en": "I believe developing new skills is important for everyone who wants to stay competitive in the workplace. Keeping yourself updated with the latest knowledge and skills can help you grow professionally and create more opportunities for your future.",
-            "cn": "我相信，對每個想在職場上保持競爭力的人來說，培養新技能很重要。持續更新最新的知識與技能，能幫助你在專業上成長，並為未來創造更多機會。"
+            "cn": "我相信，對每個想在職場上保持競爭力的人來說，培養新技能很重要。持續更新知識與技能，能幫助你在專業上成長，並為未來創造更多機會。"
           }
         ]
       },

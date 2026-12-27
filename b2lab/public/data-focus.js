@@ -1029,7 +1029,7 @@ r46:{ unit:"g06", title:"感官動詞：see / hear somebody do 與 doing",
   ],
   traps:[
     {bad:"Anita saw the driver to stack the boxes.",good:"Anita saw the driver stack the boxes.",why:"see / hear / watch / notice / feel 在主動句裡後面接原形動詞，不加 to。會想加 to 是被 want somebody to do、ask somebody to do 帶過去的；只有改成被動（was seen to stack）時 to 才出現。"},
-    {bad:"She watched two of the men carry the washing machine down the stairs, one step at a time.",good:"She watched two of the men carrying the washing machine down the stairs, one step at a time.",why:"後面有 one step at a time 這種「正在進行、還沒搬完」的描述時，要用 -ing。原形 carry 會被讀成「她從頭到尾看完了整段搬運」，和句子想講的那個畫面對不起來。"}
+    {bad:"She could hear the older one counted under his breath at every turn.",good:"She could hear the older one counting under his breath at every turn.",why:"感官動詞＋受詞後面只能接原形動詞或 -ing，不能接過去式；「過去」已經由 could hear 表示了。這裡講的是他一路都在數，所以用 -ing。"}
   ]
 },
 
@@ -1037,9 +1037,9 @@ r47:{ unit:"g14", title:"there is / there are 與 it is",
   formula:"there is ＋單數名詞　|　there are ＋複數名詞　|　there was / there were、there will be、there is no need to ＋原形　‖　it ＝ 指剛提過的那個東西，或天氣、時間、距離　|　it is ＋形容詞 ＋ to ＋原形　|　it takes ＋時間",
   points:[
     "要說「（某個地方）有什麼」，英文走 there ＋ be：There is a whiteboard at the far end of the meeting room.、There are more than two hundred frames in that shop.、There was a chart on the wall. 動詞單複數看後面那個名詞，不看 there：there is a case／there are two cases。過去 There was / There were，未來 There will be，加情態 There must be、There might be。",
-    "⚠ 中文的「有」不能翻成 it has，也不能把地方當主詞：✗ That shop it has two hundred frames.、✗ In that shop have many frames.。常用的固定說法還有 there is no need to ＋原形（There is no need to book a time in the morning.＝不必先預約）、there is no point in ＋ -ing、there is something wrong with ...。",
-    "it 用在兩種地方。第一種是指「剛剛提過的那一個」：It opens at ten.（那家眼鏡行）、it was the lightest（那一副鏡框）。第二種是天氣、時間、距離：It is only four meters away.、It is nearly nine.、It was cold on Friday. 這些句子沒有別的主詞可以用，一律用 it。",
-    "第三種是 it 先占住主詞的位置，真正的主詞是後面的 to ＋原形或 that 子句：It is hard to choose ...、It is not an easy question（＝回答那個問題不容易）、It took five days.、It takes about twenty minutes to test both eyes.。「花多少時間」固定用 it take，不用 there（✗ There took five days.）。分辨方法：後面接名詞、講「存在」→ there；後面接 to ＋原形，或講天氣、時間、距離 → it。"
+    "⚠ 中文的「有」不要寫成 it has，也不要讓地方片語當主詞配 have：✗ That shop it has two hundred frames.、✗ In that shop have many frames.。主詞是店本身時可以用 has：That shop has more than two hundred frames.。常用的固定說法還有 there is no need to ＋原形（There is no need to book a time in the morning.＝不必先預約）、there is no point in ＋ -ing、there is something wrong with ...。",
+    "it 有三種用法。第一種是指「剛剛提過的那一個」：It opens at ten.（那家眼鏡行）、it was the lightest（那一副鏡框）、It is not an easy question（她剛問的那個問題）。第二種是天氣、時間、距離：It is only four meters away.、It is nearly nine.、It was cold on Friday. 這些句子沒有別的主詞可以用，一律用 it。",
+    "第三種是 it 先占住主詞的位置，真正的主詞是後面的 to ＋原形或 that 子句：It is hard to choose ...、It took five days.、It takes about twenty minutes to test both eyes.。「花多少時間」固定用 it takes／it took，不用 there（✗ There took five days.）。分辨方法：後面接名詞、講「存在」→ there；後面接 to ＋原形，或講天氣、時間、距離 → it。"
   ],
   examples:[
     {en:"There are two post offices on this street, but it is quicker to walk to the one by the park.",cn:"這條街上有兩間郵局，但走到公園旁邊那間比較快。",note:"there are ＋複數／it is ＋形容詞 ＋ to"},
@@ -1047,7 +1047,7 @@ r47:{ unit:"g14", title:"there is / there are 與 it is",
     {en:"It takes ten minutes to boil the soup, so there will be time to set the table.",cn:"湯煮滾要十分鐘，所以會有時間擺碗筷。",note:"it takes ＋時間／there will be ＝ 會有"}
   ],
   traps:[
-    {bad:"That shop it has more than two hundred frames.",good:"There are more than two hundred frames in that shop.",why:"中文「那家店有兩百多副鏡框」的「有」是「存在」，英文要用 there are，不是 it has，也不能把地方名詞直接當主詞配 have。真的想用 have，主詞要是人或店本身而且不加 it：That shop has more than two hundred frames. 也可以。"},
+    {bad:"That shop it has more than two hundred frames.",good:"There are more than two hundred frames in that shop.",why:"中文「那家店有兩百多副鏡框」的「有」是「存在」，英文要用 there are，不是 it has，也不能把地方名詞直接當主詞配 have。想用 have 的話，主詞直接用店本身、不加 it：That shop has more than two hundred frames. 也可以。"},
     {bad:"There was not easy to choose a frame, and there took five days for the lenses.",good:"It was not easy to choose a frame, and it took five days for the lenses.",why:"後面接 to ＋原形講「做某件事如何如何」，以及「花多少時間」，主詞都用 it，不用 there。there ＋ be 後面要接的是名詞：There was a five-day wait for the lenses. 才是對的寫法。"}
   ]
 }

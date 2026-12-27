@@ -152,7 +152,7 @@ window.GVIDEO.dg20261223b2 = {
       hi: [{ t: '退成過去式', k: 'l2', c: 4 }],
       vis: { type: 'pattern', kick: '第二層', rows: [
         { lab: '遠的假設', blocks: [{ t: 'If the cost', k: 's' }, { t: 'fell', k: 'v' }, { t: 'we', k: 's' }, { t: 'might', k: 'n' }, { t: 'reorder', k: 'v' }] }
-      ], note: '那個表示意願的 would 絕對不進 if 子句' } },
+      ], note: '表示條件的 if 子句通常不放 would' } },
     { ch: 2, sp: 'N', zh: '第三層兩邊一起退兩格，缺一邊句子就會對不齊。',
       hi: [{ t: '一起退兩格', k: 'l3', c: 2 }],
       vis: { type: 'pattern', kick: '第三層', rows: [
@@ -208,7 +208,7 @@ window.GVIDEO.dg20261223b2 = {
         a: { w: 'The box might have sat in the sun all day.', def: '那箱東西說不定在太陽下曬了一整天。', cn: '真相未知' },
         b: { w: 'If we had moved it, the box might have stayed cool.', def: '如果我們當時搬了，那箱東西大概就不會變熱。', cn: '沒發生' } } },
     { ch: 4, sp: 'T', en: 'If we had moved it, the box might have stayed cool.', cn: '如果我們當時搬了，那箱東西大概就不會變熱。',
-      hi: [{ t: 'If we had moved it', cn: '有 if 就是反事實', k: 'l3', c: 2 }],
+      hi: [{ t: 'If we had moved it', cn: 'If ＋ had：反事實', k: 'l3', c: 2 }],
       vis: { type: 'vs', sm: true, on: 'b', kick: '猜過去 vs 反事實',
         a: { w: 'The box might have sat in the sun all day.', def: '那箱東西說不定在太陽下曬了一整天。', cn: '真相未知' },
         b: { w: 'If we had moved it, the box might have stayed cool.', def: '如果我們當時搬了，那箱東西大概就不會變熱。', cn: '沒發生' } } },
@@ -242,9 +242,9 @@ window.GVIDEO.dg20261223b2 = {
       vis: { type: 'speak', n: 2, show: true, sit: '預算看來不會增加，你要說如果增加，大概會多請一個人。', a: 'If the budget grew, we might hire one more engineer.' } },
     { ch: 6, sp: 'N', zh: '情境三：那份檔案星期三才寄出，你要說如果星期一就寄，大概就趕得上。', pause: 5000,
       vis: { type: 'speak', n: 3, sit: '那份檔案星期三才寄出，你要說如果星期一就寄，大概就趕得上。' } },
-    { ch: 6, sp: 'A', en: 'If we had posted the file on Monday, it might have reached them in time.', cn: '如果我們星期一就把檔案寄出，大概就會準時送到了。',
+    { ch: 6, sp: 'A', en: 'If we had sent the file on Monday, it might have reached them in time.', cn: '如果我們星期一就把檔案寄出，大概就會準時送到了。',
       hi: [{ t: 'might have reached', cn: '第三層：退兩格', k: 'l3', c: 2 }],
-      vis: { type: 'speak', n: 3, show: true, sit: '那份檔案星期三才寄出，你要說如果星期一就寄，大概就趕得上。', a: 'If we had posted the file on Monday, it might have reached them in time.' } },
+      vis: { type: 'speak', n: 3, show: true, sit: '那份檔案星期三才寄出，你要說如果星期一就寄，大概就趕得上。', a: 'If we had sent the file on Monday, it might have reached them in time.' } },
 
     /* ---- 7 總結 ---- */
     { ch: 7, sp: 'N', zh: '總結：條件真的可能就不退時態，只是想像就退一格，已經過去就兩邊一起退兩格；沒有數據的時候選那個比較保守的字。',

@@ -610,7 +610,7 @@ const vocab = [
   {w:"language barrier",ipa:"/ˈlæŋɡwɪdʒ ˈbæriɚ/",pos:"n.",cn:"語言隔閡",def:"Difficulty communicating because people speak different languages.",exEn:"The language barrier is a big challenge abroad.",exCn:"語言隔閡在國外是一大挑戰。",cat:"learning"},
   {w:"public holiday",ipa:"/ˈpʌblɪk ˈhɑːlədeɪ/",pos:"n.",cn:"國定假日",def:"An official day off work for everyone.",exEn:"Taiwan has many public holidays.",exCn:"台灣有很多國定假日。",cat:"daily"},
   // --- 20260721: 作業複習與機場旅遊英文 ---
-  {w:"fragile",ipa:"/ˈfrædʒaɪl/",pos:"adj.",cn:"易碎的",def:"Easily broken or damaged.",exEn:"Please put a fragile label on the box, because it contains cups.",exCn:"請在箱子上貼易碎標籤，因為裡面裝了杯子。",cat:"daily"},
+  {w:"fragile",ipa:"/ˈfrædʒəl/",pos:"adj.",cn:"易碎的",def:"Easily broken or damaged.",exEn:"Please put a fragile label on the box, because it contains cups.",exCn:"請在箱子上貼易碎標籤，因為裡面裝了杯子。",cat:"daily"},
   {w:"contain",ipa:"/kənˈteɪn/",pos:"v.",cn:"裝有、包含",def:"To have something inside.",exEn:"The box contains glass cups.",exCn:"這個箱子裝有玻璃杯。",cat:"daily"},
   {w:"turbulence",ipa:"/ˈtɝːbjələns/",pos:"n.",cn:"亂流",def:"Sudden strong movements of air that shake a plane.",exEn:"I felt like vomiting because of the turbulence.",exCn:"因為亂流，我覺得想吐。",cat:"daily"},
   {w:"roast",ipa:"/roʊst/",pos:"v.",cn:"烘烤",def:"To cook food in an oven or over a fire.",exEn:"I wrapped the sweet potato in aluminum foil and roasted it.",exCn:"我用鋁箔紙把地瓜包起來然後烤。",cat:"food"},
@@ -6580,7 +6580,7 @@ const DAYQUIZ = {
     questions: [
       { type:"mc", tag:"單字", q:"「fragile」的中文意思是？",
         options:["易碎的","大約的","嘔吐的","國內的"], answer:0,
-        explain:"fragile /ˈfrædʒaɪl/ 易碎的，貨運常標示 FRAGILE。" },
+        explain:"fragile /ˈfrædʒəl/ 易碎的，貨運常標示 FRAGILE。" },
       { type:"mc", tag:"單字", q:"飛機上遇到的「亂流」英文是？",
         options:["baggage","turbulence","allowance","intonation"], answer:1,
         explain:"turbulence /ˈtɜːrbjələns/ 亂流。" },

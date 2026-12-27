@@ -13,7 +13,7 @@ articles:[
   "date": "2026-12-23",
   "level": "A2",
   "topic": "天氣與衣服",
-  "words": 109,
+  "words": 112,
   "kind": "orig",
   "title": "The Coat in the Box",
   "titleCn": "箱子裡的那件外套",
@@ -41,8 +41,8 @@ articles:[
   ],
   "paras": [
     {
-      "en": "Tom looks at his phone on Tuesday night. The app says cold air may come on Friday. He writes a note on the door.",
-      "cn": "Tom星期二晚上看他的手機。App說冷空氣星期五也許會來。他在門上寫了一張便條。"
+      "en": "Tom looks at his phone on Tuesday night. The app says cold air may come on Friday. He writes a note and puts it on the door.",
+      "cn": "Tom星期二晚上看他的手機。App說冷空氣星期五也許會來。他寫了一張便條，貼在門上。"
     },
     {
       "en": "\"It might be ten degrees on Saturday,\" he tells his sister. She says, \"Then you might need your big coat.\" Tom looks in the box under his bed.",
@@ -199,7 +199,7 @@ articles:[
       "cn": "她可能正在煮晚餐。"
     },
     {
-      "en": "It may drop to eleven degrees at the weekend.",
+      "en": "It may drop to eleven degrees on the weekend.",
       "cn": "週末可能會降到十一度。"
     },
     {
@@ -213,11 +213,11 @@ articles:[
       "cn": "Anita在越南住了三年，每天晚上還是會看兩張天氣圖。星期二台灣那張圖變成藍色，她馬上打電話給媽媽。"
     },
     {
-      "en": "Her mother did not answer. \"She might be watching her show,\" Anita thought, \"or she may be cooking dinner.\" Ten minutes later the call came back.",
-      "cn": "媽媽沒有接。Anita心想：「她可能正在看她的節目，或者正在煮晚餐。」十分鐘後電話回撥過來了。"
+      "en": "Her mother did not answer. \"She might be watching her show,\" Anita thought, \"or she may be cooking dinner.\" Ten minutes later her mother called back.",
+      "cn": "媽媽沒有接。Anita心想：「她可能正在看她的節目，或者正在煮晚餐。」十分鐘後媽媽回撥了。"
     },
     {
-      "en": "\"The news says it may drop to eleven degrees at the weekend,\" Anita said. \"Is the heater still in the back room?\" Her mother laughed and said she might not need it.",
+      "en": "\"The news says it may drop to eleven degrees on the weekend,\" Anita said. \"Is the heater still in the back room?\" Her mother laughed and said she might not need it.",
       "cn": "Anita說：「新聞說週末可能會降到十一度。暖氣機還在後面那間房嗎？」她媽媽笑著說她說不定用不到。"
     },
     {
@@ -349,7 +349,7 @@ articles:[
   "date": "2026-12-23",
   "level": "B1+",
   "topic": "新聞·天災與天氣",
-  "words": 186,
+  "words": 187,
   "kind": "news",
   "title": "A Warm Break Before the Cold Returns",
   "titleCn": "冷空氣回來之前的短暫回溫",
@@ -391,7 +391,7 @@ articles:[
       "cn": "這段回溫可能撐不久。預報指出一波冷空氣星期五會抵達，也就是行憲紀念日連假的第一天；週末北半部的低溫可能降到十或十一度。東部沿海與恆春半島則可能出現零星陣雨。"
     },
     {
-      "en": "One well-known forecaster has said that the mass might be the first strong continental cold air to reach Taiwan this winter. Temperatures are expected to rise again on Monday as the cold air weakens, so holiday plans may have to be checked twice.",
+      "en": "One well-known forecaster has said that this air mass might be the first strong continental cold air to reach Taiwan this winter. Temperatures are expected to rise again on Monday as the cold air weakens, so holiday plans may have to be checked twice.",
       "cn": "一位知名的預報員表示，這波冷空氣可能是今年冬天第一波抵達台灣的強烈大陸冷氣團。隨著冷空氣減弱，氣溫預計星期一再度回升，所以假期計畫可能得多確認一次。"
     }
   ],
@@ -590,11 +590,11 @@ articles:[
     },
     {
       "en": "So she built two plans instead of one. If the cold came in slowly, she might take the Friday evening flight and reach Taipei before midnight. If it came in fast, she might as well stay in Hanoi, cook something warm, and move the trip to the middle of January. Neither plan was exciting, but both of them worked.",
-      "cn": "於是她做了兩個計畫，而不是一個。如果冷空氣來得慢，她也許會搭星期五傍晚那班飛機，在午夜前抵達台北。如果來得快，那她還不如待在河內，煮點熱的東西，把這趟行程挪到一月中。兩個計畫都不精采，但兩個都走得通。"
+      "cn": "所以她準備了兩個計畫。冷空氣如果來得慢，她也許搭星期五傍晚的班機，午夜前回到台北；如果來得快，她乾脆留在河內，煮點熱的，把回家的行程延到一月中。兩個計畫都不特別，但都行得通。"
     },
     {
       "en": "On Wednesday she wrote one line in her notebook: decide on Thursday at six. It looked like nothing, but it was the only part of the week she could actually control. If she had tried to decide earlier, she would have spent three days reading the same forecast and changing her mind. Waiting was not a lack of courage; it was a way of keeping both doors open.",
-      "cn": "星期三她在筆記本上只寫了一行：星期四六點決定。那看起來什麼都不是，卻是這一週裡她唯一真正能控制的部分。如果她更早逼自己決定，她大概會花三天反覆讀同一份預報、反覆改主意。等待並不是缺乏勇氣，而是一種把兩扇門都留著的方法。"
+      "cn": "星期三，她在筆記本上只寫了一行字：星期四六點再決定。這行字看起來不起眼，卻是這週她唯一真正能掌握的事。要是她提早逼自己做決定，大概會花三天一直看同一份預報，一直改變主意。等待不是沒有勇氣，而是讓兩條路都還能走。"
     }
   ],
   "target": [
@@ -712,7 +712,7 @@ articles:[
       "q": "What does \"she might as well stay in Hanoi\" mean here?",
       "qCn": "這裡的 she might as well stay in Hanoi 是什麼意思？",
       "opts": [
-        "A. Staying is her favourite choice",
+        "A. Staying is her favorite choice",
         "B. Staying is not great, but it is the sensible one left",
         "C. She is not allowed to leave Hanoi",
         "D. She has already decided to stay"
@@ -736,7 +736,7 @@ articles:[
         "D. would try"
       ],
       "ans": 0,
-      "expl": "主要子句是 would have spent（本來會…但沒發生），條件子句就要退到過去完成式 had tried。B 是單純過去式，配的是 would spend；C 的現在完成式不能進 if 的假設句；D 不能在 if 子句裡放 would。"
+      "expl": "主要子句是 would have spent（本來會…但沒發生），條件子句就要退到過去完成式 had tried。B 是單純過去式，配的是 would spend；C 的現在完成式不能進 if 的假設句；D 的 if 子句通常不用 would。"
     }
   ],
   "upgrade": [
@@ -790,8 +790,8 @@ articles:[
       "cn": "Tom晚上七點到家。他躺在床上開始看短影片。一個小時過得很快。"
     },
     {
-      "en": "Last month his sister looked at his face. \"You look tired today. You must be tired,\" she said. Tom said, \"But I sleep eight hours.\"",
-      "cn": "上個月他姊姊看著他的臉。她說：「你今天看起來慢吞吞的。你一定很累。」Tom說：「可是我睡八個小時啊。」"
+      "en": "Last month his sister looked at his face. \"Your eyes look red today. You must be tired,\" she said. Tom said, \"But I sleep eight hours.\"",
+      "cn": "上個月他姊姊看著他的臉。她說：「你今天眼睛紅紅的，一定很累。」Tom說：「可是我睡八個小時啊。」"
     },
     {
       "en": "\"Then it can't be your sleep,\" she said. \"It must be the videos.\" Now Tom leaves his phone in the kitchen at nine.",
@@ -20109,7 +20109,7 @@ grammar:[
   "sections": [
     {
       "h": "沒把握的時候，把 may 或 might 放進去",
-      "body": "一句話你有九成把握，英文就直接講 It will rain。只有五成把握呢？那就在主詞後面放一個 may 或 might，後面接原形動詞：It may rain。這兩個字在初階可以當成一樣的意思，都是「也許、說不定」。要特別注意的是 might 看起來像過去式，但它跟過去完全沒有關係——這是中文母語者第一次學這課最容易誤會的地方。",
+      "body": "一句話你有九成把握，英文就直接講 It will rain。只有五成把握呢？那就在主詞後面放一個 may 或 might，後面接原形動詞：It may rain。這兩個字在初階可以當成一樣的意思，都是「也許、說不定」。要特別注意的是 might 看起來像過去式，但在這一課它講的是現在或以後的可能，不是過去——這是中文母語者第一次學這課最容易誤會的地方。",
       "table": {
         "head": [
           "你的把握",
@@ -20190,7 +20190,7 @@ grammar:[
       "table": {
         "head": [
           "你想問什麼",
-          "不要這樣寫",
+          "不自然的寫法",
           "這樣寫才自然"
         ],
         "rows": [
@@ -20201,7 +20201,7 @@ grammar:[
           ],
           [
             "他會不會來？",
-            "Might he come?",
+            "Might he come?（很正式，日常少用）",
             "Do you think he will come?"
           ],
           [
@@ -20244,7 +20244,7 @@ grammar:[
     {
       "bad": "She doesn't may come tonight.",
       "good": "She may not come tonight.",
-      "why": "may 已經是助動詞，不需要 do 或 does 來幫它變否定。中文「她不一定會來」只有一個否定的概念，但很多人會先想到學過的 doesn't，再把 may 塞進去，結果一句話裡出現兩個助動詞。記法：看到 may 或 might，否定就在它後面加 not，其他都不要動。"
+      "why": "may 已經是助動詞，不需要 do 或 does 來幫它變否定。中文「她可能不會來」只有一個否定的概念，但很多人會先想到學過的 doesn't，再把 may 塞進去，結果一句話裡出現兩個助動詞。記法：看到 may 或 might，否定就在它後面加 not，其他都不要動。"
     },
     {
       "bad": "He may goes to the market.",
@@ -20283,8 +20283,8 @@ grammar:[
       "expl": "否定就在 might 後面加 not。B 多借了 doesn't；C 多了一個 to；D 把 not 放錯位置，否定要跟在助動詞後面。"
     },
     {
-      "q": "Which sentence talks about tomorrow, not yesterday?",
-      "qCn": "哪一句講的是明天，不是昨天？",
+      "q": "Which sentence talks about the future, not the past?",
+      "qCn": "哪一句講的是未來，不是過去？",
       "opts": [
         "A. It might snow next week.",
         "B. It snowed last week.",
@@ -20304,13 +20304,13 @@ grammar:[
       "q": "\"___ I use your pen?\" \"Sure, here you are.\"",
       "qCn": "「我可以用你的筆嗎？」「當然，拿去。」",
       "opts": [
-        "A. Might",
+        "A. Am",
         "B. May",
         "C. Maybe",
         "D. May be"
       ],
       "ans": 1,
-      "expl": "這裡不是在猜，是在客氣地問可不可以，標準說法是 May I…?。A 在美式英文裡很少這樣開頭；C 的 maybe 是副詞「也許」；D 的 may be 是兩個字，不能拿來問問題。"
+      "expl": "這裡不是在猜，是在客氣地問可不可以，標準說法是 May I…?。A 的 Am 後面不能接原形 use；C 的 maybe 是副詞「也許」；D 的 may be 是兩個字，不能拿來問問題。"
     }
   ]
 },
@@ -20456,7 +20456,7 @@ grammar:[
     {
       "bad": "She may cooking dinner now.",
       "good": "She may be cooking dinner now.",
-      "why": "漏掉了 be。中文「她可能在煮晚餐」只有一個「在」字，所以寫英文時很容易以為加了 -ing 就夠了。但 may 後面接的是原形動詞，而進行式的原形是 be ＋ V-ing，兩個零件要一起出現。檢查的方法很簡單：把 may 蓋起來，剩下的字必須能單獨成句（She is cooking dinner），不能成句就是漏了東西。"
+      "why": "漏掉了 be。中文「她可能在煮晚餐」只有一個「在」字，所以寫英文時很容易以為加了 -ing 就夠了。但 may 後面接的是原形動詞，而進行式的原形是 be ＋ V-ing，兩個零件要一起出現。檢查的方法很簡單：把 may 換成 will 唸一遍。She will be cooking dinner 說得通，She will cooking dinner 說不通——may 和 will 後面接的東西一樣，說不通就是漏了 be。"
     },
     {
       "bad": "He may is in the meeting room.",
@@ -20613,7 +20613,7 @@ grammar:[
         },
         {
           "en": "She may not be answering calls during the audit.",
-          "cn": "稽核期間她可能不會在接電話。",
+          "cn": "稽核期間她可能沒辦法接電話。",
           "note": "否定也可以配進行式"
         }
       ]
@@ -20673,7 +20673,7 @@ grammar:[
     {
       "bad": "I will maybe join the trip in January.",
       "good": "I may join the trip in January.",
-      "why": "will 和 maybe 在同一句裡互相打架：will 表示定了，maybe 表示沒定，讀的人不知道該信哪一個。英文的習慣是讓情態動詞自己承擔不確定感，所以直接把 will maybe 換成 may 或 might 就好。要留下 maybe 也可以，但那就把 will 拿掉：Maybe I will join the trip。"
+      "why": "will 和 maybe 在同一句裡互相打架：will 表示定了，maybe 表示沒定，讀的人不知道該信哪一個。英文的習慣是讓情態動詞自己承擔不確定感，所以直接把 will maybe 換成 may 或 might 就好。要留下 maybe 也可以，但要把它移到句首，讓 will 只負責講未來：Maybe I will join the trip。"
     },
     {
       "bad": "We may as well cancel, because the plan is great.",
@@ -20683,7 +20683,7 @@ grammar:[
     {
       "bad": "She might to take the later flight.",
       "good": "She might take the later flight.",
-      "why": "might 後面不加 to，這一點跟 have to、be going to 不一樣，所以很容易被它們帶壞。記法：情態動詞後面乾乾淨淨接原形，一個字都不加。順帶一提，may as well 和 might as well 後面接的也是原形，不是 to ＋ 原形。"
+      "why": "might 後面不加 to，這一點跟 have to、be going to 不一樣，所以很容易被它們帶壞。記法：情態動詞後面直接接原形，中間不加 to。順帶一提，may as well 和 might as well 後面接的也是原形，不是 to ＋ 原形。"
     },
     {
       "bad": "At nine tomorrow I may work still.",
@@ -20739,7 +20739,7 @@ grammar:[
       ],
       "optsCn": [
         "A. 我星期六早上要走了。",
-        "B. 我星期六早上的班次。",
+        "B. 我搭星期六早上的班次走。",
         "C. 我說不定星期六早上走。",
         "D. 我星期六早上走的。"
       ],
@@ -20819,7 +20819,7 @@ grammar:[
       "bullets": [
         "would ＝ 在這個條件下，結果就是這樣（像在保證）",
         "might ＝ 在這個條件下，有可能變成這樣（留驗證空間）",
-        "could ＝ 做得到、有能力，不一定會真的發生",
+        "could ＝ 條件允許就辦得到，所以「有可能」，不一定會真的發生",
         "同一段裡不要 would、might 隨意混用，讀者會抓不到你的把握程度"
       ],
       "examples": [
@@ -20836,7 +20836,7 @@ grammar:[
         {
           "en": "A tighter limit could cut the reject rate, but nobody has tested it.",
           "cn": "更嚴的上限有可能降低不良率，但還沒有人驗證過。",
-          "note": "could 偏向「辦得到」"
+          "note": "could：辦得到，所以有可能"
         }
       ]
     },
@@ -20895,7 +20895,7 @@ grammar:[
     {
       "bad": "If the price would drop, we might order more.",
       "good": "If the price dropped, we might order more.",
-      "why": "would 不進 if 子句，這是英文假設句最硬的一條規則。中文的「如果價格會降」裡那個「會」很容易被直譯成 would，但英文把不確定感全部交給主要子句的 might／would 承擔，條件子句只負責退時態。少數把 would 放進 if 的情況是在表達意願（If you would wait here），那是另一個用法，跟假設無關。"
+      "why": "表示條件的 if 子句通常不放 would，這是英文假設句很重要的一條規則。中文的「如果價格會降」裡那個「會」很容易被直譯成 would，但英文把不確定感全部交給主要子句的 might／would 承擔，條件子句只負責退時態。少數把 would 放進 if 的情況是在表達意願（If you would wait here），那是另一個用法，跟假設無關。"
     },
     {
       "bad": "If we had tested it, we might find the fault.",
@@ -20920,11 +20920,11 @@ grammar:[
       "opts": [
         "A. dropped",
         "B. would drop",
-        "C. drops",
+        "C. dropping",
         "D. had dropped"
       ],
       "ans": 0,
-      "expl": "主要子句是 might order，屬於「比較遠的假設」那一層，條件子句要用過去式 dropped。B 把 would 放進 if 子句；C 是真的可能那一層，要配 may／will order；D 退到過去完成式，要配 might have ordered。"
+      "expl": "主要子句是 might order，屬於「比較遠的假設」那一層，條件子句要用過去式 dropped。B 把 would 放進 if 子句；C 的 dropping 不是完整的動詞，if 子句裡要有帶時態的動詞；D 退到過去完成式，要配 might have ordered。"
     },
     {
       "q": "If the alarm had worked, we ___ the leak much sooner.",
@@ -20972,7 +20972,7 @@ grammar:[
         "D. 她不被允許帶走鑰匙"
       ],
       "ans": 2,
-      "expl": "這裡的 might have ＋ 過去分詞是在猜過去，真相未知，所以答案是 C。要變成「其實沒有」那種反事實的讀法，句子必須有 if 子句陪著，例如 If she had checked her desk… 。"
+      "expl": "這裡的 might have ＋ 過去分詞是在猜過去，真相未知，所以答案是 C。要變成「其實沒有」那種反事實的讀法，通常要有 if 子句或上下文陪著，例如 If she had checked her desk… 。"
     }
   ]
 },

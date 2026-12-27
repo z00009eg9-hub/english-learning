@@ -169,7 +169,7 @@ window.GVIDEO.dg20261223a2 = {
       hi: [{ t: 'might rain', cn: '動詞維持原形', k: 'bv', c: 2 }], vis: { type: 'scene', art: 'dg20261223a2_umbrella' } },
     { ch: 3, sp: 'A', en: 'Then I may bring my helmet and a thin jacket.', cn: '那我說不定會帶安全帽和一件薄外套。',
       hi: [{ t: 'may bring', cn: '還沒決定', k: 'mm', c: 4 }], vis: { type: 'scene', art: 'dg20261223a2_helmet' } },
-    { ch: 3, sp: 'N', zh: '兩個人到這裡都還沒下決定，所以沒有人用 will。', vis: { type: 'scene', art: 'dg20261223a2_plan' } },
+    { ch: 3, sp: 'N', zh: '兩個人到這裡都還沒下決定，所以講自己的打算時都用 may 和 might，沒有用 will 說死。', vis: { type: 'scene', art: 'dg20261223a2_plan' } },
     { ch: 3, sp: 'T', en: 'The shop by the bridge may not open before eight.', cn: '橋邊那家店八點前可能不開。',
       hi: [{ t: 'may not open', cn: '否定只加 not', k: 'nt', c: 2 }], vis: { type: 'scene', art: 'dg20261223a2_cup' } },
     { ch: 3, sp: 'A', en: 'Fine. We might sit on the bench and wait.', cn: '沒關係。我們說不定就坐長椅上等。',

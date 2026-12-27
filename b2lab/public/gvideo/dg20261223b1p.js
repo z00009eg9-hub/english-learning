@@ -201,17 +201,17 @@ window.GVIDEO.dg20261223b1p = {
     { ch: 4, sp: 'N', zh: '第二組換個角度：我想做，和我沒得選。',
       vis: { type: 'vs', sm: true, kick: '想做 vs 沒得選',
         a: { w: 'I would like to join the dinner.', def: '我很想參加那場晚餐。', cn: '我想做' },
-        b: { w: 'The train is cancelled, so I may as well join the dinner.', def: '火車取消了，那我不如就去那場晚餐。', cn: '我沒得選' } } },
+        b: { w: 'The train is canceled, so I may as well join the dinner.', def: '火車取消了，那我不如就去那場晚餐。', cn: '我沒得選' } } },
     { ch: 4, sp: 'A', en: 'I would like to join the dinner.', cn: '我很想參加那場晚餐。',
       hi: [{ t: 'would like to', cn: '表達期待', k: 'aw', c: 1 }],
       vis: { type: 'vs', sm: true, on: 'a', kick: '想做 vs 沒得選',
         a: { w: 'I would like to join the dinner.', def: '我很想參加那場晚餐。', cn: '我想做' },
-        b: { w: 'The train is cancelled, so I may as well join the dinner.', def: '火車取消了，那我不如就去那場晚餐。', cn: '我沒得選' } } },
-    { ch: 4, sp: 'T', en: 'The train is cancelled, so I may as well join the dinner.', cn: '火車取消了，那我不如就去那場晚餐。',
+        b: { w: 'The train is canceled, so I may as well join the dinner.', def: '火車取消了，那我不如就去那場晚餐。', cn: '我沒得選' } } },
+    { ch: 4, sp: 'T', en: 'The train is canceled, so I may as well join the dinner.', cn: '火車取消了，那我不如就去那場晚餐。',
       hi: [{ t: 'may as well join', cn: '前面先給理由', k: 'aw', c: 2 }],
       vis: { type: 'vs', sm: true, on: 'b', kick: '想做 vs 沒得選',
         a: { w: 'I would like to join the dinner.', def: '我很想參加那場晚餐。', cn: '我想做' },
-        b: { w: 'The train is cancelled, so I may as well join the dinner.', def: '火車取消了，那我不如就去那場晚餐。', cn: '我沒得選' } } },
+        b: { w: 'The train is canceled, so I may as well join the dinner.', def: '火車取消了，那我不如就去那場晚餐。', cn: '我沒得選' } } },
 
     /* ---- 5 判斷流程 ---- */
     { ch: 5, sp: 'N', zh: '要選哪一個形狀，照順序問自己三句話。', vis: { type: 'flow', at: 0 } },
@@ -242,9 +242,9 @@ window.GVIDEO.dg20261223b1p = {
       vis: { type: 'speak', n: 2, show: true, sit: '你要說十點的時候，你可能還在等結果。', a: 'At ten I may still be waiting for the result.' } },
     { ch: 6, sp: 'N', zh: '情境三：兩條路一樣遠，你要說那不如用走的。', pause: 5000,
       vis: { type: 'speak', n: 3, sit: '兩條路一樣遠，你要說那不如用走的。' } },
-    { ch: 6, sp: 'A', en: 'Both roads are the same, so we may as well walk.', cn: '兩條路一樣遠，那我們乾脆用走的。',
+    { ch: 6, sp: 'A', en: 'Both roads are the same length, so we may as well walk.', cn: '兩條路一樣遠，那我們乾脆用走的。',
       hi: [{ t: 'may as well walk', cn: '沒有差別才用', k: 'aw', c: 2 }],
-      vis: { type: 'speak', n: 3, show: true, sit: '兩條路一樣遠，你要說那不如用走的。', a: 'Both roads are the same, so we may as well walk.' } },
+      vis: { type: 'speak', n: 3, show: true, sit: '兩條路一樣遠，你要說那不如用走的。', a: 'Both roads are the same length, so we may as well walk.' } },
 
     /* ---- 7 總結 ---- */
     { ch: 7, sp: 'N', zh: '總結：沒定案就用那個小字加原形，要鎖定未來一刻就加進行式，沒得選才動用那個三個字的片語。',

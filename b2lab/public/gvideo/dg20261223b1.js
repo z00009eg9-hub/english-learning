@@ -105,7 +105,7 @@ window.GVIDEO.dg20261223b1 = {
   expr: {
     bi: { t: 'may be + V-ing', cn: '此刻可能正在', ex: 'Dan may be finishing the audit upstairs.', exCn: 'Dan可能正在樓上收尾那場稽核。', note: 'be 和 -ing 要一起出現' },
     mb: { t: 'must be', cn: '一定是', ex: 'The badge is here, so he must be inside.', exCn: '識別證在這裡，所以他一定在裡面。', note: '線索夠強才用' },
-    cb: { t: "can't be", cn: '不可能是', ex: "He can't be downstairs; the lift is off.", exCn: '他不可能在樓下，電梯停了。', note: "否定不用 mustn't" }
+    cb: { t: "can't be", cn: '不可能是', ex: "He can't be downstairs; the elevator is out of service.", exCn: '他不可能在樓下，電梯停了。', note: "否定不用 mustn't" }
   },
   chapters: [
     { cn: '開場' }, { cn: '核心觀念' }, { cn: '句型' }, { cn: '情境對話' },
@@ -146,7 +146,7 @@ window.GVIDEO.dg20261223b1 = {
       hi: [{ t: '第三塊', k: 'bi', c: 4 }],
       vis: { type: 'pattern', kick: 'may be + V-ing', rows: [
         { lab: '猜動作', blocks: [{ t: 'Dan', k: 's' }, { t: 'may', k: 'n' }, { t: 'be', k: 'v' }, { t: 'printing', k: 'v' }, { t: 'the labels', k: 'o' }] }
-      ], note: '把 may 蓋起來，剩下的字要能單獨成句' } },
+      ], note: '把 may 換成 will 唸一遍，要說得通' } },
     { ch: 2, sp: 'N', zh: '否定不動後面，只在那個小字後面插一個 not。',
       vis: { type: 'pattern', kick: 'may not be + V-ing', rows: [
         { lab: '否定', blocks: [{ t: 'Dan', k: 's' }, { t: 'may', k: 'n' }, { t: 'not', k: 'n' }, { t: 'be', k: 'v' }, { t: 'printing', k: 'v' }, { t: 'yet', k: 'o' }] }
@@ -162,12 +162,12 @@ window.GVIDEO.dg20261223b1 = {
     { ch: 3, sp: 'A', en: 'Dan is not at his desk, but his bag is here.', cn: 'Dan不在位子上，可是他的包包在這裡。',
       hi: [{ t: 'his bag is here', cn: '先給線索', k: 'mb', c: 3 }], vis: { type: 'scene', art: 'dg20261223b1_desk' } },
     { ch: 3, sp: 'T', en: 'His laptop is on too. He may be coming back soon.', cn: '他的筆電也開著。他可能等一下就回來。',
-      hi: [{ t: 'may be coming back', cn: '猜一個正在發生的動作', k: 'bi', c: 4 }], vis: { type: 'scene', art: 'dg20261223b1_laptop' } },
+      hi: [{ t: 'may be coming back', cn: '猜一個快要發生的動作', k: 'bi', c: 4 }], vis: { type: 'scene', art: 'dg20261223b1_laptop' } },
     { ch: 3, sp: 'A', en: 'Or he might be waiting for the lab results.', cn: '也可能他正在等實驗室的結果。',
       hi: [{ t: 'might be waiting', cn: '同一個形狀', k: 'bi', c: 4 }], vis: { type: 'scene', art: 'dg20261223b1_qmark' } },
     { ch: 3, sp: 'T', en: 'I saw a cup by the machine. It was still warm.', cn: '我在機器旁邊看到一個杯子。還是溫的。',
       hi: [{ t: 'still warm', cn: '第二個線索', k: 'mb', c: 3 }], vis: { type: 'scene', art: 'dg20261223b1_machine' } },
-    { ch: 3, sp: 'A', en: "The lift is off tonight, so he can't be downstairs.", cn: '今晚電梯停了，所以他不可能在樓下。',
+    { ch: 3, sp: 'A', en: "The elevator is out of service tonight, so he can't be downstairs.", cn: '今晚電梯停了，所以他不可能在樓下。',
       hi: [{ t: "can't be downstairs", cn: '用證據刪掉一個可能', k: 'cb', c: 2 }], vis: { type: 'scene', art: 'dg20261223b1_lift' } },
     { ch: 3, sp: 'N', zh: '注意她沒有說不准他在樓下，她說的是不可能。',
       hi: [{ t: '不可能', k: 'cb', c: 2 }], vis: { type: 'scene', art: 'dg20261223b1_clock' } },
@@ -199,18 +199,18 @@ window.GVIDEO.dg20261223b1 = {
         b: { w: 'He may be calling the client now.', def: '他現在可能正在打給客戶。', cn: '正在做' } } },
     { ch: 4, sp: 'N', zh: '第二組換個角度：一半的把握，和十足的把握。',
       vis: { type: 'vs', sm: true, kick: '也許 vs 一定',
-        a: { w: 'She may be eating in the canteen.', def: '她可能正在員工餐廳吃飯。', cn: '一半把握' },
-        b: { w: 'She must be eating in the canteen.', def: '她一定正在員工餐廳吃飯。', cn: '十足把握' } } },
-    { ch: 4, sp: 'A', en: 'She may be eating in the canteen.', cn: '她可能正在員工餐廳吃飯。',
+        a: { w: 'She may be eating in the cafeteria.', def: '她可能正在員工餐廳吃飯。', cn: '一半把握' },
+        b: { w: 'She must be eating in the cafeteria.', def: '她一定正在員工餐廳吃飯。', cn: '十足把握' } } },
+    { ch: 4, sp: 'A', en: 'She may be eating in the cafeteria.', cn: '她可能正在員工餐廳吃飯。',
       hi: [{ t: 'may be eating', cn: '你只是猜', k: 'bi', c: 4 }],
       vis: { type: 'vs', sm: true, on: 'a', kick: '也許 vs 一定',
-        a: { w: 'She may be eating in the canteen.', def: '她可能正在員工餐廳吃飯。', cn: '一半把握' },
-        b: { w: 'She must be eating in the canteen.', def: '她一定正在員工餐廳吃飯。', cn: '十足把握' } } },
-    { ch: 4, sp: 'T', en: 'She must be eating in the canteen.', cn: '她一定正在員工餐廳吃飯。',
+        a: { w: 'She may be eating in the cafeteria.', def: '她可能正在員工餐廳吃飯。', cn: '一半把握' },
+        b: { w: 'She must be eating in the cafeteria.', def: '她一定正在員工餐廳吃飯。', cn: '十足把握' } } },
+    { ch: 4, sp: 'T', en: 'She must be eating in the cafeteria.', cn: '她一定正在員工餐廳吃飯。',
       hi: [{ t: 'must be eating', cn: '你手上有強的線索', k: 'mb', c: 3 }],
       vis: { type: 'vs', sm: true, on: 'b', kick: '也許 vs 一定',
-        a: { w: 'She may be eating in the canteen.', def: '她可能正在員工餐廳吃飯。', cn: '一半把握' },
-        b: { w: 'She must be eating in the canteen.', def: '她一定正在員工餐廳吃飯。', cn: '十足把握' } } },
+        a: { w: 'She may be eating in the cafeteria.', def: '她可能正在員工餐廳吃飯。', cn: '一半把握' },
+        b: { w: 'She must be eating in the cafeteria.', def: '她一定正在員工餐廳吃飯。', cn: '十足把握' } } },
 
     /* ---- 5 判斷流程 ---- */
     { ch: 5, sp: 'N', zh: '不確定要寫哪一個，照順序問自己三句話。', vis: { type: 'flow', at: 0 } },
@@ -239,15 +239,15 @@ window.GVIDEO.dg20261223b1 = {
     { ch: 6, sp: 'T', en: 'His umbrella is here, so he must be upstairs.', cn: '他的傘在這裡，所以他一定在樓上。',
       hi: [{ t: 'must be upstairs', cn: '線索夠強', k: 'mb', c: 3 }],
       vis: { type: 'speak', n: 2, show: true, sit: '他的傘還在門邊，你要說他一定還在樓上。', a: 'His umbrella is here, so he must be upstairs.' } },
-    { ch: 6, sp: 'N', zh: '情境三：倉庫九點就鎖了，你要說他們不可能在裡面。', pause: 5000,
-      vis: { type: 'speak', n: 3, sit: '倉庫九點就鎖了，你要說他們不可能在裡面。' } },
-    { ch: 6, sp: 'A', en: "The store locks at nine, so they can't be inside.", cn: '倉庫九點就鎖了，所以他們不可能在裡面。',
+    { ch: 6, sp: 'N', zh: '情境三：那家店九點就鎖門了，你要說他們不可能在裡面。', pause: 5000,
+      vis: { type: 'speak', n: 3, sit: '那家店九點就鎖門了，你要說他們不可能在裡面。' } },
+    { ch: 6, sp: 'A', en: "The store locks at nine, so they can't be inside.", cn: '那家店九點就鎖門了，所以他們不可能在裡面。',
       hi: [{ t: "can't be inside", cn: "否定用 can't", k: 'cb', c: 2 }],
-      vis: { type: 'speak', n: 3, show: true, sit: '倉庫九點就鎖了，你要說他們不可能在裡面。', a: "The store locks at nine, so they can't be inside." } },
+      vis: { type: 'speak', n: 3, show: true, sit: '那家店九點就鎖門了，你要說他們不可能在裡面。', a: "The store locks at nine, so they can't be inside." } },
 
     /* ---- 7 總結 ---- */
     { ch: 7, sp: 'N', zh: '總結：猜動作就把 be 和 V-ing 一起搬進來，線索夠強往上跳一格，完全對不上就往下跳一格。',
       vis: { type: 'flow', at: 3, all: true, kick: 'Summary 總結' } },
-    { ch: 7, sp: 'N', zh: '寫完把那個小字蓋起來，看剩下的字能不能單獨成一句。', vis: { type: 'end' } }
+    { ch: 7, sp: 'N', zh: '寫完把那個小字換成 will 唸一遍，說得通就表示沒有漏字。', vis: { type: 'end' } }
   ]
 };

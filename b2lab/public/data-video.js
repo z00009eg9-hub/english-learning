@@ -1962,7 +1962,7 @@ window.VIDEO.bk20260721 = {
       cn: "Purchase，buy 的正式說法。在機場問：Can I purchase extra baggage?",
       hi: [{ t: "purchase extra baggage", cn: "加購行李額度", k: "purchase", c: 1 }] },
     { ch: 2, sp: "N",
-      vis: { type: "slide", w: "fragile", ipa: "/ˈfrædʒaɪl/", pos: "adj.", art: "fragileLabel",
+      vis: { type: "slide", w: "fragile", ipa: "/ˈfrædʒəl/", pos: "adj.", art: "fragileLabel",
         def: "Easy to break, so it must be handled with care.",
         cn: "易碎的，必須小心搬運。",
         note: "Put a fragile label on the box. The box contains cups." },
@@ -65547,7 +65547,7 @@ window.VIDEO["bk20261223"] = {
     }
    },
    "en": "Let someone do it. Allow someone to do it.",
-   "cn": "let 後面直接接原形；allow 要加 to。",
+   "cn": "let 後面直接接原形；allow 人做某事要加 to。",
    "hi": [
     {
      "t": "Allow",
@@ -65631,7 +65631,7 @@ window.VIDEO["bk20261223"] = {
    "sp": "N",
    "vis": {
     "type": "family",
-    "core": "gain / lose ~",
+    "core": "weight & appetite",
     "coreCn": "體重與食慾",
     "art": "appetiteMeter",
     "items": [
@@ -65648,13 +65648,13 @@ window.VIDEO["bk20261223"] = {
       "cn": "食慾不振"
      },
      {
-      "t": "gain an appetite",
-      "cn": "食慾增加"
+      "t": "work up an appetite",
+      "cn": "（活動後）胃口大開"
      }
     ]
    },
-   "en": "Lose weight, gain weight, lose your appetite, gain an appetite.",
-   "cn": "減肥、體重增加、食慾不振、食慾增加。",
+   "en": "Lose weight, gain weight, lose your appetite, work up an appetite.",
+   "cn": "減肥、體重增加、食慾不振、（活動後）胃口大開。",
    "hi": [
     {
      "t": "Lose weight",
@@ -65729,7 +65729,7 @@ window.VIDEO["bk20261223"] = {
       ]
      },
      {
-      "lab": "allow：要加 to",
+      "lab": "allow 人做某事：要加 to",
       "blocks": [
        {
         "t": "Allow",
@@ -65935,13 +65935,13 @@ window.VIDEO["bk20261223"] = {
    "sp": "N",
    "vis": {
     "type": "quiz",
-    "q": "Sleep is important ___ children's growth.",
+    "q": "It's important ___ children to get enough sleep.",
     "a": "for",
     "n": 1
    },
-   "en": "Sleep is important ___ children's growth.",
-   "cn": "填空：睡眠對孩子的成長很重要。",
-   "say": "Sleep is important, blank, children's growth.",
+   "en": "It's important ___ children to get enough sleep.",
+   "cn": "填空：孩子睡飽很重要。",
+   "say": "It's important, blank, children to get enough sleep.",
    "pause": 4000
   },
   {
@@ -65949,17 +65949,17 @@ window.VIDEO["bk20261223"] = {
    "sp": "N",
    "vis": {
     "type": "quiz",
-    "q": "Sleep is important ___ children's growth.",
+    "q": "It's important ___ children to get enough sleep.",
     "a": "for",
     "n": 1,
     "show": true
    },
-   "en": "Sleep is important for children's growth.",
-   "cn": "睡眠對孩子的成長很重要。",
+   "en": "It's important for children to get enough sleep.",
+   "cn": "孩子睡飽很重要。It's important for + 人 + to V，只能用 for。",
    "hi": [
     {
      "t": "important for",
-     "cn": "對…有幫助",
+     "cn": "對某人來說（做某事）很重要",
      "k": "importantFor",
      "c": 3
     }
@@ -66735,8 +66735,8 @@ window.VIDEO["bk20261224"] = {
    "sp": "N",
    "vis": {
     "type": "family",
-    "core": "職涯成長",
-    "coreCn": "Career Growth",
+    "core": "Career Growth",
+    "coreCn": "職涯成長",
     "art": "careerSteps",
     "items": [
      {
@@ -67069,13 +67069,13 @@ window.VIDEO["bk20261224"] = {
    "sp": "N",
    "vis": {
     "type": "quiz",
-    "q": "Please keep me ___ about the shipment.",
+    "q": "Please keep me ___ (inform) about the shipment.",
     "a": "informed",
     "n": 3
    },
-   "en": "Please keep me ___ about the shipment.",
-   "cn": "填空：出貨情況請隨時讓我知道。",
-   "say": "Please keep me, blank, about the shipment.",
+   "en": "Please keep me ___ (inform) about the shipment.",
+   "cn": "填空（用 inform 變化）：出貨情況請隨時讓我知道。",
+   "say": "Please keep me, blank, about the shipment. Use the verb inform.",
    "pause": 4000
   },
   {
@@ -67083,7 +67083,7 @@ window.VIDEO["bk20261224"] = {
    "sp": "N",
    "vis": {
     "type": "quiz",
-    "q": "Please keep me ___ about the shipment.",
+    "q": "Please keep me ___ (inform) about the shipment.",
     "a": "informed",
     "n": 3,
     "show": true

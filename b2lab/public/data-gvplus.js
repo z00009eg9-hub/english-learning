@@ -65,7 +65,7 @@ window.GVPLUS = {
         "at": 58,
         "label": "may",
         "labelCn": "也許會",
-        "en": "The cold air may come at the weekend.",
+        "en": "The cold air may come on the weekend.",
         "cn": "冷空氣週末也許會來。"
       },
       {
@@ -84,7 +84,7 @@ window.GVPLUS = {
       "title": "A guess about later",
       "titleCn": "猜等一下的事",
       "ask": "為什麼這裡不能直接用 will？",
-      "en": "The sky is grey. It may rain before lunch.",
+      "en": "The sky is gray. It may rain before lunch.",
       "cn": "天色灰灰的。午餐前也許會下雨。",
       "why": "因為說話的人只是看到天色，沒有看到氣象資料。用 will 的話，對方會以為你查過預報、很有把握，出門就不帶傘了。may 等於先打預防針：有可能，但我不敢保證。英文很在意「你憑什麼這麼說」，把握不夠就換一個比較軟的字，不是客氣，是誠實。"
     },
@@ -175,7 +175,7 @@ window.GVPLUS = {
   },
   "quizMore": [
     {
-      "q": "The sky is grey. It ___ before lunch.",
+      "q": "The sky is gray. It ___ before lunch.",
       "opts": [
         "may rain",
         "may rains",
@@ -208,7 +208,7 @@ window.GVPLUS = {
   },
   "visual": {
     "type": "chain",
-    "cap": "四塊從左到右拼起來就是一個猜測句：主詞 → may 或 might → be → V-ing。紫色那塊是唯一不變形的情態動詞，橘色的 be 是最常被漏掉的一塊，綠色是動作本身。語法重點：把紫色那塊蓋起來，剩下的字要能單獨成句（She is waiting outside.），不能成句就是漏了 be。",
+    "cap": "四塊從左到右拼起來就是一個猜測句：主詞 → may 或 might → be → V-ing。紫色那塊是唯一不變形的情態動詞，橘色的 be 是最常被漏掉的一塊，綠色是動作本身。語法重點：把紫色那塊換成 will 唸一遍（She will be waiting outside.），說得通就表示沒有漏掉 be。",
     "links": [
       {
         "t": "主詞",
@@ -272,7 +272,7 @@ window.GVPLUS = {
       "ask": "怎麼檢查自己有沒有漏字？",
       "en": "They may be testing the new line today.",
       "cn": "他們今天可能正在測試新的產線。",
-      "why": "方法是把情態動詞蓋起來，看剩下的部分能不能單獨成一句。蓋掉 may 之後剩下 They be testing，這不是一句話，所以你知道 be 是必要的零件而不是多餘的。反過來說，如果你寫成 They may testing，蓋掉 may 剩下 They testing，一樣不成句——這就是漏字的訊號。"
+      "why": "方法是把 may 換成 will 唸一遍。They will be testing 說得通，所以你知道 be 是必要的零件而不是多餘的。反過來說，如果你寫成 They may testing，換成 will 變成 They will testing，一樣說不通——這就是漏字的訊號。"
     },
     {
       "key": "scale",
@@ -410,7 +410,7 @@ window.GVPLUS = {
         "at": 76,
         "label": "may be + V-ing",
         "tone": "accent",
-        "sub": "At ten tomorrow I may still be queuing at the counter.",
+        "sub": "At ten tomorrow I may still be waiting in line at the counter.",
         "subCn": "明天十點我可能還在櫃台那邊排隊。（鎖定那一刻）"
       }
     ]
@@ -636,7 +636,7 @@ window.GVPLUS = {
     },
     {
       "label": "最後把兩邊擺在一起核對",
-      "text": "退的格數要一樣，而且 would 絕對不進 if 子句。"
+      "text": "退的格數要一樣，而且表示條件的 if 子句通常不放 would。"
     }
   ],
   "comparison": {
@@ -677,11 +677,11 @@ window.GVPLUS = {
       "opts": [
         "allowed",
         "would allow",
-        "allows",
+        "allowing",
         "had allowed"
       ],
       "ans": 0,
-      "expl": "主要子句是 might join，屬於退一格的假設，條件子句就用過去式 allowed。would allow 把 would 放進了 if 子句；allows 是真的可能那一層；had allowed 退了兩格，要配 might have joined。"
+      "expl": "主要子句是 might join，屬於退一格的假設，條件子句就用過去式 allowed。would allow 把 would 放進了 if 子句；allowing 不是完整的動詞，if 子句裡要有帶時態的動詞；had allowed 退了兩格，要配 might have joined。"
     },
     {
       "q": "If we ___ earlier, the fare might have been half as much.",
