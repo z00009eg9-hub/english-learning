@@ -7,6 +7,753 @@
 window.DAILY = {
 
 articles:[
+/* ---------- 2026-12-30 每日文章（健康與醫療：流感季與流感疫苗） ---------- */
+{
+  "id": "d20261230a2",
+  "date": "2026-12-30",
+  "level": "A2",
+  "topic": "家人與朋友",
+  "words": 96,
+  "kind": "orig",
+  "title": "One O'clock at the Clinic",
+  "titleCn": "診所見，一點",
+  "focus": "may／might ＋ be ＋ V-ing：講「現在也許正在做」或「那時候也許會在做」，be 永遠不變形",
+  "upFrom": "A2",
+  "upTo": "B1",
+  "intro": "這一篇講Tom跟奶奶約打流感疫苗。請特別盯住 may be 和 might be 後面那個 -ing 動詞：這三個字是一組的，中間那個 be 永遠是 be，不會變成 is 或 am。文章裡還有兩句很確定的句子，讀第二次時把它們跟猜測的句子擺在一起比一比。",
+  "spoken": [
+    {
+      "en": "She might be sleeping, so he sends a short message.",
+      "cn": "她說不定正在睡覺，所以他傳了一則簡訊。"
+    },
+    {
+      "en": "I may be going to the clinic on Saturday.",
+      "cn": "我星期六也許會去診所一趟。"
+    },
+    {
+      "en": "He might be working on Saturday morning.",
+      "cn": "他星期六早上說不定會在上班。"
+    },
+    {
+      "en": "I may not be free before one.",
+      "cn": "我一點以前也許都不會有空。"
+    }
+  ],
+  "paras": [
+    {
+      "en": "Tom calls his grandmother on Tuesday night. She does not answer the phone. She might be sleeping, so he sends a short message.",
+      "cn": "Tom星期二晚上打電話給奶奶。她沒有接電話。她說不定正在睡覺，所以他傳了一則簡訊。"
+    },
+    {
+      "en": "She calls back at nine. \"I may be going to the clinic on Saturday,\" she says. \"A nurse can give me my flu shot there.\"",
+      "cn": "她九點回撥。她說：「我星期六也許會去診所一趟。護理師可以在那裡幫我打流感疫苗。」"
+    },
+    {
+      "en": "Tom looks at his week on his phone. He might be working on Saturday morning. \"I may not be free before one,\" he tells her.",
+      "cn": "Tom看了看手機上這一週的安排。他星期六早上說不定會在上班。他跟她說：「我一點以前也許都不會有空。」"
+    },
+    {
+      "en": "They choose one o'clock, and Tom waits with her. The nurse is quick and kind. Grandma smiles and says it did not hurt.",
+      "cn": "他們約了一點，Tom陪她一起等。那位護理師動作很快，人也親切。奶奶笑著說一點都不痛。"
+    }
+  ],
+  "target": [
+    {
+      "w": "clinic",
+      "ipa": "/ˈklɪnɪk/",
+      "pos": "n.",
+      "cn": "診所",
+      "def": "A small place where you see a doctor or a nurse.",
+      "ex": "The small clinic by the train station opens on Sundays too.",
+      "exCn": "車站旁邊那家小診所星期天也有開。"
+    },
+    {
+      "w": "nurse",
+      "ipa": "/nɝːs/",
+      "pos": "n.",
+      "cn": "護理師",
+      "def": "A person who helps sick people at a hospital.",
+      "ex": "A nurse called my name and pointed at the last chair.",
+      "exCn": "一位護理師叫了我的名字，指了指最後一張椅子。"
+    },
+    {
+      "w": "shot",
+      "ipa": "/ʃɑːt/",
+      "pos": "n.",
+      "cn": "（打的）針、疫苗",
+      "def": "Medicine that a nurse puts into your arm with a needle.",
+      "ex": "My father gets a flu shot every October at work.",
+      "exCn": "我爸爸每年十月都在公司打流感疫苗。"
+    },
+    {
+      "w": "message",
+      "ipa": "/ˈmes.ɪdʒ/",
+      "pos": "n.",
+      "cn": "訊息、簡訊",
+      "def": "Words you send to someone on a phone.",
+      "ex": "She left a message with the man at the front desk.",
+      "exCn": "她在櫃台跟那位先生留了話。"
+    },
+    {
+      "w": "free",
+      "ipa": "/friː/",
+      "pos": "adj.",
+      "cn": "有空的",
+      "def": "Not busy, with no work to do at that time.",
+      "ex": "Are you free on the last Friday of the month?",
+      "exCn": "你這個月最後一個星期五有空嗎？"
+    },
+    {
+      "w": "quick",
+      "ipa": "/kwɪk/",
+      "pos": "adj.",
+      "cn": "動作快的",
+      "def": "Taking only a little time.",
+      "ex": "The second test was quick, but the first one took an hour.",
+      "exCn": "第二項檢查很快，但第一項花了一個小時。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why does Tom send a short message on Tuesday night?",
+      "qCn": "Tom星期二晚上為什麼傳簡訊？",
+      "opts": [
+        "A. Because his grandmother might be sleeping",
+        "B. Because his phone is broken",
+        "C. Because the clinic is closed",
+        "D. Because he is still at work"
+      ],
+      "optsCn": [
+        "A. 因為他奶奶說不定正在睡覺",
+        "B. 因為他的手機壞了",
+        "C. 因為診所關門了",
+        "D. 因為他還在上班"
+      ],
+      "ans": 0,
+      "expl": "第一段寫 She does not answer the phone. She might be sleeping, so he sends a short message.——他是先猜奶奶在睡覺，才改成傳簡訊。手機壞掉、診所關門文章都沒提；他要上班是星期六的事，不是星期二晚上。"
+    },
+    {
+      "q": "What time do Tom and his grandmother meet?",
+      "qCn": "Tom跟奶奶約幾點？",
+      "opts": [
+        "A. At nine at night",
+        "B. At one o'clock",
+        "C. On Saturday morning",
+        "D. Before Tuesday night"
+      ],
+      "optsCn": [
+        "A. 晚上九點",
+        "B. 一點",
+        "C. 星期六早上",
+        "D. 星期二晚上以前"
+      ],
+      "ans": 1,
+      "expl": "第四段第一句 They choose one o'clock——因為Tom說 I may not be free before one.。九點是奶奶回撥電話的時間；星期六早上他說不定在上班，所以才沒約那個時段。"
+    },
+    {
+      "q": "Tom is not sure about Saturday morning. He ___ then.",
+      "qCn": "Tom對星期六早上沒把握。他那時候說不定會在上班。",
+      "opts": [
+        "A. might be working",
+        "B. might working",
+        "C. might be work",
+        "D. might works"
+      ],
+      "ans": 0,
+      "expl": "「那時候也許會在做某事」用 might be ＋ V-ing，所以是 might be working。B 漏了 be；C 的 be 後面要接 -ing，不能放原形；D 把 might 後面的動詞加了 s，might 後面一律原形。"
+    }
+  ],
+  "upgrade": [
+    {
+      "b1": "She might be sleeping.",
+      "b2": "She is probably asleep already.",
+      "note": "兩句都在猜，但 might be sleeping 是把「猜」放進助動詞裡，is probably asleep 則是用副詞 probably 來軟化一個肯定句。後面這種寫法在口語裡更常見，也順便練到 asleep 這個只能放在 be 後面的形容詞。"
+    },
+    {
+      "b1": "I may not be free before one.",
+      "b2": "I will not be free until one at the earliest.",
+      "note": "may not be free 是「也許沒空」，換成 will not be free until… at the earliest 之後，語氣從猜測變成「我確定最早也要一點」，對方比較好安排。順便練到 before 與 until 的差別：before 是「在…之前」，until 是「一直到…為止」。"
+    }
+  ]
+},
+{
+  "id": "d20261230b1",
+  "date": "2026-12-30",
+  "level": "B1",
+  "topic": "健康與醫療",
+  "words": 139,
+  "kind": "orig",
+  "title": "Nine Minutes by the Factory Gate",
+  "titleCn": "廠門口那九分鐘",
+  "focus": "may／might not 講「也許不會」，might as well 講「既然沒有更好的選擇，不如就…」",
+  "upFrom": "B1",
+  "upTo": "B1+",
+  "intro": "這一篇換Anita當主角，講她同事請病假那一週。請注意兩種句型：一種是 may not／might not ＋ 動詞（也許不會），另一種是 might as well（不如就…）。後面這個片語中文沒有對應的單字，要靠整句的情境去體會，所以讀到的時候先問自己一句：說話的人是不是「本來想要別的，但沒得選」？",
+  "spoken": [
+    {
+      "en": "I may be checking the whole line alone this week.",
+      "cn": "這一週我可能要一個人查整條線。"
+    },
+    {
+      "en": "And I might not finish the Friday report on time.",
+      "cn": "而且星期五的報告我說不定趕不出來。"
+    },
+    {
+      "en": "The clinic near the office may not have free slots before Thursday.",
+      "cn": "辦公室附近那家診所星期四以前也許都排不到。"
+    },
+    {
+      "en": "We might as well walk there at lunch.",
+      "cn": "那我們不如中午走過去好了。"
+    }
+  ],
+  "paras": [
+    {
+      "en": "Mai did not come to work on Monday. She sent Anita a message at seven and said she had a fever and a bad cough. Anita was worried, because Mai almost never takes a day off.",
+      "cn": "Mai星期一沒來上班。她七點傳訊息給Anita，說她發燒，咳得也很厲害。Anita有點擔心，因為Mai幾乎從來不請假。"
+    },
+    {
+      "en": "By lunchtime two more people on the line were coughing. \"I may be checking the whole line alone this week,\" Anita told her manager. \"And I might not finish the Friday report on time.\"",
+      "cn": "到了午餐時間，線上又有兩個人開始咳嗽。Anita跟她的主管說：「這一週我可能要一個人查整條線。而且星期五的報告我說不定趕不出來。」"
+    },
+    {
+      "en": "Her manager opened the clinic list on his screen. The clinic near the office may not have free slots before Thursday, but the small one by the factory gate opens at noon. \"We might as well walk there at lunch,\" he said.",
+      "cn": "主管在螢幕上打開診所清單。辦公室附近那家診所星期四以前也許都排不到，但廠門口那家小診所中午就開。他說：「那我們不如中午走過去好了。」"
+    },
+    {
+      "en": "Anita has never had a flu shot in Vietnam, so she felt nervous. The queue moved faster than she expected, and the whole thing took nine minutes.",
+      "cn": "Anita在越南從來沒打過流感疫苗，所以有點緊張。隊伍前進得比她想的快，整件事只花了九分鐘。"
+    }
+  ],
+  "target": [
+    {
+      "w": "fever",
+      "ipa": "/ˈfiː.vɚ/",
+      "pos": "n.",
+      "cn": "發燒",
+      "def": "A body temperature that is higher than normal because you are ill.",
+      "ex": "My son had a high fever for two nights last month.",
+      "exCn": "我兒子上個月連續兩個晚上高燒。"
+    },
+    {
+      "w": "cough",
+      "ipa": "/kɔːf/",
+      "pos": "n./v.",
+      "cn": "咳嗽",
+      "def": "To push air out of your throat with a sudden noise.",
+      "ex": "The medicine stopped his cough after only one day.",
+      "exCn": "那個藥只吃一天就把他的咳嗽壓下來了。"
+    },
+    {
+      "w": "slot",
+      "ipa": "/slɑːt/",
+      "pos": "n.",
+      "cn": "（可預約的）時段",
+      "def": "A short time that is kept for one person or one job.",
+      "ex": "I booked the last slot for the eye test on Friday.",
+      "exCn": "我約到星期五眼睛檢查的最後一個時段。"
+    },
+    {
+      "w": "queue",
+      "ipa": "/kjuː/",
+      "pos": "n.",
+      "cn": "排隊的隊伍",
+      "def": "A line of people waiting for their turn.",
+      "ex": "The queue for tickets went around the whole building.",
+      "exCn": "買票的隊伍繞了整棟大樓一圈。"
+    },
+    {
+      "w": "worried",
+      "ipa": "/ˈwɝːid/",
+      "pos": "adj.",
+      "cn": "擔心的",
+      "def": "Feeling unhappy because you think something bad may happen.",
+      "ex": "His parents looked worried until the doctor came out.",
+      "exCn": "他爸媽一直很擔心，直到醫師走出來。"
+    },
+    {
+      "w": "nervous",
+      "ipa": "/ˈnɝːvəs/",
+      "pos": "adj.",
+      "cn": "緊張的",
+      "def": "Worried about something that is going to happen soon.",
+      "ex": "She felt nervous before her first day at the new plant.",
+      "exCn": "到新廠報到的第一天之前，她覺得很緊張。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why was Anita worried on Monday morning?",
+      "qCn": "Anita星期一早上為什麼擔心？",
+      "opts": [
+        "A. Because Mai almost never takes a day off",
+        "B. Because her own report was already late",
+        "C. Because the factory gate was closed",
+        "D. Because she had a fever herself"
+      ],
+      "optsCn": [
+        "A. 因為Mai幾乎從來不請假",
+        "B. 因為她自己的報告已經遲交了",
+        "C. 因為廠門口關閉了",
+        "D. 因為她自己也發燒了"
+      ],
+      "ans": 0,
+      "expl": "第一段最後一句寫 Anita was worried, because Mai almost never takes a day off.——理由直接寫在 because 後面。報告是第二段她擔心趕不出來的事，不是星期一早上擔心的原因；發燒的是Mai，不是她。"
+    },
+    {
+      "q": "Why did they choose the clinic by the factory gate?",
+      "qCn": "他們為什麼挑廠門口那家診所？",
+      "opts": [
+        "A. It is cheaper than the other clinic",
+        "B. The other clinic may not have free slots before Thursday",
+        "C. It is the only clinic with a nurse",
+        "D. Mai asked them to go there"
+      ],
+      "optsCn": [
+        "A. 它比另一家便宜",
+        "B. 另一家診所星期四以前也許都排不到",
+        "C. 只有那家有護理師",
+        "D. 是Mai要他們去那家的"
+      ],
+      "ans": 1,
+      "expl": "第三段寫 The clinic near the office may not have free slots before Thursday, but the small one by the factory gate opens at noon.——選廠門口那家是因為另一家可能排不到，而這家中午就開。價錢、護理師、Mai的要求文章都沒有提到。"
+    },
+    {
+      "q": "There is no better choice, so we ___ walk there at lunch.",
+      "qCn": "沒有更好的選擇了，所以我們不如中午走過去。",
+      "opts": [
+        "A. might as well",
+        "B. might as good",
+        "C. may as better",
+        "D. might well as"
+      ],
+      "ans": 0,
+      "expl": "「既然沒有更好的選擇，不如就…」固定說法是 might as well ＋ 原形動詞，as well 兩個字不能換。B 把 well 換成 good；C 用了比較級 better，這個片語不比較；D 把 well 和 as 的順序寫反了。"
+    }
+  ],
+  "upgrade": [
+    {
+      "b1": "The clinic near the office may not have free slots before Thursday.",
+      "b2": "No slots may be available at the clinic near the office before Thursday.",
+      "note": "同一件事，第二句把主詞換成 slots，動詞改成被動感很重的 be available，整句讀起來像在轉述一條公告，而不是在跟同事聊天。B1+ 開始要練這種「把資訊放前面、把人往後放」的寫法。"
+    },
+    {
+      "b1": "Anita has never had a flu shot in Vietnam.",
+      "b2": "Anita had never been given a flu shot before she moved to Vietnam.",
+      "note": "從現在完成式推到過去完成式＋被動：had never been given 把時間點往前再推一層，說的是「搬去越南之前」就已經沒打過，而且重點放在「沒有人幫她打」而不是她自己。兩個動作有先後時，英文會用這種層次把順序講清楚。"
+    }
+  ]
+},
+{
+  "id": "d20261230b1p",
+  "date": "2026-12-30",
+  "level": "B1+",
+  "topic": "新聞·健康與醫療",
+  "words": 220,
+  "kind": "news",
+  "upFrom": "B1+",
+  "upTo": "B2",
+  "title": "A Flu Season That Filled the Waiting Rooms",
+  "titleCn": "把候診室塞滿的那個流感季",
+  "focus": "被動語態（have been reported、were caused by）配上 have to／do not have to：新聞怎麼同時交代「發生了什麼」與「誰非做什麼不可」",
+  "source": "改寫自 Focus Taiwan／中央社報導（2026/12/29）— 事實取自原文，英文由本站重寫",
+  "sourceUrl": "https://focustaiwan.tw/society/202612290017",
+  "intro": "這一篇是衛生新聞的改寫。請一邊讀一邊做兩件事：先把被動語態圈出來（have been reported、were caused by、will be offered、were kept），注意做這些動作的人幾乎都沒出現；再找出 have to 的兩種樣子——肯定的 have to 和否定的 do not have to，看看它們分別在講什麼樣的「必須」。數字很多，第一次讀先抓年齡與日期就好。",
+  "spoken": [
+    {
+      "en": "Since October 1, 1,125 severe cases have been reported.",
+      "cn": "十月一日以來已通報一千一百二十五例重症。"
+    },
+    {
+      "en": "Almost all of the cases were caused by influenza A.",
+      "cn": "幾乎所有病例都是A型流感造成的。"
+    },
+    {
+      "en": "People born on or before December 31, 1962, do not have to pay the NT$2,000 price.",
+      "cn": "一九六二年十二月三十一日以前出生的人不必付那兩千元。"
+    },
+    {
+      "en": "Clinics will have to handle another wave just as families start travelling.",
+      "cn": "診所將得在家庭開始返鄉的同時再接一波。"
+    }
+  ],
+  "paras": [
+    {
+      "en": "Taiwan has been living through one of its worst flu seasons in ten years. Since October 1, 1,125 severe cases have been reported, and 281 of those patients have died. Officials said only one three-month stretch in the past decade, early in 2016, was worse.",
+      "cn": "台灣正在經歷十年來最嚴重的流感季之一。十月一日以來已通報一千一百二十五例重症，其中二百八十一人死亡。官員表示，過去十年只有二○一六年初的那三個月比這次更嚴重。"
+    },
+    {
+      "en": "Last week clinics and hospitals recorded 88,263 outpatient and emergency visits, down from 92,134 the week before. Most of that drop has been explained by the long Constitution Day weekend, when many clinics were closed. Almost all of the cases were caused by influenza A, and 97.3 percent of them by the A(H1N1) strain.",
+      "cn": "上週診所與醫院共計八萬八千二百六十三人次門急診，低於前一週的九萬二千一百三十四人次。這個下降大部分被解釋為行憲紀念日連假期間許多診所休診所致。幾乎所有病例都是A型流感造成的，其中九成七點三屬於A（H1N1）型。"
+    },
+    {
+      "en": "The people who end up in hospital are not a random group. Among the severe cases, 69.3 percent were 65 or older, 85.6 percent had a chronic illness, and 89.6 percent had not had a flu shot this season. Activity is expected to rise after New Year and to peak around the Lunar New Year.",
+      "cn": "最後住進醫院的並不是隨機的一群人。在重症個案中，六成九點三是六十五歲以上，八成五點六有慢性病，八成九點六這一季沒有打過流感疫苗。疫情預計在元旦後升溫，並在農曆年前後達到高峰。"
+    },
+    {
+      "en": "From January 5, enhanced-dose vaccines will be offered to everyone aged 65 and over who has not had a shot this season; until now they were kept for residents of care homes. People born on or before December 31, 1962, do not have to pay the NT$2,000 price. Of the 6.551 million publicly funded doses given since October, only about 398,000 were left on December 28.",
+      "cn": "一月五日起，高劑量疫苗將開放給所有這一季還沒打過的六十五歲以上民眾；在此之前，這些疫苗只保留給住在機構的長者。一九六二年十二月三十一日以前出生的人不必付那兩千元的費用。十月以來已施打的六百五十五萬一千劑公費疫苗中，十二月二十八日只剩下約三十九萬八千劑。"
+    }
+  ],
+  "target": [
+    {
+      "w": "severe",
+      "ipa": "/sɪˈvɪr/",
+      "pos": "adj.",
+      "cn": "嚴重的、重症的",
+      "def": "Very bad or very serious.",
+      "ex": "Only two of the hikers had severe injuries after the fall.",
+      "exCn": "那次墜落之後，登山客裡只有兩人傷勢嚴重。"
+    },
+    {
+      "w": "outpatient",
+      "ipa": "/ˈaʊtpeɪʃnt/",
+      "pos": "n.",
+      "cn": "門診（病人）",
+      "def": "A person who goes to a hospital for treatment but does not stay the night.",
+      "ex": "My uncle is still an outpatient at the eye department.",
+      "exCn": "我叔叔還在眼科看門診。"
+    },
+    {
+      "w": "strain",
+      "ipa": "/streɪn/",
+      "pos": "n.",
+      "cn": "（病毒的）型、株",
+      "def": "One particular type of a virus or a plant.",
+      "ex": "A new strain appeared in the south and spread north within weeks.",
+      "exCn": "一個新的病毒株在南部出現，幾週內就往北擴散。"
+    },
+    {
+      "w": "chronic",
+      "ipa": "/ˈkrɑː.nɪk/",
+      "pos": "adj.",
+      "cn": "慢性的",
+      "def": "Lasting for a long time and hard to cure.",
+      "ex": "Chronic back pain kept him off the delivery van for a year.",
+      "exCn": "慢性背痛讓他有一年不能開送貨車。"
+    },
+    {
+      "w": "dose",
+      "ipa": "/doʊs/",
+      "pos": "n.",
+      "cn": "（藥或疫苗的）一劑",
+      "def": "The amount of a medicine that is given at one time.",
+      "ex": "The second dose is given four weeks after the first.",
+      "exCn": "第二劑在第一劑之後四週施打。"
+    },
+    {
+      "w": "peak",
+      "ipa": "/piːk/",
+      "pos": "v./n.",
+      "cn": "達到高峰",
+      "def": "To reach the highest point before going down again.",
+      "ex": "Sales usually peak in the week before Mother's Day.",
+      "exCn": "業績通常在母親節前一週達到高峰。"
+    },
+    {
+      "w": "resident",
+      "ipa": "/ˈrezɪdənt/",
+      "pos": "n.",
+      "cn": "住戶、住民",
+      "def": "A person who lives in a place, for example a building or a town.",
+      "ex": "Residents on the top floor were moved out during the repairs.",
+      "exCn": "施工期間，頂樓的住戶被遷了出去。"
+    },
+    {
+      "w": "supply",
+      "ipa": "/səˈplaɪ/",
+      "pos": "n.",
+      "cn": "供應量、存量",
+      "def": "The amount of something that is available to use.",
+      "ex": "The water supply was cut for six hours on Sunday morning.",
+      "exCn": "星期天早上供水中斷了六個小時。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why were there fewer outpatient and emergency visits last week?",
+      "qCn": "上週門急診人次為什麼比較少？",
+      "opts": [
+        "A. Fewer people caught the flu",
+        "B. Many clinics were closed for a long weekend",
+        "C. The vaccine programme had ended",
+        "D. Hospitals stopped counting visits"
+      ],
+      "optsCn": [
+        "A. 得流感的人變少了",
+        "B. 連假期間許多診所休診",
+        "C. 疫苗計畫已經結束",
+        "D. 醫院不再統計人次"
+      ],
+      "ans": 1,
+      "expl": "第二段寫 Most of that drop has been explained by the long Constitution Day weekend, when many clinics were closed.——下降主要是因為連假休診，不是因為生病的人變少。第三段還說疫情預計之後會升溫，更說明不是 A。"
+    },
+    {
+      "q": "What do the three percentages in the third paragraph have in common?",
+      "qCn": "第三段那三個百分比的共同點是什麼？",
+      "opts": [
+        "A. They all describe people who recovered quickly",
+        "B. They all describe the severe cases",
+        "C. They all describe last week only",
+        "D. They all describe vaccine supply"
+      ],
+      "optsCn": [
+        "A. 都在描述很快康復的人",
+        "B. 都在描述重症個案",
+        "C. 都只在描述上週",
+        "D. 都在描述疫苗存量"
+      ],
+      "ans": 1,
+      "expl": "第三段開頭就說 Among the severe cases，後面三個數字（69.3、85.6、89.6）講的都是重症個案的年齡、慢性病與疫苗接種情況。疫苗存量是第四段的 398,000，跟這三個數字無關。"
+    },
+    {
+      "q": "Who does not have to pay NT$2,000 for the shot?",
+      "qCn": "誰不必為這一針付兩千元？",
+      "opts": [
+        "A. Anyone who lives in a care home",
+        "B. Anyone born on or before December 31, 1962",
+        "C. Anyone who already had a shot this season",
+        "D. Anyone with a chronic illness"
+      ],
+      "optsCn": [
+        "A. 住在機構裡的人",
+        "B. 一九六二年十二月三十一日以前出生的人",
+        "C. 這一季已經打過的人",
+        "D. 有慢性病的人"
+      ],
+      "ans": 1,
+      "expl": "第四段寫 People born on or before December 31, 1962, do not have to pay the NT$2,000 price.。住機構的長者本來就已經打得到（until now they were kept for residents of care homes），這次是把範圍放寬；已經打過的人反而不在開放對象裡（who has not had a shot this season）。"
+    },
+    {
+      "q": "Since October 1, 1,125 severe cases ___ to the authorities.",
+      "qCn": "十月一日以來，已有一千一百二十五例重症通報給主管機關。",
+      "opts": [
+        "A. have been reported",
+        "B. have reported",
+        "C. has been reported",
+        "D. are reporting"
+      ],
+      "ans": 0,
+      "expl": "病例是「被通報」的，所以要用被動 have been reported；主詞 1,125 cases 是複數，助動詞用 have。B 是主動，變成「病例自己通報」；C 的 has 配不上複數主詞；D 是主動進行式，意思完全不同。"
+    }
+  ],
+  "upgrade": [
+    {
+      "b1": "Many clinics were closed, so there were fewer visits last week.",
+      "b2": "Most of that drop has been explained by the long Constitution Day weekend.",
+      "note": "第一句用 so 把因果講得很直白；第二句改用被動 has been explained by，把「官方給的解釋」和「事實本身」分開，讀者才知道這是官方的說法，不是記者自己下的結論。新聞英文很常靠被動做到這件事。"
+    },
+    {
+      "b1": "They do not need to pay NT$2,000.",
+      "b2": "They do not have to pay the NT$2,000 price.",
+      "note": "do not need to 和 do not have to 意思一樣，都是「不必」，但 have to 在新聞與公告裡更常見，而且它跟肯定的 have to 是同一組，學起來比較不會混亂。要注意的是否定要借 do：不能寫成 They have not to pay。"
+    }
+  ]
+},
+{
+  "id": "d20261230b2",
+  "date": "2026-12-30",
+  "level": "B2",
+  "topic": "新聞·健康與醫療",
+  "words": 300,
+  "kind": "news",
+  "title": "Three Numbers That Describe One Person",
+  "titleCn": "三個數字，講的是同一個人",
+  "focus": "must 與 have to 的分工：規定與資格用 have to，作者自己的判斷用 must；沒有過去式與未來式時改用 had to、will have to",
+  "source": "改寫自 Focus Taiwan／中央社報導（2026/12/29）— 事實取自原文，英文由本站重寫",
+  "sourceUrl": "https://focustaiwan.tw/society/202612290017",
+  "intro": "同一則流感新聞，這一篇換一個角度：先把三個百分比疊在一起看，再問「這次政策到底在追誰」。請注意 have to 的各種變形——had to（過去的規定）、will have to（還沒發生的必要）、does not have to（不必）——以及作者什麼時候改用 must 來下自己的判斷。句子比 B1+ 長，讀第二次時試著把每段的主詞找出來。",
+  "spoken": [
+    {
+      "en": "Read together, they describe a single group rather than three.",
+      "cn": "合在一起看，它們描述的是同一群人，不是三群。"
+    },
+    {
+      "en": "The doses had to be reserved for residents of long-term care facilities.",
+      "cn": "這些疫苗過去必須保留給長照機構的住民。"
+    },
+    {
+      "en": "Clinics had to absorb 88,263 outpatient and emergency visits in a single week.",
+      "cn": "診所得在一週內消化八萬八千二百六十三人次門急診。"
+    },
+    {
+      "en": "A shot that nobody has to pay for still has to be collected in person.",
+      "cn": "一針不用付錢的疫苗，還是得有人親自去領。"
+    }
+  ],
+  "paras": [
+    {
+      "en": "Numbers rarely tell a story on their own, but this winter three of them line up almost too neatly. Of the 1,125 severe influenza cases Taiwan has recorded since October 1, 69.3 percent involved people aged 65 or over, 85.6 percent involved someone with a chronic illness, and 89.6 percent involved someone who had not been vaccinated this season. Read together, they describe a single group rather than three.",
+      "cn": "數字很少能自己說完一個故事，但今年冬天有三個數字排得整齊得有點嚇人。台灣十月一日以來累計的一千一百二十五例流感重症當中，六成九點三是六十五歲以上，八成五點六有慢性病，八成九點六這一季沒有接種疫苗。合在一起看，它們描述的是同一群人，不是三群。"
+    },
+    {
+      "en": "That group is exactly the one the health authorities are now chasing. From January 5, publicly funded enhanced-dose vaccines, which until now had to be reserved for residents of long-term care and nursing facilities, will be opened to everyone aged 65 and over who has not yet had a shot this season. Anyone born on or before December 31, 1962, qualifies, and the dose, which would otherwise cost NT$2,000, becomes free.",
+      "cn": "衛生主管機關現在要追的，正好就是這一群人。一月五日起，公費高劑量疫苗將開放給所有這一季還沒接種的六十五歲以上民眾；在此之前，這些疫苗必須保留給長照與護理機構的住民。一九六二年十二月三十一日以前出生的人都符合資格，而這一劑原本要價兩千元的疫苗，屆時免費。"
+    },
+    {
+      "en": "The timing is not an accident. Officials expect activity to climb again after New Year and to peak around the Lunar New Year, when families travel, households mix and the oldest relatives sit at the center of every table. Clinics had to absorb 88,263 outpatient and emergency visits in a single week this month, and that figure came from a week in which many of them were shut for the Constitution Day holiday.",
+      "cn": "這個時間點不是偶然。官員預期疫情在元旦後再度升溫，並在農曆年前後達到高峰——那正是家人返鄉、各家各戶交錯往來、而家裡最年長的人坐在每一張飯桌中央的時候。本月診所曾在一週內消化八萬八千二百六十三人次門急診，而那個數字還是出自許多診所因行憲紀念日連假休診的一週。"
+    },
+    {
+      "en": "Whether the plan works depends on something no ministry can order. Of the 6.551 million publicly funded doses given since October, only about 398,000 were still on the shelf on December 28, spread across 2,350 clinics and hospitals. Supply, in other words, is not the urgent problem; the 89.6 percent is. A shot that nobody has to pay for still has to be collected in person, and the people who need it most are the ones who have spent the whole season deciding it was not urgent.",
+      "cn": "這個計畫成不成，取決於沒有任何一個部會下得了命令的東西。十月以來施打的六百五十五萬一千劑公費疫苗中，十二月二十八日只剩約三十九萬八千劑，分散在二千三百五十家醫療院所。換句話說，急的不是供應量，而是那八成九點六。一針不用付錢的疫苗，還是得有人親自去領；而最需要它的人，偏偏就是整個流感季都在判斷「還不急」的那一群。"
+    }
+  ],
+  "target": [
+    {
+      "w": "vaccinate",
+      "ipa": "/ˈvæk.sə.neɪt/",
+      "pos": "v.",
+      "cn": "接種疫苗",
+      "def": "To give someone a medicine that stops them getting a disease.",
+      "ex": "Every calf on the farm was vaccinated before the rainy season.",
+      "exCn": "農場裡每一頭小牛都在雨季前接種了疫苗。"
+    },
+    {
+      "w": "reserve",
+      "ipa": "/rɪˈzɝːv/",
+      "pos": "v.",
+      "cn": "保留（給特定對象）",
+      "def": "To keep something for one person or one purpose only.",
+      "ex": "The two front rows are reserved for parents of the graduates.",
+      "exCn": "前兩排保留給畢業生的家長。"
+    },
+    {
+      "w": "qualify",
+      "ipa": "/ˈkwɑː.lə.faɪ/",
+      "pos": "v.",
+      "cn": "符合資格",
+      "def": "To have the right to get or do something.",
+      "ex": "Part-time staff qualify for the travel allowance after six months.",
+      "exCn": "兼職員工滿六個月後就符合交通補助的資格。"
+    },
+    {
+      "w": "absorb",
+      "ipa": "/əbˈzɔːrb/",
+      "pos": "v.",
+      "cn": "（吃下、消化）承受",
+      "def": "To take in and deal with something difficult.",
+      "ex": "The smaller depot could not absorb so many returns at once.",
+      "exCn": "比較小的倉儲一次消化不了那麼多退貨。"
+    },
+    {
+      "w": "figure",
+      "ipa": "/ˈfɪɡjɚ/",
+      "pos": "n.",
+      "cn": "數字、數據",
+      "def": "A number that shows an amount or a result.",
+      "ex": "The export figure for November was revised twice.",
+      "exCn": "十一月的出口數字被修正了兩次。"
+    },
+    {
+      "w": "urgent",
+      "ipa": "/ˈɝː.dʒənt/",
+      "pos": "adj.",
+      "cn": "緊急的、急迫的",
+      "def": "Needing attention very soon.",
+      "ex": "Mark the box urgent so the driver takes it first.",
+      "exCn": "在箱子上標「急件」，司機才會先載它。"
+    },
+    {
+      "w": "authority",
+      "ipa": "/əˈθɔːr.ə.t̬i/",
+      "pos": "n.",
+      "cn": "主管機關",
+      "def": "An official group that controls part of public life.",
+      "ex": "The port authority closed two berths for dredging.",
+      "exCn": "港務局為了疏濬關閉了兩個泊位。"
+    },
+    {
+      "w": "household",
+      "ipa": "/ˈhaʊshoʊld/",
+      "pos": "n.",
+      "cn": "家戶、一家人",
+      "def": "All the people who live together in one home.",
+      "ex": "Each household was given two bags for food waste.",
+      "exCn": "每一戶都拿到兩個廚餘袋。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "What is the writer's main point about the three percentages?",
+      "qCn": "作者對那三個百分比的主要看法是什麼？",
+      "opts": [
+        "A. They are probably measured wrongly",
+        "B. They point at the same kind of person",
+        "C. They show the season is almost over",
+        "D. They prove the vaccine does not work"
+      ],
+      "optsCn": [
+        "A. 它們大概量錯了",
+        "B. 它們指向的是同一種人",
+        "C. 它們顯示流感季快結束了",
+        "D. 它們證明疫苗沒有效"
+      ],
+      "ans": 1,
+      "expl": "第一段最後一句 Read together, they describe a single group rather than three. 就是作者的重點：年齡大、有慢性病、沒打疫苗，三個條件常常落在同一個人身上。文章沒有質疑統計方法，也沒有說疫苗無效——第二段還在講要把疫苗推給這群人。"
+    },
+    {
+      "q": "What changes on January 5?",
+      "qCn": "一月五日有什麼改變？",
+      "opts": [
+        "A. Enhanced-dose vaccines stop being free",
+        "B. Care home residents lose their place in the programme",
+        "C. All unvaccinated people aged 65 and over can get an enhanced dose",
+        "D. Clinics start charging NT$2,000 for every shot"
+      ],
+      "optsCn": [
+        "A. 高劑量疫苗不再免費",
+        "B. 機構住民被排除在計畫之外",
+        "C. 所有尚未接種的六十五歲以上民眾都可以打高劑量疫苗",
+        "D. 診所開始每一針都收兩千元"
+      ],
+      "ans": 2,
+      "expl": "第二段寫 will be opened to everyone aged 65 and over who has not yet had a shot this season，也就是把對象從機構住民放寬到所有還沒打的六十五歲以上民眾。兩千元是「原本的自費價」（would otherwise cost），正好是變成免費，不是開始收費。"
+    },
+    {
+      "q": "Why does the writer mention the Constitution Day holiday?",
+      "qCn": "作者為什麼要提行憲紀念日連假？",
+      "opts": [
+        "A. To explain why the clinics were extra busy before it",
+        "B. To show that the 88,263 figure came from a week with many clinics shut",
+        "C. To say that the holiday caused the outbreak",
+        "D. To compare two different holidays"
+      ],
+      "optsCn": [
+        "A. 為了說明連假前診所特別忙",
+        "B. 為了說明八萬八千多人次是出自許多診所休診的那一週",
+        "C. 為了說連假造成了這波疫情",
+        "D. 為了比較兩個不同的假期"
+      ],
+      "ans": 1,
+      "expl": "第三段最後寫 that figure came from a week in which many of them were shut for the Constitution Day holiday——作者是要讓讀者知道這個已經很高的數字其實還被低估了。文章沒有說連假造成疫情，也沒有比較兩個假期。"
+    },
+    {
+      "q": "Until January 5, the enhanced doses ___ for residents of care facilities.",
+      "qCn": "一月五日之前，高劑量疫苗必須保留給照護機構的住民。",
+      "opts": [
+        "A. must be reserved",
+        "B. had to be reserved",
+        "C. must have reserved",
+        "D. have to reserving"
+      ],
+      "ans": 1,
+      "expl": "講的是「到一月五日為止一直是這樣」的過去規定，而 must 沒有過去式，所以要換成 had to：had to be reserved。A 的 must 只能講現在或未來；C 的 must have reserved 是在推測過去（想必已經保留了），而且是主動；D 的 have to 後面要接原形，不能接 -ing。"
+    }
+  ],
+  "upgrade": [
+    {
+      "b1": "Numbers do not tell a story by themselves.",
+      "b2": "Numbers rarely tell a story on their own.",
+      "note": "do not … by themselves 是一句斷然的否定；換成 rarely … on their own 之後，語氣從「絕對不會」退到「很少」，替例外留了空間。順帶一提，rarely 本身就帶否定的意思，所以句子裡不能再出現 not。評論與分析類的文章很愛用這種把話收半格的寫法。"
+    },
+    {
+      "b1": "The supply is not the urgent problem. The urgent problem is the 89.6 percent.",
+      "b2": "Supply, in other words, is not the urgent problem; the 89.6 percent is.",
+      "note": "兩句講的是同一個對比，但第二句用分號把兩個子句綁成一句，後半只留 the 89.6 percent is，把重複的 the urgent problem 省掉。英文寫作很在意「已經講過的資訊不要再講一次」，省略之後句子更緊，對比也更銳利；開頭插入的 in other words 則提醒讀者這是在替前面的數字下結論。"
+    }
+  ]
+},
 /* ---------- 2026-12-23 每日文章（天災與天氣：入冬第一波強冷空氣） ---------- */
 {
   "id": "d20261223a2",
@@ -20096,6 +20843,941 @@ articles:[
 ],
 
 grammar:[
+/* ---------- 2026-12-30 每日文法（may and might 2 / have to and must） ---------- */
+{
+  "id": "dg20261230a2",
+  "date": "2026-12-30",
+  "unitNo": 30,
+  "level": "A2",
+  "title": "may / might + be + -ing",
+  "titleCn": "may／might be ＋ V-ing：也許正在做",
+  "srcDays": [],
+  "summary": "想講「此刻也許正在做」或「到那個時間點也許會在做」，英文是三個字一組：may 或 might，加上永遠不變形的 be，再加上 V-ing。整個句型的關鍵就是中間那個 be——它不會變成 is、am 或 are。",
+  "sections": [
+    {
+      "h": "三個字一組：may / might ＋ be ＋ V-ing",
+      "body": "上一課的 may 和 might 後面接原形動詞，講的是「也許會發生」。這一課多了一層：如果你要講的是「現在也許正在做」或「到那個時間點也許會在做」，就把原形動詞換成 be ＋ V-ing。順序永遠是這三塊，一塊都不能少：猜測的字擺最前面，中間一定是 be，最後才是加了 -ing 的動詞。中文母語者最容易卡在中間那一塊，因為我們很早就學會 She is sleeping，寫到這個句型時手會自動打出 is，結果變成兩個助動詞疊在一起。",
+      "table": {
+        "head": [
+          "你想說的意思",
+          "英文",
+          "中文"
+        ],
+        "rows": [
+          [
+            "也許等一下會做",
+            "She might call you tonight.",
+            "她今晚說不定會打給你。"
+          ],
+          [
+            "此刻也許正在做",
+            "She might be calling you now.",
+            "她說不定正在打給你。"
+          ],
+          [
+            "那個時間點也許在做",
+            "She might be calling the clinic at ten.",
+            "她十點說不定正在打電話給診所。"
+          ],
+          [
+            "也許沒在做",
+            "She might not be calling anyone.",
+            "她說不定沒在打給任何人。"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "My brother may be waiting outside.",
+          "cn": "我哥哥也許正在外面等。",
+          "note": "此刻正在等"
+        },
+        {
+          "en": "They might be having lunch right now.",
+          "cn": "他們說不定正在吃午餐。",
+          "note": "right now 常跟這個句型一起出現"
+        },
+        {
+          "en": "I may be driving at six, so send a message.",
+          "cn": "我六點也許在開車，所以傳訊息給我。",
+          "note": "講六點那個時間點正在做的事"
+        }
+      ]
+    },
+    {
+      "h": "中間那個 be 一輩子不變形",
+      "body": "這是這一課唯一要死背的地方：不管主詞是 I、he 還是 they，中間永遠是 be。原因跟上一課一樣——一句話裡只有一個位置扛人稱與時態，而那個位置已經被 may 或 might 佔走了，後面全部維持原形。be 的原形就是 be，所以寫出來看起來才會這麼「不像英文」。多寫幾次就習慣了。另外，後面那個動詞一定要加 -ing，不能換回原形，也不要在 be 後面多塞一個 to。",
+      "bullets": [
+        "主詞 ＋ may / might ＋ be ＋ V-ing",
+        "主詞換成 I、he、they，中間都還是 be",
+        "不要寫 might is、may am、might are",
+        "be 後面接 V-ing，不接原形、也不加 to"
+      ],
+      "examples": [
+        {
+          "en": "He may be working late again.",
+          "cn": "他也許又在加班。",
+          "note": "主詞是 he，中間還是 be"
+        },
+        {
+          "en": "We might be standing in the wrong queue.",
+          "cn": "我們說不定排錯隊了。",
+          "note": "主詞是 we，中間一樣是 be"
+        },
+        {
+          "en": "The baby may be sleeping upstairs.",
+          "cn": "寶寶也許正在樓上睡覺。",
+          "note": "不是 may is sleeping"
+        }
+      ]
+    },
+    {
+      "h": "否定：not 夾在 may／might 和 be 中間",
+      "body": "「也許沒在做」的寫法是把 not 放在 may 或 might 的正後面，be 和 V-ing 完全不動。很多人會把 not 往後挪，寫成 might be not coming，聽起來就像在強調「不是來」而不是在猜；也有人把學過的 doesn't 搬過來用，那又多了一個助動詞。記一句口訣就好：not 緊貼著 may 或 might，誰也不要插隊。",
+      "table": {
+        "head": [
+          "意思",
+          "這樣寫才對",
+          "常見的錯誤寫法"
+        ],
+        "rows": [
+          [
+            "也許沒在睡",
+            "might not be sleeping",
+            "might be not sleeping"
+          ],
+          [
+            "也許沒在等",
+            "may not be waiting",
+            "does not may be waiting"
+          ],
+          [
+            "也許不在家",
+            "might not be at home",
+            "might not is at home"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "She may not be feeling well today.",
+          "cn": "她今天也許不太舒服。",
+          "note": "not 緊跟在 may 後面"
+        },
+        {
+          "en": "The shop might not be opening this week.",
+          "cn": "那家店這禮拜說不定沒要開。",
+          "note": "not 在 might 後面，be 不動"
+        },
+        {
+          "en": "They might not be coming by car.",
+          "cn": "他們說不定不是開車來。",
+          "note": "not ＋ be ＋ V-ing 的順序"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "bad": "She might is sleeping.",
+      "good": "She might be sleeping.",
+      "why": "這是這一課最常見的錯。我們太習慣 She is sleeping 這組搭配，一看到 sleeping 手就自己打出 is。問題是 might 已經是助動詞了，一句話裡不能放兩個，所以後面的 be 必須保持原形。判斷方法很簡單：只要前面出現 may 或 might，後面那個 be 就不准變形，連 are、am 也一樣不行。"
+    },
+    {
+      "bad": "He may be work late tonight.",
+      "good": "He may be working late tonight.",
+      "why": "寫了 be 卻忘了加 -ing，整個句型就只剩一半。be 本身不帶任何意思，它的工作就是把後面的 V-ing 接上來；如果你本來想講的是「也許會加班」這種單純的可能，那就不要 be，直接寫 He may work late tonight。兩種都是對的英文，只是一個在講「也許會做」，一個在講「那時候也許正在做」。"
+    },
+    {
+      "bad": "They might be not coming.",
+      "good": "They might not be coming.",
+      "why": "not 的位置挪錯了。英文的否定一律緊貼助動詞，所以 not 要放在 might 的正後面，be 和 coming 的順序完全不動。寫成 might be not coming 的話，母語者會覺得你在強調「不是用來的方式」，語意會歪掉。遇到長一點的句型時，先把 may not 或 might not 當成一個整體寫下來，再接 be ＋ V-ing，就不會插錯位置。"
+    },
+    {
+      "bad": "I might be knowing the answer.",
+      "good": "I might know the answer.",
+      "why": "know 這種表達「狀態」的動詞本來就不用進行式，加了 -ing 反而不自然。這類動詞還有 want、need、like、understand、believe、have（擁有）。碰到它們，就回到上一課的寫法：may 或 might 直接接原形。簡單的判斷法：這個動作你做得到「正在做一半」嗎？可以的（wait、eat、drive）就能用 be ＋ V-ing；不行的（know、want）就不要。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Her light is on. She ___ in the kitchen.",
+      "qCn": "她的燈亮著。她說不定正在廚房做菜。",
+      "opts": [
+        "A. might be cooking",
+        "B. might cooking",
+        "C. might is cooking",
+        "D. might be cook"
+      ],
+      "ans": 0,
+      "expl": "「此刻正在做」用 might be ＋ V-ing，所以是 might be cooking。B 漏了 be；C 把 be 寫成 is，一句話裡不能有兩個助動詞；D 的 be 後面要接 -ing，不能放原形。"
+    },
+    {
+      "q": "Do not call him at eight. He ___ then.",
+      "qCn": "八點不要打給他。他那個時候也許在開車。",
+      "opts": [
+        "A. may be driving",
+        "B. may driving",
+        "C. may be drive",
+        "D. may drives"
+      ],
+      "ans": 0,
+      "expl": "講「到八點那個時間點正在做的事」要用 may be ＋ V-ing。B 少了 be；C 的 be 後面放了原形；D 把 may 後面的動詞加了 s，may 後面一律用原形。"
+    },
+    {
+      "q": "The lights are off, so they ___ at home.",
+      "qCn": "燈都關著，所以他們說不定不在家。",
+      "opts": [
+        "A. might not be",
+        "B. might be not",
+        "C. do not might be",
+        "D. might not are"
+      ],
+      "ans": 0,
+      "expl": "否定要緊貼助動詞，所以是 might not be。B 把 not 挪到 be 後面；C 多借了 do；D 把 be 變成 are，may 和 might 後面的 be 永遠不變形。"
+    },
+    {
+      "q": "I ___ her name, but I am not sure.",
+      "qCn": "我也許知道她的名字，但我不確定。",
+      "opts": [
+        "A. might be knowing",
+        "B. might know",
+        "C. might am knowing",
+        "D. might to know"
+      ],
+      "ans": 1,
+      "expl": "know 是狀態動詞，不用進行式，所以直接 might ＋ 原形：might know。A 硬加了 -ing；C 多了 am；D 多了 to，may 和 might 後面都不接 to。"
+    }
+  ]
+},
+{
+  "id": "dg20261230b1",
+  "date": "2026-12-30",
+  "unitNo": 30,
+  "level": "B1",
+  "title": "may / might not, and might as well",
+  "titleCn": "也許不會，以及「不如就…」",
+  "srcDays": [],
+  "summary": "這一課把 may 和 might 推到兩個常用的地方：一個是否定，not 永遠緊貼助動詞；另一個是 might as well，它不是在猜可能性，而是在說「反正沒有更好的選擇，不如就這樣吧」。",
+  "sections": [
+    {
+      "h": "否定：把 may not / might not 當成一個整體",
+      "body": "不管後面接的是原形動詞還是 be ＋ V-ing，否定的作法都一樣：not 放在 may 或 might 的正後面。訣竅是在心裡把 may not、might not 當成一個不能拆開的詞組，先寫下來，再接後面的動詞。這樣就不會寫出 might be not、may do not 這種把 not 往後挪的句子。要特別注意中文的語序：中文說「說不定不會來」，否定是跟在「會」後面的，而英文的否定必須更早出現，緊貼在助動詞旁邊。",
+      "table": {
+        "head": [
+          "後面接什麼",
+          "肯定",
+          "否定"
+        ],
+        "rows": [
+          [
+            "原形動詞",
+            "may arrive",
+            "may not arrive"
+          ],
+          [
+            "be ＋ V-ing",
+            "might be waiting",
+            "might not be waiting"
+          ],
+          [
+            "be ＋ 形容詞",
+            "may be ready",
+            "may not be ready"
+          ],
+          [
+            "have ＋ 名詞",
+            "might have time",
+            "might not have time"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The parcel may not arrive before the holiday.",
+          "cn": "包裹也許在連假前到不了。",
+          "note": "not 緊跟 may，後面接原形"
+        },
+        {
+          "en": "Our supplier might not be answering the phone today.",
+          "cn": "我們的供應商今天說不定沒在接電話。",
+          "note": "否定 ＋ be ＋ V-ing"
+        },
+        {
+          "en": "The report may not be ready until Friday.",
+          "cn": "報告也許要到星期五才會好。",
+          "note": "be 後面接形容詞也一樣"
+        }
+      ]
+    },
+    {
+      "h": "might as well：不是猜，是「不如就這樣」",
+      "body": "might as well 長得像 might，意思卻完全是另一回事。它不在講可能性，而是在說「反正也沒有更好的選擇，那就做吧」。使用的情境通常有兩個條件：原本的打算落空了，而眼前這個方案雖然不是最理想，但也不差。所以它常常跟 since、anyway、no point 這些字一起出現。後面接原形動詞，as well 兩個字是固定的，不能換成 as good，也不能加比較級。語氣上帶一點「認了」的味道，講給同事或朋友聽很自然，寫正式報告就少用。",
+      "bullets": [
+        "主詞 ＋ might as well ＋ 原形動詞",
+        "用在「本來想做別的，但沒得選」的時候",
+        "as well 不能換成 as good，也不能寫 as better",
+        "may as well 意思幾乎一樣，might as well 更常聽到"
+      ],
+      "examples": [
+        {
+          "en": "The last bus has gone, so we might as well walk.",
+          "cn": "末班車走了，那我們不如用走的。",
+          "note": "原本的選項沒了"
+        },
+        {
+          "en": "The queue is short today, so I might as well join it.",
+          "cn": "今天隊伍很短，那我不如就排一下。",
+          "note": "眼前這個方案剛好划算"
+        },
+        {
+          "en": "Nobody has booked the room, so you may as well use it.",
+          "cn": "沒有人訂那間會議室，你不如就用吧。",
+          "note": "may as well 也可以"
+        }
+      ]
+    },
+    {
+      "h": "三種語氣擺在一起看",
+      "body": "學到這裡，同一件事你已經有三種講法了，差別在於你想傳達什麼。may 或 might ＋ 原形是在猜事情會不會發生；may not 或 might not 是在猜它不會發生；might as well 則完全不是在猜，而是在做決定。最後這一種最容易被誤會成「也許會」，因為句子裡也有 might。分辨的方法是看前後文有沒有「別的選項都沒了」的意思——有的話幾乎可以確定是在講「不如就…」。",
+      "table": {
+        "head": [
+          "你在做什麼",
+          "句型",
+          "例句"
+        ],
+        "rows": [
+          [
+            "猜會發生",
+            "may / might ＋ 原形",
+            "It might rain before noon."
+          ],
+          [
+            "猜不會發生",
+            "may not / might not ＋ 原形",
+            "It might not rain at all."
+          ],
+          [
+            "猜現在正在發生",
+            "may / might be ＋ V-ing",
+            "It might be raining in the hills."
+          ],
+          [
+            "做決定、認了",
+            "might as well ＋ 原形",
+            "We might as well take an umbrella."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The machine might not stop before the end of the shift.",
+          "cn": "那台機器說不定要到換班才會停。",
+          "note": "在猜「不會」"
+        },
+        {
+          "en": "Since the line is down anyway, we might as well clean the filters.",
+          "cn": "反正產線已經停了，我們不如把濾網清一清。",
+          "note": "在做決定"
+        },
+        {
+          "en": "Our manager may not be in the office this afternoon.",
+          "cn": "我們主管今天下午也許不在辦公室。",
+          "note": "在猜「不在」"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "bad": "We might as good go home.",
+      "good": "We might as well go home.",
+      "why": "as well 是這個片語固定的一部分，不能換字。很多人以為 well 在這裡是「好」，就想說 good 也是「好」，應該可以互換——但 well 在這裡其實是副詞，整個 as well 已經黏成片語的一部分，拆開來解釋反而會走錯路。也不要寫 as better 或 as best，這個片語從頭到尾不做比較。"
+    },
+    {
+      "bad": "She may not to come tonight.",
+      "good": "She may not come tonight.",
+      "why": "may 和 might 後面不接 to。會多出這個 to，通常是因為腦中正在套用 want to、need to、have to 這些句型——那些是一般動詞，後面本來就要 to；may 和 might 是助動詞，後面直接接原形。一個簡單的檢查法：如果這個字可以跟 not 黏在一起變成否定（may not、might not、will not、can not），那它後面就不會有 to。"
+    },
+    {
+      "bad": "Maybe the bus might not come.",
+      "good": "The bus might not come.",
+      "why": "maybe 和 might 是同一個概念講兩次，母語者聽起來很囉唆。選一邊就好：Maybe the bus will not come，或是 The bus might not come。另外順便提醒拼法：maybe 是一個字、是副詞，放在句首；may be 是兩個字、是助動詞加動詞，放在主詞後面。寫錯一個空格，整句的結構就不一樣了。"
+    },
+    {
+      "bad": "We might as well to wait here.",
+      "good": "We might as well wait here.",
+      "why": "might as well 後面也是接原形動詞，不要加 to。這個錯誤特別常見，因為片語本身有四個字，寫到最後很容易忘記它骨子裡還是 might——而 might 後面永遠接原形。把它記成「might（原形規則照舊）＋ as well（固定插在中間）」就不會錯了。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "The shop closes at six, so we ___ go tomorrow instead.",
+      "qCn": "那家店六點就關了，所以我們不如明天再去。",
+      "opts": [
+        "A. might as well",
+        "B. might as good",
+        "C. may as better",
+        "D. might well as"
+      ],
+      "ans": 0,
+      "expl": "「反正今天來不及了，不如明天再去」是在做決定，用固定片語 might as well ＋ 原形。B 把 well 換成 good；C 用了比較級 better，這個片語不比較；D 把 well 和 as 的順序寫反。"
+    },
+    {
+      "q": "I called twice and nobody picked up. They ___ the phone today.",
+      "qCn": "我打了兩次都沒人接。他們今天說不定沒在接電話。",
+      "opts": [
+        "A. might not be answering",
+        "B. might be not answering",
+        "C. do not might answer",
+        "D. might not answering"
+      ],
+      "ans": 0,
+      "expl": "否定緊貼助動詞，再接 be ＋ V-ing，所以是 might not be answering。B 把 not 挪到 be 後面；C 多借了 do；D 漏了 be。"
+    },
+    {
+      "q": "Which sentence is about a decision, not a guess?",
+      "qCn": "哪一句講的是決定，不是猜測？",
+      "opts": [
+        "A. The train might be late again.",
+        "B. We might as well buy the tickets now.",
+        "C. He might not join us for lunch.",
+        "D. She might be working from home."
+      ],
+      "optsCn": [
+        "A. 那班火車說不定又誤點了。",
+        "B. 我們不如現在就把票買一買。",
+        "C. 他說不定不會跟我們一起吃午餐。",
+        "D. 她說不定在家工作。"
+      ],
+      "ans": 1,
+      "expl": "B 的 might as well 是「反正要買，不如現在買」，說話的人已經做了決定。A、C、D 的 might 都還在猜：猜誤點、猜不來、猜在家工作，三句都沒有「沒有更好的選擇」的意思。"
+    },
+    {
+      "q": "The form ___ ready before Thursday, so do not promise a date yet.",
+      "qCn": "那份表單星期四以前也許還不會好，所以先不要答應日期。",
+      "opts": [
+        "A. may not be",
+        "B. may be not",
+        "C. may not to be",
+        "D. does not may be"
+      ],
+      "ans": 0,
+      "expl": "否定寫成 may not，後面接原形 be，所以是 may not be ready。B 的 not 位置錯了；C 多了 to；D 多借了 does，may 本身就是助動詞，不需要別人幫忙變否定。"
+    }
+  ]
+},
+{
+  "id": "dg20261230b1p",
+  "date": "2026-12-30",
+  "unitNo": 31,
+  "level": "B1+",
+  "title": "have to and must",
+  "titleCn": "have to 與 must：外面的規定 vs 自己的判斷",
+  "srcDays": [],
+  "summary": "兩個都翻成「必須」，但 have to 多半是在轉述外面定下的規定或事實，must 則比較像說話的人自己覺得非做不可。另外 have to 是一般動詞，疑問與否定要借 do／does／did；must 沒有過去式與未來式，那兩個位置都由 have to 頂上。",
+  "sections": [
+    {
+      "h": "差別不在強弱，在「誰說了算」",
+      "body": "很多人學到這裡會問哪一個比較強，其實這不是重點。真正的差別是這個「必須」從哪裡來：如果是公司規定、法律、時刻表、別人排好的行程，英文習慣用 have to，因為說話的人只是在轉述一件既成的事；如果是說話的人自己判斷「我非做不可」「你真的該做」，那就用 must。所以同一句話換一個字，聽的人對「是誰要求的」感受會完全不同。還有一個很實用的線索：在日常口語裡，have to 出現的次數遠多於 must，如果不確定，用 have to 幾乎都不會錯。",
+      "table": {
+        "head": [
+          "這個「必須」從哪裡來",
+          "用哪一個",
+          "例句"
+        ],
+        "rows": [
+          [
+            "公司規定、法律、時刻表",
+            "have to",
+            "Night-shift staff have to log out at the gate."
+          ],
+          [
+            "說話者自己的判斷",
+            "must",
+            "I must call the clinic before it closes."
+          ],
+          [
+            "替別人轉述規定",
+            "have to",
+            "She says we have to keep the record for five years."
+          ],
+          [
+            "強烈建議對方",
+            "must",
+            "You must see a doctor if the fever comes back."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Visitors have to wear a badge inside the plant.",
+          "cn": "訪客在廠區內必須配戴識別證。",
+          "note": "廠區的規定，不是我的意思"
+        },
+        {
+          "en": "I must finish this audit before the holiday starts.",
+          "cn": "我一定要在連假開始前把這次稽核做完。",
+          "note": "我自己給自己的壓力"
+        },
+        {
+          "en": "Drivers have to show the delivery note at the second gate.",
+          "cn": "司機必須在第二道門出示送貨單。",
+          "note": "流程規定"
+        }
+      ]
+    },
+    {
+      "h": "have to 是一般動詞，疑問與否定要借 do",
+      "body": "這是最容易出錯的地方。have to 雖然意思像助動詞，形式上卻是一般動詞，所以要變疑問句或否定句，必須請 do、does、did 出來幫忙：Do you have to…?、She does not have to…、Did they have to…?。寫成 Have you to…? 在現代英文裡已經幾乎沒有人用，考試也會算錯。must 則相反，它本來就是助動詞，疑問直接倒裝 Must I…?，否定直接加 not 變成 must not。兩個字的形式規則剛好相反，這一點務必分開記。",
+      "table": {
+        "head": [
+          "",
+          "have to",
+          "must"
+        ],
+        "rows": [
+          [
+            "肯定",
+            "She has to sign it.",
+            "She must sign it."
+          ],
+          [
+            "否定",
+            "She does not have to sign it.",
+            "She must not sign it."
+          ],
+          [
+            "疑問",
+            "Does she have to sign it?",
+            "Must she sign it?"
+          ],
+          [
+            "過去",
+            "She had to sign it.",
+            "（沒有過去式）"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Do we have to book a slot, or can we just turn up?",
+          "cn": "我們一定要先預約嗎，還是直接去就好？",
+          "note": "疑問借 do"
+        },
+        {
+          "en": "Interns do not have to attend the Monday review.",
+          "cn": "實習生不必參加星期一的檢討會。",
+          "note": "否定借 do"
+        },
+        {
+          "en": "Did the whole team have to stay until midnight?",
+          "cn": "整組人當時都得留到半夜嗎？",
+          "note": "過去的疑問借 did"
+        }
+      ]
+    },
+    {
+      "h": "must 缺的位置，由 have to 頂上",
+      "body": "must 只有一種樣子，沒有過去式、沒有不定詞、也不能放在 will 或 might 後面。所以只要句子需要那些形式，就一律換成 have to：過去是 had to，未來是 will have to，現在完成式是 have had to，接在其他助動詞後面是 might have to。這也是為什麼 have to 在實際文章裡出現得比 must 多——它能去的地方多太多了。寫作時如果發現句子卡住，先問自己是不是 must 走不到那個位置，通常換成 have to 就通了。",
+      "table": {
+        "head": [
+          "時間／位置",
+          "怎麼寫",
+          "例句"
+        ],
+        "rows": [
+          [
+            "過去",
+            "had to",
+            "We had to reprint the whole batch."
+          ],
+          [
+            "未來",
+            "will have to",
+            "You will have to book it again next month."
+          ],
+          [
+            "現在完成",
+            "have had to",
+            "They have had to delay the audit twice."
+          ],
+          [
+            "接在別的助動詞後面",
+            "might have to",
+            "I might have to work on Saturday."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Last winter the line had to stop for three days.",
+          "cn": "去年冬天那條線停了三天。",
+          "note": "must 不能講過去"
+        },
+        {
+          "en": "If the parts are late, we will have to change the plan.",
+          "cn": "如果零件晚到，我們就得改計畫。",
+          "note": "未來用 will have to"
+        },
+        {
+          "en": "She has had to cover two shifts since Monday.",
+          "cn": "從星期一到現在她已經代了兩個班。",
+          "note": "完成式只能用 have had to"
+        }
+      ]
+    },
+    {
+      "h": "don't have to 不等於 must not",
+      "body": "這兩個長得像，意思卻是相反的兩件事。don't have to 是「不必、可以不要」，做不做都隨你；must not 是「不可以」，這件事被禁止了。中文母語者常常把「不用」和「不行」都翻成一個「不」字，寫出來就錯得很嚴重——把 You must not sign it 寫成 You do not have to sign it，意思從「禁止簽」變成「簽不簽都可以」，在工作場合是會出事的。先確認是「沒有必要」還是「被禁止」，再動筆。",
+      "bullets": [
+        "do not have to ＝ 不必，做不做都可以",
+        "must not ＝ 不可以，禁止",
+        "中文的「不用」對應 don't have to；「不行」對應 mustn't",
+        "公告上的禁止事項幾乎都寫 must not"
+      ],
+      "examples": [
+        {
+          "en": "You do not have to bring your own gloves.",
+          "cn": "你不必自己帶手套。",
+          "note": "沒有必要，但帶了也沒關係"
+        },
+        {
+          "en": "You must not open the panel while the motor runs.",
+          "cn": "馬達運轉時不可以打開那片蓋板。",
+          "note": "這是禁止"
+        },
+        {
+          "en": "Staff do not have to park in the lower lot.",
+          "cn": "員工不一定要停在下層停車場。",
+          "note": "不是規定，只是其中一個選項"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "bad": "Have you to show your ID at the gate?",
+      "good": "Do you have to show your ID at the gate?",
+      "why": "have to 是一般動詞，疑問句要借 do 或 does。Have you to…? 這種寫法在一百年前的英文裡看得到，現在已經不用了。會寫錯通常是因為看到 have 就想起 Have you finished? 那種現在完成式的倒裝——但那個 have 是助動詞，這裡的 have 是實義動詞，兩個不一樣。只要後面接的是 to ＋ 原形，就一定要用 do 來問。"
+    },
+    {
+      "bad": "Yesterday I must rewrite the whole report.",
+      "good": "Yesterday I had to rewrite the whole report.",
+      "why": "must 沒有過去式。看到句子裡有 yesterday、last week、in 2024 這種過去的時間，就要自動把 must 換成 had to。這個錯誤特別頑固，因為 must 長得就像一個「不會變的字」，很多人以為它可以通吃所有時間。可以這樣記：must 只住在「現在和以後」，過去的門牌是 had to。"
+    },
+    {
+      "bad": "We will must change the supplier.",
+      "good": "We will have to change the supplier.",
+      "why": "英文一句話裡不能連著放兩個助動詞，will must 就是兩個疊在一起。要講未來的必要，把 must 換成 have to：will have to。同樣的道理，might must、should must 也都不行，一律改成 might have to、should have to。檢查方法：看到 must 前面還有一個助動詞，就知道要換字了。"
+    },
+    {
+      "bad": "You do not have to touch the wires.",
+      "good": "You must not touch the wires.",
+      "why": "這句原本想講「不可以碰」，寫出來卻變成「碰不碰都可以」，在工安情境裡是危險的誤譯。中文的「不用」和「不行」都只差一個字，英文卻用兩個完全不同的結構：沒有必要是 do not have to，被禁止是 must not。寫警語、工作規範之前，先在心裡問一句「這是在說沒必要，還是在說不准」，答案決定你要用哪一個。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "___ we have to send the sample to the lab, or can we test it here?",
+      "qCn": "我們一定要把樣品送到實驗室嗎，還是可以在這裡測？",
+      "opts": [
+        "A. Do",
+        "B. Have",
+        "C. Must",
+        "D. Are"
+      ],
+      "ans": 0,
+      "expl": "句子後面已經有 have to，所以這是一般動詞的疑問句，要借 Do。B 的 Have we have to 重複了 have；C 的 Must 後面不能再接 have to；D 的 Are 配不上 have to 這個結構。"
+    },
+    {
+      "q": "Last December the team ___ work through the holiday.",
+      "qCn": "去年十二月那組人得在連假期間繼續上班。",
+      "opts": [
+        "A. must",
+        "B. had to",
+        "C. must to",
+        "D. has to"
+      ],
+      "ans": 1,
+      "expl": "Last December 是過去，而 must 沒有過去式，所以要用 had to。A 的 must 只能講現在或未來；C 的 must 後面不接 to；D 的 has to 是現在式，跟 last December 對不上。"
+    },
+    {
+      "q": "The badge is only for the lab, so you ___ bring it to the office.",
+      "qCn": "那張識別證只有實驗室要用，所以你不必帶到辦公室來。",
+      "opts": [
+        "A. must not",
+        "B. do not have to",
+        "C. have not to",
+        "D. do not must"
+      ],
+      "ans": 1,
+      "expl": "這裡是「沒有必要」，所以用 do not have to。A 的 must not 是「不可以帶」，意思變成禁止；C 的 have not to 不是現代英文的寫法；D 把 do 和 must 疊在一起，must 本身就是助動詞。"
+    },
+    {
+      "q": "If the second shipment is delayed, we ___ tell the customer.",
+      "qCn": "如果第二批貨又延誤，我們就得通知客戶。",
+      "opts": [
+        "A. will must",
+        "B. will have to",
+        "C. must will",
+        "D. will had to"
+      ],
+      "ans": 1,
+      "expl": "未來的必要要用 will have to，因為 must 不能放在 will 後面。A 和 C 都把兩個助動詞疊在一起；D 把過去式 had 放進未來句，時間對不上。"
+    }
+  ]
+},
+{
+  "id": "dg20261230b2",
+  "date": "2026-12-30",
+  "unitNo": 31,
+  "level": "B2",
+  "title": "must and have to: register and voice",
+  "titleCn": "must 與 have to 的語域：公告、轉述與口語",
+  "srcDays": [],
+  "summary": "到了 B2，have to 和 must 的選擇已經不只是對錯，而是你想讓讀者聽見誰的聲音。公告與規章偏好 must，日常轉述偏好 have to，口語還多一個 have got to；同一條規定換個字，責任歸屬就跟著移動。",
+  "sections": [
+    {
+      "h": "一條規定，三種聲音",
+      "body": "想像同一件事——員工進廠要刷卡。寫在門口的告示上，標準寫法是 Staff must swipe their badges；同事之間講起這件事，會說 we have to swipe our badges；趕時間的時候脫口而出，則是 I've got to swipe in first。三句的規定完全一樣，差別在於聲音來自哪裡：must 的背後是立規定的人，have to 的背後是服從規定的人，have got to 則幾乎只存在於口語裡。寫作時先決定你站在哪一邊，再挑字，整段的語氣就會一致。",
+      "table": {
+        "head": [
+          "場合",
+          "慣用寫法",
+          "讀者聽見的聲音"
+        ],
+        "rows": [
+          [
+            "公告、規章、合約",
+            "must",
+            "立規定的機構"
+          ],
+          [
+            "報導、轉述、會議紀錄",
+            "have to / be required to",
+            "被規定的人或中立的第三方"
+          ],
+          [
+            "日常口語",
+            "have got to",
+            "說話者本人，語氣很急"
+          ],
+          [
+            "強烈推薦",
+            "must",
+            "說話者的個人判斷"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "All contractors must complete the safety briefing before entry.",
+          "cn": "所有承攬商進場前必須完成安全講習。",
+          "note": "告示與規章的標準語氣"
+        },
+        {
+          "en": "Contractors have to sit through an hour of safety slides.",
+          "cn": "承攬商得坐著看一個小時的安全投影片。",
+          "note": "同一條規定，換成抱怨的口吻"
+        },
+        {
+          "en": "I have got to finish the briefing sheet before five.",
+          "cn": "我五點前非得把講習單寫完不可。",
+          "note": "口語，帶著時間壓力"
+        }
+      ]
+    },
+    {
+      "h": "must 也可以不是規定，而是你的判斷",
+      "body": "must 還有一個在書面規章之外的身分：說話者強烈的個人意見。You must try the noodle shop by the station 不是在下命令，而是在熱烈推薦；We must meet again in the spring 也不是義務，是一種客氣的期待。這個用法的語氣比 should 強，但因為大家都知道說話者沒有權力真的要求你，聽起來反而很熱情。相對地，have to 幾乎不能這樣用——You have to try the noodle shop 聽起來像有人逼你去，少了那份熱情。寫信、寫評論時這個細微差別很好用。",
+      "bullets": [
+        "must ＋ 原形：可以是規定，也可以是強烈推薦",
+        "推薦時 must 比 should 更熱情，不是更兇",
+        "have to 幾乎不用來推薦，會變成「被迫」",
+        "推薦語氣的 must 常跟 really、absolutely 一起出現"
+      ],
+      "examples": [
+        {
+          "en": "You must read the final chapter before you decide.",
+          "cn": "你一定要先把最後一章讀完再決定。",
+          "note": "推薦，不是命令"
+        },
+        {
+          "en": "We must have dinner together before you fly back.",
+          "cn": "你飛回去之前我們一定要一起吃個飯。",
+          "note": "客氣的期待"
+        },
+        {
+          "en": "The team really must slow down after this quarter.",
+          "cn": "這一季之後這組人真的該放慢腳步了。",
+          "note": "說話者自己的判斷"
+        }
+      ]
+    },
+    {
+      "h": "轉述規定時，選字就是在選立場",
+      "body": "新聞與報告最常碰到的情境，是替別人轉述一條規定。這時候如果寫 must，讀者會覺得作者也同意這條規定；寫 have to 或 be required to，則讀起來比較中立，作者只是在陳述現況。這就是為什麼嚴謹的報導偏好 are required to、have to、are expected to 這類說法，而把 must 留給引號裡的直接引述。寫議論文時剛好相反：到了結論段，刻意換成 must 可以把作者的主張推到台前。",
+      "table": {
+        "head": [
+          "你想傳達的立場",
+          "寫法",
+          "例句"
+        ],
+        "rows": [
+          [
+            "中立陳述規定",
+            "have to",
+            "Applicants have to submit two references."
+          ],
+          [
+            "更正式的中立陳述",
+            "be required to",
+            "Applicants are required to submit two references."
+          ],
+          [
+            "作者也同意這條規定",
+            "must",
+            "Applicants must submit two references."
+          ],
+          [
+            "規定已經不存在了",
+            "used to have to",
+            "Applicants used to have to post the forms."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Under the new rule, exporters are required to keep the records for ten years.",
+          "cn": "依新規定，出口商須將紀錄保存十年。",
+          "note": "中立、正式"
+        },
+        {
+          "en": "The committee argues that the deadline must be moved.",
+          "cn": "委員會主張這個期限必須往後挪。",
+          "note": "引述別人的主張時 must 很自然"
+        },
+        {
+          "en": "Suppliers used to have to fax the confirmation every morning.",
+          "cn": "供應商以前每天早上都得把確認單傳真過來。",
+          "note": "講一條已經取消的規定"
+        }
+      ]
+    },
+    {
+      "h": "寫作時的三個決定",
+      "body": "動筆前問自己三件事，選字就不會猶豫。第一，這條規定是誰定的？不是我定的就偏向 have to。第二，這段文字會被誰讀到？公告、合約、條款偏向 must；信件、報導、紀錄偏向 have to。第三，我想不想讓讀者聽見我的立場？想的話就用 must，不想就用 be required to。最後提醒一個細節：have got to 雖然在口語裡非常普遍，但在正式書面幾乎不出現，報告裡請一律改回 have to。",
+      "bullets": [
+        "規定不是我定的 → have to",
+        "文件是公告或條款 → must",
+        "想讓讀者聽見作者立場 → must",
+        "正式書面不要寫 have got to"
+      ],
+      "examples": [
+        {
+          "en": "Every visitor must sign the register at reception.",
+          "cn": "所有訪客都必須在櫃台簽名登記。",
+          "note": "告示語氣"
+        },
+        {
+          "en": "Our auditors have to see the original invoices.",
+          "cn": "我們的稽核人員必須看到發票正本。",
+          "note": "轉述，中立"
+        },
+        {
+          "en": "Something must change before the next inspection.",
+          "cn": "下次查核之前一定得有所改變。",
+          "note": "結論段的主張"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "bad": "In the report: The staff have got to wear ear protection.",
+      "good": "In the report: The staff have to wear ear protection.",
+      "why": "have got to 是口語形式，寫進正式報告或規章會顯得很突兀，像是把閒聊直接貼進文件裡。正式書面只用 have to 或 be required to。另外補一個常見的細節錯誤：have got to 的縮寫是 've got to，口語甚至會省略 have 只說 gotta，那更是絕對不能寫進文件的形式。"
+    },
+    {
+      "bad": "You have to try the night market near the temple.",
+      "good": "You must try the night market near the temple.",
+      "why": "這句原本想熱情推薦，用 have to 卻讀起來像在規定對方的行程。推薦語氣要用 must，因為大家都知道說話者沒有權力真的命令你，那份「非去不可」反而變成熱情。這是中文母語者最少注意到的一個語氣差，因為中文的「你一定要去」同時涵蓋了推薦與要求，英文卻把這兩種意思交給不同的字。"
+    },
+    {
+      "bad": "The ministry says the hospitals must be given more beds, and we agree with the ministry.",
+      "good": "The ministry says the hospitals have to be given more beds, and we agree with the ministry.",
+      "why": "轉述別人的主張時用 must，讀者會把那個立場也算到作者頭上，後面再補一句「我們也同意」就變成重複表態。要維持中立的轉述，用 have to 或 are required to；想讓讀者聽見作者的立場，就把 must 留到自己的結論句。這不是文法對錯，是語域與責任歸屬的選擇，也是 B2 寫作最容易被扣分的地方之一。"
+    },
+    {
+      "bad": "Applicants must to submit two references.",
+      "good": "Applicants must submit two references.",
+      "why": "must 後面永遠接原形，不加 to。這個錯在正式書面特別容易發生，因為作者腦中正在套用 be required to、be expected to、have to 這些都帶 to 的句型，寫到 must 時手滑就多打了一個。校稿時可以用一個笨方法：搜尋整份文件裡的 must to，一個都不該出現。"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "On a factory notice board, the standard wording is: All visitors ___ report to the security desk.",
+      "qCn": "在工廠的公告欄上，標準寫法是：所有訪客必須先到警衛室報到。",
+      "opts": [
+        "A. must",
+        "B. have got to",
+        "C. would rather",
+        "D. had better not"
+      ],
+      "ans": 0,
+      "expl": "公告與規章的標準語氣是 must，背後站著立規定的機構。B 的 have got to 是口語，不寫進公告；C 的 would rather 是「寧願」，不是規定；D 的 had better not 是勸阻，語氣與公告不合。"
+    },
+    {
+      "q": "A reporter wants to stay neutral about a new rule. Which wording is best?",
+      "qCn": "記者想對一條新規定保持中立。哪一種寫法最合適？",
+      "opts": [
+        "A. Exporters must file the form within ten days.",
+        "B. Exporters are required to file the form within ten days.",
+        "C. Exporters have got to file the form within ten days.",
+        "D. Exporters must not forget to file the form within ten days."
+      ],
+      "optsCn": [
+        "A. 出口商必須在十日內送件。",
+        "B. 出口商依規定須在十日內送件。",
+        "C. 出口商非得在十日內送件不可。",
+        "D. 出口商千萬別忘了在十日內送件。"
+      ],
+      "ans": 1,
+      "expl": "are required to 把規定歸給制定者，作者只是陳述，最中立也最正式。A 的 must 會讓讀者覺得記者也同意這條規定；C 是口語；D 的 must not forget 帶著提醒與勸告的語氣，已經不是中立報導。"
+    },
+    {
+      "q": "You loved a small bakery and want your friend to go. Which sentence sounds warmest?",
+      "qCn": "你很喜歡一家小麵包店，想推薦給朋友。哪一句聽起來最熱情？",
+      "opts": [
+        "A. You have to go to that bakery.",
+        "B. You must go to that bakery.",
+        "C. You are required to go to that bakery.",
+        "D. You have got to be going to that bakery."
+      ],
+      "optsCn": [
+        "A. 你得去那家麵包店。",
+        "B. 你一定要去那家麵包店。",
+        "C. 你依規定必須去那家麵包店。",
+        "D. 你非得正在去那家麵包店不可。"
+      ],
+      "ans": 1,
+      "expl": "推薦語氣用 must，因為說話者顯然沒有權力真的要求你，那份強烈就轉成了熱情。A 聽起來像在安排對方的行程；C 是規章語氣，用在推薦很荒謬；D 的結構本身就不通順。"
+    },
+    {
+      "q": "Before the rule changed, suppliers ___ the confirmation by fax every morning.",
+      "qCn": "規定修改之前，供應商每天早上都得用傳真送確認單。",
+      "opts": [
+        "A. must send",
+        "B. used to have to send",
+        "C. must to send",
+        "D. are having to send"
+      ],
+      "ans": 1,
+      "expl": "講一條「以前存在、現在已經取消」的規定，最準確的是 used to have to。A 的 must 沒有過去式；C 的 must 後面不接 to；D 的現在進行式講的是現在還在發生的事，跟「規定修改之前」矛盾。"
+    }
+  ]
+},
 /* ---------- 2026-12-23 每日文法（may／might 的可能性與假設句） ---------- */
 {
   "id": "dg20261223a2",

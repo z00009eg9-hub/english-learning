@@ -14,6 +14,980 @@ window.LISTEN = {
 
 /* ========== 依課堂筆記自製（每週三更新） ========== */
 notes:[
+/* ---------- 2026-12-30 本站自製聽力（健康與醫療：流感季與流感疫苗） ---------- */
+{
+  "id": "dl20261230a2",
+  "date": "2026-12-30",
+  "level": "A2",
+  "minutes": 1,
+  "kind": "note",
+  "title": "Number Forty-six, Please",
+  "titleCn": "四十六號，請進",
+  "series": "本站自製聽力 · 健康與醫療主題",
+  "topic": "💉 Tom陪奶奶在診所等著打流感疫苗",
+  "focus": "may／might ＋ be ＋ V-ing：猜「那個人此刻正在做什麼」，中間那個 be 不會變形",
+  "intro": "Tom遲到了十分鐘，趕到診所時奶奶已經在等。這段對話很短，但數字特別多：公車誤點幾分鐘、他們是幾號、前面還有幾個人、現在幾點、朋友去年自費多少錢。請一邊聽一邊數 may be 和 might be 出現了幾次——每一次後面那個動詞都加了 -ing，中間那個 be 從頭到尾都沒變成 is。",
+  "tip": "第一次聽只抓三件事：他們的號碼、前面還有幾個人、奶奶為什麼今年不用付錢。第二次聽專心聽兩個人怎麼猜「別人正在做什麼」——護理師、另一位護理師、媽媽，三個人都是用 may be 或 might be 去猜的。聽到一次就在心裡把那句話換成 is 或 are，感受一下語氣差在哪裡：換掉之後就變成「我知道」，而不是「我猜」。",
+  "pre": [
+    {
+      "w": "clinic",
+      "ipa": "/ˈklɪnɪk/",
+      "pos": "n.",
+      "cn": "診所",
+      "def": "A small place where you see a doctor or a nurse."
+    },
+    {
+      "w": "nurse",
+      "ipa": "/nɝːs/",
+      "pos": "n.",
+      "cn": "護理師",
+      "def": "A person who helps sick people at a hospital."
+    },
+    {
+      "w": "shot",
+      "ipa": "/ʃɑːt/",
+      "pos": "n.",
+      "cn": "（打的）針、疫苗",
+      "def": "Medicine that a nurse puts into your arm with a needle."
+    },
+    {
+      "w": "sleeve",
+      "ipa": "/sliːv/",
+      "pos": "n.",
+      "cn": "袖子",
+      "def": "The part of a shirt that covers your arm."
+    },
+    {
+      "w": "coat",
+      "ipa": "/koʊt/",
+      "pos": "n.",
+      "cn": "外套、大衣",
+      "def": "A warm thing you wear over your clothes."
+    },
+    {
+      "w": "free",
+      "ipa": "/friː/",
+      "pos": "adj.",
+      "cn": "免費的",
+      "def": "Costing no money."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Tom",
+      "en": "Sorry, Grandma. The bus was ten minutes late.",
+      "cn": "對不起，奶奶。公車誤點了十分鐘。"
+    },
+    {
+      "sp": "Grandma",
+      "en": "It is fine. Number forty-one is still inside.",
+      "cn": "沒關係。四十一號還在裡面。"
+    },
+    {
+      "sp": "Tom",
+      "en": "So what number are we today?",
+      "cn": "那我們今天是幾號？"
+    },
+    {
+      "sp": "Grandma",
+      "en": "Forty-six. Four more people before me.",
+      "cn": "四十六號。我前面還有四個人。"
+    },
+    {
+      "sp": "Tom",
+      "en": "The nurse may be working alone this morning.",
+      "cn": "護理師今天早上說不定是一個人在看。"
+    },
+    {
+      "sp": "Grandma",
+      "en": "She is. The other one might be having lunch.",
+      "cn": "對啊。另一位說不定正在吃午餐。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Take off your coat. They need your left arm.",
+      "cn": "把外套脫了。他們要你的左手臂。"
+    },
+    {
+      "sp": "Grandma",
+      "en": "I know. I wore a short sleeve under it.",
+      "cn": "我知道。我裡面穿了短袖。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Good thinking. Mum might be calling you at one.",
+      "cn": "想得真周到。媽媽一點說不定會打給你。"
+    },
+    {
+      "sp": "Grandma",
+      "en": "Then tell her I may be sitting here still.",
+      "cn": "那你跟她說我說不定還坐在這裡。"
+    },
+    {
+      "sp": "Tom",
+      "en": "It is only twelve twenty. We have time.",
+      "cn": "現在才十二點二十。我們還有時間。"
+    },
+    {
+      "sp": "Grandma",
+      "en": "The shot is free for me this year.",
+      "cn": "今年這一針我不用錢。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Because you are over sixty-five, right?",
+      "cn": "因為你超過六十五歲，對吧？"
+    },
+    {
+      "sp": "Grandma",
+      "en": "Yes. My friend Lan paid two thousand last year.",
+      "cn": "對。我朋友Lan去年自己付了兩千。"
+    },
+    {
+      "sp": "Tom",
+      "en": "Forty-six! That is us. Stand up slowly.",
+      "cn": "四十六號！是我們。慢慢站起來。"
+    },
+    {
+      "sp": "Grandma",
+      "en": "Wait. My phone might be ringing in my bag.",
+      "cn": "等一下。我的手機說不定正在包包裡響。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "How late was Tom?",
+      "qCn": "Tom遲到了多久？",
+      "opts": [
+        "A. Ten minutes",
+        "B. Twenty minutes",
+        "C. One hour",
+        "D. He was early"
+      ],
+      "optsCn": [
+        "A. 十分鐘",
+        "B. 二十分鐘",
+        "C. 一個小時",
+        "D. 他提早到了"
+      ],
+      "ans": 0,
+      "expl": "第一句Tom就說 The bus was ten minutes late.——公車誤點十分鐘，所以他晚了十分鐘。對話裡沒有二十分鐘，也沒有一個小時。"
+    },
+    {
+      "q": "How many people are in front of Grandma?",
+      "qCn": "奶奶前面還有幾個人？",
+      "opts": [
+        "A. Four",
+        "B. Five",
+        "C. Forty-one",
+        "D. Forty-six"
+      ],
+      "optsCn": [
+        "A. 四個",
+        "B. 五個",
+        "C. 四十一個",
+        "D. 四十六個"
+      ],
+      "ans": 0,
+      "expl": "奶奶說 Forty-six. Four more people before me.——四十六是他們的號碼，四才是前面還有幾個人。四十一是當時正在看診的號碼。"
+    },
+    {
+      "q": "Why does Grandma not pay for the shot this year?",
+      "qCn": "奶奶今年為什麼不用付這一針的錢？",
+      "opts": [
+        "A. Because Tom paid for her",
+        "B. Because she is over sixty-five",
+        "C. Because her friend Lan paid",
+        "D. Because the clinic made a mistake"
+      ],
+      "optsCn": [
+        "A. 因為Tom幫她付了",
+        "B. 因為她超過六十五歲",
+        "C. 因為她朋友Lan付了",
+        "D. 因為診所算錯了"
+      ],
+      "ans": 1,
+      "expl": "Tom問 Because you are over sixty-five, right?，奶奶回答 Yes.。Lan是去年自費兩千的朋友，不是幫她付錢的人；Tom也沒有付錢。"
+    },
+    {
+      "q": "Why does Grandma say \"I may be sitting here still\"?",
+      "qCn": "奶奶為什麼說「我說不定還坐在這裡」？",
+      "opts": [
+        "A. She is sure she will still be waiting at one",
+        "B. She is guessing about where she will be at one",
+        "C. She wants to go home at one",
+        "D. She is telling Mum not to call"
+      ],
+      "optsCn": [
+        "A. 她確定一點時還在等",
+        "B. 她在猜一點的時候她人會在哪裡",
+        "C. 她想一點就回家",
+        "D. 她要媽媽不要打來"
+      ],
+      "ans": 1,
+      "expl": "她用的是 may be sitting，不是 am sitting 或 will be sitting，所以是在猜一點那個時間點自己會在做什麼。如果她很確定，會直接說 I will still be sitting here.；她也沒有叫媽媽不要打，前一句Tom才剛說媽媽一點可能會打來。"
+    },
+    {
+      "q": "Which sentence from the talk guesses what someone is doing right now?",
+      "qCn": "對話裡哪一句在猜某個人此刻正在做什麼？",
+      "opts": [
+        "A. Take off your coat.",
+        "B. The other one might be having lunch.",
+        "C. We have time.",
+        "D. My friend Lan paid two thousand last year."
+      ],
+      "optsCn": [
+        "A. 把外套脫了。",
+        "B. 另一位說不定正在吃午餐。",
+        "C. 我們還有時間。",
+        "D. 我朋友Lan去年自己付了兩千。"
+      ],
+      "ans": 1,
+      "expl": "B 用了 might be ＋ V-ing，猜的正是「另一位護理師此刻在做什麼」。A 是祈使句，在叫人做事；C 是直接陳述；D 是過去簡單式，講的是去年發生的事。"
+    }
+  ]
+},
+{
+  "id": "dl20261230b1",
+  "date": "2026-12-30",
+  "level": "B1",
+  "minutes": "1–2",
+  "kind": "note",
+  "title": "Seven Minutes, She Said",
+  "titleCn": "她說只要七分鐘",
+  "series": "本站自製聽力 · 健康與醫療主題",
+  "topic": "😷 Anita打電話給在家發燒的同事Mai",
+  "focus": "may not／might not 講「也許不會」，might as well 講「反正沒得選，不如就…」",
+  "intro": "Anita打電話去問請病假的同事Mai。整段對話有兩種 might：一種還在猜（might not be back、may not be short），一種已經做了決定（might as well walk）。請注意後面那一種前面都有一句「原本的選項沒了」——這就是分辨的關鍵。數字也不少：體溫、幾天、幾個人、幾分鐘。",
+  "tip": "第一次聽抓四個數字：Mai早上量到幾度、幾個人開始咳嗽、診所幾點開、打針花了幾分鐘。第二次聽專心分辨 might 的兩種身分——聽到 might 時先別急著翻成「說不定」，往前聽一句，如果前面在講「本來想做的事做不成了」，那這個 might 後面幾乎一定接 as well，意思是「不如就…」。",
+  "pre": [
+    {
+      "w": "fever",
+      "ipa": "/ˈfiː.vɚ/",
+      "pos": "n.",
+      "cn": "發燒",
+      "def": "A body temperature that is higher than normal because you are ill."
+    },
+    {
+      "w": "cough",
+      "ipa": "/kɔːf/",
+      "pos": "n./v.",
+      "cn": "咳嗽",
+      "def": "To push air out of your throat with a sudden noise."
+    },
+    {
+      "w": "slot",
+      "ipa": "/slɑːt/",
+      "pos": "n.",
+      "cn": "（可預約的）時段",
+      "def": "A short time that is kept for one person or one job."
+    },
+    {
+      "w": "queue",
+      "ipa": "/kjuː/",
+      "pos": "n.",
+      "cn": "排隊的隊伍",
+      "def": "A line of people waiting for their turn."
+    },
+    {
+      "w": "shift",
+      "ipa": "/ʃɪft/",
+      "pos": "n.",
+      "cn": "班、輪班",
+      "def": "A set period of work in a factory or a shop."
+    },
+    {
+      "w": "nervous",
+      "ipa": "/ˈnɝːvəs/",
+      "pos": "adj.",
+      "cn": "緊張的",
+      "def": "Worried about something that is going to happen soon."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Anita",
+      "en": "Mai, how are you? You sound terrible.",
+      "cn": "Mai，你還好嗎？你聽起來超不舒服。"
+    },
+    {
+      "sp": "Mai",
+      "en": "I have had a fever since Sunday night. Thirty-eight point six this morning.",
+      "cn": "我從星期天晚上就一直在發燒。今天早上三十八點六度。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Did you get to a doctor?",
+      "cn": "你有去看醫生嗎？"
+    },
+    {
+      "sp": "Mai",
+      "en": "Yesterday afternoon. He thinks it may be influenza A.",
+      "cn": "昨天下午去了。他覺得可能是A型流感。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Then you might not be back before Thursday.",
+      "cn": "那你星期四以前說不定回不來。"
+    },
+    {
+      "sp": "Mai",
+      "en": "I know. I feel bad about the Friday report.",
+      "cn": "我知道。星期五那份報告我覺得很過意不去。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Forget the report. Two more people on the line started coughing today.",
+      "cn": "別管報告了。今天線上又有兩個人開始咳嗽。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Two? Then the whole shift might not finish the checks.",
+      "cn": "兩個？那整個班說不定查不完。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Our manager found a clinic by the factory gate. It opens at noon.",
+      "cn": "我們主管找到廠門口有一家診所。中午就開。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Good. The one near the office never has free slots.",
+      "cn": "很好。辦公室旁邊那家從來就排不到。"
+    },
+    {
+      "sp": "Anita",
+      "en": "That is exactly what he said. So we might as well walk to the gate one.",
+      "cn": "他就是這樣說的。所以我們不如走去廠門口那家。"
+    },
+    {
+      "sp": "Mai",
+      "en": "Go today. The queue may not be short next week.",
+      "cn": "今天就去。下禮拜隊伍說不定就不短了。"
+    },
+    {
+      "sp": "Anita",
+      "en": "I am a bit nervous. I have never had a flu shot here.",
+      "cn": "我有點緊張。我在這裡從來沒打過流感疫苗。"
+    },
+    {
+      "sp": "Mai",
+      "en": "It took me seven minutes last year. Seven.",
+      "cn": "我去年只花了七分鐘。七分鐘。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Seven minutes? Then I have no excuse at all.",
+      "cn": "七分鐘？那我真的沒有藉口了。"
+    },
+    {
+      "sp": "Mai",
+      "en": "None. And take a mask for the waiting room.",
+      "cn": "一個都沒有。然後候診室記得戴口罩。"
+    },
+    {
+      "sp": "Anita",
+      "en": "I will. Drink something warm and go back to sleep.",
+      "cn": "我會的。喝點熱的，再去睡一下。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "When did Mai's fever start?",
+      "qCn": "Mai是什麼時候開始發燒的？",
+      "opts": [
+        "A. On Sunday night",
+        "B. On Monday morning",
+        "C. Yesterday afternoon",
+        "D. On Thursday"
+      ],
+      "optsCn": [
+        "A. 星期天晚上",
+        "B. 星期一早上",
+        "C. 昨天下午",
+        "D. 星期四"
+      ],
+      "ans": 0,
+      "expl": "Mai說 I have had a fever since Sunday night.——since 後面就是起點。昨天下午是她去看醫生的時間；星期四是Anita猜她可能還回不來的日子。"
+    },
+    {
+      "q": "Why do they choose the clinic by the factory gate?",
+      "qCn": "他們為什麼挑廠門口那家診所？",
+      "opts": [
+        "A. It is cheaper",
+        "B. The clinic near the office never has free slots",
+        "C. Mai works there",
+        "D. It is the only one open on Sunday"
+      ],
+      "optsCn": [
+        "A. 比較便宜",
+        "B. 辦公室旁邊那家從來排不到",
+        "C. Mai在那裡上班",
+        "D. 只有那家星期天開"
+      ],
+      "ans": 1,
+      "expl": "Mai說 The one near the office never has free slots.，Anita接著說 That is exactly what he said. So we might as well walk to the gate one.——選廠門口那家是因為另一家排不到。價錢與星期天都沒有被提到。"
+    },
+    {
+      "q": "How long did Mai's flu shot take last year?",
+      "qCn": "Mai去年打疫苗花了多久？",
+      "opts": [
+        "A. Seven minutes",
+        "B. Nine minutes",
+        "C. Half an hour",
+        "D. She did not have one"
+      ],
+      "optsCn": [
+        "A. 七分鐘",
+        "B. 九分鐘",
+        "C. 半小時",
+        "D. 她沒有打"
+      ],
+      "ans": 0,
+      "expl": "Mai說 It took me seven minutes last year. Seven.——她還把數字重複了一次，就是要強調很快。Anita下一句也回問 Seven minutes?。"
+    },
+    {
+      "q": "In \"we might as well walk to the gate one\", what is Anita doing?",
+      "qCn": "在「我們不如走去廠門口那家」這句話裡，Anita在做什麼？",
+      "opts": [
+        "A. Guessing that they will walk",
+        "B. Deciding, because the better option is gone",
+        "C. Asking Mai for permission",
+        "D. Refusing to go to any clinic"
+      ],
+      "optsCn": [
+        "A. 在猜他們會用走的",
+        "B. 在做決定，因為比較好的選項已經沒了",
+        "C. 在問Mai可不可以",
+        "D. 在拒絕去任何診所"
+      ],
+      "ans": 1,
+      "expl": "might as well 不是在猜，是在「沒有更好的選擇」之後做決定。前一句剛說辦公室旁邊那家排不到，所以她接受廠門口那家。如果只是在猜，會說 we might walk there，沒有 as well。"
+    },
+    {
+      "q": "Which sentence is still a guess, not a decision?",
+      "qCn": "哪一句還在猜，不是在做決定？",
+      "opts": [
+        "A. So we might as well walk to the gate one.",
+        "B. The queue may not be short next week.",
+        "C. Go today.",
+        "D. Take a mask for the waiting room."
+      ],
+      "optsCn": [
+        "A. 所以我們不如走去廠門口那家。",
+        "B. 下禮拜隊伍說不定就不短了。",
+        "C. 今天就去。",
+        "D. 候診室記得戴口罩。"
+      ],
+      "ans": 1,
+      "expl": "B 的 may not be 是在猜下禮拜的狀況，事情還沒發生。A 有 as well，是決定；C 和 D 都是祈使句，在叫對方做事，連猜都沒有。"
+    }
+  ]
+},
+{
+  "id": "dl20261230b1p",
+  "date": "2026-12-30",
+  "level": "B1+",
+  "minutes": 2,
+  "kind": "note",
+  "title": "Reading the Numbers at the Desk",
+  "titleCn": "在座位上讀那一串數字",
+  "series": "本站自製聽力 · 健康與醫療主題",
+  "topic": "🚑 Anita跟同事Khanh在辦公室讀台灣的流感新聞",
+  "focus": "被動語態（have been counted、was caused by、had not been vaccinated）搭配 have to／do not have to",
+  "intro": "Anita的同事Khanh看到台灣的流感新聞，兩個人在座位上把數字一個一個對過去。請注意兩件事：一是被動語態——做事情的人幾乎都沒有出現在句子裡；二是對話後半段出現的 has to 與 does not have to，它們講的是兩種完全不同的「必須」。數字很多，第一次聽先抓年齡與日期。",
+  "tip": "第一次聽只抓三個數字：重症大約幾例、六十五歲以上占幾成、免費是從幾月幾號開始。第二次聽專心聽被動語態的三件事：是誰被通報、是什麼造成的、哪些人沒有被接種——三句都沒有主詞在做動作，因為重點不是「誰做的」。最後注意Anita講到她父親時用了 has to，而Khanh回她 does not have to，兩句的「必須」差在哪裡？",
+  "pre": [
+    {
+      "w": "severe",
+      "ipa": "/sɪˈvɪr/",
+      "pos": "adj.",
+      "cn": "嚴重的、重症的",
+      "def": "Very bad or very serious."
+    },
+    {
+      "w": "strain",
+      "ipa": "/streɪn/",
+      "pos": "n.",
+      "cn": "（病毒的）型、株",
+      "def": "One particular type of a virus or a plant."
+    },
+    {
+      "w": "chronic",
+      "ipa": "/ˈkrɑː.nɪk/",
+      "pos": "adj.",
+      "cn": "慢性的",
+      "def": "Lasting for a long time and hard to cure."
+    },
+    {
+      "w": "dose",
+      "ipa": "/doʊs/",
+      "pos": "n.",
+      "cn": "（藥或疫苗的）一劑",
+      "def": "The amount of a medicine that is given at one time."
+    },
+    {
+      "w": "vaccinate",
+      "ipa": "/ˈvæk.sə.neɪt/",
+      "pos": "v.",
+      "cn": "接種疫苗",
+      "def": "To give someone a medicine that stops them getting a disease."
+    },
+    {
+      "w": "figure",
+      "ipa": "/ˈfɪɡjɚ/",
+      "pos": "n.",
+      "cn": "數字、數據",
+      "def": "A number that shows an amount or a result."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Khanh",
+      "en": "Anita, have you seen the flu numbers from Taiwan this morning?",
+      "cn": "Anita，你有看到今天早上台灣的流感數字嗎？"
+    },
+    {
+      "sp": "Anita",
+      "en": "My sister sent me the link last night. I only read the first half.",
+      "cn": "我姊昨天晚上傳連結給我。我只讀了前半段。"
+    },
+    {
+      "sp": "Khanh",
+      "en": "More than eleven hundred severe cases have been counted since October.",
+      "cn": "十月以來重症已經累計超過一千一百例。"
+    },
+    {
+      "sp": "Anita",
+      "en": "And two hundred and eighty-one of them died. That is the part that stayed with me.",
+      "cn": "其中兩百八十一人過世。那一段我一直放在心上。"
+    },
+    {
+      "sp": "Khanh",
+      "en": "Almost all of it was caused by influenza A.",
+      "cn": "幾乎全部都是A型流感造成的。"
+    },
+    {
+      "sp": "Anita",
+      "en": "H one N one, if I read it right. Ninety-seven percent of the cases.",
+      "cn": "如果我沒看錯是H1N1。占九成七的病例。"
+    },
+    {
+      "sp": "Khanh",
+      "en": "The odd thing is that last week's hospital visits actually went down.",
+      "cn": "奇怪的是上週的就診人次其實還下降了。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Only because the clinics were closed for the long weekend.",
+      "cn": "那只是因為連假診所休診。"
+    },
+    {
+      "sp": "Khanh",
+      "en": "So the figure was never really a drop at all.",
+      "cn": "所以那個數字根本算不上真的下降。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Who is ending up in hospital? Does it break it down?",
+      "cn": "最後住院的是哪些人？報導有拆開來看嗎？"
+    },
+    {
+      "sp": "Khanh",
+      "en": "Nearly seventy percent are sixty-five or older.",
+      "cn": "將近七成是六十五歲以上。"
+    },
+    {
+      "sp": "Anita",
+      "en": "My father turns seventy in March. He has a chronic chest problem too.",
+      "cn": "我爸三月滿七十。他胸腔也有慢性的毛病。"
+    },
+    {
+      "sp": "Khanh",
+      "en": "Then he is in two of those groups already.",
+      "cn": "那他已經落在其中兩個族群裡了。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Nine out of ten of the severe cases had not been vaccinated this season.",
+      "cn": "重症個案裡有九成這一季沒有接種。"
+    },
+    {
+      "sp": "Khanh",
+      "en": "Which is why the stronger dose is being opened up on January the fifth.",
+      "cn": "所以高劑量疫苗才會在一月五日開放。"
+    },
+    {
+      "sp": "Anita",
+      "en": "So he has to go in before the New Year rush.",
+      "cn": "那他得趕在元旦之後那波人潮前去打。"
+    },
+    {
+      "sp": "Khanh",
+      "en": "And he does not have to pay for it either.",
+      "cn": "而且他也不用付錢。"
+    },
+    {
+      "sp": "Anita",
+      "en": "The stronger dose was kept for care homes before, wasn't it?",
+      "cn": "高劑量疫苗以前是保留給機構住民的，對吧？"
+    },
+    {
+      "sp": "Khanh",
+      "en": "It was. Now anyone over sixty-five who missed the shot can have one.",
+      "cn": "以前是。現在只要六十五歲以上、這季還沒打的都可以。"
+    },
+    {
+      "sp": "Anita",
+      "en": "I will call him tonight. He will tell me he is far too busy.",
+      "cn": "我今天晚上打給他。他一定會說他忙得不得了。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why did last week's hospital visits go down?",
+      "qCn": "上週的就診人次為什麼下降？",
+      "opts": [
+        "A. Fewer people were ill",
+        "B. The clinics were closed for the long weekend",
+        "C. The vaccine had already worked",
+        "D. Hospitals stopped counting"
+      ],
+      "optsCn": [
+        "A. 生病的人變少了",
+        "B. 連假期間診所休診",
+        "C. 疫苗已經發揮效果",
+        "D. 醫院停止統計"
+      ],
+      "ans": 1,
+      "expl": "Anita說 Only because the clinics were closed for the long weekend.，Khanh接著下結論 So the figure was never really a drop at all.——人次下降是休診造成的假象，不是生病的人真的變少。"
+    },
+    {
+      "q": "Why does Khanh say Anita's father is \"in two of those groups\"?",
+      "qCn": "Khanh為什麼說Anita的爸爸「落在其中兩個族群裡」？",
+      "opts": [
+        "A. He is over sixty-five and has a chronic problem",
+        "B. He has already been vaccinated twice",
+        "C. He lives in a care home and is over seventy",
+        "D. He works at a hospital and is ill"
+      ],
+      "optsCn": [
+        "A. 他超過六十五歲，又有慢性病",
+        "B. 他已經打過兩劑",
+        "C. 他住在機構，又超過七十歲",
+        "D. 他在醫院上班，而且生病了"
+      ],
+      "ans": 0,
+      "expl": "Anita先說 My father turns seventy in March. He has a chronic chest problem too.——年齡與慢性病剛好就是前面提到的兩個高風險條件。對話裡沒有說他住機構，也沒有說他打過疫苗。"
+    },
+    {
+      "q": "What changes on January the fifth?",
+      "qCn": "一月五日有什麼改變？",
+      "opts": [
+        "A. The stronger dose stops being free",
+        "B. Care home residents are taken off the list",
+        "C. The stronger dose is opened up more widely",
+        "D. All clinics close for the holiday"
+      ],
+      "optsCn": [
+        "A. 高劑量疫苗不再免費",
+        "B. 機構住民被移出名單",
+        "C. 高劑量疫苗開放給更多人",
+        "D. 所有診所因為過節休診"
+      ],
+      "ans": 2,
+      "expl": "Khanh說 the stronger dose is being opened up on January the fifth，後面又補 Now anyone over sixty-five who missed the shot can have one.——是擴大開放。費用方面Khanh說的是 he does not have to pay，所以不是不再免費。"
+    },
+    {
+      "q": "What is the difference between \"he has to go in\" and \"he does not have to pay\"?",
+      "qCn": "「他得去打」和「他不用付錢」這兩句的差別是什麼？",
+      "opts": [
+        "A. The first is about necessity, the second is about no necessity",
+        "B. The first is about the past, the second is about the future",
+        "C. The first is a question, the second is an answer",
+        "D. They mean the same thing"
+      ],
+      "optsCn": [
+        "A. 第一句講的是有必要，第二句講的是沒有必要",
+        "B. 第一句講過去，第二句講未來",
+        "C. 第一句是問句，第二句是答句",
+        "D. 兩句意思一樣"
+      ],
+      "ans": 0,
+      "expl": "has to 是「有必要去做」，does not have to 是「沒有必要做」，也就是不必付錢。兩句的時間都是未來，都不是問句，意思也剛好相反，所以 B、C、D 都不對。"
+    },
+    {
+      "q": "Which sentence from the talk is in the passive?",
+      "qCn": "對話裡哪一句是被動語態？",
+      "opts": [
+        "A. My sister sent me the link last night.",
+        "B. Almost all of it was caused by influenza A.",
+        "C. I will call him tonight.",
+        "D. My father turns seventy in March."
+      ],
+      "optsCn": [
+        "A. 我姊昨天晚上傳連結給我。",
+        "B. 幾乎全部都是A型流感造成的。",
+        "C. 我今天晚上打給他。",
+        "D. 我爸三月滿七十。"
+      ],
+      "ans": 1,
+      "expl": "B 是 was ＋ 過去分詞 caused ＋ by，標準的被動語態，主詞是被造成的那一方。A、C、D 都是主動句，主詞自己在做動作：姊姊傳連結、我打電話、爸爸滿七十歲。"
+    }
+  ]
+},
+{
+  "id": "dl20261230b2",
+  "date": "2026-12-30",
+  "level": "B2",
+  "minutes": 2,
+  "kind": "note",
+  "title": "The Word That Does Not Belong",
+  "titleCn": "那個放錯位置的字",
+  "series": "本站自製聽力 · 健康與醫療主題",
+  "topic": "📋 Anita幫主管Duc看一張廠內疫苗接種的公告草稿",
+  "focus": "must 與 have to 的語域：公告用 must，轉述與事實用 have to，過去的規定寫成 had to",
+  "intro": "主管Duc寫了一張公告草稿，想請Anita看看語氣會不會太硬。整段對話其實是在吵一個字：must。請注意三件事——Duc一開始把 must 放在哪裡、Anita為什麼說那樣寫是錯的、以及最後他們把 must 搬到哪一句去。中間還會聽到一個 had to，那是在講一條已經不存在的舊規定。",
+  "tip": "第一次聽抓四個數字：接種日是幾號、去年收多少錢、去年有幾個人來、護理師會待多久。第二次聽專心聽 must 出現了幾次、分別出現在誰的嘴裡——第一次是Duc的草稿，第二次是Anita在解釋這個字的意思，最後一次是兩個人同意它該待的地方。聽完試著自己回答：為什麼「報名之後要準時」可以用 must，「一定要打針」卻不行？",
+  "pre": [
+    {
+      "w": "notice",
+      "ipa": "/ˈnoʊtɪs/",
+      "pos": "n.",
+      "cn": "公告、通知",
+      "def": "A short written message put up for everyone to read."
+    },
+    {
+      "w": "draft",
+      "ipa": "/dræft/",
+      "pos": "n.",
+      "cn": "草稿",
+      "def": "An early version of a text that you will change later."
+    },
+    {
+      "w": "session",
+      "ipa": "/ˈseʃ.ən/",
+      "pos": "n.",
+      "cn": "（一場）活動、時段",
+      "def": "A period of time used for one activity."
+    },
+    {
+      "w": "charge",
+      "ipa": "/tʃɑːrdʒ/",
+      "pos": "v.",
+      "cn": "收費",
+      "def": "To ask someone to pay money for something."
+    },
+    {
+      "w": "attend",
+      "ipa": "/əˈtend/",
+      "pos": "v.",
+      "cn": "出席、參加",
+      "def": "To go to an event or a meeting."
+    },
+    {
+      "w": "honest",
+      "ipa": "/ˈɑːnɪst/",
+      "pos": "adj.",
+      "cn": "誠實的、不唬人的",
+      "def": "Saying what is really true."
+    }
+  ],
+  "script": [
+    {
+      "sp": "Duc",
+      "en": "Anita, I have a draft notice here. Tell me if it sounds too hard.",
+      "cn": "Anita，我這裡有一張公告草稿。你看看語氣會不會太硬。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Read me the first line.",
+      "cn": "第一句唸給我聽。"
+    },
+    {
+      "sp": "Duc",
+      "en": "All production staff must attend the vaccination session on the eighth.",
+      "cn": "全體產線人員必須出席八號的疫苗接種活動。"
+    },
+    {
+      "sp": "Anita",
+      "en": "That reads like a rule. Is it actually one?",
+      "cn": "這讀起來像一條規定。它真的是嗎？"
+    },
+    {
+      "sp": "Duc",
+      "en": "No. Nobody has to have the shot. We only have to offer it.",
+      "cn": "不是。沒有人非打不可。我們只是有義務提供。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Then the notice is wrong. Must tells people they have no choice.",
+      "cn": "那這張公告就寫錯了。must 等於告訴大家他們沒得選。"
+    },
+    {
+      "sp": "Duc",
+      "en": "So what would you put instead?",
+      "cn": "那你會怎麼寫？"
+    },
+    {
+      "sp": "Anita",
+      "en": "Staff are invited to the vaccination session on the eighth.",
+      "cn": "敬邀全體同仁參加八號的疫苗接種活動。"
+    },
+    {
+      "sp": "Duc",
+      "en": "Invited sounds weak. Half of them will walk straight past it.",
+      "cn": "「敬邀」聽起來太軟。一半的人會直接走過去不看。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Then say the session is open to all staff and the shot is free.",
+      "cn": "那就寫活動開放全體同仁，而且這一針免費。"
+    },
+    {
+      "sp": "Duc",
+      "en": "Free is the word that works. Last year we had to charge forty thousand dong.",
+      "cn": "「免費」這個字才有用。去年我們還得收四萬盾。"
+    },
+    {
+      "sp": "Anita",
+      "en": "And how many people came?",
+      "cn": "那去年來了幾個人？"
+    },
+    {
+      "sp": "Duc",
+      "en": "Nineteen, out of two hundred and ten.",
+      "cn": "兩百一十個人裡面來了十九個。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Nineteen. So the price was the problem, not the wording.",
+      "cn": "十九個。所以問題出在價錢，不是文字。"
+    },
+    {
+      "sp": "Duc",
+      "en": "Probably. But I still want something firm in there somewhere.",
+      "cn": "大概吧。可是我還是想在裡面放一句硬一點的。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Put the firm part where it belongs. Anyone who signs up must arrive on time.",
+      "cn": "把硬的那句放到它該待的地方。報名的人必須準時到。"
+    },
+    {
+      "sp": "Duc",
+      "en": "Because the nurse only stays for two hours.",
+      "cn": "因為護理師只待兩個小時。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Exactly. That one really is a rule, so the word is honest there.",
+      "cn": "就是這樣。那一條真的是規定，所以那個字放在那裡才不唬人。"
+    },
+    {
+      "sp": "Duc",
+      "en": "I will send you the new draft at four.",
+      "cn": "我四點把新的草稿寄給你。"
+    },
+    {
+      "sp": "Anita",
+      "en": "Good. And move the free shot up to the first line.",
+      "cn": "好。還有把免費那一句移到第一行。"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why does Anita say the first draft is wrong?",
+      "qCn": "Anita為什麼說第一版草稿寫錯了？",
+      "opts": [
+        "A. The date is wrong",
+        "B. Must makes a free choice look like a rule",
+        "C. The nurse's name is missing",
+        "D. It is too long for a notice board"
+      ],
+      "optsCn": [
+        "A. 日期寫錯了",
+        "B. must 把「可以自己決定」寫成了規定",
+        "C. 漏掉護理師的名字",
+        "D. 對公告欄來說太長了"
+      ],
+      "ans": 1,
+      "expl": "Duc先承認 Nobody has to have the shot.，Anita就說 Then the notice is wrong. Must tells people they have no choice.——問題在於員工其實可以不打，用 must 卻讀起來像沒得選。日期、名字、長度都沒有被提到。"
+    },
+    {
+      "q": "How much did the company charge last year?",
+      "qCn": "公司去年收了多少錢？",
+      "opts": [
+        "A. Nothing",
+        "B. Forty thousand dong",
+        "C. Two hundred and ten thousand dong",
+        "D. Nineteen thousand dong"
+      ],
+      "optsCn": [
+        "A. 沒收錢",
+        "B. 四萬盾",
+        "C. 二十一萬盾",
+        "D. 一萬九千盾"
+      ],
+      "ans": 1,
+      "expl": "Duc說 Last year we had to charge forty thousand dong.——用的是 had to，因為那是去年的規定。兩百一十是去年的總人數，十九是實際來的人數，都不是金額。"
+    },
+    {
+      "q": "Where do they finally agree to put the word must?",
+      "qCn": "他們最後同意把 must 放在哪一句？",
+      "opts": [
+        "A. In the sentence about attending the session",
+        "B. In the sentence about arriving on time",
+        "C. In the sentence about the free shot",
+        "D. They take it out completely"
+      ],
+      "optsCn": [
+        "A. 放在出席活動那一句",
+        "B. 放在準時到場那一句",
+        "C. 放在免費那一句",
+        "D. 完全拿掉"
+      ],
+      "ans": 1,
+      "expl": "Anita說 Anyone who signs up must arrive on time.，Duc解釋 Because the nurse only stays for two hours.，Anita再補 That one really is a rule.——護理師只待兩小時是真正的限制，所以 must 放在這裡才站得住腳。"
+    },
+    {
+      "q": "Why does Duc use \"had to\" when he talks about last year?",
+      "qCn": "Duc講到去年的時候為什麼用 had to？",
+      "opts": [
+        "A. Because must has no past form",
+        "B. Because the rule is still in place",
+        "C. Because he is guessing about last year",
+        "D. Because had to is more polite"
+      ],
+      "optsCn": [
+        "A. 因為 must 沒有過去式",
+        "B. 因為那條規定現在還在",
+        "C. 因為他在猜去年的情況",
+        "D. 因為 had to 比較客氣"
+      ],
+      "ans": 0,
+      "expl": "must 只有一種形狀，沒有過去式，所以講過去的規定一律換成 had to。從上下文也看得出那條規定已經不在了——今年他們正在討論要寫「免費」。客氣與否跟這個選擇無關。"
+    },
+    {
+      "q": "What is Anita's last piece of advice?",
+      "qCn": "Anita最後給的建議是什麼？",
+      "opts": [
+        "A. Send the draft tomorrow instead",
+        "B. Remove the session date",
+        "C. Move the free shot to the first line",
+        "D. Ask the nurse to stay longer"
+      ],
+      "optsCn": [
+        "A. 改成明天再寄草稿",
+        "B. 把活動日期拿掉",
+        "C. 把免費那一句移到第一行",
+        "D. 請護理師多待一會兒"
+      ],
+      "ans": 2,
+      "expl": "最後一句 And move the free shot up to the first line.——因為前面已經談出「免費」才是真正讓人願意來的字。Duc說的四點是寄草稿的時間，不是要延後；日期與護理師的時數都沒有要改。"
+    }
+  ]
+},
 /* ---------- 2026-12-23 本站自製聽力（天災與天氣：入冬第一波強冷空氣） ---------- */
 {
   "id": "dl20261223a2",

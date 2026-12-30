@@ -32,6 +32,751 @@
    ⚠ 文字欄位一律寫純文字，不要寫 HTML 標籤（渲染時會被轉義顯示出來）。
    ============================================================ */
 window.GVPLUS = {
+/* ---------- 2026-12-30 每日文法（情態動詞：也許正在做／非做不可） ---------- */
+"dg20261230a2": {
+  "vis": true,
+  "oneLine": "may／might 後面不一定接原形——想講「正在做」的時候，把它換成 be ＋ V-ing，而中間那個 be 一輩子不變形。",
+  "map": {
+    "when": "你想猜「他此刻正在做什麼」，或「到那個時間點他會在做什麼」",
+    "why": "中文靠「正在」兩個字就能表示動作進行中，英文得把 be ＋ V-ing 整組塞進助動詞後面",
+    "form": "肯定 主詞 + may / might + be + V-ing　|　否定 主詞 + may not / might not + be + V-ing"
+  },
+  "visual": {
+    "type": "chain",
+    "cap": "這條鏈子從左到右就是句子的順序：主詞 → 猜測的字 → 永遠不變的 be → 加了 -ing 的動詞。第三塊是整個句型的關鍵，它不會變成 is、am 或 are，不管主詞是誰。語法重點：一句話只有一個位置扛人稱與時態，那個位置已經被 may 或 might 佔走了。",
+    "links": [
+      {
+        "t": "Dad",
+        "role": "subj",
+        "c": "主詞照常，不受影響"
+      },
+      {
+        "t": "may / might",
+        "role": "glue",
+        "c": "把「也許」放在這裡"
+      },
+      {
+        "t": "be",
+        "role": "verb",
+        "c": "永遠是 be，絕不變形"
+      },
+      {
+        "t": "waiting at the gate.",
+        "role": "plain",
+        "c": "動詞加 -ing"
+      }
+    ],
+    "eg": {
+      "en": "Dad may be waiting at the gate.",
+      "cn": "爸爸也許正在門口等。"
+    },
+    "variants": [
+      {
+        "k": "此刻正在做",
+        "en": "The kids might be playing in the yard.",
+        "cn": "小朋友說不定正在院子裡玩。"
+      },
+      {
+        "k": "那個時間點在做",
+        "en": "I may be eating dinner at seven.",
+        "cn": "我七點也許在吃晚餐。"
+      },
+      {
+        "k": "否定：not 夾在中間",
+        "en": "He might not be listening to you.",
+        "cn": "他說不定沒在聽你講話。"
+      },
+      {
+        "k": "狀態動詞不用進行式",
+        "en": "She might want a hot drink.",
+        "cn": "她也許想喝杯熱的。"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "now",
+      "icon": "clock",
+      "title": "Right now",
+      "titleCn": "此刻正在做",
+      "ask": "為什麼不直接說 is？",
+      "en": "The nurse may be seeing another patient.",
+      "cn": "護理師也許正在看另一位病人。",
+      "why": "因為你沒有親眼看到。is seeing 是「我知道她在看診」，may be seeing 是「我猜她在看診」。英文把「確定」和「猜測」交給動詞前面那個字管，所以一旦要猜，is 就得退位給 be，讓 may 站到最前面。這也是為什麼中間那個 be 看起來這麼突兀——它只是個接頭，真正表達語氣的是 may。"
+    },
+    {
+      "key": "later",
+      "icon": "calendar",
+      "title": "At that time",
+      "titleCn": "到那個時間點",
+      "ask": "時間還沒到，為什麼可以用 -ing？",
+      "en": "I might be taking my grandmother out at noon.",
+      "cn": "我中午說不定會帶奶奶出門。",
+      "why": "因為 -ing 表達的是「動作進行中」，跟時間點是不是未來沒有關係。這句話描繪的是中午十二點那一刻的畫面：那時候我人應該在帶奶奶出門的路上。如果只寫 I might take my grandmother out，講的是整件事會不會發生；加了 be ＋ V-ing，講的是某個時刻的狀態。想跟人約時間時，後面這種寫法特別好用。"
+    },
+    {
+      "key": "no",
+      "icon": "cross",
+      "title": "Maybe not doing it",
+      "titleCn": "也許沒在做",
+      "ask": "not 要放在哪裡？",
+      "en": "They may not be waiting for us.",
+      "cn": "他們說不定沒在等我們。",
+      "why": "緊跟在 may 後面，be 和 V-ing 一個字都不要動。英文的否定永遠黏著助動詞，所以 may not、might not 要當成一個整體先寫下來。寫成 may be not waiting 的話，母語者會覺得你在強調「不是等」這個動作本身，語意會歪掉；借 doesn't 來用則是多放了一個助動詞，一句話裡容不下兩個。"
+    },
+    {
+      "key": "state",
+      "icon": "eye",
+      "title": "Verbs that stay still",
+      "titleCn": "有些動詞不進行",
+      "ask": "哪些動詞不能加 -ing？",
+      "en": "He might know the answer already.",
+      "cn": "他說不定已經知道答案了。",
+      "why": "表達狀態而不是動作的那些：know、want、need、like、understand、believe，還有「擁有」的 have。它們沒辦法「做到一半」，所以加 -ing 會很奇怪。判斷方法很直覺：這件事你能不能在中途被打斷？吃飯、開車、等人可以，所以能用進行式；知道、想要不行，就回到 may 或 might 直接接原形的寫法。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "你打電話給家人，響了很久都沒人接。"
+    },
+    {
+      "label": "先決定你要猜什麼",
+      "text": "猜「等一下會不會接」，還是猜「此刻正在做什麼」？"
+    },
+    {
+      "label": "要猜此刻的狀態就加 be",
+      "text": "在 may 或 might 後面放一個 be，位置固定。"
+    },
+    {
+      "label": "動詞加 -ing",
+      "text": "be 後面那個動詞一定要 -ing，不加 to，也不用原形。"
+    },
+    {
+      "label": "檢查一次中間那塊",
+      "text": "唸出來聽聽看有沒有變成 is 或 are，有就改回 be。"
+    }
+  ],
+  "comparison": {
+    "title": "may / might ＋ 原形　vs　may / might be ＋ V-ing",
+    "left": {
+      "tag": "WHETHER",
+      "tagCn": "會不會發生",
+      "icon": "check",
+      "head": "may / might ＋ 原形",
+      "headCn": "也許會",
+      "en": "She might go to the clinic tomorrow.",
+      "cn": "她明天說不定會去診所。",
+      "pts": [
+        "整件事會不會成立",
+        "沒有指定哪一刻",
+        "適合講計畫或結果"
+      ]
+    },
+    "right": {
+      "tag": "IN PROGRESS",
+      "tagCn": "正在進行",
+      "icon": "cycle",
+      "head": "may / might be ＋ V-ing",
+      "headCn": "也許正在",
+      "en": "She might be sitting in the clinic right now.",
+      "cn": "她說不定正坐在診所裡。",
+      "pts": [
+        "某一刻的畫面",
+        "常配 now、at ten",
+        "be 永遠不變形"
+      ]
+    },
+    "note": "判斷口訣：你想講的是「這件事成不成」，還是「那一刻他在幹嘛」？後者才加 be ＋ V-ing。"
+  },
+  "quizMore": [
+    {
+      "q": "It is noon. The whole team ___ lunch in the canteen.",
+      "opts": [
+        "may be having",
+        "may having",
+        "may be have",
+        "may has"
+      ],
+      "ans": 0,
+      "expl": "中午這個時間點正在做的事，用 may be ＋ V-ing：may be having。may having 漏了 be；may be have 的 be 後面不能接原形；may has 把動詞加了 s。"
+    },
+    {
+      "q": "Do not worry. The parcel ___ lost; it is just slow.",
+      "opts": [
+        "might not be",
+        "might be not",
+        "might not is",
+        "does not might be"
+      ],
+      "ans": 0,
+      "expl": "否定緊貼 might，後面的 be 不變形，所以是 might not be。might be not 把 not 挪錯位置；might not is 把 be 改成 is；最後一個多借了 does。"
+    }
+  ]
+},
+"dg20261230b1": {
+  "vis": true,
+  "oneLine": "同樣是 might，一個還在猜（might not come），一個已經做了決定（might as well walk）——差別全在前後文有沒有「沒得選」。",
+  "map": {
+    "when": "你要講「也許不會」，或是「反正沒有更好的選擇，不如就這樣」",
+    "why": "中文用「說不定」和「不如」兩組完全不同的字，英文卻共用 might 這個殼",
+    "form": "否定 主詞 + may not / might not + 原形　|　決定 主詞 + might as well + 原形"
+  },
+  "visual": {
+    "type": "cols",
+    "cap": "三欄從左到右是語氣越來越確定：最左邊還在猜會發生，中間在猜不會發生，最右邊已經不猜了、直接做決定。三欄用的都是 may 或 might，所以不能只看單字，要看整句在做什麼。語法重點：後面一律接原形動詞，as well 兩個字固定不換。",
+    "cols": [
+      {
+        "tag": "MAYBE",
+        "tagCn": "也許會",
+        "tone": 1,
+        "items": [
+          {
+            "en": "The parts may arrive on Thursday.",
+            "cn": "零件也許星期四會到。",
+            "nt": "在猜會發生"
+          },
+          {
+            "en": "He might call back after lunch.",
+            "cn": "他說不定午餐後會回電。",
+            "nt": "後面接原形"
+          }
+        ]
+      },
+      {
+        "tag": "MAYBE NOT",
+        "tagCn": "也許不會",
+        "tone": 2,
+        "items": [
+          {
+            "en": "The parts may not clear customs this week.",
+            "cn": "零件這禮拜也許過不了海關。",
+            "nt": "not 緊貼 may"
+          },
+          {
+            "en": "He might not have time today.",
+            "cn": "他今天說不定沒空。",
+            "nt": "否定 ＋ 原形"
+          }
+        ]
+      },
+      {
+        "tag": "WHY NOT",
+        "tagCn": "不如就…",
+        "tone": 3,
+        "items": [
+          {
+            "en": "The parts are late, so we might as well clean the jigs.",
+            "cn": "零件晚到，我們不如把治具清一清。",
+            "nt": "已經在做決定"
+          },
+          {
+            "en": "He is out, so you may as well leave a note.",
+            "cn": "他不在，你不如留張紙條。",
+            "nt": "may as well 也行"
+          }
+        ]
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "soft",
+      "icon": "bubble",
+      "title": "Softening bad news",
+      "titleCn": "把壞消息講軟一點",
+      "ask": "為什麼不直接說 will not？",
+      "en": "The report may not be finished by Friday.",
+      "cn": "報告星期五也許趕不出來。",
+      "why": "因為 will not 是斷言，說出口就等於承諾一個壞結果，對方會直接把它當成事實去安排。may not 替你留了一條路：有可能趕不出來，但還沒放棄。在工作溝通裡這一步很重要——先讓對方知道有風險，又不把話說死。要注意 not 必須緊跟 may，寫成 may be not finished 語氣就歪了。"
+    },
+    {
+      "key": "choose",
+      "icon": "fork",
+      "title": "No better option",
+      "titleCn": "沒有更好的選擇",
+      "ask": "might as well 的前提是什麼？",
+      "en": "The lift is broken, so we might as well take the stairs.",
+      "cn": "電梯壞了，那我們不如走樓梯。",
+      "why": "前提是原本想要的那個選項沒了。might as well 幾乎都跟一句「原本的打算落空」連在一起，所以它常常出現在 so 後面，或跟 since、anyway 搭配。如果前後文沒有這層意思，母語者會覺得這句話莫名其妙。簡單檢查法：你能不能在前面補一句「反正…」？可以就用得對。"
+    },
+    {
+      "key": "deal",
+      "icon": "balance",
+      "title": "It costs nothing anyway",
+      "titleCn": "反正也不吃虧",
+      "ask": "沒有壞消息也能用嗎？",
+      "en": "The clinic is open until seven, so I might as well go tonight.",
+      "cn": "診所開到七點，那我不如今天晚上就去。",
+      "why": "可以。另一種常見情境是「做這件事幾乎不花成本，那就做吧」。這時候語氣沒有無奈，反而有點順手撿便宜的意思。兩種情境的共同點是：說話者先衡量過，才決定接受眼前這個方案。所以 might as well 永遠出現在衡量之後，不會是一句話的開頭。"
+    },
+    {
+      "key": "mix",
+      "icon": "arrow",
+      "title": "Guess or decision?",
+      "titleCn": "是猜還是決定？",
+      "ask": "同一個 might 怎麼分辨？",
+      "en": "We might stay, and we might as well stay.",
+      "cn": "我們說不定會留下來，而我們也不如就留下來。",
+      "why": "看有沒有 as well，以及前後文。前半句的 might 在猜：留不留還沒定。後半句加了 as well，就變成「衡量之後決定留」。這兩個意思在中文是「說不定」和「不如」，差得很遠；英文卻靠兩個小字區分，所以讀的時候不要只掃到 might 就下判斷，要把整句看完。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "你本來要搭末班車回家，走到站牌才發現車剛開走。"
+    },
+    {
+      "label": "先問這句話在做什麼",
+      "text": "你是在猜事情會不會發生，還是在決定接下來怎麼辦？"
+    },
+    {
+      "label": "在猜就用 may not / might not",
+      "text": "not 緊貼助動詞，後面接原形動詞。"
+    },
+    {
+      "label": "在決定就用 might as well",
+      "text": "as well 兩個字固定，後面一樣接原形。"
+    },
+    {
+      "label": "回頭補一句「反正」",
+      "text": "補得上去就是決定，補不上去就是還在猜。"
+    }
+  ],
+  "comparison": {
+    "title": "might not（還在猜）　vs　might as well（已經決定）",
+    "left": {
+      "tag": "GUESS",
+      "tagCn": "還在猜",
+      "icon": "eye",
+      "head": "might not",
+      "headCn": "也許不會",
+      "en": "The driver might not find the side entrance.",
+      "cn": "司機說不定找不到側門。",
+      "pts": [
+        "事情還沒發生",
+        "說話者沒有把握",
+        "對方會想再確認"
+      ]
+    },
+    "right": {
+      "tag": "DECIDED",
+      "tagCn": "已經決定",
+      "icon": "key",
+      "head": "might as well",
+      "headCn": "不如就…",
+      "en": "The driver is late, so we might as well unload by hand.",
+      "cn": "司機晚到，我們不如用手卸。",
+      "pts": [
+        "別的選項已經沒了",
+        "說話者接受現況",
+        "後面常接馬上要做的事"
+      ]
+    },
+    "note": "判斷口訣：句子前面補得上「反正」就是決定，補不上就還在猜。"
+  },
+  "quizMore": [
+    {
+      "q": "Nobody answered the door, so I ___ leave the box with the neighbour.",
+      "opts": [
+        "might as well",
+        "might as good",
+        "may be well",
+        "might well as"
+      ],
+      "ans": 0,
+      "expl": "原本要親手交，門沒人應，只好接受次好的方案，用 might as well ＋ 原形。might as good 換錯字；may be well 是另一個意思；might well as 順序寫反。"
+    },
+    {
+      "q": "Take a jacket. The evening ___ as warm as today.",
+      "opts": [
+        "may not be",
+        "may be not",
+        "may not",
+        "does not may be"
+      ],
+      "ans": 0,
+      "expl": "後面接形容詞 warm，所以需要 be，否定寫成 may not be。may be not 的 not 位置錯了；may not 少了 be；最後一個多借了 does。"
+    }
+  ]
+},
+"dg20261230b1p": {
+  "vis": true,
+  "oneLine": "have to 是在轉述外面的規定，must 是說話者自己覺得非做不可——而且 have to 的疑問與否定要借 do，must 不用。",
+  "map": {
+    "when": "你要說一件「非做不可」的事，而且想讓對方知道是誰在要求",
+    "why": "中文一個「必須」通吃，英文卻把「規定如此」和「我認為如此」交給兩個不同的字",
+    "form": "外部規定 主詞 + have / has to + 原形　|　自己的判斷 主詞 + must + 原形"
+  },
+  "visual": {
+    "type": "matrix",
+    "cap": "橫向讀：同一個意思在三種句型下各長什麼樣。重點在第二列與第三列——have to 是一般動詞，否定與疑問都要請 do 出來幫忙；must 是助動詞，自己就能變。最後一列是最常被忽略的：must 根本沒有過去式。語法重點：缺的位置一律由 have to 頂上。",
+    "cols": [
+      "have to（外部規定）",
+      "must（自己的判斷）",
+      "要注意什麼"
+    ],
+    "rows": [
+      {
+        "h": "肯定",
+        "cells": [
+          {
+            "en": "She has to sign it.",
+            "cn": "她必須簽。"
+          },
+          {
+            "en": "She must sign it.",
+            "cn": "她一定要簽。"
+          },
+          {
+            "en": "third person 要加 s",
+            "cn": "has to，不是 have to",
+            "hi": 1
+          }
+        ]
+      },
+      {
+        "h": "否定",
+        "cells": [
+          {
+            "en": "She does not have to sign it.",
+            "cn": "她不必簽。"
+          },
+          {
+            "en": "She must not sign it.",
+            "cn": "她不可以簽。"
+          },
+          {
+            "en": "意思相反",
+            "cn": "一個是不必，一個是禁止",
+            "hi": 1
+          }
+        ]
+      },
+      {
+        "h": "疑問",
+        "cells": [
+          {
+            "en": "Does she have to sign it?",
+            "cn": "她一定要簽嗎？"
+          },
+          {
+            "en": "Must she sign it?",
+            "cn": "她非簽不可嗎？"
+          },
+          {
+            "en": "have to 借 do",
+            "cn": "不要寫 Has she to…?",
+            "hi": 1
+          }
+        ]
+      },
+      {
+        "h": "過去",
+        "cells": [
+          {
+            "en": "She had to sign it.",
+            "cn": "她當時必須簽。"
+          },
+          {
+            "en": "沒有這個形式",
+            "cn": "must 不能講過去"
+          },
+          {
+            "en": "一律改用 had to",
+            "cn": "未來則是 will have to",
+            "hi": 1
+          }
+        ]
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "rule",
+      "icon": "key",
+      "title": "The rule is not mine",
+      "titleCn": "規定不是我定的",
+      "ask": "為什麼這裡不用 must？",
+      "en": "Night-shift staff have to log out at the gate.",
+      "cn": "夜班人員必須在門口刷退。",
+      "why": "因為說話的人只是在轉述廠區的規定，不是在下命令。用 have to，責任就落在那條規定上；換成 must，聽起來會像你自己要求大家這麼做，同事可能會回你一句「這是誰規定的」。在工作場合轉述制度時，have to 幾乎永遠是比較安全的選擇，這也是它在實際英文裡比 must 常見得多的原因。"
+    },
+    {
+      "key": "self",
+      "icon": "person",
+      "title": "I am the one pushing",
+      "titleCn": "是我自己要這麼做",
+      "ask": "must 的壓力來自哪裡？",
+      "en": "I must call the clinic before it closes.",
+      "cn": "我一定要在診所關門前打電話過去。",
+      "why": "來自說話者自己。沒有人規定你今天非打不可，是你自己判斷這件事不能再拖。這就是 must 最典型的用法：說話者同時是下命令的人和執行的人。順帶一提，也因為這樣，用 must 對別人講話時要小心——You must… 會讓對方覺得壓力是你給的，轉述規定時改用 have to 比較不容易踩到人。"
+    },
+    {
+      "key": "ask",
+      "icon": "check",
+      "title": "Asking with do",
+      "titleCn": "疑問要借 do",
+      "ask": "Have you to…? 為什麼不能用？",
+      "en": "Do we have to book a slot in advance?",
+      "cn": "我們一定要事先預約嗎？",
+      "why": "因為這裡的 have 是實義動詞，不是助動詞。Have you finished? 的 have 才是助動詞，可以自己倒裝；have to 的 have 只是一般動詞，要變疑問就得請 do 或 does 幫忙。判斷方法很固定：後面接的是 to ＋ 原形，就一定用 Do／Does／Did 開頭。Have you to…? 這種寫法在現代英文裡已經絕跡了。"
+    },
+    {
+      "key": "past",
+      "icon": "book",
+      "title": "No past tense",
+      "titleCn": "must 沒有過去式",
+      "ask": "過去的規定怎麼講？",
+      "en": "We had to reprint the whole batch last winter.",
+      "cn": "去年冬天我們得把整批重印。",
+      "why": "用 had to。must 只有一種形狀，沒有過去式，也不能跟在 will、might 這些助動詞後面，所以只要句子需要那些位置，就全部換成 have to 家族：had to、will have to、have had to、might have to。看到句子裡有 last week、in 2024 這種時間標記，又寫了 must，幾乎可以確定要改。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "同事問你進廠區前到底要不要先線上報到。"
+    },
+    {
+      "label": "先問這個「必須」是誰要求的",
+      "text": "是公司規定還是你自己的判斷？"
+    },
+    {
+      "label": "外部規定就用 have to",
+      "text": "第三人稱記得加 s：has to。"
+    },
+    {
+      "label": "要問、要否定就想到 do",
+      "text": "Do you have to…? / do not have to，不要寫 Have you to…?。"
+    },
+    {
+      "label": "檢查時間",
+      "text": "講過去改 had to，講未來改 will have to，must 進不去那兩個位置。"
+    }
+  ],
+  "comparison": {
+    "title": "have to（規定如此）　vs　must（我認為如此）",
+    "left": {
+      "tag": "OUTSIDE",
+      "tagCn": "來自外部",
+      "icon": "flag",
+      "head": "have to",
+      "headCn": "規定要求",
+      "en": "Drivers have to show the note at the second gate.",
+      "cn": "司機必須在第二道門出示單據。",
+      "pts": [
+        "說話者只是轉述",
+        "疑問否定借 do",
+        "時態變化最齊全"
+      ]
+    },
+    "right": {
+      "tag": "INSIDE",
+      "tagCn": "來自自己",
+      "icon": "star",
+      "head": "must",
+      "headCn": "我覺得非做不可",
+      "en": "I must send the audit file tonight.",
+      "cn": "我今晚一定要把稽核檔寄出去。",
+      "pts": [
+        "說話者自己的判斷",
+        "疑問否定不借 do",
+        "沒有過去式與未來式"
+      ]
+    },
+    "note": "判斷口訣：如果對方可能回你「這是誰規定的」，那就該用 have to。"
+  },
+  "quizMore": [
+    {
+      "q": "___ the contractors have to attend the safety briefing every year?",
+      "opts": [
+        "Do",
+        "Have",
+        "Must",
+        "Are"
+      ],
+      "ans": 0,
+      "expl": "句中已有 have to，這是一般動詞的疑問句，開頭要用 Do。Have 會造成 have have to 重複；Must 後面不能再接 have to；Are 搭不上這個結構。"
+    },
+    {
+      "q": "The machine stopped twice, so the team ___ restart the batch yesterday.",
+      "opts": [
+        "had to",
+        "must",
+        "must to",
+        "will have to"
+      ],
+      "ans": 0,
+      "expl": "yesterday 是過去，而 must 沒有過去式，要用 had to。must 只能講現在或未來；must to 多了 to；will have to 是未來，跟 yesterday 矛盾。"
+    }
+  ]
+},
+"dg20261230b2": {
+  "vis": true,
+  "oneLine": "規定沒變，變的是誰在說話：公告用 must，轉述用 have to，口語用 have got to——選字就是在選立場。",
+  "map": {
+    "when": "你要把一條規定寫進文件、報導或對話，而讀者會從用字判斷你的立場",
+    "why": "英文把「誰在要求」藏在助動詞裡，中文則要靠「依規定」「我覺得」這類額外的字交代",
+    "form": "公告 must + 原形　|　轉述 have to / be required to　|　口語 have got to"
+  },
+  "visual": {
+    "type": "scale",
+    "cap": "這條線從左到右是語域由口語走向正式：最左邊只出現在對話，最右邊只出現在公告與條款。四句講的是同一條規定，變的只有說話的人是誰、以及這段文字會被貼在哪裡。語法重點：have got to 絕不進正式書面，must 則是公告與個人強烈主張共用的字。",
+    "lo": "最口語",
+    "hi": "最正式",
+    "stops": [
+      {
+        "at": 6,
+        "label": "have got to",
+        "labelCn": "口語，語氣很急",
+        "en": "I have got to swipe in before the bell.",
+        "cn": "我得在鈴響前刷卡進去。"
+      },
+      {
+        "at": 34,
+        "label": "have to",
+        "labelCn": "日常與轉述的中性說法",
+        "en": "We have to swipe our badges at the gate.",
+        "cn": "我們進門要刷識別證。"
+      },
+      {
+        "at": 66,
+        "label": "be required to",
+        "labelCn": "正式、中立的轉述",
+        "en": "Employees are required to swipe their badges on entry.",
+        "cn": "員工依規定於進場時刷卡。"
+      },
+      {
+        "at": 94,
+        "label": "must",
+        "labelCn": "公告與條款",
+        "en": "Staff must swipe their badges at the main gate.",
+        "cn": "員工必須於大門刷卡。"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "key": "notice",
+      "icon": "flag",
+      "title": "On the notice board",
+      "titleCn": "貼在公告欄上",
+      "ask": "為什麼公告幾乎都寫 must？",
+      "en": "All contractors must complete the safety briefing before entry.",
+      "cn": "所有承攬商進場前必須完成安全講習。",
+      "why": "因為公告的作者就是立規定的那一方，用 must 剛好讓讀者聽見那個權威。換成 have to 會變得很奇怪——讀起來像公司自己也被某個看不見的人要求，責任歸屬就糊掉了。這也是為什麼合約、條款、標示牌上 must 的密度遠高於日常對話：那些文字的作者有資格下規定。"
+    },
+    {
+      "key": "warm",
+      "icon": "star",
+      "title": "A warm recommendation",
+      "titleCn": "熱情推薦",
+      "ask": "must 怎麼會變成熱情？",
+      "en": "You must try the noodle shop behind the station.",
+      "cn": "你一定要試試車站後面那家麵店。",
+      "why": "因為雙方都知道說話者沒有權力真的要求你。當一個字的字面語氣遠超過說話者的實際權力，聽起來就不是命令，而是熱情。換成 You have to try… 反而像在安排你的行程，少了那份興奮。中文的「你一定要去」同時涵蓋推薦與要求，英文卻靠 must 與 have to 分開，寫信、寫評論時特別好用。"
+    },
+    {
+      "key": "neutral",
+      "icon": "balance",
+      "title": "Staying out of it",
+      "titleCn": "報導要保持中立",
+      "ask": "轉述規定時為什麼避開 must？",
+      "en": "Exporters are required to keep the records for ten years.",
+      "cn": "出口商依規定須將紀錄保存十年。",
+      "why": "因為 must 會讓讀者覺得作者也同意這條規定。嚴謹的報導希望讀者分得清「規定這樣寫」和「作者這樣主張」，所以轉述時改用 are required to、have to、are expected to，把 must 留給引號裡的直接引述。寫議論文時剛好反過來：到了結論段刻意換成 must，就是把作者的立場推到台前。"
+    },
+    {
+      "key": "spoken",
+      "icon": "link",
+      "title": "Spoken only",
+      "titleCn": "只活在口語裡",
+      "ask": "have got to 可以寫進報告嗎？",
+      "en": "She has got to leave before the night shift starts.",
+      "cn": "她得在夜班開始前離開。",
+      "why": "不行。have got to 在英美口語裡非常普遍，但它屬於對話的語域，放進報告或規章會像把閒聊貼進文件。正式書面一律改回 have to 或 be required to。再往口語走一步還有 gotta，那是連 have 都省掉的說法，只出現在歌詞、字幕與很隨意的訊息裡，任何文件都不該出現。"
+    }
+  ],
+  "steps": [
+    {
+      "label": "情境",
+      "text": "同一條門禁規定，你要分別寫進告示牌、會議紀錄和一則訊息。"
+    },
+    {
+      "label": "先問規定是誰定的",
+      "text": "不是你定的，就往 have to 那一邊靠。"
+    },
+    {
+      "label": "再問這段字會被貼在哪裡",
+      "text": "公告與條款偏 must，報導與紀錄偏 be required to。"
+    },
+    {
+      "label": "決定要不要露出立場",
+      "text": "想讓讀者聽見你的主張才用 must，否則保持中立。"
+    },
+    {
+      "label": "最後清掉口語形式",
+      "text": "文件裡把 have got to 與 gotta 全部改回 have to。"
+    }
+  ],
+  "comparison": {
+    "title": "must（作者有立場）　vs　be required to（作者退到幕後）",
+    "left": {
+      "tag": "VOICE",
+      "tagCn": "聽得見作者",
+      "icon": "person",
+      "head": "must",
+      "headCn": "公告或主張",
+      "en": "The committee must publish the figures this month.",
+      "cn": "委員會本月必須公布數據。",
+      "pts": [
+        "公告、條款、結論段",
+        "讀者會覺得作者同意",
+        "沒有過去式"
+      ]
+    },
+    "right": {
+      "tag": "NEUTRAL",
+      "tagCn": "作者隱身",
+      "icon": "book",
+      "head": "be required to",
+      "headCn": "依規定須",
+      "en": "The committee is required to publish the figures each quarter.",
+      "cn": "委員會依規定須按季公布數據。",
+      "pts": [
+        "報導、紀錄、摘要",
+        "責任歸給制定者",
+        "時態變化齊全"
+      ]
+    },
+    "note": "判斷口訣：讀者看完會覺得「這是規定」還是「作者也這麼認為」？後者才用 must。"
+  },
+  "quizMore": [
+    {
+      "q": "In a tenancy agreement, which wording fits best?",
+      "opts": [
+        "The tenant must give one month's notice.",
+        "The tenant has got to give one month's notice.",
+        "The tenant would rather give one month's notice.",
+        "The tenant had better give one month's notice."
+      ],
+      "ans": 0,
+      "expl": "租約是條款文件，作者就是立規定的一方，標準語氣是 must。has got to 是口語；would rather 是「寧願」；had better 是勸告，都不適合寫進合約。"
+    },
+    {
+      "q": "Which sentence keeps the writer out of the argument?",
+      "opts": [
+        "Importers are expected to declare the full value.",
+        "Importers must declare the full value.",
+        "Importers have got to declare the full value.",
+        "Importers must not forget to declare the full value."
+      ],
+      "ans": 0,
+      "expl": "are expected to 只陳述制度的要求，作者不表態。must 會讓讀者覺得作者也同意；have got to 是口語；must not forget 帶著提醒的語氣，已經是作者在講話了。"
+    }
+  ]
+},
 /* ---------- 2026-12-23 每日文法（may and might：可能性與假設句） ---------- */
 "dg20261223a2": {
   "vis": true,
