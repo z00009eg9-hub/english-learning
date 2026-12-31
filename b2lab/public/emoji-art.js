@@ -97,7 +97,7 @@
     '📶':'@chartUp','🦠':'@mask','🌩':'@bolt','⚡':'@bolt','💈':'@scissors','🪒':'@scissors','✂':'@scissors','💨':'@wind','🌬':'@wind','🌋':'@mountain','⛰':'@mountain','🏔':'@mountain',
     '🛶':'@ship','🚢':'@ship','🎭':'@facesL','🎵':'@music','🎶':'@music','🔌':'@plug','🚲':'@bike','🛵':'@scooter','🚬':'@flame','🔥':'@flame','🌃':'@moon','🌙':'@moon','👑':'@trophy','🏆':'@trophy','🧩':'@board',
     '🗳':'@ballot','🚐':'@bus','🚌':'@bus','🪞':'@mirror','🥮':'@cake','🎂':'@cake','🛍':'@bag','🎒':'@bag','🛼':'@scooter','🎰':'@coin','🪙':'@coin','💰':'@moneyL','💵':'@moneyL',
-    '🪥':'@tooth','🚿':'@faucet','🛏':'@bed','🍝':'@noodles','🍜':'@noodles','🗑':'@trash','🏥':'@hospital','🎯':'@target','🔍':'@search','🔎':'@search','🤝':'@handshake','🏭':'@factory',
+    '🪥':'@tooth','🚿':'@faucet','🛏':'@bed','🍝':'@noodles','🍜':'@noodles','🗑':'@trash','🏥':'@hospital','🚑':'@hospital','🎯':'@target','🔍':'@search','🔎':'@search','🤝':'@handshake','🏭':'@factory',
     '👁':'@eye','👀':'@eye','⏰':'@alarm','🎧':'@headphones','💼':'@briefcase','📍':'@pin','❓':'@question','❔':'@question','👋':'@thumb','👍':'@thumb','❤':'@heart','💖':'@heart',
     '📧':'@mail','✉':'@mail','📨':'@mail','🔒':'@lock','🔐':'@lock','🛡':'@shield','🚩':'@flag','🏁':'@flag','🔔':'@alarm','💊':'@pill','🧯':'@flame','🚚':'@truck','🚛':'@truck','🔋':'@bolt',
     '🏫':'@school','🍵':'@teacupL','🥤':'@glassL','🍷':'@glassL','🎸':'@guitar','☂':'@umbrella','☔':'@umbrella','❄':'@snow','🌲':'@tree','🌳':'@tree','🍃':'@leaf','🍂':'@leaf','🏮':'@lantern'
