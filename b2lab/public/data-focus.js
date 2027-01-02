@@ -1050,6 +1050,45 @@ r47:{ unit:"g14", title:"there is / there are 與 it is",
     {bad:"That shop it has more than two hundred frames.",good:"There are more than two hundred frames in that shop.",why:"中文「那家店有兩百多副鏡框」的「有」是「存在」，英文要用 there are，不是 it has，也不能把地方名詞直接當主詞配 have。想用 have 的話，主詞直接用店本身、不加 it：That shop has more than two hundred frames. 也可以。"},
     {bad:"There was not easy to choose a frame, and there took five days for the lenses.",good:"It was not easy to choose a frame, and it took five days for the lenses.",why:"後面接 to ＋原形講「做某件事如何如何」，以及「花多少時間」，主詞都用 it，不用 there。there ＋ be 後面要接的是名詞：There was a five-day wait for the lenses. 才是對的寫法。"}
   ]
+},
+
+r48:{ unit:"g04", title:"位置介系詞：in / at / on",
+  formula:"in ＋空間、範圍（in the station、in Xinyi、in the corner of the room）　|　at ＋一個點、地址、活動（at the entrance、at the bus stop、at the corner of Songshou Road）　|　on ＋面、線、樓層（on the table、on the ledge、on the eleventh floor）　‖　交通工具：on the train / bus / plane / scooter、in the car / taxi",
+  points:[
+    "in ＝ 把那個地方想成一個「空間或範圍」，人或東西在裡面：in the station、in her cousin's kitchen、in the street、in Xinyi、in Taiwan、in the water、in line（排在隊伍裡）。範圍可以很大（in Asia）也可以很小（in a box、in your pocket），重點不是大小，是「被圍在裡面」。",
+    "at ＝ 把那個地方想成「一個點」，不管它實際上多大：at the entrance、at the wrong exit、at the bus stop、at the door、at the corner of Songshou Road、at number 12、at the top / at the bottom。活動場合也用 at：at a concert、at a party、at work、at school。同一個地方換角度就換介系詞——at the station 是「在車站那個點等車、碰面」，in the station 是「人在車站建築物裡面走動」，兩句都對。",
+    "on ＝ 「貼在一個面上或一條線上」：on the table、on the wall、on the ledge、on her arm、on a map、on page 12、on the left / on the right。樓層算一個平面，所以一律 on the eleventh floor、on the ground floor（✗ in the eleventh floor）；沿著一條線的地方也用 on：on Songshou Road、on the coast、on a river（美式英文的街道名用 on，泛指「在街上」則說 in the street）。",
+    "⚠ 最常放錯的三組：in the corner of the room（房間的內角）／at the corner of the street（街角）；at the back of the building（建築物後方那個位置）／in the back of the car（車子後座裡面）；on the left side of the window（窗戶左半邊，是一個面）／in the middle of the carriage（車廂裡面正中央）。交通工具也分邊：站得起來、走得動的用 on（on the train、on the bus、on a plane、on her scooter），要鑽進去坐的用 in（in the car、in a taxi）。"
+  ],
+  examples:[
+    {en:"She left the key on the shelf by the door, not in the drawer.",cn:"她把鑰匙放在門邊的架子上，不是放在抽屜裡。",note:"on ＋面／in ＋空間"},
+    {en:"We waited at the side entrance for half an hour because the line inside the hall was too long.",cn:"我們在側門等了半小時，因為大廳裡面的隊伍太長。",note:"at ＋一個點／in ＋空間"},
+    {en:"The dentist is on the fourth floor of the grey building at the end of the lane.",cn:"牙醫在巷底那棟灰色大樓的四樓。",note:"on ＋樓層／at ＋一個點"}
+  ],
+  traps:[
+    {bad:"Her cousin lives in the eleventh floor of an old building.",good:"Her cousin lives on the eleventh floor of an old building.",why:"樓層在英文裡被當成一個「平面」，所以固定用 on：on the eleventh floor、on the ground floor、on the top floor。只有講整棟建築物或整個空間時才用 in：in an old building、in his kitchen。"},
+    {bad:"She found a barrier in the corner of Songshou Road.",good:"She found a barrier at the corner of Songshou Road.",why:"in the corner 是「房間的內角」，街角要用 at the corner。判斷方法：室內那個夾角是被牆圍起來的空間（a fan in the corner of the room），街角只是地圖上的一個點（at the corner of Songshou Road）。"}
+  ]
+},
+
+r49:{ unit:"g07", title:"hard / hardly、late / lately 與 good / well",
+  formula:"hard ＝ 努力、用力（形容詞與副詞同形）　|　hardly ＝ 幾乎不（本身帶否定）　‖　late ＝ 遲（形容詞與副詞同形）　|　lately ＝ 最近（常配現在完成式）　‖　good ＋名詞　|　well 修飾動作；well 當形容詞＝身體健康",
+  points:[
+    "hard 本身就是副詞，不需要加 -ly：work hard、try hard、study hard、push hard、It is raining hard.（✗ work hardly）。當形容詞時是「困難的、硬的」：a hard month、hard work、a hard floor。",
+    "hardly 不是 hard 的副詞，意思幾乎相反，是「幾乎不」：He could hardly float.（幾乎浮不起來）、I can hardly hear you.、hardly anyone came、he hardly ever swims。⚠ hardly 本身已經帶否定，不要再配 not 或 no：✗ He could not hardly float.、✗ hardly nobody came.；要接「任何」時用 any 系列：hardly any water、hardly anything left。",
+    "late 既是形容詞也是副詞，講的是「遲」：The train was late.、He arrived late for the lesson.。lately 不是 late 的副詞，它的意思是「最近」，而且幾乎都跟現在完成式一起用：He has hardly been ill lately.、Have you seen her lately?（✗ He came lately. 要寫成 He has been here lately.）。同組的 fast 也是形容詞副詞同形，沒有 fastly 這個字：a fast car、changed fast、learn fastest。",
+    "good 是形容詞，只能修飾名詞或放在 be、look、seem 後面：a good swimmer、good weather、The soup looks good.；修飾動作一定要換成副詞 well：swims well、sleeps well、did not swim well（✗ swim good）。⚠ well 也可以當形容詞，但那時的意思是「身體健康」，跟「做得好」無關：I don't feel well today.。另外 well 也常配 enough：well enough to keep up with the slow lane。"
+  ],
+  examples:[
+    {en:"She practised hard all winter, but she could hardly read the low notes at first.",cn:"她整個冬天都很努力練，但一開始她幾乎看不懂低音那幾個音符。",note:"hard ＝ 努力／hardly ＝ 幾乎不"},
+    {en:"The bus came late twice this week, and I have hardly used it lately.",cn:"這個星期公車遲到了兩次，我最近也幾乎不搭它了。",note:"late ＝ 遲／lately ＝ 最近"},
+    {en:"He is a good cook, but he does not explain recipes well on the phone.",cn:"他很會做菜，可是他在電話裡不太會把食譜講清楚。",note:"good ＋名詞／well 修飾動作"}
+  ],
+  traps:[
+    {bad:"Students who work hardly on their breathing learn fastest.",good:"Students who work hard on their breathing learn fastest.",why:"work hardly 的意思會變成「幾乎不工作」，和原意剛好相反。「努力」就用 hard，它本身已經是副詞；hardly 永遠是「幾乎不」。"},
+    {bad:"He does not swim good, but he is not ill lately.",good:"He does not swim well, but he has hardly been ill lately.",why:"修飾動作 swim 要用副詞 well，不能用形容詞 good。另外 lately 講的是「從過去到現在這一陣子」，要配現在完成式 has been，不能配現在簡單式 is。"}
+  ]
 }
+
 
 };

@@ -2965,6 +2965,150 @@ window.READING = [
      b2Cn:"鏡片要等五天。",
      spCn:"鏡片差不多花了一個星期。"}
   ]
-}
+},
+
+/* ---------------------------------------------------------- 48 */
+{
+  id:"r48", level:"B1+", topic:"跨年與煙火", words:259,
+  title:"Where Anita Watched the Fireworks",
+  titleCn:"Anita 在哪裡看煙火",
+  focus:"位置介系詞：in / at / on",
+  intro:"跨年夜 Anita 沒有在街上人擠人，她上了表哥家十一樓。注意英文講地點的三個介系詞：in 是「在某個空間、某個範圍裡面」（in the station、in the corner of the room、in the street），at 是「在某一個點、某個地方」（at the entrance、at the corner of Songshou Road、at the bus stop），on 是「在某個面上、線上或樓層」（on the eleventh floor、on the table、on the ledge、on her scooter）。中文全部都是「在」，英文卻要先決定你把那個地方想成一個空間、一個點，還是一個面。",
+  spoken:[
+    {en:"Her cousin lives on the eleventh floor of an old building in Xinyi.",cn:"她表哥住在信義區一棟舊大樓的十一樓。"},
+    {en:"There were long lines at every entrance in the station.",cn:"車站裡每個入口都大排長龍。"},
+    {en:"He had put a fan in the corner of the room.",cn:"他在房間角落擺了一台電風扇。"},
+    {en:"Anita watched from the left side of the window, with her elbow on the ledge.",cn:"Anita 從窗戶左半邊往外看，手肘靠在窗台上。"}
+  ],
+  paras:[
+    {en:"Anita has watched the New Year fireworks twice from the street, and both times she saw more shoulders than sky. This year she planned early. Her cousin lives on the eleventh floor of an old building in Xinyi, and from the window at the back of his kitchen you can see the tower between two office blocks. She asked him in November.",
+     cn:"Anita 有兩次是站在街上看跨年煙火的，兩次看到的肩膀都比天空多。今年她早早就計畫好。她表哥住在信義區一棟舊大樓的十一樓，從他廚房後面那扇窗戶望出去，可以從兩棟辦公大樓之間看到那座高塔。她十一月就先問了表哥。"},
+    {en:"Getting there was the difficult part. The trains were free after ten, so there were long lines at every entrance in the station. Anita stood in line for twenty minutes, then in the middle of a packed carriage with a bag of oranges on her arm. She came out at the wrong exit, walked around the block, and found a barrier at the corner of Songshou Road.",
+     cn:"進城才是麻煩的一段。十點以後捷運免費，所以車站裡每個入口都大排長龍。Anita 排了二十分鐘的隊，然後站在一節擠爆的車廂正中間，手臂上還掛著一袋橘子。她從錯的出口走出來，繞了一整個街區，又在松壽路口遇到一道護欄。"},
+    {en:"At eleven she was finally in her cousin's kitchen with eight other people. He had put a fan in the corner of the room and a tray of dumplings on the table by the window. The crowd below filled the whole road; from the eleventh floor the umbrellas and the phone screens looked like dots on a map. Someone turned the radio up for the countdown.",
+     cn:"十一點，她總算進到表哥的廚房，裡面還有另外八個人。他在房間角落擺了一台電風扇，窗邊的桌上放了一盤水餃。樓下的人群把整條馬路塞滿；從十一樓看下去，那些雨傘和手機螢幕像地圖上的小點。有人把收音機轉大聲，準備倒數。"},
+    {en:"The fireworks lasted three minutes. Anita watched from the left side of the window, with her elbow on the ledge and the dog asleep at her feet. The sky above the tower went white, then gold, and the whole building cheered. At half past twelve she was already on her scooter, while the people in the street were still standing at the bus stop.",
+     cn:"煙火放了三分鐘。Anita 從窗戶左半邊往外看，手肘靠在窗台上，狗睡在她腳邊。高塔上方的天空先變白、再變金色，整棟樓都在歡呼。十二點半她已經騎上機車了，街上的人還站在公車站牌那裡等。"}
+  ],
+  target:[
+    {w:"entrance",ipa:"/ˈentrəns/",pos:"n.",cn:"入口",def:"The door or gate you go through to get into a place.",ex:"A guard checks every bag at the entrance to the museum.",exCn:"博物館入口有警衛檢查每一個包包。"},
+    {w:"exit",ipa:"/ˈeɡ.zɪt/",pos:"n.",cn:"出口",def:"The door or gate you go through to leave a place.",ex:"The nearest exit is behind the kitchen, not next to the lift.",exCn:"最近的出口在廚房後面，不是在電梯旁邊。"},
+    {w:"barrier",ipa:"/ˈber.i.ɚ/",pos:"n.",cn:"護欄；柵欄",def:"A fence or bar that stops people from going somewhere.",ex:"Workers put a low barrier around the hole in the pavement.",exCn:"工人在人行道的坑洞旁邊圍了一圈矮護欄。"},
+    {w:"carriage",ipa:"/ˈker.ɪdʒ/",pos:"n.",cn:"車廂",def:"One of the separate parts of a train that people sit in.",ex:"The last carriage is usually emptier than the first one.",exCn:"最後一節車廂通常比第一節空。"},
+    {w:"crowd",ipa:"/kraʊd/",pos:"n.",cn:"人群",def:"A large number of people together in one place.",ex:"A crowd gathered outside the bakery before it opened.",exCn:"麵包店開門前，門外已經聚了一群人。"},
+    {w:"countdown",ipa:"/ˈkaʊnt.daʊn/",pos:"n.",cn:"倒數",def:"Counting backwards to zero before something begins.",ex:"The coach started a countdown before the last set of push-ups.",exCn:"教練在最後一組伏地挺身前開始倒數。"},
+    {w:"ledge",ipa:"/ledʒ/",pos:"n.",cn:"窗台；突出的窄邊",def:"A narrow flat shelf, often under a window or on a wall.",ex:"Two pigeons sit on the ledge outside my bedroom every morning.",exCn:"每天早上都有兩隻鴿子停在我房間外的窗台上。"},
+    {w:"cheer",ipa:"/tʃɪr/",pos:"v.",cn:"歡呼",def:"To shout loudly to show that you are pleased.",ex:"The parents cheered when the youngest team finally scored.",exCn:"最小的那隊終於得分時，家長們都歡呼了起來。"}
+  ],
+  questions:[
+    {q:"Why did Anita make a plan so early this year?",
+     opts:["A. Both times she watched from the street, she saw more shoulders than sky","B. Her cousin was moving out of Xinyi in December","C. The trains were not free after ten this year","D. She had promised to bring oranges to the party"],
+     ans:0,
+     expl:"第一段：Anita has watched the New Year fireworks twice from the street, and both times she saw more shoulders than sky。"},
+    {q:"文章裡有 at every entrance in the station、in the corner of the room、on the eleventh floor。in / at / on 講地點時怎麼分？",
+     opts:["A. in 是「在某個空間、某個範圍裡面」，at 是「在某一個點」，on 是「在某個面上、線上或樓層」","B. 三個可以互換，意思完全一樣","C. 大的地方一律用 at，小的地方一律用 on","D. in 只能用在室內，室外一律要用 on"],
+     ans:0,
+     expl:"in 是「裡面」，把那個地方想成一個空間或範圍：in the station、in her cousin's kitchen、in the corner of the room、in the middle of a packed carriage、in the street、in Xinyi、in line。at 是「一個點」，不管那個地方實際上多大：at the entrance、at the wrong exit、at the corner of Songshou Road、at the bus stop、at the back of his kitchen。on 是「貼在一個面上或一條線上」，樓層也算一個面：on the eleventh floor、on the table、on the ledge、on her arm、on a map、on her scooter。"},
+    {q:"Where did Anita find a barrier?",
+     opts:["A. In the middle of the carriage","B. At the back of her cousin's kitchen","C. At the corner of Songshou Road","D. On the eleventh floor of the building"],
+     ans:2,
+     expl:"第二段：walked around the block, and found a barrier at the corner of Songshou Road。"},
+    {q:"What were the people in the street still doing at half past twelve?",
+     opts:["A. Watching the fireworks above the tower","B. Standing at the bus stop","C. Waiting in line at the station entrance","D. Eating dumplings on the eleventh floor"],
+     ans:1,
+     expl:"第四段：while the people in the street were still standing at the bus stop。"}
+  ],
+  upgrade:[
+    {b1:"Her cousin's building is in Xinyi. His home is high up. It is the eleventh floor.",
+     b2:"Her cousin lives on the eleventh floor of an old building in Xinyi.",
+     note:"樓層一律用 on，因為我們把一層樓想成一個平面：on the eleventh floor、on the ground floor、on the top floor（✗ in the eleventh floor）。區域、城市、國家這種「範圍裡面」用 in：in Xinyi、in Taipei、in Taiwan；建築物當成空間時也用 in：in the station、in her cousin's kitchen。要指「一個點」就用 at：at the entrance、at the bus stop、at the door、at the corner of Songshou Road。同一個地方換個角度就換介系詞：at the station 是「在車站那個點碰面、等車」，in the station 是「人在車站建築物裡面走動、排隊」，兩句都對，差在你把它看成點還是空間。",
+     sp:"Her cousin's place is up on the eleventh.",
+     spNote:"口語講樓層常把 floor 省掉，up on the eleventh 就是「在十一樓那麼高的地方」。",
+     b1Cn:"她表哥的大樓在信義區。他家很高。是十一樓。",
+     b2Cn:"她表哥住在信義區一棟舊大樓的十一樓。",
+     spCn:"她表哥家在十一樓那麼高的地方。"},
+    {b1:"The station was full of people. There were lines by the doors.",
+     b2:"There were long lines at every entrance in the station.",
+     note:"at the entrance（入口那個點）和 in the station（車站這個空間）放在同一句並不衝突，因為兩個看的角度不一樣。最容易放錯的是下面這幾組：in the corner of the room（房間的內角）／at the corner of Songshou Road（街角）；at the back of his kitchen（廚房後方那個位置）／in the back of the car（車子後座裡面）；on the left side of the window（窗戶的左半邊，是一個面）／in the middle of a packed carriage（車廂裡面正中央）。⚠ 交通工具也分兩邊：站得起來、走得動的用 on（on her scooter、on the train、on the bus、on a plane），要鑽進去坐的用 in（in the car、in a taxi）。",
+     sp:"The lines at the gates were crazy.",
+     spNote:"crazy 在這裡是口語的「誇張到不像話」。",
+     b1Cn:"車站裡擠滿了人。門邊都有人在排隊。",
+     b2Cn:"車站裡每個入口都大排長龍。",
+     spCn:"閘門那邊的隊伍長到誇張。"}
+  ]
+},
+
+/* ---------------------------------------------------------- 49 */
+{
+  id:"r49", level:"B2", topic:"學游泳與公立泳池", words:290,
+  title:"Tom Learns to Swim at Thirty-Four",
+  titleCn:"Tom 三十四歲才學游泳",
+  focus:"hard / hardly、late / lately 與 good / well",
+  intro:"Tom 三十四歲才去公司後面的公立游泳池報名成人班。注意這三組最常被寫錯的形容詞與副詞：hard 本身就是副詞，是「努力、用力」（work hard），hardly 的意思卻幾乎相反，是「幾乎不」（could hardly float）；late 是「遲」（arrived late），lately 不是它的副詞，而是「最近」（has hardly been ill lately）；good 是形容詞、只能修飾名詞（a good swimmer），修飾動作要用副詞 well（swims well），而 well 當形容詞時講的是「身體健康」。中文都是「很…」「最近」「好」，英文卻要先看這個字在句子裡修飾的是名詞還是動作。",
+  spoken:[
+    {en:"Tom could hardly swim at all until last spring.",cn:"去年春天以前，Tom 幾乎完全不會游泳。"},
+    {en:"Students who work hard on their breathing learn fastest.",cn:"在呼吸上下功夫的學生學得最快。"},
+    {en:"Tom arrived late for the third lesson because a meeting ran over.",cn:"Tom 第三堂課遲到了，因為會議拖太久。"},
+    {en:"He has hardly been ill lately.",cn:"他最近幾乎沒生過病。"}
+  ],
+  paras:[
+    {en:"Tom could hardly swim at all until last spring. He spent one summer in a river as a child, and after that he kept away from anything deeper than his waist for nearly thirty years. What changed his mind was a company trip to Kenting, where everyone else walked straight into the sea and he sat on the sand with the bags. Two weeks later he signed up for adult lessons at the public pool behind his office.",
+     cn:"去年春天以前，Tom 幾乎完全不會游泳。他小時候有一個夏天都在溪裡玩，那之後將近三十年，他都遠離任何深過腰的水。讓他改變心意的是一次公司的墾丁員工旅遊：所有人都直接走進海裡，只有他坐在沙灘上顧包包。兩個星期後，他在公司後面的公立游泳池報名了成人班。"},
+    {en:"The first month was hard. The instructor, a retired lifeguard everyone called Mr. Hsu, made the class hold the edge and kick for twenty minutes, and Tom's legs ached for days. He could hardly float on his back; the moment his ears went under, he put his feet down again. Mr. Hsu told him that students who work hard on their breathing learn fastest, and that nobody has ever drowned in a meter of water.",
+     cn:"第一個月很辛苦。教練是一位退休救生員，大家都叫他徐教練，他要全班扶著池邊打水二十分鐘，Tom 的腿痠了好幾天。他幾乎沒辦法仰漂；耳朵一沉進水裡，他就又把腳放下去站起來。徐教練告訴他，在呼吸上下功夫的學生學得最快，而且從來沒有人在一公尺深的水裡淹死過。"},
+    {en:"Tom arrived late for the third lesson because a meeting ran over, and Mr. Hsu made him swim two extra widths. After that he came early, changed fast, and was in the water before anyone else. By the end of June he could do twenty-five meters without stopping. He did not swim well, he says, but he got to the other end.",
+     cn:"Tom 第三堂課遲到了，因為會議拖太久，徐教練罰他多游兩趟橫的。從那之後他都提早到，換衣服換得很快，比任何人都早下水。到六月底，他已經可以不停地游完二十五公尺。他說他游得並不好看，但他有游到對岸。"},
+    {en:"Tom goes three mornings a week now and swims well enough to keep up with the slow lane. He has hardly been ill lately, which he puts down to the cold showers. His niece asked him whether a good swimmer ever stops being afraid. The fear goes, he told her, but only after you have been under the water a few hundred times. He still will not go out of his depth in the sea.",
+     cn:"現在 Tom 一個星期去三個早上，游得好到跟得上慢水道。他最近幾乎沒生過病，他自己歸功於那些冷水澡。他姪女問他，游得好的人會不會有一天就不怕水了。他跟她說，怕是會消失，但要先在水面下待過幾百次才會。他到現在還是不敢在海裡游到踩不到底的地方。"}
+  ],
+  target:[
+    {w:"instructor",ipa:"/ɪnˈstrʌk.tɚ/",pos:"n.",cn:"教練；教學者",def:"A person whose job is teaching a practical skill.",ex:"Our driving instructor never raises his voice, even at a red light.",exCn:"我們的駕訓教練從來不大聲講話，紅燈前也一樣。"},
+    {w:"lifeguard",ipa:"/ˈlaɪf.ɡɑːrd/",pos:"n.",cn:"救生員",def:"A person paid to watch swimmers and rescue them if needed.",ex:"A lifeguard blew a whistle when two boys climbed the rocks.",exCn:"有兩個男孩爬上岩石時，一位救生員吹了哨子。"},
+    {w:"float",ipa:"/floʊt/",pos:"v.",cn:"漂浮",def:"To stay on the surface of water without sinking.",ex:"The plastic box floated away before anyone noticed.",exCn:"那個塑膠箱在大家發現之前就漂走了。"},
+    {w:"kick",ipa:"/kɪk/",pos:"v.",cn:"踢；打水",def:"To move your foot or leg out quickly and with force.",ex:"He kicked a stone along the alley all the way home.",exCn:"他一路踢著一顆石頭走回家。"},
+    {w:"edge",ipa:"/edʒ/",pos:"n.",cn:"邊緣；池邊",def:"The outside limit of a surface, where it stops.",ex:"Do not leave the knife so close to the edge of the counter.",exCn:"不要把刀子放得那麼靠近流理台邊緣。"},
+    {w:"breathing",ipa:"/ˈbriː.ðɪŋ/",pos:"n.",cn:"呼吸（的方式）",def:"The way air goes in and out of your body.",ex:"The nurse said his breathing sounded better than yesterday.",exCn:"護理師說他的呼吸聽起來比昨天好。"},
+    {w:"drown",ipa:"/draʊn/",pos:"v.",cn:"溺死；淹死",def:"To die because you cannot breathe under water.",ex:"Two dogs nearly drowned in the flooded ditch last summer.",exCn:"去年夏天有兩隻狗差點淹死在積水的水溝裡。"},
+    {w:"width",ipa:"/wɪdθ/",pos:"n.",cn:"寬度；（泳池）橫向的一趟",def:"The distance from one side of something to the other.",ex:"The new rug was cut to the width of the hallway.",exCn:"新的地毯是照走廊的寬度裁的。"},
+    {w:"lane",ipa:"/leɪn/",pos:"n.",cn:"水道；車道",def:"One of the marked strips that a pool or a road is divided into.",ex:"The runner in the outside lane started too fast and faded.",exCn:"最外圈跑道的選手起跑太快，後面就沒力了。"},
+    {w:"depth",ipa:"/depθ/",pos:"n.",cn:"深度",def:"How deep something is, measured from the top down.",ex:"The app shows the depth of the water at each buoy.",exCn:"那個 app 會顯示每個浮標處的水深。"}
+  ],
+  questions:[
+    {q:"What made Tom finally sign up for swimming lessons?",
+     opts:["A. A company trip to Kenting, where he sat on the sand while everyone else swam","B. A doctor told him to take more exercise","C. His legs ached after a long summer in a river","D. The public pool behind his office cut its prices"],
+     ans:0,
+     expl:"第一段：What changed his mind was a company trip to Kenting, where everyone else walked straight into the sea and he sat on the sand with the bags。"},
+    {q:"文章裡有 work hard 和 could hardly float、arrived late 和 hardly been ill lately、did not swim well 和 a good swimmer。這三組怎麼分？",
+     opts:["A. hard 是「努力、用力」，hardly 是「幾乎不」；late 是「遲」，lately 是「最近」；good 修飾名詞，well 修飾動作","B. hardly 只是 hard 比較客氣的說法，意思一樣","C. lately 是 late 的副詞形，兩個都表示「遲到」","D. good 和 well 可以互換，swim good 和 swim well 都對"],
+     ans:0,
+     expl:"hard 本身就是副詞，「努力、用力」直接用它：work hard on their breathing（✗ work hardly）；hardly 是「幾乎不」，意思幾乎相反：could hardly swim at all、could hardly float、has hardly been ill。late 是「遲」，形容詞和副詞同形：arrived late for the third lesson；lately 不是 late 的副詞，它的意思是「最近」，常跟現在完成式一起用：has hardly been ill lately。good 是形容詞，只能修飾名詞：a good swimmer；修飾動作要用 well：swims well、did not swim well（✗ swim good）。"},
+    {q:"What did Mr. Hsu do after Tom arrived late for the third lesson?",
+     opts:["A. He moved him down to a later class","B. He made him swim two extra widths","C. He told the class to start without him","D. He gave him a week off"],
+     ans:1,
+     expl:"第三段：Mr. Hsu made him swim two extra widths。"},
+    {q:"What did Tom tell his niece about being afraid?",
+     opts:["A. Good swimmers are never afraid of deep water","B. The fear never goes away at all","C. The fear goes, but only after you have been under the water a few hundred times","D. Only children can learn not to be afraid of water"],
+     ans:2,
+     expl:"第四段：The fear goes, he told her, but only after you have been under the water a few hundred times。"}
+  ],
+  upgrade:[
+    {b1:"Tom worked very hard. But at the start he almost could not float.",
+     b2:"Tom worked hard, but at first he could hardly float on his back.",
+     note:"hard 這個字本身就是副詞，「努力、用力」直接說 work hard、try hard、study hard、push hard（✗ work hardly）。hardly 長得像它，意思卻幾乎相反，是「幾乎不」：could hardly float（幾乎浮不起來）、I can hardly hear you（我幾乎聽不到你說話）、hardly anyone came（幾乎沒人來）、he hardly ever swims（他幾乎不游泳）。⚠ hardly 本身已經帶否定，不要再加 not：✗ He could not hardly float.，也不要配 any 以外的否定詞。另外 fast 和 late 也是形容詞、副詞同形：a fast car／changed fast、a late train／arrived late。",
+     sp:"He couldn't float to save his life at first.",
+     spNote:"can't do something to save your life 是口語的「怎麼試都做不來」。",
+     b1Cn:"Tom 很努力。但一開始他幾乎浮不起來。",
+     b2Cn:"Tom 很努力，但一開始他幾乎仰漂不起來。",
+     spCn:"他一開始怎麼試都浮不起來。"},
+    {b1:"He does not swim good. But he is not sick recently.",
+     b2:"He does not swim well, but he has hardly been ill lately.",
+     note:"good 是形容詞，只能修飾名詞：a good swimmer、good weather、a good lesson；要修飾動作就得換成副詞 well：swims well、sleeps well、did not swim well（✗ swim good）。⚠ well 另外還能當形容詞，但那時的意思是「身體健康」：I don't feel well.，跟「游得好」無關。late 和 lately 則是另一組：late 既是形容詞也是副詞，講的是「遲」——the train was late、arrived late for the third lesson；lately 不是 late 的副詞，它的意思是「最近」，而且幾乎都跟現在完成式一起出現——has hardly been ill lately、Have you seen him lately?（✗ He came lately.＝他最近來過，要寫成 He has been here lately.）。",
+     sp:"He's no Olympic swimmer, but he hasn't been off sick in months.",
+     spNote:"be off sick 是口語的「請病假」，in months 是「好幾個月都沒有」。",
+     b1Cn:"他游得不好。但他最近沒生病。",
+     b2Cn:"他游得不好，但他最近幾乎沒生過病。",
+     spCn:"他當然不是奧運選手，但他已經好幾個月沒請病假了。"}
+  ]
+},
 
 ];
